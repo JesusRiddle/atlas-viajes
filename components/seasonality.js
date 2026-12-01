@@ -30,12 +30,13 @@ window.AtlasSeasonality = function (ctx) {
             const note = item.description || 'Por definir';
             // No confundir intervalos climáticos de regiones con máxima/mínima nocturna.
             const explicit = note.match(/Máx\.\s*([−]?\d{1,2}(?:[.,]\d+)?)\s*°C\s*·\s*Mín\.\s*([−]?\d{1,2}(?:[.,]\d+)?)\s*°C/u);
-            const legacy = !explicit && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?) a ([−]?\d{1,2}(?:[.,]\d+)?)\s*°C(?![\d,])/u);
-            const match = explicit || legacy;
+            const compact = !explicit && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?)\s*°C\s*\/\s*([−]?\d{1,2}(?:[.,]\d+)?)\s*°C(?![\d,])/u);
+            const legacy = !explicit && !compact && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?) a ([−]?\d{1,2}(?:[.,]\d+)?)\s*°C(?![\d,])/u);
+            const match = explicit || compact || legacy;
             const magnitude = legacy && /máximas?\s*(?:diurnas?\s*)?(?:orientativas?|entre|de|para|:)/iu.test(note.slice(0, legacy.index))
                 ? 'Máximas' : 'Intervalo';
             const temperature = item.status === 'pending' ? '' : explicit
-                ? explicit[0] : legacy ? magnitude + ': ' + legacy[0] : '';
+                ? explicit[0] : compact ? compact[0] : legacy ? magnitude + ': ' + legacy[0] : '';
             // Conservar el contexto geográfico si el rango está incrustado en la frase.
             const description = match && match.index === 0
                 ? note.slice(match[0].length).replace(/^\s*[.,;:–—-]+\s*/, '').trim() || note
