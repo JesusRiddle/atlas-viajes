@@ -3,66 +3,76 @@
   "name": "Japón 2027",
   "status": "draft",
   "seasonality": {
-    "summary": "Temperaturas orientativas de máximas diurnas habituales en Tokio y Osaka, con condiciones similares pero no idénticas en Kioto; Kawaguchiko es sensiblemente más frío. Abril, mayo, octubre y noviembre suelen ofrecer buen clima para esta ruta. Octubre combina paseos cómodos con menor probabilidad de follaje intenso en Kioto; finales de noviembre favorece los colores otoñales, pero puede aumentar la demanda. La floración, el follaje y el clima varían de un año a otro.",
+    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 16 noches: Tokio 7 (6 + 1), Kioto 5 y Osaka 4. Se utilizan normales oficiales de la Agencia Meteorológica de Japón (JMA) del período 1991–2020, con ambas medias ponderadas por separado y redondeadas al grado al final. Kawaguchiko es sensiblemente más frío y no forma parte de la ponderación porque se visita en excursión. Son referencias climatológicas, no pronósticos para 2027. Fuentes consultadas el 1 de diciembre de 2026. Abril, mayo, octubre y noviembre suelen ofrecer buen clima para esta ruta. Octubre combina paseos cómodos con menor probabilidad de follaje intenso en Kioto; finales de noviembre favorece los colores otoñales, pero puede aumentar la demanda. La floración, el follaje y el clima varían de un año a otro.",
+    "referenceLinks": [
+      {
+        "label": "JMA · normales climatológicas 1991–2020 de Tokio y Osaka",
+        "url": "https://www.data.jma.go.jp/stats/data/en/normal/normal.html"
+      },
+      {
+        "label": "JMA · Kioto, normales mensuales 1991–2020 (estación 47759)",
+        "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?block_no=47759&day=&month=&prec_no=61&view=a2&year=1938"
+      }
+    ],
     "months": {
       "10": {
         "status": "recommended",
-        "description": "22 a 24 °C. Clima generalmente agradable para caminar por Tokio, Kioto y Osaka, con lluvia ocasional; el color rojo intenso del otoño suele llegar más tarde a estas ciudades.",
+        "description": "23 °C / 15 °C. Clima generalmente agradable para caminar por Tokio, Kioto y Osaka, con lluvia ocasional; el color rojo intenso del otoño suele llegar más tarde a estas ciudades.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "recommended",
-        "description": "17 a 18 °C. Días frescos y buenas posibilidades de follaje otoñal en Kioto hacia finales de mes; las zonas más populares pueden registrar mayor demanda hotelera.",
+        "description": "17 °C / 9 °C. Días frescos y buenas posibilidades de follaje otoñal en Kioto hacia finales de mes; las zonas más populares pueden registrar mayor demanda hotelera.",
         "icon": "partlyCloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "10 a 12 °C. Invierno fresco, cielos frecuentemente despejados y menor afluencia al principio; noches frías y cierres o aglomeraciones hacia Año Nuevo.",
+        "description": "12 °C / 4 °C. Invierno fresco, cielos frecuentemente despejados y menor afluencia al principio; noches frías y cierres o aglomeraciones hacia Año Nuevo.",
         "icon": "snow"
       },
       "01": {
         "status": "conditional",
-        "description": "9 a 10 °C. Frío seco y días a menudo despejados en Tokio y Osaka; menos visitantes entre semana, salvo Año Nuevo. Kawaguchiko requiere abrigo intenso.",
+        "description": "10 °C / 2 °C. Frío seco y días a menudo despejados en Tokio y Osaka; menos visitantes entre semana, salvo Año Nuevo. Kawaguchiko requiere abrigo intenso.",
         "icon": "snow"
       },
       "02": {
         "status": "conditional",
-        "description": "10 a 11 °C. Invierno frío y relativamente tranquilo, apropiado para templos y vistas del Fuji si el cielo está despejado; días cortos y frío en Kioto.",
+        "description": "11 °C / 2 °C. Invierno frío y relativamente tranquilo, apropiado para templos y vistas del Fuji si el cielo está despejado; días cortos y frío en Kioto.",
         "icon": "snow"
       },
       "03": {
         "status": "recommended",
-        "description": "14 a 15 °C. El clima empieza a suavizarse; a finales de mes puede iniciar la floración del cerezo en Tokio, pero las fechas varían y aumenta la demanda.",
+        "description": "14 °C / 5 °C. El clima empieza a suavizarse; a finales de mes puede iniciar la floración del cerezo en Tokio, pero las fechas varían y aumenta la demanda.",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "recommended",
-        "description": "19 a 20 °C. Primavera templada para caminar; la floración del cerezo puede continuar a principios de mes. La Semana Dorada, desde finales de abril, eleva la afluencia.",
+        "description": "20 °C / 10 °C. Primavera templada para caminar; la floración del cerezo puede continuar a principios de mes. La Semana Dorada, desde finales de abril, eleva la afluencia.",
         "icon": "sun"
       },
       "05": {
         "status": "recommended",
-        "description": "23 a 25 °C. Días largos y temperaturas agradables tras la Semana Dorada; hacia finales de mes aumentan el calor y la humedad.",
+        "description": "24 °C / 15 °C. Días largos y temperaturas agradables tras la Semana Dorada; hacia finales de mes aumentan el calor y la humedad.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "26 a 28 °C. Inicio habitual de la temporada de lluvias en buena parte de la ruta; humedad y chubascos pueden alterar excursiones al Fuji.",
+        "description": "27 °C / 19 °C. Inicio habitual de la temporada de lluvias en buena parte de la ruta; humedad y chubascos pueden alterar excursiones al Fuji.",
         "icon": "cloudy"
       },
       "07": {
         "status": "avoid",
-        "description": "29 a 32 °C. Calor húmedo y lluvias intensas ocasionales; visitar templos, caminar por la ciudad o pasar el día en Universal Studios puede resultar agotador.",
+        "description": "31 °C / 23 °C. Calor húmedo y lluvias intensas ocasionales; visitar templos, caminar por la ciudad o pasar el día en Universal Studios puede resultar agotador.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "31 a 34 °C. Calor y humedad muy elevados, posibilidad de tifones y mayor demanda durante Obon; condiciones difíciles para largas jornadas al aire libre.",
+        "description": "33 °C / 24 °C. Calor y humedad muy elevados, posibilidad de tifones y mayor demanda durante Obon; condiciones difíciles para largas jornadas al aire libre.",
         "icon": "hot"
       },
       "09": {
         "status": "conditional",
-        "description": "27 a 30 °C. Continúan el calor húmedo y el riesgo de tifones; las lluvias pueden afectar traslados y excursiones, aunque el tiempo suele refrescar al avanzar el mes.",
+        "description": "29 °C / 21 °C. Continúan el calor húmedo y el riesgo de tifones; las lluvias pueden afectar traslados y excursiones, aunque el tiempo suele refrescar al avanzar el mes.",
         "icon": "hot"
       }
     }
@@ -126,7 +136,7 @@
     ]
   ],
   "lodgingSummary": "Escenario provisional de 16 noches: Tokio 6, Kioto 5, Osaka 4 y Tokio 1 solo si el regreso sale de HND/NRT. Si se vuelve desde KIX, cambiar la última noche a Osaka o Kansai. Presupuesto conocido: $28,200 MXN exclusivamente de alojamiento estimado, no costo total del viaje; faltan vuelo internacional, transporte, entradas, comida, impuestos y contingencia. Ninguna estancia está reservada.",
-  "climate": "En octubre, las máximas habituales rondan los 22 a 24 °C en Tokio, Kioto y Osaka y las mínimas los 14 a 16 °C. Kawaguchiko puede ser bastante más frío, sobre todo por la mañana; las nubes pueden ocultar el monte Fuji. Son promedios históricos, no un pronóstico para 2027.\n\n*Qué llevar:* Ropa en capas, chamarra ligera impermeable, paraguas compacto y zapatos cómodos. Llevar una capa más abrigadora para Kawaguchiko y revisar la franquicia de equipaje del vuelo elegido.\n\n*Horas de luz:* Durante la segunda mitad de octubre, el amanecer ronda las 5:45–6:10 y el atardecer las 16:50–17:15, según ciudad y fecha (hora local JST). Priorizar Fuji, jardines y templos con luz natural.\n\n*Alternativa de noviembre:* Más frío y menor duración del día, pero mejores posibilidades de follaje otoñal intenso en Kioto hacia finales del mes.",
+  "climate": "En octubre, la referencia ponderada del recorrido es 23 °C / 15 °C (máxima media diurna / mínima media nocturna). Tokio ronda 22 °C / 15 °C, Kioto 23 °C / 14 °C y Osaka 24 °C / 16 °C, según normales oficiales JMA 1991–2020. Kawaguchiko puede ser bastante más frío, sobre todo por la mañana; las nubes pueden ocultar el monte Fuji. Son promedios históricos, no un pronóstico para 2027. Como alternativa, noviembre es más frío y ofrece menos horas de luz, pero hacia finales del mes aumentan las posibilidades de follaje otoñal intenso en Kioto.\n\n*Qué llevar:* Ropa en capas, chamarra ligera impermeable, paraguas compacto y zapatos cómodos. Llevar una capa más abrigadora para Kawaguchiko y revisar la franquicia de equipaje del vuelo elegido.\n\n*Horas de luz:* Durante la segunda mitad de octubre, el amanecer ronda las 5:45–6:10 y el atardecer las 16:50–17:15, según ciudad y fecha (hora local JST). Priorizar Fuji, jardines y templos con luz natural.",
   "mapPoints": [
     {
       "name": "Tokio (inicio y regreso)",

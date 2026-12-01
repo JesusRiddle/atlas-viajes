@@ -9,7 +9,7 @@ function check(value,complete=false) {
   const pending=Object.fromEntries(MONTHS.map(m=>[m,{status:'pending',description:null}]));
   if(value.months!=null && (typeof value.months!=='object'||Array.isArray(value.months))) return [{path:'seasonality.months',message:'Objeto requerido'}];
   const months=complete?value.months:{...pending,...value.months};
-  const errors=seasons({months});
+  const errors=seasons({months}, 'seasonality', { allowLegacy: !complete });
   for(const [key,item] of Object.entries(months||{})) {
     if(item && item.description!==null && typeof item.description!=='string') errors.push({path:'seasonality.months.'+key,message:'Descripción inválida'});
     if(complete && item?.status==='pending') errors.push({path:'seasonality.months.'+key,message:'Investigación pendiente'});
@@ -61,3 +61,20 @@ test('intervalos históricos conservan significado sin inventar mínimos nocturn
   assert.equal(temperature(null).kind, 'missing');
 });
 
+
+test('formato compacto: máximas/mínimas y cierre sin formatos heredados', () => {
+  for (const [source,max,min] of [['5 °C / −3 °C',5,-3],['−1 °C / −12 °C',-1,-12],['0 °C / 0 °C',0,0],['18,5 °C / 11,2 °C',18.5,11.2],['25 °C / 14 °C',25,14]])
+    assert.deepEqual(temperature(source,{allowLegacy:false}),{kind:'compact',max,min,errors:[]});
+  assert.match(temperature('−3 °C / 5 °C').errors.join(' '),/máxima/);
+  assert.match(temperature('-1 °C / -3 °C').errors.join(' '),/Unicode/);
+  for(const bad of ['5 / −3 °C','5 °C / −3','111 °C / 2 °C','5 °C / −3 °C10']) assert.equal(temperature(bad).kind,'invalid');
+  assert.ok(temperature('Máx. 5 °C · Mín. −3 °C',{allowLegacy:false}).errors.length);
+  const months=Object.fromEntries(MONTHS.map(m=>[m,{status:'recommended',description:'5 °C / −3 °C'}]));
+  assert.deepEqual(check({months},true),[]);
+  months['02'].description='−3 a 5 °C';
+  assert.ok(check({months},true).some(e=>e.path.endsWith('02')));
+});
+
+test('par compacto con explicación de máximas y mínimas',()=>{
+  assert.deepEqual(temperature('5 °C / −3 °C. Máx. diurna y Mín. nocturna.'),{kind:'compact',max:5,min:-3,errors:[]});
+});

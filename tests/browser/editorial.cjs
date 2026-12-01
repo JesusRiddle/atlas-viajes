@@ -1,5 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
+const {temperature}=require('../editorial/temperature-contracts.cjs');
 const anchors=['plan','mapa','temporadas','experiencias','reservas','traslados','alojamientos','dias','costes'];
 const invalid=/\b(?:undefined|NaN|Invalid Date)\b/;
 async function visibleContract(page,t,viewport){
@@ -34,7 +35,14 @@ async function visibleContract(page,t,viewport){
    for(let i=0;i<12;i++){
     const status=t.seasonality.months[String(i+1).padStart(2,'0')]?.status;
     if(!status||status==='pending')assert.equal(temps[i],'—',id+': mes pendiente');
-    else assert.match(temps[i],/^(?:Máx\. |Máximas: |Intervalo: )/,id+': significado de temperatura');
+    else {
+     const source=t.seasonality.months[String(i+1).padStart(2,'0')].description;
+     const parsed=temperature(source);
+     if(parsed.kind==='compact'){
+      const displayed=temperature(temps[i],{allowLegacy:false});
+      assert.deepEqual(displayed,parsed,id+': par compacto máximo/mínimo');
+     }else assert.match(temps[i],/^(?:Máx\. |Máximas: |Intervalo: )/,id+': significado de temperatura');
+    }
    }
   }
  }
