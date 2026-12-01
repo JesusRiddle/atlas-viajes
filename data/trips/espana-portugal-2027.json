@@ -86,7 +86,7 @@
       "text": "Para turismo con pasaporte mexicano, comprobar la vigencia exigida, exención de visa Schengen y justificantes de alojamiento/salida. Verificar en fuentes oficiales el estado de ETIAS y EES para mayo de 2027, así como tránsito por terceros países según el vuelo elegido. En España y Portugal se usan enchufes C/F (230 V, 50 Hz): llevar adaptador de clavija mexicana A/B a C/F, con tierra si el equipo la requiere. Confirmar INPUT 100–240 V; el adaptador no transforma voltaje."
     }
   ],
-  "climate": "Durante el 8–27 de mayo, las máximas medias históricas rondan 21 °C en Barcelona, 22 °C en Madrid, 23 °C en Lisboa y 27 °C en Sevilla (estaciones y series diferentes). Son promedios climatológicos, no pronóstico; Andalucía puede registrar episodios de calor y las noches de Castilla y Granada son más frescas.\n\n*Qué llevar:* Capas ligeras, ropa transpirable, impermeable plegable, protección solar y calzado cómodo para adoquines, cuestas y largas visitas. En Albaicín y Sintra conviene reducir subidas con transporte local cuando resulte práctico.\n\n*Horas de luz:* En mayo, Barcelona (9–12) amanece aproximadamente 06:39–06:36 y anochece 20:57–21:01; Madrid (13–16), 07:01–06:58 y 21:22–21:25; Lisboa (23–26), aproximadamente 06:18–06:16 y 20:48–20:50. Son horas locales calculadas para 2027 y sirven para organizar paseos, miradores y visitas exteriores; la visibilidad real depende del relieve y del tiempo. En Granada (17–18) el sol sale cerca de las 07:04 y se pone alrededor de las 21:18–21:19; en Sevilla (19–22), amanece aproximadamente 07:12–07:10 y anochece 21:29–21:32. Las horas son locales y orientativas; consulta los servicios astronómicos si cambia el calendario.",
+  "climate": "Durante el 8–27 de mayo, la referencia ponderada del recorrido es 23 °C / 13 °C (máxima media diurna / mínima media nocturna). Barcelona ronda 21 °C / 13 °C, Madrid 22 °C / 11 °C, Granada 25 °C / 9 °C, Sevilla 27 °C / 14 °C y Lisboa 22 °C / 14 °C, según normales oficiales 1981–2010. Son promedios climatológicos, no pronósticos; Andalucía puede registrar episodios de calor y las noches de Castilla y Granada son más frescas.\n\n*Qué llevar:* Capas ligeras, ropa transpirable, impermeable plegable, protección solar y calzado cómodo para adoquines, cuestas y largas visitas. En Albaicín y Sintra conviene reducir subidas con transporte local cuando resulte práctico.\n\n*Horas de luz:* En mayo, Barcelona (9–12) amanece aproximadamente 06:39–06:36 y anochece 20:57–21:01; Madrid (13–16), 07:01–06:58 y 21:22–21:25; Lisboa (23–26), aproximadamente 06:18–06:16 y 20:48–20:50. Son horas locales calculadas para 2027 y sirven para organizar paseos, miradores y visitas exteriores; la visibilidad real depende del relieve y del tiempo. En Granada (17–18) el sol sale cerca de las 07:04 y se pone alrededor de las 21:18–21:19; en Sevilla (19–22), amanece aproximadamente 07:12–07:10 y anochece 21:29–21:32. Las horas son locales y orientativas; consulta los servicios astronómicos si cambia el calendario.",
   "experiences": [
     {
       "city": "Barcelona",
@@ -1806,85 +1806,89 @@
     }
   ],
   "seasonality": {
-    "summary": "Temperaturas orientativas: intervalo redondeado entre las medias de máximas diarias de Madrid-Retiro y Sevilla Aeropuerto (AEMET, normales 1981–2010); NO es pronóstico, ni representa todas las localidades del recorrido. Barcelona y Lisboa tienen comportamiento litoral distinto; Zamora y Granada pueden ser más frías de noche. Mayo es preferente por luz y equilibrio térmico; septiembre y octubre son alternativas que requieren revisar lluvias, eventos y precios.",
+    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 18 noches: Barcelona 4, Madrid 4, Granada 2, Sevilla 4 y Lisboa 4. Se usan las normales oficiales del mismo período 1981–2010: AEMET Barcelona Aeropuerto (0076), Madrid Retiro (3195), Granada Aeropuerto (5530E), Sevilla Aeropuerto (5783) e IPMA Lisboa Instituto Geofísico (535, versión 2.3 de 2023). Ambas medias se ponderan por separado y se redondean al grado solo al final. Son referencias climatológicas, no pronósticos; las estaciones aeroportuarias pueden diferir del centro urbano y las excursiones a Zamora, Córdoba y Sintra pueden tener condiciones distintas. Mayo es preferente por luz y equilibrio térmico; septiembre y octubre son alternativas que requieren revisar lluvias, eventos y precios. Fuentes consultadas el 1 de diciembre de 2026.",
     "months": {
       "10": {
         "status": "recommended",
-        "description": "19 a 26 °C. Temperaturas más suaves en Andalucía y actividad urbana cómoda; menos luz y mayor riesgo de lluvia en Lisboa y Barcelona.",
+        "description": "23 °C / 13 °C. Temperaturas más suaves en Andalucía y actividad urbana cómoda; menos luz y mayor riesgo de lluvia en Lisboa y Barcelona.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "conditional",
-        "description": "14 a 20 °C. Días cortos, clima más fresco en Castilla y mayor frecuencia de lluvia en Portugal y Andalucía; algunas tarifas podrían bajar.",
+        "description": "17 °C / 9 °C. Días cortos, clima más fresco en Castilla y mayor frecuencia de lluvia en Portugal y Andalucía; algunas tarifas podrían bajar.",
         "icon": "cloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "10 a 17 °C. Días breves y frío en Madrid/Zamora; celebraciones de fin de año pueden elevar precios y limitar horarios.",
+        "description": "14 °C / 6 °C. Días breves y frío en Madrid/Zamora; celebraciones de fin de año pueden elevar precios y limitar horarios.",
         "icon": "cloudy"
       },
       "01": {
         "status": "conditional",
-        "description": "10 a 16 °C. Invierno con días cortos y mañanas frías en Castilla; Sevilla y Lisboa suelen ser más templadas. Menor presión turística fuera de festivos.",
+        "description": "13 °C / 5 °C. Invierno con días cortos y mañanas frías en Castilla; Sevilla y Lisboa suelen ser más templadas. Menor presión turística fuera de festivos.",
         "icon": "cloudy"
       },
       "02": {
         "status": "conditional",
-        "description": "12 a 18 °C. Aún frío en Madrid y Zamora; lluvia posible en Portugal y Andalucía. Puede favorecer alojamientos económicos fuera de carnavales.",
+        "description": "15 °C / 6 °C. Aún frío en Madrid y Zamora; lluvia posible en Portugal y Andalucía. Puede favorecer alojamientos económicos fuera de carnavales.",
         "icon": "cloudy"
       },
       "03": {
         "status": "conditional",
-        "description": "16 a 22 °C. Primavera temprana variable; Semana Santa 2027 (21–28 de marzo) eleva demanda en Andalucía y algunos monumentos.",
+        "description": "18 °C / 8 °C. Primavera temprana variable; Semana Santa 2027 (21–28 de marzo) eleva demanda en Andalucía y algunos monumentos.",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "conditional",
-        "description": "18 a 23 °C. Clima agradable para monumentos y caminatas; Semana Santa y Feria de Abril en Sevilla pueden disparar ocupación.",
+        "description": "20 °C / 10 °C. Clima agradable para monumentos y caminatas; Semana Santa y Feria de Abril en Sevilla pueden disparar ocupación.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "recommended",
-        "description": "22 a 27 °C. Ventana principal: días largos y buenas condiciones para Barcelona, Madrid y Lisboa. Sevilla y Córdoba pueden alcanzar tardes calurosas; el festivo local del 15 de mayo puede alterar transportes y horarios en Madrid.",
+        "description": "23 °C / 13 °C. Ventana principal: días largos y buenas condiciones para Barcelona, Madrid y Lisboa. Sevilla y Córdoba pueden alcanzar tardes calurosas; el festivo local del 15 de mayo puede alterar transportes y horarios en Madrid.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "28 a 32 °C. Calor creciente en Sevilla y Córdoba; Barcelona y Lisboa todavía permiten recorridos cómodos. Revisar festivales y demanda.",
+        "description": "28 °C / 17 °C. Calor creciente en Sevilla y Córdoba; Barcelona y Lisboa todavía permiten recorridos cómodos. Revisar festivales y demanda.",
         "icon": "hot"
       },
       "07": {
         "status": "avoid",
-        "description": "32 a 36 °C. Altas temperaturas frecuentes en Andalucía y demanda turística estival; poca comodidad para excursiones y monumentos al sol.",
+        "description": "31 °C / 19 °C. Altas temperaturas frecuentes en Andalucía y demanda turística estival; poca comodidad para excursiones y monumentos al sol.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "31 a 36 °C. Calor persistente en Andalucía, vacaciones de verano y precios potencialmente elevados; Barcelona puede registrar tormentas.",
+        "description": "31 °C / 19 °C. Calor persistente en Andalucía, vacaciones de verano y precios potencialmente elevados; Barcelona puede registrar tormentas.",
         "icon": "hot"
       },
       "09": {
         "status": "conditional",
-        "description": "26 a 32 °C. Alternativa de otoño temprano con calor posible en Andalucía y lluvias más probables en Barcelona. Comparar tarifas antes de elegir.",
+        "description": "28 °C / 17 °C. Alternativa de otoño temprano con calor posible en Andalucía y lluvias más probables en Barcelona. Comparar tarifas antes de elegir.",
         "icon": "partlyCloudy"
       }
     },
     "referenceLinks": [
       {
-        "label": "AEMET · Madrid Retiro, normales históricas",
+        "label": "AEMET · Madrid Retiro, normales 1981–2010",
         "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3195"
       },
       {
-        "label": "AEMET · Sevilla Aeropuerto, normales históricas",
+        "label": "AEMET · Sevilla Aeropuerto, normales 1981–2010",
         "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=5783"
       },
       {
-        "label": "AEMET · Barcelona Aeropuerto, normales históricas",
+        "label": "AEMET · Barcelona Aeropuerto, normales 1981–2010",
         "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=0076"
       },
       {
-        "label": "IPMA · Lisboa, normales 1991–2020",
-        "url": "https://www.ipma.pt/pt/oclima/normais.clima/"
+        "label": "AEMET · Granada Aeropuerto, normales 1981–2010",
+        "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=5530E"
+      },
+      {
+        "label": "IPMA · Lisboa Instituto Geofísico, normales 1981–2010 (versión 2.3)",
+        "url": "https://www.ipma.pt/bin/file.data/climate-normal/cn_81-10_LISBOA_GEOFISICO.pdf"
       },
       {
         "label": "Barcelona · horas de luz mayo 2027",
