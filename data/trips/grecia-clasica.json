@@ -5,55 +5,55 @@
   "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. En el Peloponeso, Corinto, Nauplia, Micenas y Epidauro reúnen fortalezas y vestigios de antiguas civilizaciones. Esparta y la ciudad fortificada de Mistrá contrastan con Olimpia, origen de los Juegos Olímpicos antiguos. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca.",
   "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
   "seasonality": {
-    "summary": "Medias climatológicas locales 1991–2021 de Climate-Data.org (consulta 2026-12-01), ponderadas por las 15 noches propuestas: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Máximas y mínimas ponderadas por separado, redondeadas al grado; no son pronósticos ni límites de temperatura. Mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión es costero y ventoso; Corinto, Micenas y Epidauro comparten el entorno regional de Nauplia; Mistrá es más elevada que Esparta; monasterios de Meteora pueden ser más frescos; Termópilas se sitúa en Grecia central. Olimpia es más lluviosa que Atenas. Mayo preferido, abril y segunda mitad de septiembre alternativas. Contraste reciente independiente: NASA POWER/MERRA-2 2016–2025 en Delfos, 23.5 °C / 12.8 °C en mayo; no se mezcla en el promedio por diferencias de período y modelo. Riesgo de calor extremo superior a las medias. Fuentes y método reproducible en bitácora.",
+    "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Corinto, Micenas y Epidauro pertenecen al entorno regional de Nauplia; Mistrá y los monasterios elevados pueden ser más frescos; Termópilas pertenece a Grecia central. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
     "months": {
       "10": {
         "status": "recommended",
-        "description": "22 °C / 13 °C. Temperaturas suaves; aumenta la lluvia en el oeste y disminuye la luz."
+        "description": "22 °C / 13 °C. Buena alternativa al inicio del mes: clima suave, más lluvia en el oeste y menos luz; Gran Meteoro cerrado el día 1 según calendario actual."
       },
       "11": {
         "status": "conditional",
-        "description": "16 °C / 9 °C. Más lluvia, especialmente en Olimpia; horarios de invierno y noches frías en Meteora."
+        "description": "16 °C / 9 °C. Lluvia frecuente en el oeste, noches frescas y horarios de invierno; menor afluencia y comprobar excursiones."
       },
       "12": {
         "status": "conditional",
-        "description": "12 °C / 5 °C. Días cortos, lluvia y posibles heladas en el interior; horarios reducidos."
+        "description": "12 °C / 5 °C. Alrededor de 9.5 horas de luz en Atenas cerca del solsticio, lluvia y heladas en el interior; horarios reducidos."
       },
       "01": {
         "status": "conditional",
-        "description": "10 °C / 3 °C. Invierno húmedo; heladas posibles en Tesalia, menos luz y horarios reducidos."
+        "description": "10 °C / 3 °C. Días cortos, lluvias en Olimpia y frío o heladas en Meteora; horarios de invierno y menor afluencia."
       },
       "02": {
         "status": "conditional",
-        "description": "12 °C / 4 °C. Frío nocturno en Meteora y Delfos; lluvia y horarios de invierno."
+        "description": "12 °C / 4 °C. Frío y lluvia en el interior; el Gran Meteoro anuncia cierre durante febrero. Menor oferta de visitas."
       },
       "03": {
         "status": "conditional",
-        "description": "15 °C / 6 °C. Primavera incipiente; tiempo variable y noches frescas en el interior."
+        "description": "15 °C / 6 °C. Primavera temprana, noches frescas y lluvia en Olimpia; aún hay horarios reducidos y posibles festivos."
       },
       "04": {
         "status": "recommended",
-        "description": "19 °C / 9 °C. Paisajes verdes y temperaturas suaves; comprobar Pascua ortodoxa y horarios."
+        "description": "19 °C / 9 °C. Buena alternativa por clima suave y vegetación; revisar Semana Santa ortodoxa, cierres y noches frescas."
       },
       "05": {
         "status": "recommended",
-        "description": "24 °C / 14 °C. Mejor equilibrio para arqueología y monasterios; días largos, tardes templadas y posibles chubascos en Tesalia."
+        "description": "24 °C / 14 °C. Preferir la segunda mitad: calor moderado, unas 14 horas de luz y horarios ampliados en Meteora; posibles chubascos, sobre todo en Olimpia."
       },
       "06": {
         "status": "conditional",
-        "description": "29 °C / 18 °C. Días muy largos, calor creciente en Tesalia y el Peloponeso; ruinas temprano."
+        "description": "29 °C / 18 °C. Casi 15 horas de luz, menos lluvia y calor creciente; visitar ruinas temprano y evitar el sol del mediodía."
       },
       "07": {
         "status": "avoid",
-        "description": "32 °C / 21 °C. Calor intenso, exposición solar y posibles cierres por calor; evitar."
+        "description": "32 °C / 21 °C. Calor intenso, poca sombra, alta afluencia y posibles cierres temporales de yacimientos por calor extremo."
       },
       "08": {
         "status": "avoid",
-        "description": "32 °C / 21 °C. Calor intenso, alta demanda y riesgo de incendios; evitar."
+        "description": "32 °C / 21 °C. Calor intenso, mayor presión turística y riesgo de incendios; el Gran Meteoro anuncia cierre del 5 al 7."
       },
       "09": {
         "status": "recommended",
-        "description": "27 °C / 18 °C. Preferir segunda mitad: calor en descenso, posibles lluvias en el oeste y Tesalia."
+        "description": "27 °C / 18 °C. Buena alternativa en la segunda mitad: días más cortos, calor residual y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
       }
     }
   },
