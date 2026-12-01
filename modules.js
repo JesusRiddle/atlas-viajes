@@ -140,5 +140,10 @@ window.ATLAS_MODULES = [
     "id": "grecia-clasica",
     "file": "grecia-clasica.json",
     "available": true
+  },
+  {
+    "id": "grecia-insular",
+    "file": "grecia-insular.json",
+    "available": true
   }
 ];
