@@ -43,7 +43,7 @@
   },
   "intro": "Buenos Aires abre el recorrido con la arquitectura de Recoleta, el Teatro Colón y las calles de San Telmo. La expedición continúa en El Chaltén, donde el macizo del Fitz Roy domina los senderos y la Laguna de los Tres ofrece la caminata más importante, acompañados por un guía habilitado y únicamente si el tiempo permite realizarla con seguridad. La estancia también incorpora una cabalgata en Estancia Bonanza, la navegación por Lago del Desierto y la cascada Chorrillo del Salto. En El Calafate, las pasarelas y el Minitrekking del glaciar Perito Moreno se complementan con una navegación por los glaciares del Lago Argentino antes del regreso a Buenos Aires.",
   "introShort": "De Buenos Aires a la Patagonia austral, entre las agujas del Fitz Roy, la Laguna de los Tres y el hielo azul del Perito Moreno. Senderismo guiado, navegación glaciar y paisajes de montaña, con alternativas según el clima.",
-  "climate": "Noviembre ofrece primavera austral con viento intenso y cambios rápidos de nubosidad, lluvia y temperatura; puede haber nieve o hielo en la zona alta de Laguna de los Tres. El Chaltén y El Calafate son más fríos que Buenos Aires. Son condiciones históricas, no un pronóstico para 2027.\n\n*Qué llevar:* Sistema de capas, prenda térmica, impermeable cortavientos, botas aptas para trekking, gorro y guantes. Consultar con el guía el estado del ascenso a Laguna de los Tres y con Hielo & Aventura los requisitos del Minitrekking.\n\n*Horas de luz:* En noviembre las jornadas son largas en Santa Cruz, útiles para excursiones de día completo; horarios exactos de amanecer y puesta del sol por confirmar para cada localidad.",
+  "climate": "Noviembre ofrece primavera austral con viento intenso y cambios rápidos de nubosidad, lluvia y temperatura; puede haber nieve o hielo en la zona alta de Laguna de los Tres. La referencia ponderada del recorrido es 17 °C / 7 °C (máxima media diurna / mínima media nocturna), pero no describe las caminatas: El Chaltén ronda 12 °C / 4 °C (estimación ERA5 2016–2025), El Calafate 16 °C / 4 °C (SMN 2001–2020) y Buenos Aires 26 °C / 16 °C (SMN 1991–2020). La combinación de períodos es provisional; en altura y cerca de los glaciares puede hacer mucho más frío. Son condiciones históricas, no un pronóstico para 2027.\n\n*Qué llevar:* Sistema de capas, prenda térmica, impermeable cortavientos, botas aptas para trekking, gorro y guantes. Consultar con el guía el estado del ascenso a Laguna de los Tres y con Hielo & Aventura los requisitos del Minitrekking.\n\n*Horas de luz:* En noviembre las jornadas son largas en Santa Cruz, útiles para excursiones de día completo; horarios exactos de amanecer y puesta del sol por confirmar para cada localidad.",
   "solo": null,
   "flight": null,
   "local": null,
@@ -1355,66 +1355,80 @@
   ],
   "stays": [],
   "seasonality": {
-    "summary": "Máximas diurnas aproximadas orientadas a El Chaltén y El Calafate; Buenos Aires es sensiblemente más cálida. No son pronósticos. Noviembre se elige por luz y actividad turística fuera del pico de verano, no porque garantice cielos despejados. Los senderos elevados pueden tener nieve o hielo.",
+    "summary": "Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por 14 noches: Buenos Aires 4, El Chaltén 5 y El Calafate 5. Buenos Aires usa las normales SMN del Observatorio Central 1991–2020; El Calafate Aero, las normales SMN 2001–2020 (período efectivo de la estación); El Chaltén, la estimación local de Fitz Roy Expediciones basada en reanálisis ERA5 2016–2025, ya redondeada al grado. No se encontró una serie local comparable del mismo período para los tres destinos; por ello la ponderación es provisional y combina períodos diferentes, excepción metodológica explícita pendiente de homologar. Las dos medias se ponderan por separado y se redondean al grado al final. Buenos Aires eleva la media del recorrido; no usarla para preparar caminatas en Patagonia. Noviembre se elige por luz y actividad turística fuera del pico de verano, no porque garantice cielos despejados. Los senderos elevados pueden tener nieve o hielo. No son pronósticos. Fuentes consultadas el 1 de diciembre de 2026.",
+    "referenceLinks": [
+      {
+        "label": "Buenos Aires Observatorio Central · SMN 1991–2020, tabla reproducida",
+        "url": "https://en.wikipedia.org/wiki/Buenos_Aires#Climate"
+      },
+      {
+        "label": "El Calafate Aero · SMN 2001–2020, tabla reproducida",
+        "url": "https://en.wikipedia.org/wiki/El_Calafate#Climate"
+      },
+      {
+        "label": "El Chaltén · Fitz Roy Expediciones, reanálisis ERA5 2016–2025",
+        "url": "https://fitzroyexpediciones.com.ar/best-time-to-visit-el-chalten/"
+      }
+    ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "8 a 13 °C. Primavera temprana: días más largos pero puede haber nieve y barro en Laguna de los Tres.",
+        "description": "14 °C / 5 °C. Primavera temprana: días más largos pero puede haber nieve y barro en Laguna de los Tres.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "recommended",
-        "description": "11 a 16 °C. Primavera con muchas horas de luz y menos turismo que en el pico estival; viento y nieve en altura posibles.",
+        "description": "17 °C / 7 °C. Primavera con muchas horas de luz y menos turismo que en el pico estival; viento y nieve en altura posibles.",
         "icon": "partlyCloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "13 a 18 °C. Días largos pero aumenta la ocupación y la demanda hacia las fiestas.",
+        "description": "20 °C / 10 °C. Días largos pero aumenta la ocupación y la demanda hacia las fiestas.",
         "icon": "partlyCloudy"
       },
       "01": {
         "status": "avoid",
-        "description": "15 a 20 °C. Verano austral con más visitantes y alta demanda; el viento y las lluvias siguen siendo posibles.",
+        "description": "21 °C / 11 °C. Verano austral con más visitantes y alta demanda; el viento y las lluvias siguen siendo posibles.",
         "icon": "partlyCloudy"
       },
       "02": {
         "status": "conditional",
-        "description": "14 a 19 °C. Temperaturas estivales y senderos activos; demanda alta especialmente a inicios de mes.",
+        "description": "21 °C / 10 °C. Temperaturas estivales y senderos activos; demanda alta especialmente a inicios de mes.",
         "icon": "partlyCloudy"
       },
       "03": {
         "status": "recommended",
-        "description": "11 a 16 °C. Menos demanda al terminar el verano, con días más cortos; interesante para trekking si el clima acompaña.",
+        "description": "18 °C / 9 °C. Menos demanda al terminar el verano, con días más cortos; interesante para trekking si el clima acompaña.",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "conditional",
-        "description": "7 a 12 °C. Colores otoñales, días más cortos y riesgo creciente de escarcha en altura.",
+        "description": "15 °C / 5 °C. Colores otoñales, días más cortos y riesgo creciente de escarcha en altura.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "avoid",
-        "description": "3 a 8 °C. Frío, luz reducida y posibles cierres o dificultades en rutas de montaña.",
+        "description": "11 °C / 3 °C. Frío, luz reducida y posibles cierres o dificultades en rutas de montaña.",
         "icon": "snow"
       },
       "06": {
         "status": "avoid",
-        "description": "0 a 5 °C. Invierno, nieve y senderos exigentes poco apropiados para este itinerario.",
+        "description": "8 °C / 0 °C. Invierno, nieve y senderos exigentes poco apropiados para este itinerario.",
         "icon": "snow"
       },
       "07": {
         "status": "avoid",
-        "description": "0 a 5 °C. Invierno austral; nieve y hielo complican las caminatas largas.",
+        "description": "7 °C / −1 °C. Invierno austral; nieve y hielo complican las caminatas largas.",
         "icon": "snow"
       },
       "08": {
         "status": "avoid",
-        "description": "2 a 7 °C. Persisten condiciones invernales y la operativa puede estar limitada.",
+        "description": "9 °C / 1 °C. Persisten condiciones invernales y la operativa puede estar limitada.",
         "icon": "snow"
       },
       "09": {
         "status": "conditional",
-        "description": "5 a 10 °C. Inicio primaveral con nieve posible en altura, viento y temperaturas bajas.",
+        "description": "12 °C / 2 °C. Inicio primaveral con nieve posible en altura, viento y temperaturas bajas.",
         "icon": "partlyCloudy"
       }
     }
