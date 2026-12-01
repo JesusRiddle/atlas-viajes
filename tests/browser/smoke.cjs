@@ -209,6 +209,18 @@ async function fixture(page,viewport){
  assert.ok(layout.citiesWidth>=layout.width*.55);assert.ok(layout.citiesLeft>layout.introRight);assert.ok(layout.cards.every(w=>w>=90));
  }
  assert.match(await page.locator('#mapa').innerText(),/1 noche/);
+ // A city may be revisited: map nights accumulate without duplicating its pin.
+ const mapLabels=await page.evaluate(()=>{
+  const trip={id:'map-night-regression',name:'Mapa de prueba',bases:[['Puerto',4],['Valle',1],['Puerto',2]],mapPoints:[
+   {name:'Puerto (centro)',stayName:'Puerto',coords:[40,20],base:true,optional:false,order:1,kind:'Alojamiento'},
+   {name:'Valle',coords:[41,21],base:true,optional:false,order:2,kind:'Alojamiento'},
+   {name:'Puerto',coords:[40.1,20.1],base:false,optional:true,order:3,kind:'Excursión'}
+  ]};
+  const root=document.createElement('div');root.innerHTML=window.AtlasTravel.mapSection(trip);
+  return [...root.querySelectorAll('.map-city-select')].map(node=>({label:node.querySelector('.map-city-stay').textContent.trim(),bed:!!node.querySelector('.map-city-bed')}));
+ });
+ assert.deepEqual(mapLabels,[{label:'6 noches',bed:true},{label:'1 noche',bed:true},{label:'Excursión · opcional',bed:false}],'Mapa: acumular noches y no mostrar cama en excursiones');
+
  await page.locator('.subnav a[href="#viaje/'+full.id+'/temporadas"]').click();
  await page.waitForURL('**#viaje/'+full.id+'/temporadas');
  const expand=page.locator('#expand');
