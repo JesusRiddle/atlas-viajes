@@ -321,7 +321,8 @@
         "lauterbrunnen",
         "swissgreen-trummelbach",
         "murren",
-        "swissgreen-gimmelwald"
+        "swissgreen-gimmelwald",
+        "swissgreen-winteregg"
       ],
       "transportRefs": [
         "lauterbrunnen-muerren"
@@ -343,12 +344,13 @@
           "url": "https://www.truemmelbachfaelle.ch/"
         },
         {
-          "label": "Sendero panorámico Mürren–Winteregg",
-          "url": "https://www.jungfrau.ch/en-gb/winteregg-muerren/mountain-view-trail/"
+          "label": "Caminata Grütschalp–Winteregg–Mürren",
+          "url": "https://www.jungfrau.ch/en-gb/winteregg-muerren/hiking-ticket-gruetschalp/"
         }
       ],
       "optionalPlaces": [
-        "swissgreen-gimmelwald"
+        "swissgreen-gimmelwald",
+        "swissgreen-winteregg"
       ]
     },
     {
@@ -3128,7 +3130,7 @@
     "https://zermatt.swiss/en/p/matterhorn-museum-zermatlantis-01tVj000005DjZ9IAK",
     "https://www.verkehrshaus.ch/en/your-visit/plan-a-visit",
     "https://www.rigi.ch/en/inform/prices",
-    "https://www.jungfrau.ch/en-gb/winteregg-muerren/"
+    "https://www.jungfrau.ch/en-gb/winteregg-muerren/hiking-ticket-gruetschalp/"
   ],
   "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz.",
   "budgetRange": [
@@ -3169,7 +3171,8 @@
     "rigi": "Macizo del Rigi, sobre el lago de Lucerna.",
     "swiss-transport-museum": "Museo Suizo del Transporte, en Lucerna.",
     "interlaken": "Interlaken es una localidad del Oberland bernés, situada entre los lagos de Thun y Brienz y rodeada de montañas.",
-    "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña."
+    "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña.",
+    "swissgreen-winteregg": "El sendero junto al ferrocarril de montaña conecta Mürren y Winteregg por encima del valle de Lauterbrunnen, con vistas hacia el macizo de Jungfrau."
   },
   "optionalSection": null,
   "family": null,
