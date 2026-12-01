@@ -123,5 +123,15 @@ window.ATLAS_MODULES = [
     "file": "puglia-matera.json",
     "available": true,
     "homeGroup": "ideas"
+  },
+  {
+    "id": "grecia-clasica",
+    "file": "grecia-clasica.json",
+    "available": true
+  },
+  {
+    "id": "grecia-insular",
+    "file": "grecia-insular.json",
+    "available": true
   }
 ];
