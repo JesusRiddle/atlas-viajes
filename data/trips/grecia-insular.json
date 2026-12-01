@@ -3,5 +3,58 @@
   "name": "Grecia insular — Joyas del mar Egeo",
   "travelerCount": 1,
   "intro": null,
-  "introShort": null
+  "introShort": null,
+  "seasonality": {
+    "summary": "Naxos es referencia provisional; Atenas es más calurosa en verano y Creta y Rodas suelen ser más cálidas en otoño (septiembre: Heraclión 27 °C / 20 °C y Rodas 28 °C / 21 °C, misma recopilación). Septiembre preferido; junio y finales de mayo alternativas. El meltemi puede afectar ferris y excursiones incluso fuera de su máximo estival. Máximas y mínimas medias diarias redondeadas al grado, referencia provisional Naxos (Cícladas), normales 1955–2010 del HNMS reproducidas en https://mygreece.online/weather (tabla mensual, consultada 2026-12-01). No son pronósticos ni promedios de toda la ruta. Recalcular por noches con estaciones regionales de período comparable al fijar alojamientos. Estacionalidad y variación regional: https://www.visitgreece.gr/en/before-you-travel/climate y https://www.discovergreece.com/travelers-info; operación específica pendiente de fechas.",
+    "months": {
+      "10": {
+        "status": "conditional",
+        "description": "22 °C / 17 °C. Creta y Rodas aún templadas; menos luz, más lluvia y reducción progresiva de servicios."
+      },
+      "11": {
+        "status": "avoid",
+        "description": "19 °C / 14 °C. Mayor lluvia y reducción de servicios insulares; conexiones y excursiones inciertas."
+      },
+      "12": {
+        "status": "avoid",
+        "description": "16 °C / 11 °C. Días cortos, viento y lluvia; escasa oferta de excursiones estacionales."
+      },
+      "01": {
+        "status": "avoid",
+        "description": "14 °C / 10 °C. Invierno húmedo y ventoso, poca luz y servicios marítimos estacionales limitados."
+      },
+      "02": {
+        "status": "avoid",
+        "description": "15 °C / 9 °C. Tiempo variable, mar agitado y menor oferta de excursiones."
+      },
+      "03": {
+        "status": "avoid",
+        "description": "16 °C / 10 °C. Primavera temprana, servicios insulares todavía limitados."
+      },
+      "04": {
+        "status": "conditional",
+        "description": "19 °C / 13 °C. Mejor luz y clima suave; verificar reapertura de excursiones y ferris."
+      },
+      "05": {
+        "status": "recommended",
+        "description": "22 °C / 16 °C. Especialmente favorable a finales de mes; confirmar conexiones y excursiones a Delos."
+      },
+      "06": {
+        "status": "recommended",
+        "description": "26 °C / 20 °C. Días largos, calor moderado en Cícladas y buena oferta estacional; viento posible."
+      },
+      "07": {
+        "status": "conditional",
+        "description": "27 °C / 22 °C. Calor, afluencia elevada y meltemi; prever retrasos y sombra."
+      },
+      "08": {
+        "status": "avoid",
+        "description": "27 °C / 22 °C. Temporada alta, viento intenso y precios elevados; poco conveniente para este recorrido."
+      },
+      "09": {
+        "status": "recommended",
+        "description": "25 °C / 20 °C. Buen equilibrio entre clima y servicios; comprobar conexiones Creta–Rodas y viento."
+      }
+    }
+  }
 }

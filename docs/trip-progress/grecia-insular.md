@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica (alta conjunta de ambos viajes)  
 **Modalidad:** [ ] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 02 · Temporadas  
-**Siguiente acción autónoma:** Investigar normales mensuales de Atenas, Cícladas, Creta y Rodas; evaluar las doce tarjetas antes de fijar fechas.  
+**Etapa actual:** 02 · Temporadas (evaluación preliminar registrada)  
+**Siguiente acción autónoma:** Completar contraste regional y luz; después etapa 03: calendario, ruta y noches.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para investigar temporadas. Año y fechas abiertos.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** 02 · Investigar temporadas y documentar fuentes.
+**Próxima ejecución autónoma:** Cerrar etapa 02 con contraste regional; etapa 03 cuando proceda.
 
 ## Contrato de trabajo con el usuario
 
@@ -77,3 +77,7 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 ## Alcance acordado · 2026-12-01
 
 Viaje individual cultural y paisajístico, sin automóvil de alquiler como preferencia; playas y baño no prioritarios. Duración tentativa 19–21 días; septiembre candidato, no fecha confirmada. Atenas, Naxos, Delos, Míkonos, Paros (excursión opcional si se necesita recortar), Santorini, Creta (Heraclión, Cnosos, Rétino y La Canea), Rodas y Lindos. Milos excluida expresamente. Evaluar Naxos como alojamiento para excursiones a Delos/Míkonos y Paros; verificar disponibilidad y horarios. Evaluar conexión Creta–Rodas sin asumir vuelo directo, comparar ferry y vuelo con escala; regreso a Atenas con margen antes del vuelo internacional. Priorizar equipaje de mano, minimizar cambios de alojamiento y evitar jornadas excesivas. Sin reservas ni presupuesto confirmado. No fijar año, noches ni secuencia hasta etapas 02–03. Grecia clásica se refinará de forma independiente. Alta inicial conjunta solicitada por el usuario; no desarrollar otras etapas en este cambio.
+
+## Temporadas · evaluación preliminar 2026-12-01
+
+Doce tarjetas registradas con formato máximo / mínimo, normales HNMS 1955–2010 reproducidas en https://mygreece.online/weather. Referencia provisional: Naxos (Cícladas). Naxos es referencia provisional; Atenas es más calurosa en verano y Creta y Rodas suelen ser más cálidas en otoño (septiembre: Heraclión 27 °C / 20 °C y Rodas 28 °C / 21 °C, misma recopilación). Septiembre preferido; junio y finales de mayo alternativas. El meltemi puede afectar ferris y excursiones incluso fuera de su máximo estival. Pendiente contraste de estaciones regionales, horas de luz y comprobación de servicios por fecha; no se certifica aún etapa 02. Validación estructural de 12 claves y formato realizada antes del commit; CI y navegador pendientes.
