@@ -89,3 +89,15 @@ Alcance de publicación inicial solicitado: ficha visible, nombre, bandera, dest
 ## Reanudación individual · 2026-12-01
 
 PR #30 integrado (merge 8f449ad833d329a3b4f3e49144cba1825d5a6370). Se preservan 00–01 y las doce tarjetas preliminares. Alcance ampliado a 16–18 días, comparación mayo 2027/2028 sin cruzar otros viajes, Kalambaka y Kastraki explícitos. Siguiente: verificar normales regionales comparables para Ática, Fócide, Tesalia y Peloponeso, luz y calendario; después contrastar circuito frente a transporte independiente, especialmente Olimpia–Mistrá–Nauplia. Auditorías A–D pendientes; no hay reservas ni CI certificado para este desarrollo.
+
+## Investigación inicial de calendario y circuitos · 2026-12-01
+
+Pascua ortodoxa: 2 mayo 2027 y 16 abril 2028 (https://www.timeanddate.com/holidays/greece/easter-sunday). Priorizar segunda mitad de mayo 2027 o mediados de mayo 2028; sin selección definitiva hasta comparación de costos y conexiones. Fuente climática primaria identificada: https://www.emy.gr/en/climatic-data?tab=normal-values; pendiente extraer series regionales de período comparable y revisar luz. No alterar aún las tarjetas de Atenas.
+
+Circuitos candidatos (consultados 2026-12-01; no cotizados para fecha objetivo):
+- https://argonautravel.com/packages/5day-classical-meteora-nafplio/ — cinco días, suplemento individual publicado, verificar vigencia y cobertura.
+- https://monobrowholidaysgreece.com/services/day-tours/in-coach-5-days-classical-nauplion-olympia-delphi-meteora — colectivo cinco días; contrastar inclusiones, tiempo en Nauplia y Meteora.
+- https://athenstouring.com/multi-days-greece-tours/five-days-argolida-sparti-mystras-ancient-olympia-delphi-and-meteora-tour — cinco días incluyendo Esparta/Mistrá; comprobar precio individual y modalidad.
+- https://www.athenstours.gr/shore-excursion/private-greece-tours/ — privado seis días con Mistrá; comparar costo y ritmo.
+
+Reanudación: etapa 02 sigue abierta. Completar lectura íntegra de guías (la recuperación agrupada de archivos fue truncada en salida), extraer normales regionales y cerrar 02 antes de fijar fechas en 03. No declarar auditorías ni pruebas aprobadas.
