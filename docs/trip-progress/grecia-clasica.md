@@ -4,8 +4,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 
 **Viaje:** Grecia clásica — La tierra de los dioses  
 **JSON:** `data/trips/grecia-clasica.json`  
-**Rama / PR:** feat/grecia-clasica  
-**Modalidad:** [ ] Planeación general  [ ] Itinerario detallado  
+**Rama / PR:** feat/grecia-clasica-desarrollo  
+**Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
 **Etapa actual:** 02 · Temporadas (evaluación preliminar registrada)  
 **Siguiente acción autónoma:** Refinar por separado: cerrar contraste regional de temporadas y después fijar calendario, conexiones y noches.
@@ -76,7 +76,7 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 
 ## Alcance acordado · 2026-12-01
 
-Viaje individual cultural, sin automóvil de alquiler como preferencia. Duración tentativa 14–15 días; mayo es candidato, no fecha confirmada. Atenas, cabo Sunión, Delfos, Meteora, Termópilas (parada complementaria), Corinto, Nauplia, Micenas, Epidauro, Olimpia, Esparta y Mistrá. Comparar circuito organizado de 4–6 días con excursiones desde Atenas/Nauplia; evitar regreso redundante a Nauplia y verificar acceso a Mistrá para una persona. Sin reservas ni presupuesto confirmado. Grecia insular queda fuera del alcance. No fijar año, noches o secuencia hasta etapas 02–03. Preferencia de equipaje de mano y reducir cambios de alojamiento cuando resulte viable.
+Viaje individual cultural, sin automóvil de alquiler como preferencia. Duración tentativa 16–18 días; mayo es candidato, no fecha confirmada. Atenas, cabo Sunión, Delfos, Meteora, Termópilas (parada complementaria), Corinto, Nauplia, Micenas, Epidauro, Olimpia, Esparta y Mistrá. Comparar circuito organizado de 4–6 días con excursiones desde Atenas/Nauplia; evitar regreso redundante a Nauplia y verificar acceso a Mistrá para una persona. Sin reservas ni presupuesto confirmado. Grecia insular queda fuera del alcance. No fijar año, noches o secuencia hasta etapas 02–03. Preferencia de equipaje de mano y reducir cambios de alojamiento cuando resulte viable.
 
 ## Temporadas · evaluación preliminar 2026-12-01
 
@@ -85,3 +85,7 @@ Doce tarjetas registradas con formato máximo / mínimo, normales HNMS 1955–20
 ## Hito de alta básica · 2026-12-01
 
 Alcance de publicación inicial solicitado: ficha visible, nombre, bandera, destinos candidatos, introducciones preliminares y doce tarjetas de temporada. El orden de routeCities es enumeración provisional, no secuencia logística certificada. Fechas, año, noches, mapa, fotografías, reservas, transportes, presupuesto y jornadas se dejan sin definir hasta el refinamiento independiente. No se declara cerrada ninguna etapa posterior a 01. La evaluación regional de etapa 02 y QA final del itinerario siguen pendientes. No hacer merge sin aprobación del propietario.
+
+## Reanudación individual · 2026-12-01
+
+PR #30 integrado (merge 8f449ad833d329a3b4f3e49144cba1825d5a6370). Se preservan 00–01 y las doce tarjetas preliminares. Alcance ampliado a 16–18 días, comparación mayo 2027/2028 sin cruzar otros viajes, Kalambaka y Kastraki explícitos. Siguiente: verificar normales regionales comparables para Ática, Fócide, Tesalia y Peloponeso, luz y calendario; después contrastar circuito frente a transporte independiente, especialmente Olimpia–Mistrá–Nauplia. Auditorías A–D pendientes; no hay reservas ni CI certificado para este desarrollo.
