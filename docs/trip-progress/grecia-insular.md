@@ -8,7 +8,7 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Modalidad:** [ ] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-01  
 **Etapa actual:** 02 · Temporadas (evaluación preliminar registrada)  
-**Siguiente acción autónoma:** Completar contraste regional y luz; después etapa 03: calendario, ruta y noches.
+**Siguiente acción autónoma:** Refinar por separado: cerrar contraste regional de temporadas y después fijar calendario, conexiones y noches.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para investigar temporadas. Año y fechas abiertos.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Cerrar etapa 02 con contraste regional; etapa 03 cuando proceda.
+**Próxima ejecución autónoma:** Retomar este viaje individualmente desde etapa 02.
 
 ## Contrato de trabajo con el usuario
 
@@ -81,3 +81,7 @@ Viaje individual cultural y paisajístico, sin automóvil de alquiler como prefe
 ## Temporadas · evaluación preliminar 2026-12-01
 
 Doce tarjetas registradas con formato máximo / mínimo, normales HNMS 1955–2010 reproducidas en https://mygreece.online/weather. Referencia provisional: Naxos (Cícladas). Naxos es referencia provisional; Atenas es más calurosa en verano y Creta y Rodas suelen ser más cálidas en otoño (septiembre: Heraclión 27 °C / 20 °C y Rodas 28 °C / 21 °C, misma recopilación). Septiembre preferido; junio y finales de mayo alternativas. El meltemi puede afectar ferris y excursiones incluso fuera de su máximo estival. Pendiente contraste de estaciones regionales, horas de luz y comprobación de servicios por fecha; no se certifica aún etapa 02. Validación estructural de 12 claves y formato realizada antes del commit; CI y navegador pendientes.
+
+## Hito de alta básica · 2026-12-01
+
+Alcance de publicación inicial solicitado: ficha visible, nombre, bandera, destinos candidatos, introducciones preliminares y doce tarjetas de temporada. El orden de routeCities es enumeración provisional, no secuencia logística certificada. Fechas, año, noches, mapa, fotografías, reservas, transportes, presupuesto y jornadas se dejan sin definir hasta el refinamiento independiente. No se declara cerrada ninguna etapa posterior a 01. La evaluación regional de etapa 02 y QA final del itinerario siguen pendientes. No hacer merge sin aprobación del propietario.
