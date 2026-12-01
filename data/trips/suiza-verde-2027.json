@@ -235,12 +235,14 @@
       "pm": "1. Recorrer el Titlis Cliff Walk, contemplar el glaciar y visitar la cueva de hielo si los espacios están abiertos.\n2. Regresar en teleféricos a Engelberg y tren a Lucerna, considerando el último descenso.",
       "night": "1. Cena y segunda noche en Lucerna. Priorizar descanso antes del traslado del día siguiente.",
       "mobility": "• *Luzern ↔ Engelberg:* Cotizar ida y regreso en tren; no se trata del billete de teleférico.\n• *Engelberg → Titlis:* Comparar billete peatonal de montaña, descuentos y último remonte; confirmar autobús local o caminata al embarque.",
-      "note": "• *Visibilidad:* Revisar cámaras y estado de viento la víspera; la vista no está garantizada.\n• *Cobertura:* Rotair, Cliff Walk y cueva son partes de la visita; Ice Flyer es adicional opcional.\n• *Plan B:* Recorrer Lucerna y el lago si Titlis cierra; no comprar automáticamente dos alternativas.",
+      "note": "• *Visibilidad:* Revisar cámaras y estado de viento la víspera; la vista no está garantizada.\n• *Cobertura:* Rotair, Cliff Walk y cueva son partes de la visita; Ice Flyer es adicional opcional.\n• *Plan B:* Recorrer Lucerna y el lago si Titlis cierra; no comprar automáticamente dos alternativas.\n• *Alternativas al Titlis:* Con buena visibilidad en Rigi, elegir su tren de cremallera en lugar del Titlis; con lluvia persistente, optar por el Museo Suizo del Transporte. Consultar horarios y diferencia de tarifa; no sumar excursiones.",
       "spend": null,
       "places": [
         "swissgreen-titlis",
         "swissgreen-titlis-rotair",
-        "swissgreen-titlis-icecave"
+        "swissgreen-titlis-icecave",
+        "rigi",
+        "swiss-transport-museum"
       ],
       "transportRefs": [
         "luzern-titlis"
@@ -257,7 +259,10 @@
           "url": "https://www.titlis.ch/en/information/timetable-lifts"
         }
       ],
-      "optionalPlaces": []
+      "optionalPlaces": [
+        "rigi",
+        "swiss-transport-museum"
+      ]
     },
     {
       "n": 6,
@@ -302,7 +307,7 @@
       "pm": "1. Subir desde Lauterbrunnen en teleférico a Grütschalp y después en tren de montaña hacia Mürren, si ambos servicios operan.\n2. Pasear por Mürren y regresar con tiempo. Gimmelwald queda opcional únicamente si se elige la combinación adecuada de sendero o teleféricos y se dispone de energía.",
       "night": "1. Regresar a Grindelwald por el mismo corredor de valle y descansar.",
       "mobility": "• *Grindelwald ↔ Lauterbrunnen:* Tren con cambio en Zweilütschinen; comprobar la correspondencia del billete.\n• *Trümmelbach:* Autobús del valle y entrada por separado; confirmar apertura.\n• *Mürren:* Ruta usual: teleférico Lauterbrunnen → Grütschalp y tren Grütschalp → Mürren; alternativa vía Stechelberg y teleféricos sujeta a servicios.\n• *Regreso:* Verificar último enlace a Lauterbrunnen y conexión a Grindelwald; no forzar Gimmelwald.",
-      "note": "• *Carga física:* Día de muchos desplazamientos y caminatas; elegir un máximo de Mürren + una cascada principal si se retrasa el comienzo.\n• *Plan B:* En lluvia fuerte, las cascadas pueden cerrar por seguridad; no forzar senderos.",
+      "note": "• *Carga física:* Día de muchos desplazamientos y caminatas; elegir un máximo de Mürren + una cascada principal si se retrasa el comienzo.\n• *Plan B:* En lluvia fuerte, las cascadas pueden cerrar por seguridad; no forzar senderos.\n• *Caminata opcional:* Si el sendero está abierto y queda tiempo, recorrer un tramo de Mürren hacia Winteregg y regresar en tren; sustituye Gimmelwald, no se añade a la jornada.",
       "spend": null,
       "places": [
         "lauterbrunnen",
@@ -377,11 +382,12 @@
       "pm": "1. Desembarcar en Giessbach See, utilizar el funicular histórico si opera y recorrer miradores de cascadas habilitados.\n2. Regresar con la conexión de barco o tren previamente comprobada; una alternativa es continuar hacia Brienz y volver en tren si el horario BLS lo permite.",
       "night": "1. Cena y noche en Grindelwald; revisar visibilidad para la jornada de Jungfraujoch.",
       "mobility": "• *Grindelwald → Interlaken Ost:* Tren regional.\n• *Barco BLS:* Comprobar embarcadero Giessbach See, dirección, horario de ida y sobre todo regreso antes de embarcar.\n• *Giessbach → hotel:* Funicular separado del billete BLS; regreso terrestre alternativo sujeto a conexiones.",
-      "note": "• *Barco:* El horario BLS 2026 muestra escalas Giessbach See, pero el itinerario del domingo 20 de junio de 2027 aún no está publicado: confirmar ida y vuelta antes de comprar.\n• *Funicular:* Consultar billete, temporada y enlace real con el barco.\n• *Plan B:* Si no hay navegación útil, priorizar Brienz y un recorrido terrestre sin contar el crucero como realizado.",
+      "note": "• *Barco:* El horario BLS 2026 muestra escalas Giessbach See, pero el itinerario del domingo 20 de junio de 2027 aún no está publicado: confirmar ida y vuelta antes de comprar.\n• *Funicular:* Consultar billete, temporada y enlace real con el barco.\n• *Plan B:* Si no hay navegación útil, priorizar Brienz y un recorrido terrestre sin contar el crucero como realizado.\n• *Flexibilidad:* Si First o Jungfraujoch requieren otra ventana de cielo despejado, intercambiar jornadas cuando las reservas lo permitan; si se cancela el barco, un paseo por Interlaken es una alternativa corta.",
       "spend": null,
       "places": [
         "swissgreen-brienz",
-        "swissgreen-giessbach"
+        "swissgreen-giessbach",
+        "interlaken"
       ],
       "transportRefs": [
         "brienz-giessbach"
@@ -402,7 +408,9 @@
           "url": "https://www.giessbach.ch/en/kontakt-anreise/"
         }
       ],
-      "optionalPlaces": []
+      "optionalPlaces": [
+        "interlaken"
+      ]
     },
     {
       "n": 10,
@@ -556,12 +564,13 @@
       "pm": "1. Paseo suave por las rutas abiertas del sector Sunnegga o regreso temprano al pueblo.\n2. Última tarde en Zermatt, descanso y preparación del viaje ferroviario a Ginebra.",
       "night": "1. Cena final en Zermatt y tercera noche en el alojamiento.",
       "mobility": "• *Zermatt ↔ Sunnegga:* Funicular propio con billete separado; solo comprar si no se sustituye por Gornergrat.\n• *Jornada alternativa:* Si se usa para Gornergrat, aplicar la movilidad y billete del día anterior, sin contar dos excursiones.",
-      "note": "• *Decisión meteorológica:* Sunnegga es opcional y solo se realiza si Gornergrat ya quedó cubierto; si se recupera Gornergrat el 25, se utiliza ese billete en lugar del funicular de Sunnegga.\n• *Senderos:* Elegir rutas cortas habilitadas; evitar nieve residual, tormentas o caminatas solitarias en altura.",
+      "note": "• *Decisión meteorológica:* Sunnegga es opcional y solo se realiza si Gornergrat ya quedó cubierto; si se recupera Gornergrat el 25, se utiliza ese billete en lugar del funicular de Sunnegga.\n• *Senderos:* Elegir rutas cortas habilitadas; evitar nieve residual, tormentas o caminatas solitarias en altura.\n• *Alternativa cultural:* Si Gornergrat ya se realizó y no conviene Sunnegga, visitar el Museo del Cervino (Zermatlantis). Comprobar horario y entrada; coste opcional fuera del presupuesto.",
       "spend": null,
       "places": [
         "swissgreen-sunnegga",
         "swissgreen-leisee",
-        "zermatt"
+        "zermatt",
+        "matterhorn-museum"
       ],
       "transportRefs": [
         "sunnegga"
@@ -580,7 +589,8 @@
       ],
       "optionalPlaces": [
         "swissgreen-sunnegga",
-        "swissgreen-leisee"
+        "swissgreen-leisee",
+        "matterhorn-museum"
       ]
     },
     {
@@ -3098,7 +3108,11 @@
     "https://wise.com/gb/currency-converter/chf-to-mxn-rate/history/16-11-2026",
     "https://www.blausee.ch/en/welcome/",
     "https://www.blausee.ch/en/welcome/faq/",
-    "https://www.oeschinensee.ch/en/tarife-fahrplan/"
+    "https://www.oeschinensee.ch/en/tarife-fahrplan/",
+    "https://zermatt.swiss/en/p/matterhorn-museum-zermatlantis-01tVj000005DjZ9IAK",
+    "https://www.verkehrshaus.ch/en/your-visit/plan-a-visit",
+    "https://www.rigi.ch/en/inform/prices",
+    "https://www.jungfrau.ch/en-gb/winteregg-muerren/"
   ],
   "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz.",
   "budgetRange": [
@@ -3135,7 +3149,11 @@
     "swissgreen-titlis-icecave": "En el interior de la cueva glaciar del Titlis aparecen paredes de hielo y pasillos azulados, accesibles durante la operación turística.",
     "swissgreen-sunnegga": "La terraza alpina de Sunnegga domina un paisaje de cumbres alrededor de Zermatt, con rutas suaves y vistas del Matterhorn en días despejados.",
     "swissgreen-leisee": "El pequeño lago Leisee, cerca de Sunnegga, está rodeado por praderas alpinas y senderos, y ofrece un lugar apacible frente al Matterhorn.",
-    "swissgreen-blausee": "En un bosque del valle de Kander, Blausee sorprende por su agua azul transparente, troncos sumergidos y senderos tranquilos; complemento opcional de Oeschinensee."
+    "swissgreen-blausee": "En un bosque del valle de Kander, Blausee sorprende por su agua azul transparente, troncos sumergidos y senderos tranquilos; complemento opcional de Oeschinensee.",
+    "rigi": "Macizo del Rigi, sobre el lago de Lucerna.",
+    "swiss-transport-museum": "Museo Suizo del Transporte, en Lucerna.",
+    "interlaken": "Interlaken es una localidad del Oberland bernés, situada entre los lagos de Thun y Brienz y rodeada de montañas.",
+    "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña."
   },
   "optionalSection": null,
   "family": null,
