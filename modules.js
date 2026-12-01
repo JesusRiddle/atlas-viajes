@@ -71,18 +71,6 @@ window.ATLAS_MODULES = [
     "homeGroup": "ideas"
   },
   {
-    "id": "suiza",
-    "file": "suiza.json",
-    "available": true,
-    "homeGroup": "ideas"
-  },
-  {
-    "id": "suiza-italia",
-    "file": "suiza-italia.json",
-    "available": true,
-    "homeGroup": "ideas"
-  },
-  {
     "id": "grecia",
     "file": "grecia.json",
     "available": true,
