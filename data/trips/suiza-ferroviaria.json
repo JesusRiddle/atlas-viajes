@@ -41,7 +41,7 @@
   "intro": "El recorrido comienza en Zúrich y continúa hacia Zermatt, a los pies del Matterhorn. Desde allí, el Glacier Express atraviesa el paso Oberalp, la garganta del Rin y los viaductos de la línea Albula hasta St. Moritz. La estancia en Pontresina permite admirar los glaciares de Diavolezza, conocer pueblos tradicionales como Samedan y Zuoz, pasear junto a los lagos Sils y Silvaplana y contemplar el viaducto Landwasser desde fuera. La línea Bernina lleva después entre Lago Bianco, Alp Grüm y el viaducto espiral de Brusio hasta Tirano. El viaje concluye en Milán, tras cruzar de los Alpes suizos a Italia por ferrocarril.",
   "introShort": "Del Matterhorn y el Glacier Express a los glaciares, pueblos y lagos de Engadina. El recorrido une Zúrich, Zermatt y Pontresina, cruza los viaductos Albula y Bernina y termina en Tirano y Milán.",
   "seasonality": {
-    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las nueve noches: Zúrich 1, Zermatt 2, Pontresina 5 y Milán 1. Normales 1991–2020 de Zürich-Fluntern, Zermatt, Samedan aeropuerto (1709 m, referencia próxima de Pontresina; pueden diferir las mínimas por relieve e inversiones térmicas) y Milano-Linate. Ambas medias se ponderan por separado y se redondean al grado al final. No son pronósticos ni representan pasos y cumbres. Fuentes en referenceLinks.",
+    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las nueve noches: Zúrich 1, Zermatt 2, Pontresina 5 y Milán 1. Normales 1991–2020 de Zürich-Fluntern, Zermatt, Samedan aeropuerto (1709 m, referencia próxima de Pontresina; pueden diferir las mínimas por relieve e inversiones térmicas) y Milano-Linate. Ambas medias se ponderan por separado y se redondean al grado al final. No son pronósticos ni representan pasos y cumbres. Fuentes en referenceLinks. Como alternativa independiente, el cruce Glacier Express y línea Bernina puede plantearse en invierno, con menos horas de luz y revisión de horarios, reservas y remontes; las fechas de junio se mantienen.",
     "referenceLinks": [
       {
         "label": "MeteoSwiss · normales climatológicas",
@@ -75,7 +75,7 @@
       },
       "12": {
         "status": "conditional",
-        "description": "1 °C / −9 °C. nieve y reinicio de parte de servicios de invierno, pero no corresponde al objetivo verde/ferroviario con excursiones suaves."
+        "description": "1 °C / −9 °C. Nieve y días cortos; alternativa para el cruce ferroviario invernal, con horarios y excursiones de Engadina por replantear."
       },
       "01": {
         "status": "conditional",
@@ -251,18 +251,27 @@
       "pm": "Tiempo libre para paseos cortos, cafetería o recuperación del desplazamiento anterior; no programar Gornergrat, que corresponde a otras versiones del viaje.",
       "night": "Preparar equipaje de mano y confirmar la disponibilidad y condiciones del asiento Glacier Express; todavía no está reservado.",
       "mobility": "• *A pie:* Paseos cortos dentro del pueblo sin transporte adicional imprescindible.\n• *Hotel → Glacier Express:* Confirmar cuánto antes presentarse en estación y si el desayuno del Sarazena abre a tiempo para el tren 08:50.",
-      "note": "• *Prioridad:* Mantener esta jornada como colchón meteorológico y descanso, sin compras de cumbres redundantes.\n• *Reserva:* Para el 16 junio se requieren billete o pase válido y asiento Glacier Express; nada reservado todavía.",
+      "note": "• *Prioridad:* Mantener esta jornada como colchón meteorológico y descanso, sin compras de cumbres redundantes.\n• *Reserva:* Para el 16 junio se requieren billete o pase válido y asiento Glacier Express; nada reservado todavía.\n• *Alternativa cultural:* Visitar el Museo del Cervino (Zermatlantis) si está abierto; confirmar horario y entrada. No incluido en el presupuesto.\n• *Entrada de referencia:* Museo del Cervino CHF 12 (≈ $264 MXN), consultada el 1 diciembre 2026; confirmar tarifa y apertura de la tarde para la fecha del viaje. Entrada incluida con Swiss Travel Pass válido.",
       "spend": null,
       "places": [
-        "zermatt"
+        "zermatt",
+        "matterhorn-museum"
       ],
       "headerPlaces": [
         "Zermatt",
         "Casco antiguo"
       ],
-      "optionalPlaces": [],
+      "optionalPlaces": [
+        "matterhorn-museum"
+      ],
       "transportRefs": [],
-      "hotel": "zermatt-sarazena"
+      "hotel": "zermatt-sarazena",
+      "noteLinks": [
+        {
+          "label": "Museo del Cervino · horarios y entrada",
+          "url": "https://zermatt.swiss/en/p/matterhorn-museum-zermatlantis-01tVj000005DjZ9IAK"
+        }
+      ]
     },
     {
       "n": 5,
@@ -426,12 +435,14 @@
       "pm": "Llegar a Tirano y realizar el transbordo a Trenord RE8 hacia Milano Centrale; procurar 20–30 minutos de margen o más y llegada diurna a Milán. El Duomo solo si sobra tiempo real.",
       "night": "Check-in en Hotel Berna, Via Napo Torriani 18; cenar y preparar salida temprana a Malpensa.",
       "mobility": "• *Hotel Bernina → Pontresina Bahnhof:* Aproximadamente diez minutos a pie con equipaje de mano; comprobar pendiente y transporte local.\n• *RhB Pontresina → Tirano:* Regional Bernina por Lago Bianco y Brusio; hora exacta de 2027 por seleccionar.\n• *Trenord Tirano → Milano Centrale:* Regional RE8 (~2 h 30 min de referencia), billete italiano por separado; escoger enlace con al menos 20–30 min de margen.\n• *Milano Centrale → Hotel Berna:* Caminata corta por Via Napo Torriani hasta alojamiento.",
-      "note": "• *Sin parada con equipaje:* Alp Grüm se visita el 17 solo si conviene; el 21 se cruza sin descender.\n• *Plan B:* Si el regional se retrasa, priorizar llegar a Milán y omitir cualquier visita al centro.\n• *Protección:* RhB y Trenord pueden requerir billetes separados, sin correspondencia protegida garantizada.",
+      "note": "• *Sin parada con equipaje:* Alp Grüm se visita el 17 solo si conviene; el 21 se cruza sin descender.\n• *Plan B:* Si el regional se retrasa, priorizar llegar a Milán y omitir cualquier visita al centro.\n• *Protección:* RhB y Trenord pueden requerir billetes separados, sin correspondencia protegida garantizada.\n• *Tirano:* La basílica de la Madonna di Tirano solo se contempla con un tren posterior, margen suficiente y una solución para el equipaje; no comprometer la llegada a Milán. Entrada gratuita; horario publicado 07:00–12:00 y 14:30–19:00, sujeto a cambios.\n• *Milán:* Si queda tiempo tras el check-in, elegir la Galería Vittorio Emanuele II junto al Duomo o el exterior del Castello Sforzesco; no programar interiores ni una visita completa.",
       "spend": null,
       "places": [
         "bernina-line",
         "tirano",
-        "milan-duomo"
+        "milan-duomo",
+        "milan-galleria",
+        "milan-castello"
       ],
       "headerPlaces": [
         "Pontresina",
@@ -441,7 +452,9 @@
         "Milano Centrale"
       ],
       "optionalPlaces": [
-        "milan-duomo"
+        "milan-duomo",
+        "milan-galleria",
+        "milan-castello"
       ],
       "mobilityLinks": [
         {
@@ -457,7 +470,13 @@
         "bernina-tirano",
         "tirano-milan"
       ],
-      "hotel": "milan-berna"
+      "hotel": "milan-berna",
+      "noteLinks": [
+        {
+          "label": "Santuario de la Madonna di Tirano · horarios",
+          "url": "https://visit-tirano.it/en/santuario-della-madonna-di-tirano-2/"
+        }
+      ]
     },
     {
       "n": 11,
@@ -2121,7 +2140,10 @@
     "landwasser": "El viaducto Landwasser destaca por sus arcos de piedra y entrada directa al túnel; desde fuera se contempla el tren rojo sobre el barranco.",
     "milan-duomo": "La fachada gótica del Duomo domina el centro de Milán; la visita exterior es opcional si el tren desde Tirano llega con tiempo suficiente.",
     "samedan": "Chesa Planta muestra el patrimonio arquitectónico de Samedan y su plaza histórica, una parada cultural breve entre los pueblos de la Alta Engadina.",
-    "zuoz": "Pueblo de la Alta Engadina con casas tradicionales, fachadas esgrafiadas y calles empedradas, alternativa para conocer el patrimonio regional entre trayectos en tren."
+    "zuoz": "Pueblo de la Alta Engadina con casas tradicionales, fachadas esgrafiadas y calles empedradas, alternativa para conocer el patrimonio regional entre trayectos en tren.",
+    "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña.",
+    "milan-galleria": "La Galleria Vittorio Emanuele II reúne tiendas y cafés bajo una cubierta de hierro y vidrio, junto al Duomo.",
+    "milan-castello": "El Castello Sforzesco conserva sus torres y patios históricos y alberga museos municipales de Milán."
   },
   "exchangeRateSnapshot": {
     "date": "2026-11-17",
@@ -2132,7 +2154,7 @@
       "EUR": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.es.html"
     }
   },
-  "budgetNote": "Estimación central del escenario de planeación: aprox. $82,900 MXN para UNA persona y 11 días/9 noches, incluyendo $4,500 de contingencia. Banda orientativa $75,000–$100,000 MXN por variación de hoteles, cambio, pases y clima; NO es cotización integral. Vuelo multidestino $17,450 MXN cotizado 17/11/2026 (sin comprar). Swiss Travel Pass 8 días 2.ª CHF 439 anunciado para 2027 y asiento Glacier CHF 54 publicados (SIN comprar), con pase 14–21 junio. Hoteles y gastronomía son supuestos de planeación. Si el hotel incluye Diavolezza/Muottas, descontar la provisión CHF100 de remontes; Corvatsch queda opcional y fuera de este total. Transporte suizo cubierto por pase no se suma en billetes individuales; Trenord y aeropuerto del 13 se presupuestan aparte. Tasas monetarias CHF→MXN y EUR→MXN del 17/11/2026, pueden cambiar.",
+  "budgetNote": "Estimación central del escenario de planeación: aprox. $82,900 MXN para UNA persona y 11 días/9 noches, incluyendo $4,500 de contingencia. Banda orientativa $75,000–$100,000 MXN por variación de hoteles, cambio, pases y clima; NO es cotización integral. Vuelo multidestino $17,450 MXN cotizado 17/11/2026 (sin comprar). Swiss Travel Pass 8 días 2.ª CHF 439 anunciado para 2027 y asiento Glacier CHF 54 publicados (SIN comprar), con pase 14–21 junio. Hoteles y gastronomía son supuestos de planeación. Si el hotel incluye Diavolezza/Muottas, descontar la provisión CHF100 de remontes; Corvatsch queda opcional y fuera de este total. Transporte suizo cubierto por pase no se suma en billetes individuales; Trenord y aeropuerto del 13 se presupuestan aparte. Tasas monetarias CHF→MXN y EUR→MXN del 17/11/2026, pueden cambiar. Las visitas opcionales no están incluidas en el presupuesto principal; si sustituyen una actividad prevista, ajustar únicamente la diferencia real y comprobar la cobertura del pase.",
   "costExclusions": "Excluidos upgrade 1.ª clase, Corvatsch opcional, gastos extraordinarios de maleta documentada, servicios premium, restaurantes de alta gama y comisiones de tarjetas; beneficio de remontes y tarifas de hotel aún sin confirmar. No se ha comprado ningún servicio.",
   "railExclusions": "Fuera de Swiss Travel Pass 14–21: aeropuerto→Zürich HB del 13, trenes Trenord en Italia, teleféricos no incluidos por hotel y reserva obligatoria del Glacier Express (separada en expenses).",
   "railCurrencyNote": "CHF 1 ≈ $21.975 MXN, EUR 1 ≈ $20.2895 MXN, tasas de referencia 17/11/2026. Tarifas hoteleras y regionales propuestas son hipótesis de planificación.",
@@ -2146,5 +2168,10 @@
     "diavolezza",
     "landwasser",
     "lake-sils"
+  ],
+  "sources": [
+    "https://zermatt.swiss/en/p/matterhorn-museum-zermatlantis-01tVj000005DjZ9IAK",
+    "https://visit-tirano.it/es/santuario-de-la-madonna-di-tirano/",
+    "https://www.yesmilano.it/en/see-and-do/venues/castello-sforzesco"
   ]
 }
