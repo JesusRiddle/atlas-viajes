@@ -5,7 +5,7 @@
   "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. En el Peloponeso, Corinto, Nauplia, Micenas y Epidauro reúnen fortalezas y vestigios de antiguas civilizaciones. Esparta y la ciudad fortificada de Mistrá contrastan con Olimpia, origen de los Juegos Olímpicos antiguos. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca.",
   "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
   "seasonality": {
-    "summary": "Normales climatológicas 1991–2020, estimaciones locales WorldClim/CRU TS v4.09 (StatsClimat, consulta 2026-12-01). Tarjetas: Atenas como referencia provisional, no promedio de la ruta; recalcular por noches al fijar alojamientos. En mayo: Livadiá (referencia regional de Delfos) 25 °C / 13 °C; Tríkala (Meteora) 26 °C / 12 °C; Corinto 25 °C / 14 °C; Argos (Nauplia, Micenas y Epidauro) 25 °C / 13 °C; Pyrgos (Olimpia) 24 °C / 13 °C; Esparta (Mistrá) 24 °C / 13 °C. Delfos y monasterios elevados pueden ser más frescos que las localidades de referencia; Sunión es costero y ventoso; Termópilas pertenece a Grecia central. Tesalia presenta mayor amplitud térmica y el oeste del Peloponeso es más lluvioso en otoño/invierno. Mayo preferido, abril y segunda mitad de septiembre alternativas. Fuentes y limitaciones regionales en bitácora.",
+    "summary": "Normales climatológicas 1991–2020, estimaciones locales WorldClim/CRU TS v4.09 (StatsClimat, consulta 2026-12-01). Tarjetas: Atenas como referencia provisional, no promedio de la ruta; recalcular por noches al fijar alojamientos. En mayo: Livadiá (referencia regional de Delfos) 25 °C / 13 °C; Tríkala (Meteora) 26 °C / 12 °C; Corinto 25 °C / 14 °C; Argos (Nauplia, Micenas y Epidauro) 25 °C / 13 °C; Pyrgos (Olimpia) 24 °C / 13 °C; Esparta (Mistrá) 24 °C / 13 °C. Delfos y monasterios elevados pueden ser más frescos que las localidades de referencia; Sunión es costero y ventoso; Termópilas pertenece a Grecia central. Tesalia presenta mayor amplitud térmica y el oeste del Peloponeso es más lluvioso en otoño/invierno. Mayo preferido, abril y segunda mitad de septiembre alternativas. Fuentes y limitaciones regionales en bitácora. La serie 2016–2025 de Delfos (NASA POWER/MERRA-2, https://www.xionia.com/prognwsi_kairou/poleis/delphi-greece_en.html) ofrece 23.5 °C / 12.8 °C en mayo. Las cifras de las tarjetas siguen siendo provisionales y no se han podido reproducir las tablas regionales completas; no representan un promedio ponderado ni un pronóstico.",
     "months": {
       "10": {
         "status": "recommended",
@@ -166,7 +166,7 @@
     {
       "n": 4,
       "date": "2027-05-17",
-      "title": "Ágora Antigua y Monastiraki",
+      "title": "Museo Arqueológico Nacional y Syntagma",
       "base": "Atenas",
       "places": [],
       "am": null,
@@ -179,7 +179,7 @@
     {
       "n": 5,
       "date": "2027-05-18",
-      "title": "Museo Arqueológico Nacional y cabo Sunión",
+      "title": "Ágora Antigua, Monastiraki y cabo Sunión",
       "base": "Atenas",
       "places": [],
       "am": null,
@@ -187,7 +187,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Visitar el Ágora temprano y reservar la tarde para Sunión; verificar recogida y tiempo disponible. El 18 de mayo suele haber acceso gratuito a recintos estatales, sujeto a confirmación."
     },
     {
       "n": 6,
@@ -270,7 +270,7 @@
     {
       "n": 12,
       "date": "2027-05-25",
-      "title": "Santuario de Delfos y traslado a Kalambaka",
+      "title": "Santuario y Museo de Delfos; traslado a Kalambaka",
       "base": "Kalambaka",
       "places": [],
       "am": null,
@@ -278,7 +278,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "El museo abre a las 10:00 los martes según horario de referencia. Priorizar santuario a primera hora y museo después; contratar traslado por la tarde si el autobús no permite ambas visitas."
     },
     {
       "n": 13,
@@ -309,7 +309,7 @@
     {
       "n": 15,
       "date": "2027-05-28",
-      "title": "Termópilas y regreso a Atenas",
+      "title": "regreso a Atenas y parada opcional en Termópilas",
       "base": "Atenas",
       "places": [],
       "am": null,
@@ -317,7 +317,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Termópilas es complementaria y depende de un traslado que permita detenerse; si no resulta viable, regresar directamente a Atenas."
     },
     {
       "n": 16,
@@ -347,7 +347,7 @@
     }
   ],
   "budgetPreliminary": true,
-  "sourceNote": "Fechas y distribución propuestas, sin vuelos, alojamientos ni excursiones reservados. Conexiones terrestres y horarios de 2027 sujetos a verificación; el regreso a México el 30 de mayo depende del vuelo seleccionado.",
+  "sourceNote": "Fechas y distribución propuestas, sin vuelos, alojamientos ni excursiones reservados. Conexiones terrestres y horarios de 2027 sujetos a verificación; el regreso a México el 30 de mayo depende del vuelo seleccionado. Horarios de referencia: https://www.namuseum.gr/en/episkepsi/ y https://www.hh.gr/en/destinations/delphi-museum/. Termópilas es opcional según conexión.",
   "mapPoints": [
     {
       "name": "Atenas",
@@ -499,7 +499,7 @@
         22.536574
       ],
       "kind": "Parada complementaria",
-      "optional": false,
+      "optional": true,
       "base": false,
       "order": 14
     }
