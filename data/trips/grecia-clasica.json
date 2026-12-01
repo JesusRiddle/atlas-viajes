@@ -352,10 +352,10 @@
     {
       "name": "Atenas",
       "coords": [
-        37.9838,
-        23.7275
+        37.9756,
+        23.7348
       ],
-      "kind": "Alojamiento",
+      "kind": "Alojamiento al inicio y al final",
       "optional": false,
       "base": true,
       "order": 1
@@ -363,19 +363,19 @@
     {
       "name": "Cabo Sunión",
       "coords": [
-        37.6502,
-        24.02455
+        37.65021,
+        24.02459
       ],
-      "kind": "Excursión desde Atenas",
+      "kind": "Excursión desde Atenas al templo de Poseidón",
       "optional": false,
       "base": false,
       "order": 2
     },
     {
-      "name": "Corinto",
+      "name": "Corinto (sitio arqueológico)",
       "coords": [
-        37.90717,
-        22.88142
+        37.904935,
+        22.878805
       ],
       "kind": "Visita durante el traslado",
       "optional": false,
@@ -418,8 +418,8 @@
     {
       "name": "Esparta",
       "coords": [
-        37.074459,
-        22.430091
+        37.0744,
+        22.4302
       ],
       "kind": "Alojamiento",
       "optional": false,
@@ -440,8 +440,8 @@
     {
       "name": "Olimpia",
       "coords": [
-        37.644603,
-        21.628057
+        37.64414,
+        21.62527
       ],
       "kind": "Alojamiento",
       "optional": false,
@@ -451,8 +451,8 @@
     {
       "name": "Delfos",
       "coords": [
-        38.479984,
-        22.499995
+        38.4797,
+        22.494
       ],
       "kind": "Alojamiento",
       "optional": false,
@@ -484,8 +484,8 @@
     {
       "name": "Kastraki",
       "coords": [
-        39.7167,
-        21.6186
+        39.71648,
+        21.61831
       ],
       "kind": "Visita desde Kalambaka",
       "optional": false,
@@ -495,8 +495,8 @@
     {
       "name": "Termópilas",
       "coords": [
-        38.796828,
-        22.536574
+        38.79594,
+        22.53617
       ],
       "kind": "Parada complementaria",
       "optional": true,
