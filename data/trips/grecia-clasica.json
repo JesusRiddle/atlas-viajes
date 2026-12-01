@@ -347,5 +347,161 @@
     }
   ],
   "budgetPreliminary": true,
-  "sourceNote": "Fechas y distribución propuestas, sin vuelos, alojamientos ni excursiones reservados. Conexiones terrestres y horarios de 2027 sujetos a verificación; el regreso a México el 30 de mayo depende del vuelo seleccionado."
+  "sourceNote": "Fechas y distribución propuestas, sin vuelos, alojamientos ni excursiones reservados. Conexiones terrestres y horarios de 2027 sujetos a verificación; el regreso a México el 30 de mayo depende del vuelo seleccionado.",
+  "mapPoints": [
+    {
+      "name": "Atenas",
+      "coords": [
+        37.9838,
+        23.7275
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Cabo Sunión",
+      "coords": [
+        37.6502,
+        24.02455
+      ],
+      "kind": "Excursión desde Atenas",
+      "optional": false,
+      "base": false,
+      "order": 2
+    },
+    {
+      "name": "Corinto",
+      "coords": [
+        37.90717,
+        22.88142
+      ],
+      "kind": "Visita durante el traslado",
+      "optional": false,
+      "base": false,
+      "order": 3
+    },
+    {
+      "name": "Nauplia",
+      "coords": [
+        37.568632,
+        22.806912
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 4
+    },
+    {
+      "name": "Micenas",
+      "coords": [
+        37.730661,
+        22.754413
+      ],
+      "kind": "Excursión desde Nauplia",
+      "optional": false,
+      "base": false,
+      "order": 5
+    },
+    {
+      "name": "Epidauro",
+      "coords": [
+        37.596455,
+        23.077616
+      ],
+      "kind": "Excursión desde Nauplia",
+      "optional": false,
+      "base": false,
+      "order": 6
+    },
+    {
+      "name": "Esparta",
+      "coords": [
+        37.074459,
+        22.430091
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 7
+    },
+    {
+      "name": "Mistrá",
+      "coords": [
+        37.080561111111116,
+        22.366669444444444
+      ],
+      "kind": "Visita desde Esparta",
+      "optional": false,
+      "base": false,
+      "order": 8
+    },
+    {
+      "name": "Olimpia",
+      "coords": [
+        37.644603,
+        21.628057
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 9
+    },
+    {
+      "name": "Delfos",
+      "coords": [
+        38.479984,
+        22.499995
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 10
+    },
+    {
+      "name": "Kalambaka",
+      "coords": [
+        39.7066,
+        21.6274
+      ],
+      "kind": "Alojamiento",
+      "optional": false,
+      "base": true,
+      "order": 11
+    },
+    {
+      "name": "Meteora",
+      "coords": [
+        39.7167,
+        21.6333
+      ],
+      "kind": "Excursión desde Kalambaka",
+      "optional": false,
+      "base": false,
+      "order": 12
+    },
+    {
+      "name": "Kastraki",
+      "coords": [
+        39.7167,
+        21.6186
+      ],
+      "kind": "Visita desde Kalambaka",
+      "optional": false,
+      "base": false,
+      "order": 13
+    },
+    {
+      "name": "Termópilas",
+      "coords": [
+        38.796828,
+        22.536574
+      ],
+      "kind": "Parada complementaria",
+      "optional": false,
+      "base": false,
+      "order": 14
+    }
+  ]
 }
