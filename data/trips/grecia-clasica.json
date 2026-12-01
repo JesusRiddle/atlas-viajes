@@ -5,55 +5,55 @@
   "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. En el Peloponeso, Corinto, Nauplia, Micenas y Epidauro reúnen fortalezas y vestigios de antiguas civilizaciones. Esparta y la ciudad fortificada de Mistrá contrastan con Olimpia, origen de los Juegos Olímpicos antiguos. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca.",
   "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
   "seasonality": {
-    "summary": "Normales climatológicas 1991–2020, estimaciones locales WorldClim/CRU TS v4.09 (StatsClimat, consulta 2026-12-01). Tarjetas: Atenas como referencia provisional, no promedio de la ruta; recalcular por noches al fijar alojamientos. En mayo: Livadiá (referencia regional de Delfos) 25 °C / 13 °C; Tríkala (Meteora) 26 °C / 12 °C; Corinto 25 °C / 14 °C; Argos (Nauplia, Micenas y Epidauro) 25 °C / 13 °C; Pyrgos (Olimpia) 24 °C / 13 °C; Esparta (Mistrá) 24 °C / 13 °C. Delfos y monasterios elevados pueden ser más frescos que las localidades de referencia; Sunión es costero y ventoso; Termópilas pertenece a Grecia central. Tesalia presenta mayor amplitud térmica y el oeste del Peloponeso es más lluvioso en otoño/invierno. Mayo preferido, abril y segunda mitad de septiembre alternativas. Fuentes y limitaciones regionales en bitácora. La serie 2016–2025 de Delfos (NASA POWER/MERRA-2, https://www.xionia.com/prognwsi_kairou/poleis/delphi-greece_en.html) ofrece 23.5 °C / 12.8 °C en mayo. Las cifras de las tarjetas siguen siendo provisionales y no se han podido reproducir las tablas regionales completas; no representan un promedio ponderado ni un pronóstico.",
+    "summary": "Medias climatológicas locales 1991–2021 de Climate-Data.org (consulta 2026-12-01), ponderadas por las 15 noches propuestas: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Máximas y mínimas ponderadas por separado, redondeadas al grado; no son pronósticos ni límites de temperatura. Mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión es costero y ventoso; Corinto, Micenas y Epidauro comparten el entorno regional de Nauplia; Mistrá es más elevada que Esparta; monasterios de Meteora pueden ser más frescos; Termópilas se sitúa en Grecia central. Olimpia es más lluviosa que Atenas. Mayo preferido, abril y segunda mitad de septiembre alternativas. Contraste reciente independiente: NASA POWER/MERRA-2 2016–2025 en Delfos, 23.5 °C / 12.8 °C en mayo; no se mezcla en el promedio por diferencias de período y modelo. Riesgo de calor extremo superior a las medias. Fuentes y método reproducible en bitácora.",
     "months": {
       "10": {
         "status": "recommended",
-        "description": "24 °C / 15 °C. Temperaturas suaves; aumenta la lluvia en el oeste y disminuye la luz."
+        "description": "22 °C / 13 °C. Temperaturas suaves; aumenta la lluvia en el oeste y disminuye la luz."
       },
       "11": {
         "status": "conditional",
-        "description": "19 °C / 12 °C. Más lluvia, especialmente en Olimpia; horarios de invierno y noches frías en Meteora."
+        "description": "16 °C / 9 °C. Más lluvia, especialmente en Olimpia; horarios de invierno y noches frías en Meteora."
       },
       "12": {
         "status": "conditional",
-        "description": "15 °C / 9 °C. Días cortos, lluvia y posibles heladas en el interior; horarios reducidos."
+        "description": "12 °C / 5 °C. Días cortos, lluvia y posibles heladas en el interior; horarios reducidos."
       },
       "01": {
         "status": "conditional",
-        "description": "13 °C / 7 °C. Invierno húmedo; heladas posibles en Tesalia, menos luz y horarios reducidos."
+        "description": "10 °C / 3 °C. Invierno húmedo; heladas posibles en Tesalia, menos luz y horarios reducidos."
       },
       "02": {
         "status": "conditional",
-        "description": "14 °C / 7 °C. Frío nocturno en Meteora y Delfos; lluvia y horarios de invierno."
+        "description": "12 °C / 4 °C. Frío nocturno en Meteora y Delfos; lluvia y horarios de invierno."
       },
       "03": {
         "status": "conditional",
-        "description": "16 °C / 9 °C. Primavera incipiente; tiempo variable y noches frescas en el interior."
+        "description": "15 °C / 6 °C. Primavera incipiente; tiempo variable y noches frescas en el interior."
       },
       "04": {
         "status": "recommended",
-        "description": "21 °C / 12 °C. Paisajes verdes y temperaturas suaves; comprobar Pascua ortodoxa y horarios."
+        "description": "19 °C / 9 °C. Paisajes verdes y temperaturas suaves; comprobar Pascua ortodoxa y horarios."
       },
       "05": {
         "status": "recommended",
-        "description": "26 °C / 16 °C. Mejor equilibrio para arqueología y monasterios; días largos, tardes templadas y posibles chubascos en Tesalia."
+        "description": "24 °C / 14 °C. Mejor equilibrio para arqueología y monasterios; días largos, tardes templadas y posibles chubascos en Tesalia."
       },
       "06": {
         "status": "conditional",
-        "description": "31 °C / 21 °C. Días muy largos, calor creciente en Tesalia y el Peloponeso; ruinas temprano."
+        "description": "29 °C / 18 °C. Días muy largos, calor creciente en Tesalia y el Peloponeso; ruinas temprano."
       },
       "07": {
         "status": "avoid",
-        "description": "33 °C / 24 °C. Calor intenso, exposición solar y posibles cierres por calor; evitar."
+        "description": "32 °C / 21 °C. Calor intenso, exposición solar y posibles cierres por calor; evitar."
       },
       "08": {
         "status": "avoid",
-        "description": "33 °C / 23 °C. Calor intenso, alta demanda y riesgo de incendios; evitar."
+        "description": "32 °C / 21 °C. Calor intenso, alta demanda y riesgo de incendios; evitar."
       },
       "09": {
         "status": "recommended",
-        "description": "29 °C / 20 °C. Preferir segunda mitad: calor en descenso, posibles lluvias en el oeste y Tesalia."
+        "description": "27 °C / 18 °C. Preferir segunda mitad: calor en descenso, posibles lluvias en el oeste y Tesalia."
       }
     }
   },
