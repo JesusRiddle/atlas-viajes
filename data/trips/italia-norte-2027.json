@@ -639,7 +639,7 @@
   ],
   "flight": "Aeroméxico directo MEX → MXP: sábado 8 mayo 2027, 22:25 (MEX T2), llegada domingo 9 a las 18:20 (MXP T1). Regreso MXP T1 → MEX T2: viernes 21 mayo, 23:05; llegada sábado 22 mayo 04:00. Tarifa Clásica redonda $20,113.46 MXN por persona, cotizada y NO comprada. La tarifa Clásica incluye 1 pieza de cabina y un artículo personal que juntos pesan hasta 15 kg; incluye maleta documentada en esta ruta europea según condiciones de tarifa y asiento estándar; cambios con costo, no reembolsable. Verificar condiciones y disponibilidad antes de comprar.",
   "local": "Milano Centrale: llegada en Malpensa Express y excursión a Torino el martes 11 (Museo Egizio). La Spezia Centrale: Cinque Terre en tren viernes 14, Portovenere en ATC línea P sábado 15; intercambiar excursiones solo según clima y entradas. Domingo 16, parada Lucca condicionada a consigna abierta y accesible para equipaje; alternativa traslado directo a Firenze si falla. Firenze SMN: Siena por 131R lunes 17, cuya parada 08:50 está anunciada temporalmente en Via Orti Oricellari hasta 10 junio 2027. Regreso viernes 21: tren de alta velocidad hacia Milano con salida objetivo 12:30–13:30 y Malpensa Express, sin conexiones ajustadas. Horarios de mayo todavía sin confirmar.",
-  "climate": "En mayo, clima primaveral más templado, todavía variable: Milano y Torino con máximas diurnas orientativas de 20 a 23 °C; Liguria 20 a 23 °C; Toscana 22 a 25 °C. Son rangos generales y no un pronóstico, con posibilidad de lluvia y viento costero.\n\n*Qué llevar:* ropa ligera por capas, impermeable compacto, calzado estable y cómodo para adoquines y posibles desniveles. Minimizar peso de equipaje y evitar caminatas largas con maletas.\n\n*Horas de luz:* aproximadamente 14 a 15 horas; los atardeceres más tardíos permiten paseos sin comprimir los días.",
+  "climate": "En mayo, el recorrido promedia 24 °C / 12 °C (máxima media diurna / mínima media nocturna). Milano ronda 24 °C / 13 °C, La Spezia 22 °C / 13 °C y Firenze 24 °C / 12 °C. Son referencias climatológicas aproximadas de 1991–2020, no un pronóstico; pueden variar en Torino, los pueblos costeros y las excursiones, con posibilidad de lluvia y viento costero.\n\n*Qué llevar:* ropa ligera por capas, impermeable compacto, calzado estable y cómodo para adoquines y posibles desniveles. Minimizar peso de equipaje y evitar caminatas largas con maletas.\n\n*Horas de luz:* aproximadamente 14 a 15 horas; los atardeceres más tardíos permiten paseos sin comprimir los días.",
   "solo": "Viaje solo, alojamientos próximos a estaciones. Confirmar elevador y piso en Casa Danè, consigna en Lucca y accesibilidad antes de cargar equipaje; Cúpula de Brunelleschi (463 escalones) sujeta a capacidad física.",
   "lodgingSummary": "Alojamientos candidatos y sin reservar: B&B HOTEL Milano Aosta (9–13 mayo, 4 noches), Casa Danè en La Spezia (13–16 mayo, 3 noches) y Hotel Mia Cara & SPA en Firenze (16–21 mayo, 5 noches). Presupuesto central de planeación $34,000 MXN para 12 noches; estimación, no cotización de fechas exactas. Nota: ferias comerciales en Milano del 9 al 13 mayo podrían incrementar la tarifa real del primer alojamiento.",
   "heroLodgingSummary": "12 noches, 3 alojamientos",
@@ -794,66 +794,80 @@
     }
   ],
   "seasonality": {
-    "summary": "Mayo de 2027 se recomienda para Milán, Turín, Liguria y Toscana: primavera templada, vegetación y días largos, con mayor afluencia en Cinque Terre y posibles incrementos hoteleros. No afirmar menor turismo ni precios más bajos que abril. En Milano coinciden ferias comerciales del 9 al 13 mayo de 2027, posible presión sobre tarifas hoteleras. Verificar horarios concretos, senderos y salidas marítimas próximos a la fecha; la meteorología puede cambiar la secuencia de Cinque Terre y Portovenere.",
+    "summary": "Mayo de 2027 se recomienda para Milán, Turín, Liguria y Toscana: primavera templada, vegetación y días largos, con mayor afluencia en Cinque Terre y posibles incrementos hoteleros. No afirmar menor turismo ni precios más bajos que abril. En Milano coinciden ferias comerciales del 9 al 13 mayo de 2027, posible presión sobre tarifas hoteleras. Verificar horarios concretos, senderos y salidas marítimas próximos a la fecha; la meteorología puede cambiar la secuencia de Cinque Terre y Portovenere. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 12 noches: Milano 4, La Spezia 3 y Firenze 5. Normales 1991–2020 de Milano-Linate y Firenze-Peretola (tablas climatológicas de estaciones reproducidas por Wikipedia) y estimaciones de La Spezia publicadas por Climate Zone, ya redondeadas al grado; esta última serie no se presenta como medición de estación. Los resultados son referencias históricas aproximadas, no pronósticos. Las excursiones a Torino y los pueblos de Liguria pueden presentar condiciones distintas; el litoral y Firenze no tienen el mismo régimen térmico. Fuentes consultadas el 1 de diciembre de 2026.",
+    "referenceLinks": [
+      {
+        "label": "Milano-Linate · normales 1991–2020",
+        "url": "https://en.wikipedia.org/wiki/Milan#Climate"
+      },
+      {
+        "label": "La Spezia · estimaciones climatológicas 1991–2020",
+        "url": "https://www.climate-zone.com/climate/it/la-spezia"
+      },
+      {
+        "label": "Firenze-Peretola · normales 1991–2020",
+        "url": "https://en.wikipedia.org/wiki/Florence#Climate"
+      }
+    ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "17 a 22 °C. Otoño agradable al principio y menor afluencia; aumenta el riesgo de lluvias fuertes y cierres de senderos/barcos.",
+        "description": "21 °C / 11 °C. Otoño agradable al principio y menor afluencia; aumenta el riesgo de lluvias fuertes y cierres de senderos/barcos.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "avoid",
-        "description": "11 a 16 °C. Lluvia, días cortos y servicios costeros reducidos; las ciudades siguen siendo visitables, pero la costa pierde atractivo.",
+        "description": "15 °C / 7 °C. Lluvia, días cortos y servicios costeros reducidos; las ciudades siguen siendo visitables, pero la costa pierde atractivo.",
         "icon": "cloudy"
       },
       "12": {
         "status": "avoid",
-        "description": "7 a 12 °C. Frío, poca luz y operativa costera limitada; ambiente festivo en ciudades pero itinerario panorámico menos favorable.",
+        "description": "10 °C / 3 °C. Frío, poca luz y operativa costera limitada; ambiente festivo en ciudades pero itinerario panorámico menos favorable.",
         "icon": "snow"
       },
       "01": {
         "status": "avoid",
-        "description": "6 a 11 °C. Frío, días cortos y mayor probabilidad de mal tiempo en Liguria; algunos servicios costeros reducen frecuencia.",
+        "description": "10 °C / 2 °C. Frío, días cortos y mayor probabilidad de mal tiempo en Liguria; algunos servicios costeros reducen frecuencia.",
         "icon": "snow"
       },
       "02": {
         "status": "avoid",
-        "description": "9 a 13 °C. Ciudades menos concurridas, pero frío y poca luz; senderos y barcos pueden sufrir limitaciones.",
+        "description": "12 °C / 2 °C. Ciudades menos concurridas, pero frío y poca luz; senderos y barcos pueden sufrir limitaciones.",
         "icon": "cloudy"
       },
       "03": {
         "status": "conditional",
-        "description": "13 a 17 °C. Inicio de primavera, temperaturas variables y lluvias posibles. Atención a Semana Santa y al estado de senderos.",
+        "description": "16 °C / 5 °C. Inicio de primavera, temperaturas variables y lluvias posibles. Atención a Semana Santa y al estado de senderos.",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "recommended",
-        "description": "16 a 20 °C. Primavera fresca, paisajes verdes y buenas caminatas. Posibles lluvias; Semana Santa y Salone del Mobile elevan demanda en fechas concretas.",
+        "description": "19 °C / 8 °C. Primavera fresca, paisajes verdes y buenas caminatas. Posibles lluvias; Semana Santa y Salone del Mobile elevan demanda en fechas concretas.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "recommended",
-        "description": "20 a 24 °C. Temperaturas suaves y días largos, ideales para costa y ciudades; crecen las visitas y las tarifas en lugares populares.",
+        "description": "24 °C / 12 °C. Temperaturas suaves y días largos, ideales para costa y ciudades; crecen las visitas y las tarifas en lugares populares.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "25 a 29 °C. Muchísima luz y servicios costeros activos, pero empiezan el calor urbano y la mayor afluencia turística.",
+        "description": "28 °C / 17 °C. Muchísima luz y servicios costeros activos, pero empiezan el calor urbano y la mayor afluencia turística.",
         "icon": "hot"
       },
       "07": {
         "status": "avoid",
-        "description": "28 a 33 °C. Calor y multitudes en Cinque Terre y Firenze; senderismo más incómodo al mediodía y hospedaje demandado.",
+        "description": "31 °C / 19 °C. Calor y multitudes en Cinque Terre y Firenze; senderismo más incómodo al mediodía y hospedaje demandado.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "28 a 33 °C. Calor intenso, costa muy concurrida y vacaciones de Ferragosto con posibles cierres de comercios urbanos.",
+        "description": "31 °C / 19 °C. Calor intenso, costa muy concurrida y vacaciones de Ferragosto con posibles cierres de comercios urbanos.",
         "icon": "hot"
       },
       "09": {
         "status": "recommended",
-        "description": "23 a 27 °C. Temperaturas más cómodas tras el verano, mar aún templado y buenas excursiones; septiembre conserva demanda alta.",
+        "description": "26 °C / 15 °C. Temperaturas más cómodas tras el verano, mar aún templado y buenas excursiones; septiembre conserva demanda alta.",
         "icon": "sun"
       }
     }
