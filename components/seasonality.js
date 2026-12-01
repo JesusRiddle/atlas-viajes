@@ -30,7 +30,7 @@ window.AtlasSeasonality = function (ctx) {
             const note = item.description || 'Por definir';
             // No confundir intervalos climáticos de regiones con máxima/mínima nocturna.
             const explicit = note.match(/Máx\.\s*([−]?\d{1,2}(?:[.,]\d+)?)\s*°C\s*·\s*Mín\.\s*([−]?\d{1,2}(?:[.,]\d+)?)\s*°C/u);
-            const compact = !explicit && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?) °C / ([−]?\d{1,2}(?:[.,]\d+)?) °C(?![\d,])/u);
+            const compact = !explicit && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?) °C \/ ([−]?\d{1,2}(?:[.,]\d+)?) °C(?![\d,])/u);
             const legacy = !explicit && !compact && note.match(/(?<![\d.,−-])([−]?\d{1,2}(?:[.,]\d+)?) a ([−]?\d{1,2}(?:[.,]\d+)?)\s*°C(?![\d,])/u);
             const match = explicit || compact || legacy;
             const magnitude = legacy && /máximas?\s*(?:diurnas?\s*)?(?:orientativas?|entre|de|para|:)/iu.test(note.slice(0, legacy.index))

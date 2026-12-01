@@ -41,55 +41,77 @@
   "intro": "El recorrido comienza en Zúrich y continúa hacia Zermatt, a los pies del Matterhorn. Desde allí, el Glacier Express atraviesa el paso Oberalp, la garganta del Rin y los viaductos de la línea Albula hasta St. Moritz. La estancia en Pontresina permite admirar los glaciares de Diavolezza, conocer pueblos tradicionales como Samedan y Zuoz, pasear junto a los lagos Sils y Silvaplana y contemplar el viaducto Landwasser desde fuera. La línea Bernina lleva después entre Lago Bianco, Alp Grüm y el viaducto espiral de Brusio hasta Tirano. El viaje concluye en Milán, tras cruzar de los Alpes suizos a Italia por ferrocarril.",
   "introShort": "Del Matterhorn y el Glacier Express a los glaciares, pueblos y lagos de Engadina. El recorrido une Zúrich, Zermatt y Pontresina, cruza los viaductos Albula y Bernina y termina en Tirano y Milán.",
   "seasonality": {
-    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las temperaturas son promedios históricos de Samedan, no pronósticos.",
+    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las nueve noches: Zúrich 1, Zermatt 2, Pontresina 5 y Milán 1. Normales 1991–2020 de Zürich-Fluntern, Zermatt, Samedan aeropuerto (1709 m, referencia próxima de Pontresina; pueden diferir las mínimas por relieve e inversiones térmicas) y Milano-Linate. Ambas medias se ponderan por separado y se redondean al grado al final. No son pronósticos ni representan pasos y cumbres. Fuentes en referenceLinks.",
+    "referenceLinks": [
+      {
+        "label": "MeteoSwiss · normales climatológicas",
+        "url": "https://opendatadocs.meteoswiss.ch/c-climate-data/c6-climate-normals"
+      },
+      {
+        "label": "Samedan aeropuerto · normales 1991–2020, referencia de Pontresina",
+        "url": "https://en.wikipedia.org/wiki/Samedan#Climate"
+      },
+      {
+        "label": "Zürich-Fluntern · normales 1991–2020",
+        "url": "https://en.wikipedia.org/wiki/Zurich#Climate"
+      },
+      {
+        "label": "Zermatt · normales 1991–2020",
+        "url": "https://en.wikipedia.org/wiki/Zermatt#Climate"
+      },
+      {
+        "label": "Milano-Linate · normales 1991–2020",
+        "url": "https://en.wikipedia.org/wiki/Milan#Climate"
+      }
+    ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "−3 a 11 °C en Samedan; alerces dorados a menudo en octubre, pero jornadas más cortas, remontes con cierres progresivos y Glacier Express suspendido 10 oct.–3 dic. de 2027."
+        "description": "12 °C / 1 °C. alerces dorados a menudo en octubre, pero jornadas más cortas, remontes con cierres progresivos y Glacier Express suspendido 10 oct.–3 dic. de 2027."
       },
       "11": {
         "status": "avoid",
-        "description": "−8 a 4 °C en Samedan; baja temporada con muchos remontes sin servicio; Glacier Express suspendido gran parte de noviembre de 2027."
+        "description": "6 °C / −4 °C. baja temporada con muchos remontes sin servicio; Glacier Express suspendido gran parte de noviembre de 2027."
       },
       "12": {
         "status": "conditional",
-        "description": "−13 a −1 °C en Samedan; nieve y reinicio de parte de servicios de invierno, pero no corresponde al objetivo verde/ferroviario con excursiones suaves."
+        "description": "1 °C / −9 °C. nieve y reinicio de parte de servicios de invierno, pero no corresponde al objetivo verde/ferroviario con excursiones suaves."
       },
       "01": {
         "status": "conditional",
-        "description": "−16 a −1 °C en Samedan; pleno invierno, días cortos, frío severo y servicio panorámico reducido; no corresponde a la propuesta de paisajes verdes."
+        "description": "1 °C / −11 °C. pleno invierno, días cortos, frío severo y servicio panorámico reducido; no corresponde a la propuesta de paisajes verdes."
       },
       "02": {
         "status": "conditional",
-        "description": "−16 a 1 °C en Samedan; ambiente invernal, nieve habitual y gran demanda en estaciones de esquí; no favorece las excursiones estivales."
+        "description": "2 °C / −10 °C. ambiente invernal, nieve habitual y gran demanda en estaciones de esquí; no favorece las excursiones estivales."
       },
       "03": {
         "status": "conditional",
-        "description": "−10 a 4 °C en Samedan; nieve en alta montaña y poco acceso a senderos sin equipamiento; mejor para trenes de invierno que para Engadina verde."
+        "description": "6 °C / −6 °C. nieve en alta montaña y poco acceso a senderos sin equipamiento; mejor para trenes de invierno que para Engadina verde."
       },
       "04": {
         "status": "avoid",
-        "description": "−4 a 8 °C en Samedan; transición entre temporadas, posible mantenimiento de remontes; en 2027 cierre de línea Chur–Disentis del 17 de abril al 2 de mayo con autobuses sustitutorios."
+        "description": "10 °C / −1 °C. transición entre temporadas, posible mantenimiento de remontes; en 2027 cierre de línea Chur–Disentis del 17 de abril al 2 de mayo con autobuses sustitutorios."
       },
       "05": {
         "status": "conditional",
-        "description": "0 a 13 °C en Samedan; cumbres nevadas y deshielo, pero muchos remontes en pausa y senderos altos inaccesibles; finales de mayo solo con excursiones alternativas."
+        "description": "15 °C / 3 °C. cumbres nevadas y deshielo, pero muchos remontes en pausa y senderos altos inaccesibles; finales de mayo solo con excursiones alternativas."
       },
       "06": {
         "status": "recommended",
-        "description": "3 a 17 °C en Samedan; praderas florecidas, mucha luz y nieve residual en cotas altas; algunos remontes no comienzan hasta mediados o finales de junio. Priorizar segunda quincena."
+        "description": "19 °C / 7 °C. praderas florecidas, mucha luz y nieve residual en cotas altas; algunos remontes no comienzan hasta mediados o finales de junio. Priorizar segunda quincena."
       },
       "07": {
         "status": "conditional",
-        "description": "5 a 19 °C en Samedan; amplia operación estival y senderos generalmente accesibles, a cambio de mayor demanda turística y más lluvias estivales."
+        "description": "21 °C / 8 °C. amplia operación estival y senderos generalmente accesibles, a cambio de mayor demanda turística y más lluvias estivales."
       },
       "08": {
         "status": "conditional",
-        "description": "5 a 19 °C en Samedan; servicios de montaña operativos y clima relativamente templado; temporada alta, alojamientos más demandados y tormentas posibles."
+        "description": "21 °C / 8 °C. servicios de montaña operativos y clima relativamente templado; temporada alta, alojamientos más demandados y tormentas posibles."
       },
       "09": {
         "status": "recommended",
-        "description": "1 a 15 °C en Samedan; mes fresco y relativamente más seco que junio, con remontes estivales habitualmente en funcionamiento; priorizar primera mitad por horas de luz."
+        "description": "16 °C / 5 °C. mes fresco y relativamente más seco que junio, con remontes estivales habitualmente en funcionamiento; priorizar primera mitad por horas de luz."
       }
     }
   },
@@ -1992,7 +2014,7 @@
     "Tirano",
     "Milán"
   ],
-  "climate": "En junio, Zúrich y Milán suelen ser templados o cálidos; Zermatt y la Alta Engadina presentan noches más frías. Como referencia climatológica, en Samedan las temperaturas medias de referencia van de 3 a 17 °C, sin representar un pronóstico de junio de 2027. En Diavolezza y el paso Bernina pueden persistir nieve, viento y temperaturas bajo cero; la lluvia y la nubosidad afectan la visibilidad de los paisajes.\n\n*Qué llevar:* Ropa por capas, impermeable cortaviento, abrigo ligero, guantes delgados y calzado con buena adherencia. Para viajar solo con equipaje de mano, priorizar prendas combinables y evitar rutas altas con hielo o nieve residual.\n\n*Horas de luz:* Cerca del solsticio de junio, Pontresina tiene aproximadamente 15 h 45 min de luz, con amanecer alrededor de las 05:25 y puesta del sol hacia las 21:10 (CEST). Las montañas pueden proyectar sombra antes del ocaso; revisar las últimas salidas de trenes y remontes.",
+  "climate": "En junio, Zúrich y Milán suelen ser templados o cálidos; Zermatt y la Alta Engadina presentan noches más frías. La referencia ponderada del recorrido es 19 °C / 7 °C (máxima media diurna / mínima media nocturna); en Samedan, referencia próxima de Pontresina, 17 °C / 3 °C; Zermatt 18 °C / 7 °C, Zúrich 22 °C / 13 °C y Milán 28 °C / 17 °C. Son normales 1991–2020, no pronósticos de junio de 2027. En Diavolezza y el paso Bernina pueden persistir nieve, viento y temperaturas bajo cero; la lluvia y la nubosidad afectan la visibilidad de los paisajes.\n\n*Qué llevar:* Ropa por capas, impermeable cortaviento, abrigo ligero, guantes delgados y calzado con buena adherencia. Para viajar solo con equipaje de mano, priorizar prendas combinables y evitar rutas altas con hielo o nieve residual.\n\n*Horas de luz:* Cerca del solsticio de junio, Pontresina tiene aproximadamente 15 h 45 min de luz, con amanecer alrededor de las 05:25 y puesta del sol hacia las 21:10 (CEST). Las montañas pueden proyectar sombra antes del ocaso; revisar las últimas salidas de trenes y remontes.",
   "practicalIndicators": [
     {
       "id": "style",
