@@ -2,7 +2,7 @@
   "id": "grecia-clasica",
   "name": "Grecia clásica — La tierra de los dioses",
   "travelerCount": 1,
-  "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca. En el Peloponeso, Nauplia, Corinto, Micenas y Epidauro reúnen fortalezas, vestigios de antiguas civilizaciones y arquitectura clásica. Olimpia recuerda el origen de los Juegos Olímpicos; Esparta y la ciudad fortificada de Mistrá completan el contraste entre el mundo antiguo y el medieval.",
+  "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. En el Peloponeso, Corinto, Nauplia, Micenas y Epidauro reúnen fortalezas y vestigios de antiguas civilizaciones. Esparta y la ciudad fortificada de Mistrá contrastan con Olimpia, origen de los Juegos Olímpicos antiguos. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca.",
   "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
   "seasonality": {
     "summary": "Normales climatológicas 1991–2020, estimaciones locales WorldClim/CRU TS v4.09 (StatsClimat, consulta 2026-12-01). Tarjetas: Atenas como referencia provisional, no promedio de la ruta; recalcular por noches al fijar alojamientos. En mayo: Livadiá (referencia regional de Delfos) 25 °C / 13 °C; Tríkala (Meteora) 26 °C / 12 °C; Corinto 25 °C / 14 °C; Argos (Nauplia, Micenas y Epidauro) 25 °C / 13 °C; Pyrgos (Olimpia) 24 °C / 13 °C; Esparta (Mistrá) 24 °C / 13 °C. Delfos y monasterios elevados pueden ser más frescos que las localidades de referencia; Sunión es costero y ventoso; Termópilas pertenece a Grecia central. Tesalia presenta mayor amplitud térmica y el oeste del Peloponeso es más lluvioso en otoño/invierno. Mayo preferido, abril y segunda mitad de septiembre alternativas. Fuentes y limitaciones regionales en bitácora.",
@@ -62,29 +62,290 @@
   "routeCities": [
     "Atenas",
     "Cabo Sunión",
-    "Delfos",
-    "Meteora",
-    "Termópilas",
     "Corinto",
     "Nauplia",
     "Micenas",
     "Epidauro",
-    "Olimpia",
     "Esparta",
-    "Mistrá"
+    "Mistrá",
+    "Olimpia",
+    "Delfos",
+    "Kalambaka",
+    "Meteora",
+    "Kastraki",
+    "Termópilas",
+    "Atenas"
   ],
   "introHighlights": [
     "Atenas",
     "Acrópolis",
     "cabo Sunión",
-    "Delfos",
-    "Meteora",
-    "Nauplia",
     "Corinto",
+    "Nauplia",
     "Micenas",
     "Epidauro",
-    "Olimpia",
     "Esparta",
-    "Mistrá"
-  ]
+    "Mistrá",
+    "Olimpia",
+    "Delfos",
+    "Meteora"
+  ],
+  "start": "2027-05-14",
+  "end": "2027-05-30",
+  "work": 11,
+  "bases": [
+    [
+      "Atenas",
+      4
+    ],
+    [
+      "Nauplia",
+      3
+    ],
+    [
+      "Esparta",
+      1
+    ],
+    [
+      "Olimpia",
+      1
+    ],
+    [
+      "Delfos",
+      1
+    ],
+    [
+      "Kalambaka",
+      3
+    ],
+    [
+      "Atenas",
+      2
+    ]
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-05-14",
+      "title": "salida desde Ciudad de México",
+      "base": "En vuelo",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 2,
+      "date": "2027-05-15",
+      "title": "llegada y Plaka",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 3,
+      "date": "2027-05-16",
+      "title": "Acrópolis y Museo de la Acrópolis",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 4,
+      "date": "2027-05-17",
+      "title": "Ágora Antigua y Monastiraki",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 5,
+      "date": "2027-05-18",
+      "title": "Museo Arqueológico Nacional y cabo Sunión",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 6,
+      "date": "2027-05-19",
+      "title": "Corinto y llegada a Nauplia",
+      "base": "Nauplia",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 7,
+      "date": "2027-05-20",
+      "title": "Micenas y casco antiguo de Nauplia",
+      "base": "Nauplia",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 8,
+      "date": "2027-05-21",
+      "title": "Epidauro y fortaleza de Palamidi",
+      "base": "Nauplia",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 9,
+      "date": "2027-05-22",
+      "title": "Esparta y Mistrá",
+      "base": "Esparta",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 10,
+      "date": "2027-05-23",
+      "title": "Olimpia y su museo",
+      "base": "Olimpia",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 11,
+      "date": "2027-05-24",
+      "title": "traslado a Delfos",
+      "base": "Delfos",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 12,
+      "date": "2027-05-25",
+      "title": "Santuario de Delfos y traslado a Kalambaka",
+      "base": "Kalambaka",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 13,
+      "date": "2027-05-26",
+      "title": "Gran Meteoro y Varlaam",
+      "base": "Kalambaka",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 14,
+      "date": "2027-05-27",
+      "title": "San Esteban, Kastraki y miradores",
+      "base": "Kalambaka",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 15,
+      "date": "2027-05-28",
+      "title": "Termópilas y regreso a Atenas",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 16,
+      "date": "2027-05-29",
+      "title": "día flexible y Licabeto opcional",
+      "base": "Atenas",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 17,
+      "date": "2027-05-30",
+      "title": "regreso a Ciudad de México",
+      "base": "Regreso",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    }
+  ],
+  "budgetPreliminary": true,
+  "sourceNote": "Fechas y distribución propuestas, sin vuelos, alojamientos ni excursiones reservados. Conexiones terrestres y horarios de 2027 sujetos a verificación; el regreso a México el 30 de mayo depende del vuelo seleccionado."
 }
