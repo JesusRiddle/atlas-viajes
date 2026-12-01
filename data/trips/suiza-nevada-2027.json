@@ -110,11 +110,12 @@
       "pm": "1. Tomar un tren SBB hacia Luzern Bahnhof (~1 h 10 min, directo o con cambio según horario).\n2. Dejar equipaje en el ibis budget Luzern City o en consigna si aún no hay habitación.\n3. Priorizar Kapellbrücke, Wasserturm, Weinmarkt y paseos por las calles históricas; sumar orilla del lago o monumento del León solo con luz y energía.",
       "night": "1. Cena temprana por el casco antiguo, evitando traslados largos con frío.\n2. Dormir en Lucerna (una noche; hotel candidato, no reservado).",
       "mobility": "• *Aeropuerto → Lucerna:* Zürich Flughafen → Luzern Bahnhof por SBB: buscar conexión tras migración; ~1 h 10 min según servicio.\n• *Estación → hotel:* Luzern Bahnhof → ibis budget Luzern City: aproximadamente 1 km; caminar solo si equipaje y clima lo permiten, o usar transporte urbano.\n• *Paseo por el centro:* Hotel → Kapellbrücke y casco antiguo: caminar en rutas señalizadas.",
-      "note": "• *Monte Rigi opcional:* No programar Rigi como obligación: entre migración, tren, check-in y pocas horas de luz, reduce el tiempo para Lucerna.\n• *Descanso y luz natural:* Los horarios del domingo siguiente no se ven afectados por un check-in tardío, pero conviene descansar.",
+      "note": "• *Monte Rigi opcional:* No programar Rigi como obligación: entre migración, tren, check-in y pocas horas de luz, reduce el tiempo para Lucerna.\n• *Descanso y luz natural:* Los horarios del domingo siguiente no se ven afectados por un check-in tardío, pero conviene descansar.\n• *Alternativa bajo techo:* Si llueve y queda tiempo antes del cierre, sustituir el paseo por el Museo Suizo del Transporte; consultar horario y entrada, no sumar ambas visitas.",
       "spend": null,
       "places": [
         "swiss27-lucerne-winter",
-        "lake-lucerne"
+        "lake-lucerne",
+        "swiss-transport-museum"
       ],
       "headerPlaces": [
         "Zürich Flughafen · llegada referencial",
@@ -133,6 +134,9 @@
           "label": "Mapa: Luzern Bahnhof",
           "url": "https://www.google.com/maps/search/?api=1&query=Luzern%20Bahnhof"
         }
+      ],
+      "optionalPlaces": [
+        "swiss-transport-museum"
       ]
     },
     {
@@ -396,10 +400,11 @@
       "pm": "1. Como alternativa suave, subir a Sunnegga si opera y el tiempo acompaña; verificar precio y tren funicular.\n2. Chocolate caliente o tarde relajada en el pueblo. Matterhorn Glacier Paradise solo con gran visibilidad y gasto adicional justificado.",
       "night": "1. Última noche en Zermatt; preparar el traslado del domingo hacia Zúrich.",
       "mobility": "• *Pueblo y opcionales:* Paseos a pie sin transporte obligatorio; Sunnegga opcional con funicular desde su estación subterránea.\n• *Evitar duplicación:* En caso de repetir Gornergrat por clima, no duplicar el precio presupuestado: se realiza solo una vez.",
-      "note": "• *Día de contingencia:* Reserva meteorológica deliberada; no es un día vacío.\n• *Control de gastos:* Preferible no usar dos ascensos caros al mismo macizo si el presupuesto se acerca al límite.",
+      "note": "• *Día de contingencia:* Reserva meteorológica deliberada; no es un día vacío.\n• *Control de gastos:* Preferible no usar dos ascensos caros al mismo macizo si el presupuesto se acerca al límite.\n• *Alternativa cultural:* Si la montaña está cubierta, visitar el Museo del Cervino (Zermatlantis), dedicado a la historia del pueblo y las primeras ascensiones; comprobar horario y tarifa. No incluido en el presupuesto.",
       "spend": null,
       "places": [
-        "swiss27-zermatt-winter"
+        "swiss27-zermatt-winter",
+        "matterhorn-museum"
       ],
       "headerPlaces": [
         "Zermatt",
@@ -420,6 +425,9 @@
           "label": "Estado de remontes · Zermatt",
           "url": "https://zermatt.swiss/en/info/lifts-pistes"
         }
+      ],
+      "optionalPlaces": [
+        "matterhorn-museum"
       ]
     },
     {
@@ -1729,10 +1737,22 @@
     "Swiss Half Fare Card CHF 150: no son viajes gratis ni ilimitados; comparar descuentos de SBB y Gornergrat con tarifa del pase."
   ],
   "sources": [
-    ["Grindelwald · normales estimadas desde Interlaken", "https://discovergrindelwald.com/weather/"],
-    ["Zermatt · normales 1991–2020", "https://en.wikipedia.org/wiki/Zermatt#Climate"],
-    ["Zúrich · normales 1991–2020", "https://en.wikipedia.org/wiki/Zurich#Climate"],
-    ["Lucerna · normales 1991–2020", "https://en.wikipedia.org/wiki/Lucerne#Climate"],
+    [
+      "Grindelwald · normales estimadas desde Interlaken",
+      "https://discovergrindelwald.com/weather/"
+    ],
+    [
+      "Zermatt · normales 1991–2020",
+      "https://en.wikipedia.org/wiki/Zermatt#Climate"
+    ],
+    [
+      "Zúrich · normales 1991–2020",
+      "https://en.wikipedia.org/wiki/Zurich#Climate"
+    ],
+    [
+      "Lucerna · normales 1991–2020",
+      "https://en.wikipedia.org/wiki/Lucerne#Climate"
+    ],
     [
       "SBB · trenes y billetes",
       "https://www.sbb.ch/en"
@@ -1808,6 +1828,14 @@
     [
       "ZVV · zona 121 del aeropuerto y 110 de Zürich HB",
       "https://www.zvv.ch/en/timetable-and-information/zone-map/regional-network.html"
+    ],
+    [
+      "Museo del Cervino",
+      "https://zermatt.swiss/en/p/matterhorn-museum-zermatlantis-01tVj000005DjZ9IAK"
+    ],
+    [
+      "Museo Suizo del Transporte",
+      "https://www.verkehrshaus.ch/en/your-visit/plan-a-visit"
     ]
   ],
   "sourceNote": null,
@@ -1833,7 +1861,9 @@
     "swiss27-maennlichen-winter": "El Royal Walk de Männlichen asciende a un mirador sobre el Oberland bernés; en invierno su acceso depende del estado del sendero.",
     "swiss27-lucerne-winter": "En la ciudad vieja de Lucerna, el Kapellbrücke cruza el río Reuss bajo una cubierta de madera y conecta plazas históricas entre montañas.",
     "swiss27-first-cliff-walk": "La pasarela metálica First Cliff Walk recorre la ladera sobre Grindelwald y termina en una plataforma suspendida, accesible solo cuando la instalación está abierta.",
-    "swiss27-zurich-winter": "El casco antiguo de Zúrich reúne callejuelas, torres de iglesias y paseos junto al Limmat, que desemboca en el lago de la ciudad."
+    "swiss27-zurich-winter": "El casco antiguo de Zúrich reúne callejuelas, torres de iglesias y paseos junto al Limmat, que desemboca en el lago de la ciudad.",
+    "swiss-transport-museum": "Museo Suizo del Transporte, en Lucerna.",
+    "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña."
   },
   "optionalSection": null,
   "family": null,
