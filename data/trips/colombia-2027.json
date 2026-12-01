@@ -1372,70 +1372,87 @@
   ],
   "stays": [],
   "seasonality": {
-    "summary": "Bandas de máximas medias diurnas (no mínimas nocturnas) desde Medellín hasta Santa Marta, redondeadas por mes: las ciudades del Caribe tienen días más calurosos y Medellín noches más frescas. Datos de Medellín Olaya Herrera 1991–2020 (normales OMM, vía Climópolis) y de Santa Marta 1971–2000 (OMM/IDEAM); distintas ventanas históricas, comparación orientativa, no pronóstico. No representan la temperatura de cada ciudad: por ejemplo, las mínimas medias de Santa Marta rondan 22 a 25 °C. Enero se elige por baja lluvia en Santa Marta, aunque con viento y oleaje posibles. Verificar apertura del Tayrona y circunstancias sanitarias y de seguridad antes del viaje.",
+    "summary": "Máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 11 noches: Medellín 3, Santa Marta 3, Tayrona 2 y Cartagena 3. Para Tayrona se usa Santa Marta como aproximación costera, no como medición local; el relieve y la vegetación pueden cambiar las condiciones. Se emplean las normales IDEAM 1991–2020 de las estaciones Olaya Herrera, Simón Bolívar y Rafael Núñez, reproducidas por Colombia Bound; se ponderan ambas series por separado y se redondea al grado solo al final. Las noches en Medellín y Minca pueden ser más frescas que el promedio de la ruta; las temperaturas son referencias históricas, no pronósticos. Enero se elige por baja lluvia en Santa Marta, aunque con viento y oleaje posibles. Verificar apertura del Tayrona y circunstancias sanitarias y de seguridad antes del viaje.",
     "months": {
       "10": {
         "status": "avoid",
-        "description": "28 a 32 °C. Octubre es muy lluvioso en Santa Marta; Tayrona suele cerrar del 19 de octubre al 2 de noviembre.",
+        "description": "31 °C / 23 °C. Octubre es muy lluvioso en Santa Marta; Tayrona suele cerrar del 19 de octubre al 2 de noviembre.",
         "icon": "cloudy"
       },
       "11": {
         "status": "conditional",
-        "description": "28 a 32 °C. Todavía puede llover, sobre todo al inicio del mes; la reapertura de Tayrona depende del anuncio oficial.",
+        "description": "31 °C / 23 °C. Todavía puede llover, sobre todo al inicio del mes; la reapertura de Tayrona depende del anuncio oficial.",
         "icon": "partlyCloudy"
       },
       "12": {
         "status": "recommended",
-        "description": "28 a 32 °C. Mejora la temporada seca del Caribe y siguen las temperaturas cálidas; Navidad y fin de año pueden encarecer hoteles.",
+        "description": "31 °C / 22 °C. Mejora la temporada seca del Caribe y siguen las temperaturas cálidas; Navidad y fin de año pueden encarecer hoteles.",
         "icon": "sun"
       },
       "01": {
         "status": "recommended",
-        "description": "29 a 33 °C. Caribe relativamente seco, con posibles vientos y oleaje. Enero es temporada alta de Tayrona (1 dic–31 ene): tarifa de extranjero y seguro de asistencia, sujetos a confirmación.",
+        "description": "31 °C / 22 °C. Caribe relativamente seco, con posibles vientos y oleaje. Enero es temporada alta de Tayrona (1 dic–31 ene): tarifa de extranjero y seguro de asistencia, sujetos a confirmación.",
         "icon": "sun"
       },
       "02": {
         "status": "conditional",
-        "description": "29 a 34 °C. Caribe seco, pero Tayrona cierra normalmente del 1 al 15 de febrero; descartar esas fechas para esta ruta.",
+        "description": "32 °C / 22 °C. Caribe seco, pero Tayrona cierra normalmente del 1 al 15 de febrero; descartar esas fechas para esta ruta.",
         "icon": "partlyCloudy"
       },
       "03": {
         "status": "recommended",
-        "description": "29 a 34 °C. El Caribe continúa seco en general; Medellín empieza a recibir más lluvia. Es alternativa si las fechas y tarifas encajan.",
+        "description": "32 °C / 23 °C. El Caribe continúa seco en general; Medellín empieza a recibir más lluvia. Es alternativa si las fechas y tarifas encajan.",
         "icon": "sun"
       },
       "04": {
         "status": "conditional",
-        "description": "28 a 34 °C. Aumentan los aguaceros de Medellín, aunque Santa Marta todavía registra pocas lluvias; prever planes alternativos.",
+        "description": "32 °C / 24 °C. Aumentan los aguaceros de Medellín, aunque Santa Marta todavía registra pocas lluvias; prever planes alternativos.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "conditional",
-        "description": "29 a 33 °C. Comienza la temporada de lluvias más persistentes y aumenta la humedad; revisar carreteras y senderos.",
+        "description": "31 °C / 24 °C. Comienza la temporada de lluvias más persistentes y aumenta la humedad; revisar carreteras y senderos.",
         "icon": "partlyCloudy"
       },
       "06": {
         "status": "conditional",
-        "description": "29 a 33 °C. Santa Marta tiene más lluvia y Tayrona cierra normalmente del 1 al 15 de junio; revisar apertura y mar.",
+        "description": "32 °C / 23 °C. Santa Marta tiene más lluvia y Tayrona cierra normalmente del 1 al 15 de junio; revisar apertura y mar.",
         "icon": "partlyCloudy"
       },
       "07": {
         "status": "conditional",
-        "description": "29 a 33 °C. Días cálidos, con chubascos en Caribe y Medellín; no garantizar buenas condiciones de playa.",
+        "description": "32 °C / 23 °C. Días cálidos, con chubascos en Caribe y Medellín; no garantizar buenas condiciones de playa.",
         "icon": "partlyCloudy"
       },
       "08": {
         "status": "conditional",
-        "description": "29 a 33 °C. Se intensifican algunas lluvias en la costa y continúa el calor húmedo; transporte marítimo sujeto a condiciones.",
+        "description": "32 °C / 23 °C. Se intensifican algunas lluvias en la costa y continúa el calor húmedo; transporte marítimo sujeto a condiciones.",
         "icon": "partlyCloudy"
       },
       "09": {
         "status": "avoid",
-        "description": "29 a 32 °C. Suben las lluvias en Santa Marta y Medellín; los itinerarios de senderismo requieren flexibilidad.",
+        "description": "31 °C / 23 °C. Suben las lluvias en Santa Marta y Medellín; los itinerarios de senderismo requieren flexibilidad.",
         "icon": "cloudy"
       }
     },
-    "referenceLinks": []
+    "referenceLinks": [
+      {
+        "label": "IDEAM · Normales climatológicas de Colombia 1991–2020",
+        "url": "https://www.datos.gov.co/es/Ambiente-y-Desarrollo-Sostenible/Normales-Climatol-gicas-de-Colombia/nsz2-kzcq/about_data"
+      },
+      {
+        "label": "Colombia Bound · Medellín (Olaya Herrera), series IDEAM 1991–2020",
+        "url": "https://colombiabound.com/en/medellin/data/climate"
+      },
+      {
+        "label": "Colombia Bound · Santa Marta (Simón Bolívar), series IDEAM 1991–2020",
+        "url": "https://colombiabound.com/en/santa-marta/data/climate"
+      },
+      {
+        "label": "Colombia Bound · Cartagena (Rafael Núñez), series IDEAM 1991–2020",
+        "url": "https://colombiabound.com/en/cartagena/data/climate"
+      }
+    ]
   },
   "practicalIndicators": [
     {
@@ -1628,7 +1645,7 @@
   "railExclusions": null,
   "railCurrencyNote": null,
   "heroEyebrow": null,
-  "climate": "En enero Medellín suele registrar máximas medias cercanas a 29 °C y mínimas próximas a 18 °C, mientras Santa Marta promedia máximas de 33 °C y mínimas cercanas a 22 °C. Cartagena también es cálida y húmeda. Son normales históricas, no pronósticos para 2027. La costa suele estar más seca, pero los vientos y el oleaje pueden dificultar lanchas de Taganga y las excursiones a islas. En Minca y Tayrona, comprobar caminos, senderos y avisos de las autoridades.\n\n*Qué llevar:* Ropa ligera y transpirable, una capa delgada para noches de Medellín y Minca, calzado cerrado antideslizante para Tayrona, traje de baño, gorra, protector solar, repelente y agua suficiente. Usar chaleco en embarcaciones autorizadas y evitar nadar en playas con corrientes peligrosas.\n\n*Horas de luz:* En estas latitudes enero ofrece aproximadamente 11 h 30 min a 12 h de luz; los horarios exactos de salida y puesta dependen de la ciudad y fecha y se reconfirmarán para las actividades al atardecer. Para Cabo San Juan, reservar margen amplio para regresar antes del cierre del parque.",
+  "climate": "En enero el recorrido promedia 31 °C / 22 °C (máxima media diurna / mínima media nocturna). Medellín ronda 28 °C / 18 °C; Santa Marta, 33 °C / 23 °C; Cartagena, 31 °C / 24 °C. Tayrona toma Santa Marta como referencia costera aproximada y Minca puede ser más fresca por su altitud. Son normales IDEAM 1991–2020, no pronósticos para 2027. La costa suele estar más seca, pero los vientos y el oleaje pueden dificultar lanchas de Taganga y las excursiones a islas. En Minca y Tayrona, comprobar caminos, senderos y avisos de las autoridades.\n\n*Qué llevar:* Ropa ligera y transpirable, una capa delgada para noches de Medellín y Minca, calzado cerrado antideslizante para Tayrona, traje de baño, gorra, protector solar, repelente y agua suficiente. Usar chaleco en embarcaciones autorizadas y evitar nadar en playas con corrientes peligrosas.\n\n*Horas de luz:* En estas latitudes enero ofrece aproximadamente 11 h 30 min a 12 h de luz; los horarios exactos de salida y puesta dependen de la ciudad y fecha y se reconfirmarán para las actividades al atardecer. Para Cabo San Juan, reservar margen amplio para regresar antes del cierre del parque.",
   "mapPointsNote": "Los puntos del mapa muestran ciudades y excursiones del recorrido, no las puertas de los alojamientos. En Tayrona, el pin corresponde al parque y no a Senda Koguiwa ni a la entrada El Zaino: localizar ambas direcciones antes del traslado. Taganga es visita prevista y Playa Grande depende del estado del mar. El pin de Islas del Rosario representa el archipiélago, no un muelle de llegada definido.",
   "coverSlides": [
     "col27-cabo-san-juan",
