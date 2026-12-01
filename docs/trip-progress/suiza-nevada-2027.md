@@ -330,3 +330,5 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 ## 2026-12-01 · Formato de temperaturas aprobado
 - PR #28: formato compacto máxima media diurna / mínima media nocturna aprobado por el propietario. Ponderación por noches del recorrido (40/30/20/10); estimaciones provisionales, Grindelwald ajustado por altitud. Pendiente corroborar series y fuentes climatológicas antes del cierre definitivo.
 - Se actualizan documentación, contratos editoriales y regresiones funcionales/browser; no migrar otros JSON. CI y renderizado pendientes de verificación.
+
+- Auditoría posterior: CI 46735309195 del commit db7d7d9 aprobado. Verificadas tablas mensuales publicadas de los cuatro destinos; corregida serie de Zürich-Fluntern, referencias exactas y recalculado el promedio. Grindelwald sigue siendo aproximación de fuente secundaria, no medición local. La fuente y el método constan en summary. Validación final del nuevo SHA pendiente.

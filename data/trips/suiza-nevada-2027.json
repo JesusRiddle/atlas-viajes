@@ -1644,7 +1644,7 @@
   ],
   "stays": [],
   "seasonality": {
-    "summary": "Evaluación exclusiva para «Suiza nevada»: pueblos alpinos con nieve, miradores y trenes escénicos sin esquiar; NO puntúa un viaje verde de senderismo. Enero y febrero ofrecen la combinación más favorable de invierno consolidado y remontes estacionales, aunque febrero suele tener vacaciones de esquí y precios altos. Marzo y diciembre son alternativas condicionadas por fechas, nieve en pueblos, luz y apertura real; en marzo ciertas instalaciones cierran hacia fin de mes. De mayo a noviembre no se recomienda esta versión nevada: puede conservarse nieve en cumbres, pero no está asegurada la experiencia de pueblos cubiertos de nieve ni toda la infraestructura invernal. Junio y septiembre pueden ser buenos para la alternativa independiente «Suiza verde», pero aquí figuran como desaconsejables por no cumplir el objetivo. Las tarjetas muestran la máxima media diaria (referencia diurna) y la mínima media diaria (referencia nocturna), ponderadas por las diez noches: Grindelwald 40 %, Zermatt 30 %, Zúrich 20 % y Lucerna 10 %. Se utilizan normales 1991–2020 publicadas por fuentes secundarias; Grindelwald es una estimación ajustada por altitud desde Interlaken. Valores redondeados al grado, no pronósticos. Zermatt, Zúrich y especialmente los miradores de alta montaña tienen temperaturas distintas. Fuentes: MeteoSwiss/Confederación para clima, Suiza Turismo para estacionalidad y Jungfrau/Zermatt para operación estacional. Estados valoran aptitud para esta experiencia, no la posibilidad de visitar Suiza en general. Referencias climáticas: https://www.weather-atlas.com/en/switzerland/grindelwald-climate y https://climanote.app/switzerland/luzern/ .",
+    "summary": "Evaluación exclusiva para «Suiza nevada»: pueblos alpinos con nieve, miradores y trenes escénicos sin esquiar; NO puntúa un viaje verde de senderismo. Enero y febrero ofrecen la combinación más favorable de invierno consolidado y remontes estacionales, aunque febrero suele tener vacaciones de esquí y precios altos. Marzo y diciembre son alternativas condicionadas por fechas, nieve en pueblos, luz y apertura real; en marzo ciertas instalaciones cierran hacia fin de mes. De mayo a noviembre no se recomienda esta versión nevada: puede conservarse nieve en cumbres, pero no está asegurada la experiencia de pueblos cubiertos de nieve ni toda la infraestructura invernal. Junio y septiembre pueden ser buenos para la alternativa independiente «Suiza verde», pero aquí figuran como desaconsejables por no cumplir el objetivo. Las tarjetas muestran la máxima media diaria (referencia diurna) y la mínima media diaria (referencia nocturna), ponderadas por las diez noches: Grindelwald 40 %, Zermatt 30 %, Zúrich 20 % y Lucerna 10 %. Se utilizan normales 1991–2020 de las estaciones Zermatt (1638 m), Zürich-Fluntern (556 m) y Lucerna (454 m), reproducidas en sus tablas climáticas de Wikipedia; para Grindelwald (1034 m) se emplea la estimación publicada por Discover Grindelwald a partir de Interlaken (577 m) con ajuste de unos −3 °C por altitud. No equivale a una medición local y puede desviarse por inversiones térmicas. Valores redondeados al grado, no pronósticos. Zermatt, Zúrich y especialmente los miradores de alta montaña tienen temperaturas distintas. Fuentes: MeteoSwiss/Confederación para clima, Suiza Turismo para estacionalidad y Jungfrau/Zermatt para operación estacional. Estados valoran aptitud para esta experiencia, no la posibilidad de visitar Suiza en general. Referencias de las series en sources; consultadas el 1 de diciembre de 2026. Las máximas y mínimas diarias son aproximaciones a las condiciones de día y noche, no mediciones restringidas a esas franjas.",
     "months": {
       "10": {
         "status": "avoid",
@@ -1688,7 +1688,7 @@
       },
       "08": {
         "status": "avoid",
-        "description": "22 °C / 11 °C. Verano y temporada turística intensa, con montañas verdes, más demanda y riesgo de tormentas. La nieve queda principalmente en cotas elevadas; no corresponde al recorrido nevado."
+        "description": "21 °C / 11 °C. Verano y temporada turística intensa, con montañas verdes, más demanda y riesgo de tormentas. La nieve queda principalmente en cotas elevadas; no corresponde al recorrido nevado."
       },
       "09": {
         "status": "avoid",
@@ -1730,9 +1730,9 @@
   ],
   "sources": [
     ["Grindelwald · normales estimadas desde Interlaken", "https://discovergrindelwald.com/weather/"],
-    ["Zermatt · normales 1991–2020", "https://trips-to-matterhorn.com/weather"],
-    ["Zúrich · normales 1991–2020", "https://switzerlandsteps.com/switzerland-weather-by-month"],
-    ["Lucerna · normales 1991–2020", "https://traveloffsy.com/weather-lucerne-by-month"],
+    ["Zermatt · normales 1991–2020", "https://en.wikipedia.org/wiki/Zermatt#Climate"],
+    ["Zúrich · normales 1991–2020", "https://en.wikipedia.org/wiki/Zurich#Climate"],
+    ["Lucerna · normales 1991–2020", "https://en.wikipedia.org/wiki/Lucerne#Climate"],
     [
       "SBB · trenes y billetes",
       "https://www.sbb.ch/en"

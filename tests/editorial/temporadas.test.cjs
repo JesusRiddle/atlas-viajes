@@ -74,3 +74,7 @@ test('formato compacto: máximas/mínimas y cierre sin formatos heredados', () =
   months['02'].description='−3 a 5 °C';
   assert.ok(check({months},true).some(e=>e.path.endsWith('02')));
 });
+
+test('par compacto con explicación de máximas y mínimas',()=>{
+  assert.deepEqual(temperature('5 °C / −3 °C. Máx. diurna y Mín. nocturna.'),{kind:'compact',max:5,min:-3,errors:[]});
+});
