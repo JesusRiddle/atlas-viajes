@@ -1,0 +1,90 @@
+{
+  "id": "grecia-clasica",
+  "name": "Grecia clásica — La tierra de los dioses",
+  "travelerCount": 1,
+  "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca. En el Peloponeso, Nauplia, Corinto, Micenas y Epidauro reúnen fortalezas, vestigios de antiguas civilizaciones y arquitectura clásica. Olimpia recuerda el origen de los Juegos Olímpicos; Esparta y la ciudad fortificada de Mistrá completan el contraste entre el mundo antiguo y el medieval.",
+  "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
+  "seasonality": {
+    "summary": "Atenas es referencia provisional; Delfos y Meteora pueden tener noches más frías por altitud, mientras que el interior del Peloponeso puede ser más cálido en verano que la costa. Mayo preferido; abril, septiembre y octubre alternativas. Máximas y mínimas medias diarias redondeadas al grado, referencia provisional Atenas (Elliniko), normales 1955–2010 del HNMS reproducidas en https://mygreece.online/weather (tabla mensual, consultada 2026-12-01). No son pronósticos ni promedios de toda la ruta. Recalcular por noches con estaciones regionales de período comparable al fijar alojamientos. Estacionalidad y variación regional: https://www.visitgreece.gr/en/before-you-travel/climate y https://www.discovergreece.com/travelers-info; operación específica pendiente de fechas.",
+    "months": {
+      "10": {
+        "status": "recommended",
+        "description": "23 °C / 16 °C. Temperaturas agradables; más lluvia y menos luz hacia fin de mes."
+      },
+      "11": {
+        "status": "conditional",
+        "description": "19 °C / 12 °C. Menos visitantes, más lluvia y horarios reducidos; verificar circuitos."
+      },
+      "12": {
+        "status": "conditional",
+        "description": "15 °C / 9 °C. Invierno húmedo, días cortos y frío en montaña; verificar excursiones."
+      },
+      "01": {
+        "status": "conditional",
+        "description": "14 °C / 7 °C. Invierno húmedo, poca luz y frío en Meteora; comprobar horarios reducidos."
+      },
+      "02": {
+        "status": "conditional",
+        "description": "14 °C / 7 °C. Frío y lluvias posibles, poca afluencia; riesgo de heladas en el interior."
+      },
+      "03": {
+        "status": "conditional",
+        "description": "16 °C / 9 °C. Primavera incipiente y más luz; tiempo variable en montaña."
+      },
+      "04": {
+        "status": "recommended",
+        "description": "20 °C / 12 °C. Primavera verde, buena para caminar; comprobar Pascua ortodoxa y horarios."
+      },
+      "05": {
+        "status": "recommended",
+        "description": "24 °C / 16 °C. Equilibrio favorable para ruinas y monasterios, días largos y calor moderado."
+      },
+      "06": {
+        "status": "conditional",
+        "description": "29 °C / 20 °C. Días largos y calor creciente; programar ruinas temprano."
+      },
+      "07": {
+        "status": "avoid",
+        "description": "32 °C / 23 °C. Calor intenso y fuerte exposición solar; posibles restricciones por olas de calor."
+      },
+      "08": {
+        "status": "avoid",
+        "description": "32 °C / 23 °C. Calor intenso, alta afluencia y riesgo de incendios."
+      },
+      "09": {
+        "status": "recommended",
+        "description": "28 °C / 20 °C. Calor en descenso; buena época para arqueología, especialmente segunda mitad."
+      }
+    }
+  },
+  "flag": "🇬🇷",
+  "tag": "MITOLOGÍA, ARQUEOLOGÍA Y MONASTERIOS",
+  "routeCities": [
+    "Atenas",
+    "Cabo Sunión",
+    "Delfos",
+    "Meteora",
+    "Termópilas",
+    "Corinto",
+    "Nauplia",
+    "Micenas",
+    "Epidauro",
+    "Olimpia",
+    "Esparta",
+    "Mistrá"
+  ],
+  "introHighlights": [
+    "Atenas",
+    "Acrópolis",
+    "cabo Sunión",
+    "Delfos",
+    "Meteora",
+    "Nauplia",
+    "Corinto",
+    "Micenas",
+    "Epidauro",
+    "Olimpia",
+    "Esparta",
+    "Mistrá"
+  ]
+}
