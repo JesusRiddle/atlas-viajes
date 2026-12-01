@@ -12,6 +12,7 @@ const SECTIONS = ['plan', 'mapa', 'temporadas', 'experiencias', 'reservas',
   'traslados', 'alojamientos', 'dias', 'costes'];
 const NUMBER = '[−-]?\\d{1,2}(?:[.,]\\d+)?';
 const explicitRE = new RegExp('(?<![\\p{L}\\d])Máx\\.\\s*(' + NUMBER + ')\\s*°C\\s*·\\s*Mín\\.\\s*(' + NUMBER + ')\\s*°C(?![\\d,])', 'u');
+const compactRE = new RegExp('(?<![\\d.,−-])(' + NUMBER + ') °C / (' + NUMBER + ') °C(?![\\d,])', 'u');
 const legacyRE = new RegExp('(?<![\\d.,−-])(' + NUMBER + ') a (' + NUMBER + ')\\s*°C(?![\\d,])', 'u');
 const value = text => Number(text.replace('−', '-').replace(',', '.'));
 const issue = (path, message) => ({ path, message });
@@ -21,13 +22,15 @@ function temperature(text, { allowLegacy = true } = {}) {
   // Una notación Máx./Mín. incompleta no puede validarse como intervalo heredado.
   if (/Máx\.|Mín\./u.test(text) && !explicitRE.test(text))
     return { kind: 'invalid', errors: ['Par máximo/mínimo incompleto o malformado'] };
-  const explicit = text.match(explicitRE);
+  const compact = text.match(compactRE);
+  const explicit = compact || text.match(explicitRE);
   if (explicit) {
     const max = value(explicit[1]), min = value(explicit[2]);
     const errors = [];
     if (explicit[1].includes('-') || explicit[2].includes('-')) errors.push('Usar signo menos Unicode −');
     if (max < min) errors.push('La máxima no puede ser inferior a la mínima');
-    return { kind: 'explicit', max, min, errors };
+    if (!compact && !allowLegacy) errors.push('Se exige X °C / Y °C');
+    return { kind: compact ? 'compact' : 'explicit', max, min, errors };
   }
   const legacy = text.match(legacyRE);
   if (legacy) {
@@ -35,14 +38,14 @@ function temperature(text, { allowLegacy = true } = {}) {
     const errors = [];
     if (legacy[1].includes('-') || legacy[2].includes('-')) errors.push('Usar signo menos Unicode −');
     if (low > high) errors.push('El intervalo debe ir de menor a mayor');
-    if (!allowLegacy) errors.push('Se exige Máx. X °C · Mín. Y °C');
+    if (!allowLegacy) errors.push('Se exige X °C / Y °C');
     // Un intervalo histórico puede describir máximas entre regiones, NO mínimas nocturnas.
     return { kind: 'legacy-interval', low, high, errors };
   }
   return { kind: 'invalid', errors: ['Formato térmico no reconocido'] };
 }
 
-function seasons(seasonality, path = 'seasonality') {
+function seasons(seasonality, path = 'seasonality', { allowLegacy = true } = {}) {
   const errors = [];
   if (!seasonality || !seasonality.months || typeof seasonality.months !== 'object' ||
       Array.isArray(seasonality.months)) return [issue(path, 'Se esperan doce meses')];
@@ -55,8 +58,8 @@ function seasons(seasonality, path = 'seasonality') {
       continue;
     }
     if (item.status !== 'pending') {
-      const result = temperature(item.description);
-      if (!['explicit', 'legacy-interval'].includes(result.kind))
+      const result = temperature(item.description, { allowLegacy });
+      if (!['compact', 'explicit', 'legacy-interval'].includes(result.kind))
         errors.push(issue(path + '.months.' + key, 'Mes evaluado sin temperatura reconocible'));
       else for (const message of result.errors) errors.push(issue(path + '.months.' + key, message));
     }

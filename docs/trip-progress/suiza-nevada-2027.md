@@ -325,3 +325,8 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 - **Créditos:** no adjudicar a las fotos aportadas por el usuario las licencias/autorías de las imágenes anteriores; `components/day.js` muestra créditos solo si constan autor, fuente y licencia. **Quedan por verificar los derechos de reutilización y sus atribuciones** antes de publicar esta selección como contenido distribuido; un `push` no demuestra cesión de derechos.
 - **Tests actualizados:** número 12 de entradas suizas (11 nuevas locales y Lindt), verificación de existencia/formato JPEG, correspondencia de las 11 rutas, ausencia de fuente falsa, nuevas claves en itinerario, foto de portada y temporada nevada. Se ajustó un test desactualizado que todavía exigía rangos de temperatura en cada mes pese a la corrección editorial que los retiró.
 - **Integridad:** 12 días, diez noches, total ilustrativo $81,981 MXN, sin cambios en viaje antiguo y sin merge. CI: revisar GitHub Actions posterior al último commit funcional.
+
+
+## 2026-12-01 · Formato de temperaturas aprobado
+- PR #28: formato compacto máxima media diurna / mínima media nocturna aprobado por el propietario. Ponderación por noches del recorrido (40/30/20/10); estimaciones provisionales, Grindelwald ajustado por altitud. Pendiente corroborar series y fuentes climatológicas antes del cierre definitivo.
+- Se actualizan documentación, contratos editoriales y regresiones funcionales/browser; no migrar otros JSON. CI y renderizado pendientes de verificación.

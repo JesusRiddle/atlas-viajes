@@ -73,18 +73,21 @@ test('Temporadas presenta rangos sin atribuir mínimas nocturnas inexistentes', 
   data.months['01'] = { status: 'recommended', description: 'Máximas diurnas orientativas: −3 a 5 °C entre regiones.' };
   data.months['02'] = { status: 'conditional', description: '5 a 12 °C. Temperaturas variables.' };
   data.months['03'] = { status: 'recommended', description: 'Máx. 5 °C · Mín. −3 °C. Días fríos.' };
+  data.months['04'] = { status: 'recommended', description: '5 °C / −3 °C. Nuevo formato.' };
+  data.months['05'] = { status: 'pending', description: '8 °C / 2 °C' };
   const html = window.AtlasSeasonality({ esc: String }).seasonality({ seasonality: data });
   const displayed = [...html.matchAll(/class="season-temperature">([^<]+)</g)].map(m => m[1]);
   assert.equal(displayed.length, 12);
-  assert.deepEqual(displayed.slice(0, 4), [
+  assert.deepEqual(displayed.slice(0, 5), [
     'Máximas: −3 a 5 °C', 'Intervalo: 5 a 12 °C',
-    'Máx. 5 °C · Mín. −3 °C', '—'
+    'Máx. 5 °C · Mín. −3 °C', '5 °C / −3 °C', '—'
   ]);
   assert.ok(!displayed[0].includes('Mín.'), 'No inventar mínimas nocturnas');
   assert.match(html, /Máximas diurnas orientativas: −3 a 5 °C entre regiones\./,
     'El texto original conserva la explicación geográfica');
   assert.match(html, /Temperaturas variables/);
   assert.match(html, /Días fríos/);
+  assert.match(html, /Nuevo formato/);
 });
 
 
