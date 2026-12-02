@@ -886,13 +886,13 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Economy con maleta de cabina pendiente",
+              "name": "Economy · franquicia de cabina por confirmar",
               "price": null,
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado."
+          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado. Todas las horas son locales. En mayo, CDMX UTC−6, París UTC+2 y Atenas UTC+3; duración de ida calculada 18 h 45 min y regreso 19 h 20 min. Verificar horario y conexiones en billete real."
         },
         {
           "id": "B",
@@ -1380,7 +1380,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Fichti es cruce, no yacimiento; no depender de taxi espontáneo."
+          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente."
         }
       ],
       "links": [
@@ -1395,6 +1395,10 @@
         {
           "label": "Referencia de traslado local",
           "url": "https://www.ippoliti.gr/nafplio-transfers/"
+        },
+        {
+          "label": "KTEL · Micenas",
+          "url": "https://www.ktelargolida.gr/en/mikines/"
         }
       ],
       "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio.",
@@ -1508,7 +1512,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar parada exacta y servicio del viernes; no asumir que los autobuses del festival operen en mayo."
+          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027."
         }
       ],
       "links": [
@@ -1523,6 +1527,10 @@
         {
           "label": "Referencia de traslado local",
           "url": "https://www.ippoliti.gr/nafplio-transfers/"
+        },
+        {
+          "label": "Horario oficial al teatro de Epidauro",
+          "url": "https://www.ktelargolida.gr/en/asklipiio-epidavros-theater/"
         }
       ],
       "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto.",
@@ -1773,7 +1781,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B."
+          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal."
         },
         {
           "id": "B",
@@ -1815,6 +1823,18 @@
         {
           "label": "Daytrip · traslado",
           "url": "https://daytrip.com/en/transfers/olympia-gr/delphi-gr"
+        },
+        {
+          "label": "KTEL Ileias · Olimpia–Pyrgos",
+          "url": "https://ktelileias.gr/topika-dromologia/"
+        },
+        {
+          "label": "KTEL Ileias · Pyrgos–Patras",
+          "url": "https://ktelileias.gr/dromologia/pyrgos-patra/"
+        },
+        {
+          "label": "KTEL Fokidas · horarios",
+          "url": "https://www.ktel-fokidas.gr/dromologia/"
         }
       ],
       "ticketGuide": "Comprar por operador solo después de verificar todos los enlaces; confirmar equipaje y cambios.",
