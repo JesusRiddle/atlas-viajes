@@ -1311,13 +1311,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Economy · franquicia de cabina por confirmar",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado. Todas las horas son locales. En mayo, CDMX UTC−6, París UTC+2 y Atenas UTC+3; duración de ida calculada 18 h 45 min y regreso 19 h 20 min. Verificar horario y conexiones en billete real."
+          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado. Todas las horas son locales. En mayo, CDMX UTC−6, París UTC+2 y Atenas UTC+3; duración de ida calculada 18 h 45 min y regreso 19 h 20 min. Verificar horario y conexiones en billete real. Provisión presupuestaria: 30000 MXN; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1378,13 +1381,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Alternativa a cotizar con llegada el 15 y regreso el 30; no afirmar disponibilidad."
+          "notes": "Alternativa a cotizar con llegada el 15 y regreso el 30; no afirmar disponibilidad. Provisión presupuestaria: 30000 MXN; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1433,13 +1439,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 55,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel."
+          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR; referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -1464,13 +1473,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
         }
       ],
       "links": [
@@ -1540,13 +1552,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 50,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito."
+          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito. Provisión presupuestaria: 50 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1603,13 +1618,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 260,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Supuesto de planeación 200–320 EUR, no cotización. Acordar espera y equipaje bajo custodia."
+          "notes": "Supuesto de planeación 200–320 EUR, no cotización. Acordar espera y equipaje bajo custodia. Provisión presupuestaria: 260 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1658,13 +1676,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 75,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico."
+          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico. Provisión presupuestaria: 75 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1746,13 +1767,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 130,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar."
+          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 130 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1806,13 +1830,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 65,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente."
+          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente. Provisión presupuestaria: 65 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1894,13 +1921,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 120,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar."
+          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 120 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1938,13 +1968,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 7,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR por sentido."
+          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR por sentido. Provisión presupuestaria: 7 EUR; referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "C",
@@ -1982,13 +2015,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 60,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Autobús 10:30 de referencia (3.50 EUR) y taxi de regreso pactado (40–70 EUR por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir."
+          "notes": "Autobús 10:30 de referencia (3.50 EUR) y taxi de regreso pactado (40–70 EUR por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir. Provisión presupuestaria: 60 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2065,13 +2101,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 300,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Desde 220 EUR por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional."
+          "notes": "Desde 220 EUR por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional. Provisión presupuestaria: 300 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2120,13 +2159,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 125,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo."
+          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2191,13 +2233,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 300,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Desde 265 EUR por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto."
+          "notes": "Desde 265 EUR por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto. Provisión presupuestaria: 300 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2255,13 +2300,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 37,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal."
+          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal. Provisión presupuestaria: 37 EUR; referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -2286,13 +2334,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 350,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Operador publica 3h37 de conducción; precio individual pendiente."
+          "notes": "Operador publica 3h37 de conducción; precio individual pendiente. Provisión presupuestaria: 350 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2368,13 +2419,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 270,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR no cotizada; confirmar precio individual."
+          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR no cotizada; confirmar precio individual. Provisión presupuestaria: 270 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2415,13 +2469,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 30.3,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Tarifa publicada 30.30 EUR Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes."
+          "notes": "Tarifa publicada 30.30 EUR Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Provisión presupuestaria: 30.3 EUR; referencia 2026, no tarifa confirmada para la fecha."
         }
       ],
       "links": [
@@ -2505,13 +2562,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 40,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto."
+          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto. Provisión presupuestaria: 40 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2549,13 +2609,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 8,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "2 EUR por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo."
+          "notes": "2 EUR por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo. Provisión presupuestaria: 8 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2620,13 +2683,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 65,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente."
+          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente. Provisión presupuestaria: 65 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2667,13 +2733,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 40,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo."
+          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo. Provisión presupuestaria: 40 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2731,13 +2800,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 32.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 32.50 EUR Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente."
+          "notes": "Referencia 32.50 EUR Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Provisión presupuestaria: 32.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -2770,13 +2842,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 450,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas."
+          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas. Provisión presupuestaria: 450 EUR; supuesto de planeación, no cotización."
         },
         {
           "id": "C",
@@ -2801,13 +2876,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 32.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde."
+          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde. Provisión presupuestaria: 32.5 EUR; supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2871,13 +2949,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 55,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel."
+          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR; referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -2902,13 +2983,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa pendiente",
-              "price": null,
+              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
         }
       ],
       "links": [
@@ -3196,6 +3280,544 @@
       },
       "status": "estimated",
       "notes": "Supuesto explícito de planeación: 122.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "food-day-01",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "date": "2027-05-14",
+      "cost": {
+        "amount": 15,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-02",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "date": "2027-05-15",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-03",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "date": "2027-05-16",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-04",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "date": "2027-05-17",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-05",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "date": "2027-05-18",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-06",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "date": "2027-05-19",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-07",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "date": "2027-05-20",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-08",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "date": "2027-05-21",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-09",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "date": "2027-05-22",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-10",
+      "category": "food",
+      "concept": "Alimentación · día 10",
+      "date": "2027-05-23",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-11",
+      "category": "food",
+      "concept": "Alimentación · día 11",
+      "date": "2027-05-24",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-12",
+      "category": "food",
+      "concept": "Alimentación · día 12",
+      "date": "2027-05-25",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-13",
+      "category": "food",
+      "concept": "Alimentación · día 13",
+      "date": "2027-05-26",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-14",
+      "category": "food",
+      "concept": "Alimentación · día 14",
+      "date": "2027-05-27",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-15",
+      "category": "food",
+      "concept": "Alimentación · día 15",
+      "date": "2027-05-28",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-16",
+      "category": "food",
+      "concept": "Alimentación · día 16",
+      "date": "2027-05-29",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "food-day-17",
+      "category": "food",
+      "concept": "Alimentación · día 17",
+      "date": "2027-05-30",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+    },
+    {
+      "id": "ticket-acropolis",
+      "category": "tickets",
+      "concept": "Acrópolis",
+      "date": "2027-05-16",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-acropolis-museum",
+      "category": "tickets",
+      "concept": "Museo de la Acrópolis",
+      "date": "2027-05-16",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-national-museum",
+      "category": "tickets",
+      "concept": "Museo Arqueológico Nacional",
+      "date": "2027-05-17",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-agora-sounion",
+      "category": "tickets",
+      "concept": "Ágora y Sunión · día gratuito",
+      "date": "2027-05-18",
+      "cost": {
+        "amount": 0,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Gratuidad estatal vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR adicionales."
+    },
+    {
+      "id": "ticket-corinth",
+      "category": "tickets",
+      "concept": "Corinto · recinto y museo",
+      "date": "2027-05-19",
+      "cost": {
+        "amount": 15,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-mycenae",
+      "category": "tickets",
+      "concept": "Micenas · conjunto",
+      "date": "2027-05-20",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-epidaurus",
+      "category": "tickets",
+      "concept": "Epidauro · conjunto",
+      "date": "2027-05-21",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-palamidi",
+      "category": "tickets",
+      "concept": "Palamidi",
+      "date": "2027-05-21",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-mystras",
+      "category": "tickets",
+      "concept": "Mistrá",
+      "date": "2027-05-22",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-olympia",
+      "category": "tickets",
+      "concept": "Olimpia · entrada conjunta",
+      "date": "2027-05-23",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-delphi",
+      "category": "tickets",
+      "concept": "Delfos · entrada conjunta",
+      "date": "2027-05-25",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-meteora-two",
+      "category": "tickets",
+      "concept": "Gran Meteoro y Varlaam",
+      "date": "2027-05-26",
+      "cost": {
+        "amount": 10,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "ticket-st-stephen",
+      "category": "tickets",
+      "concept": "San Esteban",
+      "date": "2027-05-27",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
+    },
+    {
+      "id": "local-day-3",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 3",
+      "date": "2027-05-16",
+      "cost": {
+        "amount": 10,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-4",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 4",
+      "date": "2027-05-17",
+      "cost": {
+        "amount": 8,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-6",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 6",
+      "date": "2027-05-19",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-8",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 8",
+      "date": "2027-05-21",
+      "cost": {
+        "amount": 25,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-9",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 9",
+      "date": "2027-05-22",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-10",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 10",
+      "date": "2027-05-23",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-12",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 12",
+      "date": "2027-05-25",
+      "cost": {
+        "amount": 8,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-15",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 15",
+      "date": "2027-05-28",
+      "cost": {
+        "amount": 15,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "local-day-16",
+      "category": "transport",
+      "concept": "Movilidad urbana · día 16",
+      "date": "2027-05-29",
+      "cost": {
+        "amount": 10,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
+    },
+    {
+      "id": "mex-airport-out",
+      "category": "transport",
+      "concept": "Traslado al AICM",
+      "date": "2027-05-14",
+      "cost": {
+        "amount": 350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión no cotizada."
+    },
+    {
+      "id": "mex-airport-in",
+      "category": "transport",
+      "concept": "Regreso desde AICM",
+      "date": "2027-05-30",
+      "cost": {
+        "amount": 350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión no cotizada."
+    },
+    {
+      "id": "insurance",
+      "category": "other",
+      "concept": "Seguro de viaje",
+      "cost": {
+        "amount": 1800,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión no cotizada; verificar cobertura."
+    },
+    {
+      "id": "etias",
+      "category": "other",
+      "concept": "Provisión autorización ETIAS si aplica",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto preventivo, sujeto a entrada en vigor y tarifa oficial; retirar si no aplica."
+    },
+    {
+      "id": "contingency",
+      "category": "other",
+      "concept": "Reserva para imprevistos",
+      "cost": {
+        "amount": 6500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Margen no comprometido; no constituye gasto comprado."
+    },
+    {
+      "id": "lycabettus",
+      "category": "activities",
+      "concept": "Funicular Licabeto (opcional)",
+      "date": "2027-05-29",
+      "cost": {
+        "amount": 15,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión no cotizada; excluida del total principal.",
+      "optional": true
     }
   ],
   "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Otros transportes y actividades aún sin precio confirmado; no representa presupuesto total del viaje.",
@@ -3254,5 +3876,21 @@
       "tone": "orange"
     }
   ],
-  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, el recorrido tiene una referencia ponderada de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; el cabo Sunión está expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol."
+  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, el recorrido tiene una referencia ponderada de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; el cabo Sunión está expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
+  "exchangeRates": {
+    "EUR": 21.358
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-01",
+    "baseCurrency": "MXN",
+    "description": "Referencia BCE, pesos por euro; no tasa bancaria ni pronóstico.",
+    "sources": {
+      "EUR": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.es.html"
+    }
+  },
+  "budgetRange": [
+    114000,
+    152000
+  ],
+  "budgetNote": "Escenario central aproximado de $129,344 MXN para una persona, con vuelos redondos provisionados en $30,000 MXN y margen de $6,500 MXN. Rango orientativo por variación de vuelo, hoteles, cambio y conductores; no cotización integral. No se suman alternativas de transporte ni Licabeto opcional. Termópilas requiere seleccionar traslado privado en lugar del autobús. Si falla la conexión Olimpia–Delfos, sustituir autobús por traslado privado; recalcular. El alojamiento ya incluye provisión de tasa climática. Tipo de cambio BCE 1 diciembre 2026."
 }
