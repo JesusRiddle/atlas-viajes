@@ -5,7 +5,7 @@
   "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Como visita opcional, Paros reúne los callejones de Parikia, el puerto de Naoussa y las casas tradicionales de Lefkes. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
   "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
   "seasonality": {
-    "summary": "Máximas y mínimas medias diarias aproximadas, ponderadas por las 19 noches del calendario candidato: Atenas 3, Cícladas 8 (Naxos como referencia de Naxos y Santorini), Creta 5 (Heraclión como referencia regional de Heraclión y La Canea), Rodas 3. Normales HNMS 1955–2010 redondeadas, recopilación https://mygreece.online/weather, cotejada 2026-12-02; fuente primaria https://www.emy.gr/en/climatic-data. Son referencias regionales, no pronósticos ni normales específicas de cada hotel. Atenas más calurosa en verano; La Canea más lluviosa en invierno. Finales de mayo, principios de junio y septiembre favorables; octubre condicionado por lluvia y reducción de frecuencias. Meltemi especialmente julio–agosto, posible también en septiembre. Horas de luz aproximadas a mitad de mes. Recalcular si cambian noches. Operación estacional: https://discovercyclades.gr/en/best-time-to-visit; horarios objetivo pendientes. Luz aproximada a mediados de mes, redondeada a media hora representativa del corredor (no horas de insolación); https://www.timeanddate.com/astronomy/greece. Cierres estatales y temporadas de apertura: https://cyclades.culture.gov.gr/en/hours-prices/; verificar cada sitio y año. Tendencias relativas de demanda y precios, no cotizaciones: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. Julio y agosto se desaconsejan por calor, viento y saturación, no por ausencia de servicios.",
+    "summary": "Máximas y mínimas medias diarias aproximadas, ponderadas por las 19 noches del calendario candidato: Atenas 4, Cícladas 8 (Naxos como referencia de Naxos y Santorini), Creta 4 (Heraclión como referencia regional de Heraclión y La Canea), Rodas 3. Normales HNMS 1955–2010 redondeadas, recopilación https://mygreece.online/weather, cotejada 2026-12-02; fuente primaria https://www.emy.gr/en/climatic-data. Son referencias regionales, no pronósticos ni normales específicas de cada hotel. Atenas más calurosa en verano; La Canea más lluviosa en invierno. Finales de mayo, principios de junio y septiembre favorables; octubre condicionado por lluvia y reducción de frecuencias. Meltemi especialmente julio–agosto, posible también en septiembre. Horas de luz aproximadas a mitad de mes. Recalcular si cambian noches. Operación estacional: https://discovercyclades.gr/en/best-time-to-visit; horarios objetivo pendientes. Luz aproximada a mediados de mes, redondeada a media hora representativa del corredor (no horas de insolación); https://www.timeanddate.com/astronomy/greece. Cierres estatales y temporadas de apertura: https://cyclades.culture.gov.gr/en/hours-prices/; verificar cada sitio y año. Tendencias relativas de demanda y precios, no cotizaciones: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. Julio y agosto se desaconsejan por calor, viento y saturación, no por ausencia de servicios.",
     "months": {
       "10": {
         "status": "conditional",
@@ -53,7 +53,7 @@
       },
       "09": {
         "status": "recommended",
-        "description": "26 °C / 20 °C. Unas 12,5 h de luz. Calor decreciente, servicios amplios y demanda todavía alta; posible meltemi, prever margen."
+        "description": "27 °C / 20 °C. Unas 12,5 h de luz. Calor decreciente, servicios amplios y demanda todavía alta; posible meltemi, prever margen."
       }
     }
   },
@@ -104,7 +104,7 @@
     ],
     [
       "La Canea",
-      3
+      2
     ],
     [
       "Heraclión",
@@ -116,14 +116,14 @@
     ],
     [
       "Atenas",
-      1
+      2
     ]
   ],
   "days": [
     {
       "n": 1,
       "date": "2027-09-03",
-      "title": "Salida de Ciudad de México",
+      "title": "Salida desde Ciudad de México",
       "base": "En vuelo",
       "places": [],
       "am": null,
@@ -151,7 +151,7 @@
     {
       "n": 3,
       "date": "2027-09-05",
-      "title": "Acrópolis y barrios históricos",
+      "title": "Acrópolis, Museo de la Acrópolis y Plaka",
       "base": "Atenas",
       "places": [
         "Atenas"
@@ -181,7 +181,7 @@
     {
       "n": 5,
       "date": "2027-09-07",
-      "title": "Portara y casco histórico",
+      "title": "Portara, Kastro y casco histórico",
       "base": "Naxos",
       "places": [
         "Naxos"
@@ -196,7 +196,7 @@
     {
       "n": 6,
       "date": "2027-09-08",
-      "title": "Delos y Míkonos",
+      "title": "Excursión a Delos y Míkonos",
       "base": "Naxos",
       "places": [
         "Delos",
@@ -207,12 +207,12 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Excursión combinada sujeta a calendario y viento. Si se prevé mal tiempo, reordenar visitas o buscar otro operador; el viernes 10 no garantiza salida."
     },
     {
       "n": 7,
       "date": "2027-09-09",
-      "title": "Pueblos tradicionales de Naxos",
+      "title": "Pueblos tradicionales de montaña",
       "base": "Naxos",
       "places": [
         "Naxos"
@@ -227,7 +227,7 @@
     {
       "n": 8,
       "date": "2027-09-10",
-      "title": "Margen marítimo o excursión opcional a Paros",
+      "title": "Jornada flexible o Paros opcional",
       "base": "Naxos",
       "places": [
         "Naxos"
@@ -237,12 +237,12 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Paros opcional únicamente si Delos ya se visitó y el transporte es viable; conservar margen ante cancelaciones."
     },
     {
       "n": 9,
       "date": "2027-09-11",
-      "title": "Traslado a Santorini",
+      "title": "Traslado a Santorini y miradores de Fira",
       "base": "Santorini",
       "places": [
         "Santorini"
@@ -257,7 +257,7 @@
     {
       "n": 10,
       "date": "2027-09-12",
-      "title": "Oia y Fira",
+      "title": "Oia, Imerovigli y la caldera",
       "base": "Santorini",
       "places": [
         "Santorini"
@@ -272,7 +272,7 @@
     {
       "n": 11,
       "date": "2027-09-13",
-      "title": "Akrotiri y pueblos tradicionales",
+      "title": "Akrotiri y patrimonio de Thera",
       "base": "Santorini",
       "places": [
         "Santorini"
@@ -298,12 +298,12 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Jornada exclusiva de traslado. Confirmar ferry y autobús con margen; si se pierde la conexión, traslado privado cotizado o pernocta excepcional en Heraclión."
     },
     {
       "n": 13,
       "date": "2027-09-15",
-      "title": "Puerto veneciano y casco histórico",
+      "title": "Puerto veneciano, casco histórico y museo",
       "base": "La Canea",
       "places": [
         "La Canea"
@@ -318,21 +318,6 @@
     {
       "n": 14,
       "date": "2027-09-16",
-      "title": "Museos y barrios de La Canea",
-      "base": "La Canea",
-      "places": [
-        "La Canea"
-      ],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "spend": null,
-      "note": null
-    },
-    {
-      "n": 15,
-      "date": "2027-09-17",
       "title": "Rétino y traslado a Heraclión",
       "base": "Heraclión",
       "places": [
@@ -344,11 +329,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo."
     },
     {
-      "n": 16,
-      "date": "2027-09-18",
+      "n": 15,
+      "date": "2027-09-17",
       "title": "Cnosos y Museo Arqueológico",
       "base": "Heraclión",
       "places": [
@@ -362,9 +347,24 @@
       "note": null
     },
     {
+      "n": 16,
+      "date": "2027-09-18",
+      "title": "Traslado aéreo a Rodas",
+      "base": "Rodas",
+      "places": [
+        "Rodas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": "Preferir vuelo directo HER–RHO si opera; alternativa vía ATH en un solo billete. Jornada completa reservada para traslado."
+    },
+    {
       "n": 17,
       "date": "2027-09-19",
-      "title": "Traslado aéreo a Rodas",
+      "title": "Ciudad medieval y puerto de Mandraki",
       "base": "Rodas",
       "places": [
         "Rodas"
@@ -379,21 +379,6 @@
     {
       "n": 18,
       "date": "2027-09-20",
-      "title": "Ciudad medieval de Rodas",
-      "base": "Rodas",
-      "places": [
-        "Rodas"
-      ],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "spend": null,
-      "note": null
-    },
-    {
-      "n": 19,
-      "date": "2027-09-21",
       "title": "Lindos y su acrópolis",
       "base": "Rodas",
       "places": [
@@ -407,9 +392,9 @@
       "note": null
     },
     {
-      "n": 20,
-      "date": "2027-09-22",
-      "title": "Regreso a Atenas y margen de seguridad",
+      "n": 19,
+      "date": "2027-09-21",
+      "title": "Vuelo a Atenas y descanso",
       "base": "Atenas",
       "places": [
         "Atenas"
@@ -422,6 +407,21 @@
       "note": null
     },
     {
+      "n": 20,
+      "date": "2027-09-22",
+      "title": "Margen de seguridad y patrimonio de Atenas",
+      "base": "Atenas",
+      "places": [
+        "Atenas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": "Jornada de contingencia; visitas solo si el retorno desde Rodas se realizó sin incidencias."
+    },
+    {
       "n": 21,
       "date": "2027-09-23",
       "title": "Regreso a Ciudad de México",
@@ -432,9 +432,9 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Llegada a México el mismo día condicionada al itinerario aéreo finalmente elegido."
     }
   ],
   "budgetPreliminary": true,
-  "sourceNote": "Calendario candidato, no contratado, 3–23 septiembre 2027. Tramos marítimos y vuelo Creta–Rodas sujetos a validación por fecha; no se afirma disponibilidad. 14 días laborables estimados descontando el 16 de septiembre, sujeto a calendario laboral. Paros opcional y subordinado al margen para Delos. Última noche en Atenas; preferir regreso internacional por la tarde si existe conexión conveniente."
+  "sourceNote": "Calendario propuesto, no contratado, 3–23 septiembre 2027 (21 días y 19 noches), condicionado a vuelos internacionales con llegada a Atenas el 4 y a México el 23. 14 días laborales estimados descontando el 16 de septiembre, sujeto a calendario laboral. Paros opcional. Ferry Santorini–Heraclión y autobús a La Canea con margen; vuelo Creta–Rodas directo sujeto a operación, alternativa vía Atenas en un billete. Dos noches finales en Atenas. Horarios y tarifas de fechas objetivo pendientes; no se afirma disponibilidad."
 }
