@@ -193,3 +193,9 @@
 - Männlichen: calendario estival 2027 publicado por operador (https://www.maennlichen.ch/en/summer/information/timetable.html); evaluar como sustitución de una excursión, no añadir otra jornada ni presupuestar doble. Senderos sujetos a apertura.
 - Grindelwald: priorizar Jungfraujoch y First según visibilidad; Brienz como intercambio condicionado a barcos y reservas. Oeschinensee prioritario frente a Blausee; no comprometer último descenso/autobús. Zermatt conserva día de respaldo de Gornergrat. Ginebra conserva noche aeroportuaria y paseo condicionado a llegada y equipaje.
 - Fase 1: auditoría de planificación realizada; fase 2: actualizar movilidad de Heididorf y evaluar integración de Männlichen, tiempos de Lucerna y calendario meteorológico flexible. Reconciliar mapa, reservas, gastos y fotos después. Horarios y precios 2027 no confirmados; CI y revisión visual todavía pendientes. No merge.
+
+## Refinamiento · fase 2 · 2026-12-02
+- Aplicada ruta vía Sargans para equipaje de Heididorf y visita urbana de Lucerna antes del tren panorámico (d9f9613).
+- Männlichen como sustitución opcional de First o Brienz/Giessbach, no suma de excursiones: pin, foto estival CC BY-SA 4.0 de W. Bulach (8 junio 2005), galerías 8/9, movilidad textual, reserva flexible y gasto opcional de importe desconocido (19d5325, 7c332c9). Horario del operador 2027: ascensos 08:30–16:30, último descenso 17:00; festival 20 junio anunciado por Suiza Turismo.
+- Verificación estática: 16 días, 14 noches, 5 hoteles, 27 puntos ordenados; referencias de galerías, opcionales y transporte existentes; presupuesto principal CHF 5197 sin sumar Männlichen. Foto abierta y revisada fuera del Atlas.
+- Fase 2 completada en contenido de planificación; pendiente CI y validación real de renderizado, así como cotización de alternativas en fase 4. Fase 3: auditar gastronomía frente a guía/checklist y completar recomendaciones. No merge; PR #35 único.
