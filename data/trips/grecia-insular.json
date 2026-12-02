@@ -5,55 +5,55 @@
   "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Paros es una posible excursión entre pueblos y pequeñas bahías. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
   "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
   "seasonality": {
-    "summary": "Naxos es referencia provisional; Atenas es más calurosa en verano y Creta y Rodas suelen ser más cálidas en otoño (septiembre: Heraclión 27 °C / 20 °C y Rodas 28 °C / 21 °C, misma recopilación). Septiembre preferido; junio y finales de mayo alternativas. El meltemi puede afectar ferris y excursiones incluso fuera de su máximo estival. Máximas y mínimas medias diarias redondeadas al grado, referencia provisional Naxos (Cícladas), normales 1955–2010 del HNMS reproducidas en https://mygreece.online/weather (tabla mensual, consultada 2026-12-01). No son pronósticos ni promedios de toda la ruta. Recalcular por noches con estaciones regionales de período comparable al fijar alojamientos. Estacionalidad y variación regional: https://www.visitgreece.gr/en/before-you-travel/climate y https://www.discovergreece.com/travelers-info; operación específica pendiente de fechas.",
+    "summary": "Referencia provisional Naxos; máximas y mínimas medias diarias redondeadas, normales HNMS 1955–2010 reproducidas en https://mygreece.online/weather (consulta 2026-12-02). Contraste regional mensual documentado en bitácora. Atenas presenta mayor calor estival; Creta y Rodas conservan temperaturas suaves en otoño. Finales de mayo/principios de junio y septiembre son ventanas prioritarias; octubre condicionado por reducción de servicios. Meltemi máximo habitual en julio–agosto, posible también en septiembre; reservar márgenes marítimos. Horas de luz aproximadas a mediados de mes, no horas de sol. Recalcular medias por noches al cerrar ruta. Horarios y tarifas objetivo aún no confirmados.",
     "months": {
       "10": {
         "status": "conditional",
-        "description": "22 °C / 17 °C. Creta y Rodas aún templadas; menos luz, más lluvia y reducción progresiva de servicios."
+        "description": "22 °C / 17 °C. Unas 11 h de luz; Creta y Rodas templadas, más lluvia y reducción de frecuencias en Cícladas."
       },
       "11": {
         "status": "avoid",
-        "description": "19 °C / 14 °C. Mayor lluvia y reducción de servicios insulares; conexiones y excursiones inciertas."
+        "description": "19 °C / 14 °C. Unas 10 h de luz, lluvia y horarios de invierno; pocas excursiones insulares."
       },
       "12": {
         "status": "avoid",
-        "description": "16 °C / 11 °C. Días cortos, viento y lluvia; escasa oferta de excursiones estacionales."
+        "description": "16 °C / 11 °C. Unas 9.5 h de luz, lluvia y viento; servicios estacionales escasos."
       },
       "01": {
         "status": "avoid",
-        "description": "14 °C / 10 °C. Invierno húmedo y ventoso, poca luz y servicios marítimos estacionales limitados."
+        "description": "14 °C / 10 °C. Invierno lluvioso y ventoso, unas 10 h de luz; ferris básicos y pocas excursiones."
       },
       "02": {
         "status": "avoid",
-        "description": "15 °C / 9 °C. Tiempo variable, mar agitado y menor oferta de excursiones."
+        "description": "15 °C / 9 °C. Mar variable, unas 11 h de luz; oferta insular reducida y cierres de invierno."
       },
       "03": {
         "status": "avoid",
-        "description": "16 °C / 10 °C. Primavera temprana, servicios insulares todavía limitados."
+        "description": "16 °C / 10 °C. Primavera temprana, unas 12 h de luz; reapertura gradual, ferris turísticos limitados."
       },
       "04": {
         "status": "conditional",
-        "description": "19 °C / 13 °C. Mejor luz y clima suave; verificar reapertura de excursiones y ferris."
+        "description": "19 °C / 13 °C. Clima suave, unas 13 h de luz; comprobar servicios de primavera y Semana Santa ortodoxa."
       },
       "05": {
         "status": "recommended",
-        "description": "22 °C / 16 °C. Especialmente favorable a finales de mes; confirmar conexiones y excursiones a Delos."
+        "description": "22 °C / 16 °C. Especialmente favorable a finales de mes: unas 14 h de luz, menor calor y afluencia; confirmar excursiones a Delos."
       },
       "06": {
         "status": "recommended",
-        "description": "26 °C / 20 °C. Días largos, calor moderado en Cícladas y buena oferta estacional; viento posible."
+        "description": "26 °C / 20 °C. Unas 15 h de luz, servicios amplios; preferir principios de mes por calor y viento."
       },
       "07": {
         "status": "conditional",
-        "description": "27 °C / 22 °C. Calor, afluencia elevada y meltemi; prever retrasos y sombra."
+        "description": "27 °C / 22 °C. Calor intenso en Atenas y Rodas, unas 14.5 h de luz, meltemi y alta ocupación."
       },
       "08": {
         "status": "avoid",
-        "description": "27 °C / 22 °C. Temporada alta, viento intenso y precios elevados; poco conveniente para este recorrido."
+        "description": "27 °C / 22 °C. Máxima afluencia y precios, unas 13.5 h de luz; meltemi y calor penalizan las visitas."
       },
       "09": {
         "status": "recommended",
-        "description": "25 °C / 20 °C. Buen equilibrio entre clima y servicios; comprobar conexiones Creta–Rodas y viento."
+        "description": "25 °C / 20 °C. Unas 12.5 h de luz, servicios amplios y calor decreciente; aún puede soplar el meltemi."
       }
     }
   },
