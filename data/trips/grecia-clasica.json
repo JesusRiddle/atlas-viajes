@@ -3,9 +3,9 @@
   "name": "Grecia clásica — La tierra de los dioses",
   "travelerCount": 1,
   "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Desde Kalamata se descubre la extensa ciudad arqueológica de Antigua Mesene, con su estadio, teatro y santuarios. En Olimpia revive la historia de los Juegos Olímpicos; en Delfos, el santuario de Apolo recuerda su oráculo. Desde Kalambaka, los monasterios de Meteora coronan pilares de roca. El viaje concluye nuevamente en Atenas.",
-  "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, las fortalezas de Nauplia y el legado de Micenas, Epidauro, Antigua Mesene y Olimpia. Contempla los monasterios de Meteora entre enormes pilares de roca.",
+  "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, el casco antiguo de Nauplia y el legado de Micenas, Epidauro, Antigua Mesene y Olimpia. Contempla los monasterios de Meteora entre enormes pilares de roca.",
   "seasonality": {
-    "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), referencia histórica de la ruta anterior; pendiente recalcular ponderación con Atenas 6, Nauplia 2, Kalamata 2, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Micenas y Epidauro pertenecen al entorno regional de Nauplia; Los monasterios elevados pueden ser más frescos. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
+    "summary": "Medias mensuales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 2, Kalamata 2, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Micenas y Epidauro pertenecen al entorno de Nauplia, Antigua Mesene al de Kalamata; monasterios elevados pueden ser más frescos. Olimpia registra más lluvia que Atenas y Kalamata en mayo. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre. Confirmar cierres religiosos y festivos. Contraste separado de Delfos 2016–2025 (NASA POWER/MERRA-2), no mezclado con la serie anterior. Los cierres por calor de julio de 2025 ilustran que las medias no reflejan extremos. Fuentes y cálculo en bitácora.",
     "months": {
       "10": {
         "status": "recommended",
@@ -25,7 +25,7 @@
       },
       "02": {
         "status": "conditional",
-        "description": "12 °C / 4 °C. Frío y lluvia en el interior; el Gran Meteoro anuncia cierre durante febrero. Menor oferta de visitas."
+        "description": "11 °C / 4 °C. Frío y lluvia en el interior; el Gran Meteoro anuncia cierre durante febrero. Menor oferta de visitas."
       },
       "03": {
         "status": "conditional",
@@ -53,7 +53,7 @@
       },
       "09": {
         "status": "recommended",
-        "description": "27 °C / 18 °C. Buena alternativa en la segunda mitad: días más cortos, calor residual y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
+        "description": "27 °C / 17 °C. Buena alternativa en la segunda mitad: días más cortos, calor residual y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
       }
     }
   },
@@ -311,8 +311,7 @@
       "title": "Nauplia y Palamidi opcional",
       "base": "Nauplia",
       "places": [
-        "nafplio",
-        "palamidi"
+        "nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
       "pm": "Comida y paseo por el casco antiguo y el puerto; Palamidi opcional por carretera si hay tiempo y energía.",
@@ -344,6 +343,10 @@
         {
           "label": "KTEL · tarifas",
           "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+        },
+        {
+          "label": "Mapa: Palamidi (opcional)",
+          "url": "https://www.google.com/maps/search/?api=1&query=Palamidi+Fortress+Nafplio+Greece"
         }
       ]
     },
@@ -399,8 +402,8 @@
         "epidaurus"
       ],
       "am": "Dejar equipaje bajo custodia en Agamemnon. Autobús de referencia 10:30 o taxi temprano; dedicar 1.5–2 h al teatro, santuario y museo.",
-      "pm": "Regreso pactado antes de 16:00, comida, recuperar equipaje y llegar a terminal con margen. Autobús directo a Kalamata el viernes por la tarde/noche; confirmar salida antes de contratar.",
-      "night": "Llegada y registro nocturno en Rex Hotel; avisar al hotel y cenar antes de salir si es necesario.",
+      "pm": "Regreso pactado antes de 16:00, comida, recuperar equipaje y llegar a terminal con margen. Autobús directo a Kalamata el viernes a las 20:00 según horario de referencia; confirmar salida antes de contratar.",
+      "night": "Llegada orientativa hacia las 22:00 si se mantiene el servicio; confirmar recepción nocturna en Rex Hotel. Cenar antes de salir de Nauplia.",
       "mobility": "• *Epidauro:* Autobús y taxi de vuelta pactado.\n• *Nauplia → Kalamata:* KTEL directo; taxi de estación a hotel si necesario.",
       "spend": null,
       "note": "• *Conexión crítica:* Confirmar servicio del viernes y recepción nocturna. Si cambia a una salida anterior, anticipar Epidauro con taxi o elegir respaldo directo sin perder la visita.",
@@ -1004,7 +1007,7 @@
   ],
   "planningDetails": {
     "reservationTitle": "Reservaciones importantes",
-    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las ventanas indicadas son objetivos locales, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten hasta dos cambios gratuitos de franja, sujetos a disponibilidad, como máximo dos horas antes; normalmente no hay reembolso. En días gratuitos las entradas estatales se emiten exclusivamente en taquilla. Cada entrada es individual; comprobar los datos requeridos, llevar identificación y guardar el PDF recibido por correo. El museo de la Acrópolis y los monasterios tienen condiciones propias. Los equivalentes en MXN usan 21.36 MXN/EUR como supuesto de planeación, no cotización bancaria."
+    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las ventanas indicadas son objetivos locales, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten hasta dos cambios gratuitos de franja, sujetos a disponibilidad, como máximo dos horas antes; normalmente no hay reembolso. En días gratuitos las entradas estatales se emiten exclusivamente en taquilla. Cada entrada es individual; comprobar los datos requeridos, llevar identificación y guardar el PDF recibido por correo. El museo de la Acrópolis y los monasterios tienen condiciones propias. Los equivalentes en MXN usan 21.358 MXN/EUR como supuesto de planeación, no cotización bancaria."
   },
   "reservations": [
     [
@@ -1893,7 +1896,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Tarifa publicada al consultar 2026; trayecto aproximado de dos horas. Confirmar salida nocturna y recepción. Provisión 16.7 € (≈ $357 MXN); no cotización 2027."
+          "notes": "Tarifa publicada al consultar 2026; trayecto aproximado de dos horas. Confirmar salida nocturna y recepción. Provisión 16.7 € (≈ $357 MXN); no cotización 2027. Horario oficial consultado: viernes 20:00, duración aproximada 2 h; confirmar vigencia 21/05/2027."
         },
         {
           "id": "B",
@@ -3670,7 +3673,10 @@
     "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
     "meteora": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
     "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
-    "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico."
+    "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico.",
+    "ancient-messene": "La extensa ciudad antigua conserva el estadio, el teatro, el ágora y santuarios al pie del monte Itome.",
+    "olympia": "El santuario de Zeus y el estadio evocan los Juegos Olímpicos de la Antigüedad.",
+    "sounion": "El templo de Poseidón se alza sobre un acantilado frente al mar Egeo."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3679,7 +3685,7 @@
     "soloWhy": "Atenas es sencilla sin automóvil; en el Peloponeso y Grecia central algunos enlaces requieren conductor o taxi pactado. Cotizar el costo individual antes de contratar.",
     "weather": "Media",
     "weatherWhy": "Mayo ofrece temperaturas generalmente moderadas y días largos; chubascos, viento costero, calor puntual o niebla pueden modificar visitas exteriores.",
-    "why": "Arqueología clásica, patrimonio monástico y monasterios entre paisajes montañosos, sin recorrer las islas."
+    "why": "Arqueología clásica y monasterios entre paisajes montañosos, sin recorrer las islas."
   },
   "solo": "Viaje individual sin automóvil de alquiler, con transporte público, excursiones y conductores en los enlaces de menor frecuencia. Confirmar recogidas, custodia de equipaje y tarifa total para una persona; conservar la jornada flexible final en Atenas y evitar subir escaleras innecesarias.",
   "practicalIndicators": [
@@ -3705,7 +3711,7 @@
       "tone": "orange"
     }
   ],
-  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, el recorrido tiene una referencia regional provisional de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; el cabo Sunión está expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
+  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, la referencia ponderada es 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos, Sunión está expuesto al viento y Meteora puede presentar niebla y temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
   "exchangeRates": {
     "EUR": 21.358
   },
