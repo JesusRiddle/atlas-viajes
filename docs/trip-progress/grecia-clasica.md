@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 12 · Fotografías y portada; primer lote integrado
-**Siguiente acción autónoma:** Auditar selección, resolución, fotos reutilizadas, cobertura, portada y CI Desktop/Mobile; no iniciar 13.
+**Etapa actual:** 12 · Primer lote validado; miniaturas optimizadas
+**Siguiente acción autónoma:** Mejorar encuadres, completar cobertura editorial y verificar carga de fotos reutilizadas y portada Desktop/Mobile; no iniciar 13.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -301,3 +301,7 @@ CI #1064, https://github.com/JesusRiddle/atlas-viajes/actions/runs/46818344413, 
 ## Etapa 12 · Lote inicial
 
 Ocho imágenes externas de Wikimedia Commons añadidas al catálogo, con archivo directo, fuente, autor, licencia y crédito: sounion, treasury-atreus, ancient-messene, olympia, olympia-museum, ancient-messene-museum, kalamata, kalambaka. Archivos originales abiertos individualmente como imágenes y revisados visualmente en color. Se reutilizan fichas existentes sin alterarlas. Palamidi queda en optionalPlaces día 6, Licabeto conserva optionalPlaces día 16; portada Acrópolis y rotación de seis imágenes. Sin fotos de vuelos ni cambios de texto diario, ruta, hoteles o presupuesto. Referencias válidas estructuralmente. Pendiente optimizar tamaño de recursos grandes mediante miniaturas verificadas, revisar calidad de fichas reutilizadas y rendering real, CI y cobertura final. No iniciar 13 ni merge.
+
+## Etapa 12 · Validación de recursos externos
+
+CI #1066 (46819358205) aprobado para 7e84c29. Se abrieron las ocho fichas Commons y los ocho recursos exactos (seis miniaturas de 960/1280 px y dos originales ligeros). Confirmados autor, licencia, color y tema de cada imagen. Se sustituyen seis originales de 1.22–8.33 MB por miniaturas que respondieron como imagen; Kalamata (257 KB) y Kalambaka (474 KB) conservan original. Pendiente mejorar composición de Olimpia y Tesoro de Atreo, revisar cobertura y fotografías reutilizadas; CI del nuevo cambio pendiente. No se modifica itinerario, presupuesto, pruebas ni archivos fotográficos.
