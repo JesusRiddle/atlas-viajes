@@ -4,6 +4,19 @@ window.AtlasDayTransport = (() => {
     'use strict';
     const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
         ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+    function flightFareLabel(option) {
+        const journeys = (option.journeys || []).filter(j => j.segments?.length);
+        if (!journeys.length) return 'Precio del itinerario';
+        const first = journeys[0].segments[0].from;
+        const last = journeys.at(-1).segments.at(-1).to;
+        const continuous = journeys.every((j, i) => !i ||
+            journeys[i - 1].segments.at(-1).to === j.segments[0].from);
+        if (first && first === last && continuous &&
+            journeys.reduce((n, j) => n + j.segments.length, 0) > 1) {
+            return 'Precio ida y vuelta';
+        }
+        return journeys.length === 1 ? 'Precio del trayecto' : 'Precio del itinerario';
+    }
     function transportSummary(t, d) {
         if (!d.transportRefs?.length) return '';
         const selections = window.AtlasSelections.get(t.id);
@@ -98,7 +111,7 @@ window.AtlasDayTransport = (() => {
                 return '<div class="day-transport-item"><div class="day-transport-head"><strong><span class="day-transport-kind" aria-hidden="true">' + (icons[item.previewType || item.type] || '➜') + '</span>' + esc(item.title) +
                     '</strong><span>' + esc(amount) + (mxn != null && price.currency !== 'MXN' ? ' · ≈ $' +
                     mxn.toLocaleString('es-MX', { maximumFractionDigits: 2 }) + ' MXN' : '') +
-                    '</span></div>' + (item.type === 'flight' ? '<small class="flight-fare">' + (option.provider ? esc(option.provider) + ' · ' : '') + esc(fare.name || fare.id) + ' · Precio ida y vuelta</small>' : '') + (routes || '<div class="day-transport-route">Horario pendiente de confirmar</div>') +
+                    '</span></div>' + (item.type === 'flight' ? '<small class="flight-fare">' + (option.provider ? esc(option.provider) + ' · ' : '') + esc(fare.name || fare.id) + ' · ' + esc(flightFareLabel(option)) + '</small>' : '') + (routes || '<div class="day-transport-route">Horario pendiente de confirmar</div>') +
                     (item.type === 'flight' ? '' : '<small>' + (providerLabel ? esc(providerLabel) + ' · ' : '') +
                     esc(fare.name || fare.id) + (item.budgetIncludedIn ? ' · Precio informativo, no se suma al pase' : '') + '</small>') + '</div>';
             }).join('') + '</div>';
