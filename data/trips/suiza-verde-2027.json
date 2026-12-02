@@ -508,7 +508,7 @@
       "pm": "1. Completar la visita a Oeschinensee y bajar en telecabina a Kandersteg sin apurar el último descenso.\n2. *Blausee opcional:* Si sobra tiempo y hay conexión útil de regreso, tomar el autobús regional desde Kandersteg Bahnhof hasta Blausee BE. Caminar unos 350 m desde la parada hasta el lago (incluye el acceso dentro del parque) y disfrutar 45–90 minutos de sus aguas cristalinas y senderos forestales.\n3. Tras Blausee, tomar autobús hacia Frutigen Bahnhof y trenes vía Spiez e Interlaken Ost a Grindelwald. Si el tiempo o las conexiones no alcanzan, volver directamente desde Kandersteg sin añadir Blausee.",
       "night": "1. Noche final en Grindelwald, organizar maleta para traslado a Zermatt al día siguiente.",
       "mobility": "• *Grindelwald → Kandersteg:* Trenes vía Interlaken Ost y Spiez, con transbordos a verificar en SBB; excursión interregional.\n• *Kandersteg → Oeschinensee:* Telecabina con billete separado; horario estival anunciado para el 22 junio 2027 de 08:30 a 18:00, sujeto a cambios meteorológicos y operativos. Verificar posible reserva de franja y acceso al lago.\n• *Regreso A (sin Blausee):* Kandersteg → Spiez → Interlaken Ost → Grindelwald.\n• *Regreso B (con Blausee):* Autobús Kandersteg Bahnhof → Blausee BE y después autobús Blausee BE → Frutigen Bahnhof; trenes vía Spiez/Interlaken Ost a Grindelwald. Confirmar número de línea, frecuencias, último autobús y cobertura del pase para 2027 en SBB; no asumir que el tren de regreso sale de Kandersteg.",
-      "note": "• *Prioridad:* Oeschinensee ocupa la mañana y el inicio de la tarde; Blausee es complemento opcional y nunca obliga a recortar la experiencia principal.\n• *Seguridad:* Senderos altos en Oeschinensee pueden permanecer cerrados en junio por nieve, desprendimientos o mantenimiento.\n• *Blausee:* Entrada general actualmente anunciada para adulto entre semana: CHF 8 antes de las 16:00 y CHF 6 después; valores indicativos, no cotización para junio 2027. Presupuestar por separado entrada y autobús según pase. No duplicar pasajes cubiertos por el fondo ferroviario.\n• *Decisión:* Comprobar el mismo día tiempo, último autobús útil Blausee BE → Frutigen, conexión ferroviaria a Grindelwald y energía antes de comprometer la visita.\n• *Plan B:* Si Oeschinensee no es seguro por condiciones de acceso, considerar Blausee como alternativa de menor esfuerzo y ajustar el día.",
+      "note": "• *Prioridad:* Oeschinensee ocupa la mañana y el inicio de la tarde; Blausee es complemento opcional y nunca obliga a recortar la experiencia principal.\n• *Seguridad:* Senderos altos en Oeschinensee pueden permanecer cerrados en junio por nieve, desprendimientos o mantenimiento.\n• *Blausee:* Entrada general actualmente anunciada para adulto entre semana: CHF 8 (≈ $177 MXN) antes de las 16:00 y CHF 6 (≈ $132 MXN) después; valores indicativos, no cotización para junio 2027. Presupuestar por separado entrada y autobús según pase. No duplicar pasajes cubiertos por el fondo ferroviario.\n• *Decisión:* Comprobar el mismo día tiempo, último autobús útil Blausee BE → Frutigen, conexión ferroviaria a Grindelwald y energía antes de comprometer la visita.\n• *Plan B:* Si Oeschinensee no es seguro por condiciones de acceso, considerar Blausee como alternativa de menor esfuerzo y ajustar el día.",
       "spend": null,
       "places": [
         "oeschinensee",
@@ -1836,10 +1836,45 @@
               "segments": [
                 {
                   "from": "Grindelwald",
+                  "to": "Zweilütschinen",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Berner Oberland-Bahn"
+                },
+                {
+                  "from": "Zweilütschinen",
                   "to": "Lauterbrunnen",
                   "departure": null,
                   "arrival": null,
-                  "operator": "SBB / operadores regionales"
+                  "operator": "Berner Oberland-Bahn"
+                },
+                {
+                  "from": "Lauterbrunnen Bahnhof",
+                  "to": "Trümmelbachfälle",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Autobús del valle"
+                },
+                {
+                  "from": "Trümmelbachfälle",
+                  "to": "Lauterbrunnen Bahnhof",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Autobús del valle"
+                },
+                {
+                  "from": "Lauterbrunnen",
+                  "to": "Grütschalp",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Teleférico"
+                },
+                {
+                  "from": "Grütschalp",
+                  "to": "Mürren",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Bergbahn Lauterbrunnen–Mürren"
                 }
               ]
             },
@@ -1847,11 +1882,32 @@
               "direction": "return",
               "segments": [
                 {
+                  "from": "Mürren",
+                  "to": "Grütschalp",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Bergbahn Lauterbrunnen–Mürren"
+                },
+                {
+                  "from": "Grütschalp",
+                  "to": "Lauterbrunnen",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Teleférico"
+                },
+                {
                   "from": "Lauterbrunnen",
+                  "to": "Zweilütschinen",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Berner Oberland-Bahn"
+                },
+                {
+                  "from": "Zweilütschinen",
                   "to": "Grindelwald",
                   "departure": null,
                   "arrival": null,
-                  "operator": "SBB / operadores regionales"
+                  "operator": "Berner Oberland-Bahn"
                 }
               ]
             }
@@ -1868,7 +1924,7 @@
               "refunds": "Por confirmar antes de comprar"
             }
           ],
-          "notes": "El billete ferroviario cubre solo Grindelwald–Lauterbrunnen ida y vuelta. Trümmelbach y acceso a Mürren (bus/teleférico o tren regional) se cotizan aparte, no se consideran incluidos."
+          "notes": "La ficha representa todo el transporte principal previsto, no un único billete. Cotizar trenes, autobús de valle y conexión a Mürren; la entrada a Trümmelbach se contabiliza aparte. Alternativa vía Stechelberg sujeta a operación."
         }
       ],
       "links": [
@@ -1888,7 +1944,7 @@
         }
       ],
       "ticketGuide": "Buscar en la web del operador o SBB para la fecha y clase reales; confirmar ida/vuelta, descuento y condiciones antes de pagar. El importe sigue pendiente.",
-      "notes": "El billete ferroviario cubre solo Grindelwald–Lauterbrunnen ida y vuelta. Trümmelbach y acceso a Mürren (bus/teleférico o tren regional) se cotizan aparte, no se consideran incluidos.",
+      "notes": "La ficha representa todo el transporte principal previsto, no un único billete. Cotizar trenes, autobús de valle y conexión a Mürren; la entrada a Trümmelbach se contabiliza aparte. Alternativa vía Stechelberg sujeta a operación.",
       "budgetIncludedIn": "rail-provision"
     },
     {
@@ -2681,7 +2737,7 @@
     },
     {
       "title": "Blausee · visita opcional el 22 junio",
-      "note": "La entrada al parque es independiente del transporte. Precio de referencia para adulto entre semana: CHF 8, o CHF 6 después de las 16:00 (consultado noviembre 2026), sin asumir tarifa 2027. Confirmar si el pase ferroviario cubre los autobuses vía Kandersteg y Frutigen; no duplicar esos trayectos en el presupuesto. Si no hay conexión útil, omitir Blausee."
+      "note": "La entrada al parque es independiente del transporte. Precio de referencia para adulto entre semana: CHF 8 (≈ $177 MXN), o CHF 6 (≈ $132 MXN) después de las 16:00 (consultado noviembre 2026), sin asumir tarifa 2027. Confirmar si el pase ferroviario cubre los autobuses vía Kandersteg y Frutigen; no duplicar esos trayectos en el presupuesto. Si no hay conexión útil, omitir Blausee."
     },
     {
       "title": "Pases turísticos · comparación",
@@ -2996,7 +3052,7 @@
   ],
   "planningDetails": {
     "reservationTitle": "Reservaciones importantes",
-    "reservationNote": "Todo sigue SIN COMPRAR: vuelo cotizado, hoteles sin reservar y entradas sujetas a disponibilidad. Jungfraujoch exige reserva de asiento además del billete en junio de 2027. Priorizar vuelos y alojamientos cancelables; coordinar Jungfraujoch según visibilidad y cupos, después Lindt y el resto de entradas. No comprar actividades de montaña simultáneas sin revisar previsión, políticas y pases. Tarifas de acceso 2027 pendientes de cotizar. Las jornadas incluyen horarios orientativos solo donde hay cotización; el resto de horarios y gastos diarios se verifica al cotizar el transporte, alojamiento y las entradas."
+    "reservationNote": "Todo sigue SIN COMPRAR: vuelo cotizado, hoteles sin reservar y entradas sujetas a disponibilidad. Priorizar vuelos y alojamientos cancelables, comparar los pases de Movilidad antes de comprar billetes y proteger la flexibilidad meteorológica. Jungfraujoch exige asiento reservado y billete válido; comprobar si el suplemento elegido incluye la reserva. Consultar Saver Day Pass desde seis meses antes. Tarifas de acceso y transporte de junio 2027 pendientes de cotización completa; las cifras de presupuesto son provisiones."
   },
   "lodgingSummary": "14 noches, 5 alojamientos candidatos, ninguno reservado: Zúrich 13–15 junio (2); Lucerna 15–17 (2); Grindelwald 17–23 (6); Zermatt 23–26 (3); Ginebra aeropuerto 26–27 (1). Categoría con baño privado y acceso ferroviario priorizados; tarifas y disponibilidad junio 2027 pendientes.",
   "heroLodgingSummary": "14 noches, 5 alojamientos",
@@ -3306,7 +3362,6 @@
     "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html",
     "https://www.maennlichen.ch/en/summer/information/timetable.html",
     "https://www.myswitzerland.com/en-us/experiences/events/maennlichen-mountain-spring-festival/",
-    "https://commons.wikimedia.org/wiki/File:M%C3%A4nnlichen-SO-Pano.jpg",
     "https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/",
     "https://help.valais.ch/en/what-are-typical-valais-dishes",
     "https://www.geneve.com/en/eat-drink/restaurants/perche-fillets-restaurant-in-geneva",
@@ -3322,14 +3377,15 @@
     "https://www.sbb.ch/en/offers/saver-day-pass",
     "https://www.sbb.ch/en/help-and-contact/products-services/tickets/switzerland/supersaver-tickets-saver-day-passes.html",
     "https://www.myswitzerland.com/en-us/planning/about-switzerland/eight-tips-for-a-money-saving-holiday-in-switzerland/guest-cards-and-tickets/",
-    "https://www.myswitzerland.com/en-us/planning/offers/swiss-coupon-pass/"
+    "https://www.myswitzerland.com/en-us/planning/offers/swiss-coupon-pass/",
+    "https://commons.wikimedia.org/wiki/File:00_1383_Grindelwald_(CH)_-_M%C3%A4nnlichen.jpg"
   ],
-  "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz. Berna y Ginebra: turismo oficial, SBB y aeropuerto de Ginebra consultados el 2 diciembre 2026; horarios y billetes de junio 2027 pendientes.",
+  "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz. Berna y Ginebra: turismo oficial, SBB y aeropuerto de Ginebra consultados el 2 diciembre 2026; horarios y billetes de junio 2027 pendientes. Pases: tarifas nacionales 2027 y referencias regionales 2026 contrastadas con Jungfrau Railways, Berner Oberland Pass y SBB; cotización individual pendiente.",
   "budgetRange": [
     118000,
     157000
   ],
-  "budgetNote": "Rango global estimado $118,000–$157,000 MXN para 16 días, 14 noches, una persona; centro calculado ≈ $138,050 MXN. Solo el vuelo $23,300.14 MXN fue cotizado en noviembre 2026; hoteles, pase, billetes, entradas y comidas son provisiones no reservadas. Tipo de cambio CHF 1 = $22.08 MXN, 16 noviembre 2026. El tren regular y barco se presupuestan una sola vez en fondo CHF 710 (≈ $15,677 MXN) y los remontes/entradas en CHF 352 (≈ $7,772 MXN). Confirmar precios y pases reales; fondos susceptibles de insuficiencia, especialmente Jungfraujoch. Sunnegga opcional excluido. Las entradas y remontes CHF 352 (≈ $7,772 MXN) se distribuyen como provisiones por cada jornada; la bolsa global de trenes CHF 710 (≈ $15,677 MXN) no se asigna arbitrariamente a una sola fecha. Sunnegga/Leisee figura como actividad opcional con costo pendiente, excluida del total y separada del billete de Gornergrat. Blausee (22 junio) es opcional y está EXCLUIDO de los $118,000–$157,000 MXN: entrada referencial CHF 8 (≈ $177 MXN al cambio de planeación) o CHF 6 (≈ $132 MXN) después de las 16:00, más eventual diferencia de transporte según pase y ruta; no sumarla automáticamente al fondo CHF 352 (≈ $7,772 MXN) de actividades. Las visitas opcionales no están incluidas en el presupuesto principal; si sustituyen una actividad prevista, ajustar únicamente la diferencia real y comprobar la cobertura del pase. Berna y Ginebra incorporadas sin noches adicionales; Titlis pasa a alternativa excluida. El incremento neto estimado es CHF 2 (≈ $44 MXN), no una cotización; margen de planeación 118,000–157,000 MXN se conserva por su amplitud. Männlichen es alternativa excluida del escenario principal: recalcular únicamente el costo neto de sustituir First o Brienz/Giessbach.",
+  "budgetNote": "Estimación integral para una persona: $118,000–$157,000 MXN; centro calculado $138,050 MXN. Vuelo cotizado en noviembre de 2026: $23,300.14 MXN, sin comprar. Provisión terrestre CHF 5,197 (≈ $114,750 MXN) al tipo de cambio de planeación CHF 1 = $22.08 MXN del 16 noviembre 2026. Incluye alojamiento, alimentación, seguro, tasas locales, margen de imprevistos, movilidad regular CHF 710 (≈ $15,677 MXN) y entradas/remontes CHF 352 (≈ $7,772 MXN). Ningún pase elegido: las cinco modalidades de Movilidad son comparativas y no se suman. La provisión de alimentación CHF 855 (≈ $18,878 MXN) supone combinar restaurantes y supermercado. Titlis, Sunnegga, Blausee y Männlichen son opcionales excluidos; al sustituir una visita, recalcular solo la diferencia neta. Los fondos pueden variar, especialmente por Jungfraujoch, hoteles y tarifas de junio de 2027; no son reservas ni cotizaciones garantizadas.",
   "placeDescriptions": {
     "zurich": "A orillas del Limmat, las fachadas históricas y las torres del Grossmünster dibujan uno de los paseos urbanos más agradables de Zúrich.",
     "swiss27-lindt": "Una enorme fuente de chocolate recibe a los visitantes en el museo Lindt, dedicado a la historia, las técnicas y los sabores del cacao.",
