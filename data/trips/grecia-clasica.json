@@ -602,7 +602,7 @@
       "title": "Santuario y Museo de Delfos; traslado a Kalambaka",
       "base": "Kalambaka",
       "places": [
-        "delphi",
+        "delphi-apollo",
         "delphi-museum",
         "kalambaka"
       ],
@@ -3684,7 +3684,6 @@
     "mycenae": "La Puerta de los Leones, tumbas monumentales y murallas ciclópeas revelan el poder de la civilización micénica de la Edad del Bronce.",
     "epidaurus": "El teatro de notable acústica forma parte del santuario de Asclepio, importante centro de curación y peregrinación de la Antigüedad.",
     "palamidi": "La fortaleza veneciana domina la bahía de Nauplia desde sus bastiones de piedra y ofrece panorámicas del golfo Argólico.",
-    "delphi": "La vía sagrada asciende entre tesoros y monumentos hacia el santuario de Apolo, antiguo centro religioso y oracular del mundo griego.",
     "delphi-museum": "El auriga de bronce, las esfinges y las ofrendas conservadas ilustran la riqueza artística y religiosa del santuario de Apolo.",
     "great-meteoron": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia.",
     "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
@@ -3701,7 +3700,8 @@
     "kalambaka": "La ciudad se extiende al pie de Meteora, entre la llanura de Tesalia y el horizonte montañoso de la cordillera del Pindo.",
     "bourtzi-nafplio": "La fortaleza marítima de origen veneciano protege la entrada del puerto y ofrece una estampa característica de Nauplia desde el paseo costero.",
     "messene-theatre": "El graderío semicircular y los restos del edificio escénico revelan la importancia de las representaciones públicas en la antigua ciudad.",
-    "olympia-stadium": "La pista de tierra y sus taludes naturales conservan el escenario donde se disputaban las carreras de los antiguos Juegos Olímpicos."
+    "olympia-stadium": "La pista de tierra y sus taludes naturales conservan el escenario donde se disputaban las carreras de los antiguos Juegos Olímpicos.",
+    "delphi-apollo": "La vía sagrada asciende entre tesoros y monumentos hacia el santuario de Apolo, antiguo centro religioso y oracular del mundo griego."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3759,7 +3759,7 @@
     "sounion",
     "bourtzi-nafplio",
     "ancient-messene",
-    "delphi",
+    "delphi-apollo",
     "meteora"
   ]
 }
