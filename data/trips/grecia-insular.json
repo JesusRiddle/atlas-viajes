@@ -453,7 +453,7 @@
         "akrotiri-insular",
         "thera-museo-fresco"
       ],
-      "am": "Tomar el autobús a Akrotiri con margen para la horario orientativo; visitar las estructuras de la ciudad prehistórica bajo cubierta.",
+      "am": "Tomar el autobús a Akrotiri con margen para el horario orientativo; visitar las estructuras de la ciudad prehistórica bajo cubierta.",
       "pm": "Regresar a Fira antes del cierre del Museo de la Prehistoria de Thera; contemplar frescos y piezas de Akrotiri. Prever refrigerio si la comida debe esperar al cierre.",
       "night": "Cena tranquila y preparar equipaje para Creta.",
       "mobility": "• *Autobús a Akrotiri:* KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja.",
@@ -509,7 +509,8 @@
       "title": "Puerto veneciano y casco histórico de La Canea",
       "base": "La Canea",
       "places": [
-        "chania-puerto-veneciano"
+        "chania-puerto-veneciano",
+        "chania-museo-insular"
       ],
       "am": "Recorrer casco antiguo, barrio de Topanas, puerto veneciano y exterior de la mezquita de los Jenízaros.",
       "pm": "Comer en el centro. Si el museo está abierto y hay energía, visitar el Museo Arqueológico de La Canea en Halepa y regresar; de lo contrario, continuar por Splantzia y el mercado o plazas accesibles.",
@@ -535,6 +536,9 @@
           "label": "Museo Arqueológico de La Canea",
           "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c161/archaeological-museum-of-chania"
         }
+      ],
+      "optionalPlaces": [
+        "chania-museo-insular"
       ]
     },
     {
@@ -646,7 +650,8 @@
       "places": [
         "rhodes-palace-insular",
         "rhodes-knights-insular",
-        "rhodes-mandraki-insular"
+        "rhodes-mandraki-insular",
+        "rhodes-museo-insular"
       ],
       "am": "Entrar a la ciudad medieval y visitar Palacio del Gran Maestre y Calle de los Caballeros.",
       "pm": "Comer en el casco y recorrer plazas y murallas exteriores; Museo Arqueológico solo si hay tiempo y está abierto.",
@@ -672,6 +677,9 @@
           "label": "Palacio del Gran Maestre",
           "url": "https://www.hh.gr/en/destinations/palace-of-the-grand-master/"
         }
+      ],
+      "optionalPlaces": [
+        "rhodes-museo-insular"
       ]
     },
     {
@@ -4055,7 +4063,9 @@
     "paros-basilica-insular": "La histórica basílica bizantina de Parikia conserva fachadas de piedra y arcos que enmarcan el acceso a este importante santuario ortodoxo.",
     "fira-insular": "Las casas blancas de Fira coronan los acantilados volcánicos sobre el antiguo puerto, una perspectiva que permite apreciar la magnitud de la caldera.",
     "rethymno-fortezza-insular": "La fortaleza veneciana domina la península de Rétino; sus murallas y bastiones protegían la ciudad y ofrecen una amplia perspectiva del litoral.",
-    "lindos-templo-insular": "Los restos restaurados del pórtico dórico del santuario de Atenea Lindia se recortan contra el cielo y el mar desde la acrópolis."
+    "lindos-templo-insular": "Los restos restaurados del pórtico dórico del santuario de Atenea Lindia se recortan contra el cielo y el mar desde la acrópolis.",
+    "chania-museo-insular": "El mosaico romano de la Casa de Dioniso, expuesto en la sede moderna del museo, conserva escenas mitológicas en un elaborado pavimento.",
+    "rhodes-museo-insular": "El patio porticado del antiguo hospital de los caballeros de San Juan forma parte del museo que conserva hallazgos arqueológicos de Rodas."
   },
   "practicalIndicators": [
     {
