@@ -286,6 +286,169 @@
     {
       "label": "Boston Harbor City Cruises",
       "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+    },
+    {
+      "label": "Meet Boston · gastronomía marítima",
+      "url": "https://www.meetboston.com/blog/post/best-seafood-in-boston/"
+    },
+    {
+      "label": "Meet Boston · North End",
+      "url": "https://www.meetboston.com/explore/neighborhoods/north-end/"
+    },
+    {
+      "label": "Destination Salem · temporadas",
+      "url": "https://www.salem.org/blog/when-is-the-best-month-to-visit-salem/"
+    },
+    {
+      "label": "CityPASS · atracciones",
+      "url": "https://www.citypass.com/boston"
+    },
+    {
+      "label": "City Cruises · temporada de ballenas",
+      "url": "https://www.cityexperiences.com/blog/boston-whale-watching-tour/"
     }
-  ]
+  ],
+  "experiences": [
+    {
+      "city": "Boston",
+      "description": "Recorrer el Freedom Trail, desde Boston Common hasta North End, descubrir Beacon Hill y la biblioteca pública, y contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
+    },
+    {
+      "city": "Cambridge",
+      "description": "Explorar Harvard Yard y Harvard Square, contemplar las flores de vidrio del Harvard Museum of Natural History y descubrir robótica, holografía y tecnología en el MIT Museum."
+    },
+    {
+      "city": "Rockport",
+      "description": "Pasear por Bearskin Neck, contemplar el cobertizo pesquero Motif No. 1 y descubrir galerías junto al puerto. Probar lobster roll (pan tostado con carne de langosta y mantequilla o mayonesa) o fried clams (almejas rebozadas y fritas), especialidades regionales."
+    },
+    {
+      "city": "Boston · Puerto y Charlestown",
+      "description": "Visitar la fragata USS Constitution, recorrer el paseo marítimo y revivir el motín del té en Boston Tea Party Ships & Museum. Si opera, realizar un crucero histórico. Probar New England clam chowder (sopa cremosa de almejas y papas)."
+    },
+    {
+      "city": "Boston · Arte y arquitectura",
+      "description": "Contemplar el patio veneciano del Isabella Stewart Gardner Museum y las colecciones del Museum of Fine Arts; descubrir la arquitectura de Trinity Church y, si hay tiempo, visitar Mapparium o Fenway Park."
+    },
+    {
+      "city": "Salem",
+      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables, vinculada a Nathaniel Hawthorne."
+    }
+  ],
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales y alojamiento",
+          "description": "9–17 noviembre: cotizar primero el viaje redondo y ocho noches en Boston con cancelación flexible; comprobar impuestos, equipaje y horario de llegada. Ninguna compra confirmada.",
+          "links": [
+            {
+              "label": "Aeroméxico",
+              "url": "https://www.aeromexico.com/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "View Boston",
+          "description": "Jueves 11 noviembre: buscar franja previa al atardecer, confirmar apertura en Veterans Day; si hay niebla, cambiar de fecha según condiciones del boleto. Sin comprar.",
+          "links": [
+            {
+              "label": "View Boston",
+              "url": "https://viewboston.com/"
+            }
+          ]
+        },
+        {
+          "title": "MIT Museum y Harvard Museum of Natural History",
+          "description": "Viernes 12 noviembre: dedicar la mañana a Harvard y la tarde al MIT; verificar horario, cupos y entrada. Sin comprar.",
+          "links": [
+            {
+              "label": "MIT Museum",
+              "url": "https://mitmuseum.mit.edu/"
+            },
+            {
+              "label": "Harvard Museum of Natural History",
+              "url": "https://hmnh.harvard.edu/"
+            }
+          ]
+        },
+        {
+          "title": "Museum of Fine Arts e Isabella Stewart Gardner Museum",
+          "description": "Lunes 15 noviembre: reservar Gardner con horario y coordinar MFA, ambos con apertura habitual los lunes. Gardner cierra martes; considerar reducir MFA a sus colecciones principales. Sin comprar.",
+          "links": [
+            {
+              "label": "Gardner · horarios",
+              "url": "https://www.gardnermuseum.org/visit/hours"
+            },
+            {
+              "label": "MFA · visita",
+              "url": "https://www.mfa.org/visit"
+            }
+          ]
+        },
+        {
+          "title": "Salem · Witch House y House of the Seven Gables",
+          "description": "Martes 16 noviembre: verificar calendario invernal, entradas y último acceso. Si alguna mansión cierra, mantener memorial, casco histórico y puerto. Sin comprar.",
+          "links": [
+            {
+              "label": "Witch House · turismo oficial",
+              "url": "https://www.salem.org/listing/witch-house/"
+            },
+            {
+              "label": "Seven Gables",
+              "url": "https://7gables.org/tickets/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Boston CityPASS",
+          "description": "Comparar cuatro entradas de entre las opciones vigentes, especialmente View Boston, Harvard Museum of Natural History, MFA y crucero histórico o acuario. No comprar hasta confirmar operación y ahorro frente a entradas individuales. No incluye automáticamente Gardner ni MIT.",
+          "links": [
+            {
+              "label": "Boston CityPASS",
+              "url": "https://www.citypass.com/boston"
+            }
+          ]
+        },
+        {
+          "title": "Boston Tea Party y crucero histórico",
+          "description": "Domingo 14 noviembre: verificar franjas de la visita inmersiva y operación del crucero; si no hay salida marítima, sustituir por acuario o paseo terrestre. Avistamiento de ballenas no forma parte del programa fijo. Sin comprar.",
+          "links": [
+            {
+              "label": "Tea Party Ships & Museum",
+              "url": "https://www.bostonteapartyship.com/"
+            },
+            {
+              "label": "Crucero histórico",
+              "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+            }
+          ]
+        },
+        {
+          "title": "Rockport y Salem · tren",
+          "description": "Sábado 13 y martes 16 noviembre: confirmar servicio ferroviario, posibles obras y tarifa de fin de semana. No comprar anticipadamente sin verificar vigencia y horarios.",
+          "links": [
+            {
+              "label": "MBTA Commuter Rail",
+              "url": "https://www.mbta.com/schedules/commuter-rail"
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Ninguna compra ni reserva confirmada. Cotizar primero vuelos y alojamiento flexible, después visitas con horario fijo. Comparar CityPASS antes de comprar entradas individuales. Los calendarios de noviembre de 2027 y las políticas de cancelación se reconfirmarán; los paseos marítimos quedan sujetos a operación y clima."
+  }
 }
