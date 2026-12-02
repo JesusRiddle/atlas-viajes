@@ -7,7 +7,7 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 11 · Presupuesto y auditoría C certificados
+**Etapa actual:** 11 · Auditoría transversal 00–11, refinamientos pendientes de CI
 **Siguiente acción autónoma:** Etapa 12 · Fotografías y portada, previa autorización.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
@@ -67,7 +67,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** C · 09–11, CI 46808047040 aprobado.
 **Pendientes externos no bloqueantes:** Cotizaciones y disponibilidad de vuelos, traslados, entradas y hoteles para fechas exactas; condiciones de cancelación por tarifa, Place IDs y revisión visual humana; contraste climático homogéneo de década reciente no disponible.
-**Próxima ejecución autónoma:** Etapa 11, con autorización.
+**Próxima ejecución autónoma:** Confirmar CI de auditoría transversal y continuar a 12 con autorización.
 
 ## Contrato de trabajo con el usuario
 
@@ -269,3 +269,7 @@ CI #1050 (46805699053) completado con éxito para corrección del presupuesto in
 ## Auditoría C · Conciliación transversal 09–11 · 2026-12-01
 
 CI #1052 aprobado. Refinamiento a684d165521c7cfcc77990847e04016e808ca099: documentadas excursión colectiva Ammon Express condicionada a desembarque en Nauplia con equipaje y canal, ausencia de autobús Nauplia–Trípoli los sábados y salida dominical Esparta–Kalamata incompatible con visita de Olimpia; Daytrip como proveedor adicional, sin alquiler de automóvil. Sin alterar escenario seleccionado. Auditoría ejecutada sobre blob 7606d85ac8428bdcb86d9ffb8372047f6c696067 con código real AtlasBudget, AtlasBudgetTable y AtlasTransportModel: 29 opciones individuales, cero errores de transporte, contabilidad, partidas pendientes, suma diaria más global, rango desplazado o cantidad/suma de filas HTML. 65 partidas principales, 17 jornadas con alimentación única, 15 noches únicas y hoteles asociados. Central 129344.29 MXN; diarios 90617.13 y globales 38727.16; rango 112000–152000; alternativa compartida Delfos 124965.90. No implica disponibilidad de 2027, cotizaciones reales o inspección humana del navegador. CI #1053 (46808047040) completado con éxito. Etapa 11 y auditoría C certificadas para planeación; 12/14 (85.7%). Etapa 12 no iniciada.
+
+## Reauditoría transversal 00–11 · 2026-12-01
+
+Releídos AGENTS.md, estándar maestro, guía editorial, checklist, contrato y plantilla. Commit 32be8883e820055593171915f98c2bbba216a63b: corregido orden Mistrá antes de Esparta en ruta, mapa, experiencias, narrativa y jornada; fechas, noches y destinos conservados. 100 menciones monetarias con equivalencias aproximadas usando snapshot EUR 21.358. Rango de opciones seleccionadas corregido a 116000–145000 MXN, sin incorporar cambios de transporte en sus extremos para evitar duplicar deltas al seleccionar alternativas. Central 129344.29. Visit Meteora publica horarios variables en ficha y 09:00/12:00 en página informativa (https://visitmeteora.travel/delphi-to-meteora-transfers/); opción compartida solo con recogida posterior a 14:00 confirmada. Excursión Micenas–Epidauro 5 h, 90 min por sitio: https://nafpliotravelguide.com/tours/shared-transfer-to-mycenae-epidaurus-from-nafplio/; no sustituye automáticamente visitas completas. Consultar Termópilas en traslado Delfos–Meteora en vez de desvío el 28, no duplicar. ETIAS 20 EUR oficial condicional: https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply. Horario de museo Delfos martes desde 10:00: https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c17a/archaeological-museum-of-delphi. Escenarios condicionales comprobados con motor: [["shared",124965.9],["shared_mycenae",123577.63],["shared_athens",119626.4],["backup",136029.34]]. Verificación de 29 opciones individuales: []. Control de estructura: {"days":17,"work":11,"declared":11,"nights":15,"months":12,"indicators":["style","language","entry"],"introWords":107,"shortWords":40,"hotels":true,"highlight":true,"route":["Atenas","Cabo Sunión","Corinto","Nauplia","Micenas","Epidauro","Mistrá","Esparta","Olimpia","Delfos","Kalambaka","Meteora","Kastraki","Termópilas","Atenas"],"map":["Atenas","Cabo Sunión","Corinto (sitio arqueológico)","Nauplia","Micenas","Epidauro","Mistrá","Esparta","Olimpia","Delfos","Kalambaka","Meteora","Kastraki","Termópilas"]}. No se han reservado servicios ni confirmado horarios 2027; no se ha iniciado etapa 12. Pendiente CI del refinamiento y revisión visual final.
