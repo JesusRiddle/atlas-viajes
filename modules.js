@@ -71,12 +71,6 @@ window.ATLAS_MODULES = [
     "homeGroup": "ideas"
   },
   {
-    "id": "grecia",
-    "file": "grecia.json",
-    "available": true,
-    "homeGroup": "ideas"
-  },
-  {
     "id": "sicilia",
     "file": "sicilia.json",
     "available": true,
