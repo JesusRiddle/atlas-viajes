@@ -1,59 +1,59 @@
 {
   "id": "grecia-insular",
-  "name": "Grecia insular — Joyas del mar Egeo",
+  "name": "Islas griegas · Joyas del mar Egeo",
   "travelerCount": 1,
-  "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Paros es una posible excursión entre pueblos y pequeñas bahías. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
-  "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
+  "intro": "La Acrópolis de Atenas y las esculturas del Partenón abren un recorrido por el patrimonio del Egeo. En las Cícladas, Naxos reúne la Portara, el Kastro veneciano y los pueblos de Halki y Apíranthos; Delos conserva su santuario de Apolo y Míkonos, sus molinos frente al mar. Paros ofrece una escapada opcional a Parikia. En Santorini, Oia e Imerovigli dominan la caldera y Akrotiri revela una ciudad prehistórica. Creta combina el puerto veneciano de La Canea y una posible parada en Rétino con el palacio de Cnosos y el Museo Arqueológico de Heraclión. Rodas y Lindos cierran el circuito insular entre fortificaciones medievales, calles empedradas y templos antiguos, antes de regresar a Atenas.",
+  "introShort": "La Acrópolis de Atenas abre un viaje por Naxos, los santuarios de Delos, los molinos de Míkonos y la caldera de Santorini. Creta y Rodas reúnen palacios minoicos, puertos venecianos y fortalezas medievales.",
   "seasonality": {
-    "summary": "Naxos es referencia provisional; Atenas es más calurosa en verano y Creta y Rodas suelen ser más cálidas en otoño (septiembre: Heraclión 27 °C / 20 °C y Rodas 28 °C / 21 °C, misma recopilación). Septiembre preferido; junio y finales de mayo alternativas. El meltemi puede afectar ferris y excursiones incluso fuera de su máximo estival. Máximas y mínimas medias diarias redondeadas al grado, referencia provisional Naxos (Cícladas), normales 1955–2010 del HNMS reproducidas en https://mygreece.online/weather (tabla mensual, consultada 2026-12-01). No son pronósticos ni promedios de toda la ruta. Recalcular por noches con estaciones regionales de período comparable al fijar alojamientos. Estacionalidad y variación regional: https://www.visitgreece.gr/en/before-you-travel/climate y https://www.discovergreece.com/travelers-info; operación específica pendiente de fechas.",
+    "summary": "Temperaturas medias mensuales de las normales regionales HNMS 1955–2010 (máxima diurna / mínima nocturna), ponderadas por 19 noches: Atenas 4, Cícladas 8 (Naxos), Creta 4 (Heraclión) y Rodas 3. Fuentes consultadas el 2 de diciembre de 2026: https://mygreece.online/weather y https://www.emy.gr/en/climatic-data. Horas de luz aproximadas a mitad de mes, no horas de sol efectivo: https://www.timeanddate.com/astronomy/greece. Finales de mayo, principios de junio y septiembre ofrecen mejor equilibrio entre clima y servicios. Julio y agosto se desaconsejan por calor, viento meltemi y alta demanda; octubre tiene menos frecuencias. Referencias de temporada: https://discovercyclades.gr/en/best-time-to-visit; horarios y cierres: https://cyclades.culture.gov.gr/en/hours-prices/; demanda y precios relativos: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. No son pronósticos ni cotizaciones.",
     "months": {
       "10": {
         "status": "conditional",
-        "description": "22 °C / 17 °C. Creta y Rodas aún templadas; menos luz, más lluvia y reducción progresiva de servicios."
+        "description": "23 °C / 17 °C. Unas 11 h de luz. Creta y Rodas templadas; más lluvia, menor demanda y reducción de frecuencias en Cícladas."
       },
       "11": {
         "status": "avoid",
-        "description": "19 °C / 14 °C. Mayor lluvia y reducción de servicios insulares; conexiones y excursiones inciertas."
+        "description": "19 °C / 14 °C. Unas 10 h de luz. Lluvia creciente, baja demanda, horarios de invierno y pocas excursiones insulares."
       },
       "12": {
         "status": "avoid",
-        "description": "16 °C / 11 °C. Días cortos, viento y lluvia; escasa oferta de excursiones estacionales."
+        "description": "16 °C / 11 °C. Unas 9,5 h de luz. Lluvia, viento y servicios estacionales escasos; sitios estatales cerrados el 25 y 26."
       },
       "01": {
         "status": "avoid",
-        "description": "14 °C / 10 °C. Invierno húmedo y ventoso, poca luz y servicios marítimos estacionales limitados."
+        "description": "14 °C / 9 °C. Unas 10 h de luz. Lluvia, viento y ferris reducidos; baja afluencia, cierre de servicios y de sitios estatales el día 1."
       },
       "02": {
         "status": "avoid",
-        "description": "15 °C / 9 °C. Tiempo variable, mar agitado y menor oferta de excursiones."
+        "description": "15 °C / 9 °C. Unas 11 h de luz. Mar variable, precios generalmente bajos y oferta limitada de excursiones y hoteles."
       },
       "03": {
         "status": "avoid",
-        "description": "16 °C / 10 °C. Primavera temprana, servicios insulares todavía limitados."
+        "description": "16 °C / 10 °C. Unas 12 h de luz. Primavera temprana, baja afluencia y reapertura gradual; sitios estatales cerrados el día 25."
       },
       "04": {
         "status": "conditional",
-        "description": "19 °C / 13 °C. Mejor luz y clima suave; verificar reapertura de excursiones y ferris."
+        "description": "20 °C / 13 °C. Unas 13 h de luz. Clima suave y reapertura de servicios; comprobar Pascua ortodoxa y horarios festivos."
       },
       "05": {
         "status": "recommended",
-        "description": "22 °C / 16 °C. Especialmente favorable a finales de mes; confirmar conexiones y excursiones a Delos."
+        "description": "23 °C / 16 °C. Unas 14 h de luz. Finales de mes favorables para arqueología, menor calor y afluencia; comprobar Delos. Cierre estatal el día 1."
       },
       "06": {
         "status": "recommended",
-        "description": "26 °C / 20 °C. Días largos, calor moderado en Cícladas y buena oferta estacional; viento posible."
+        "description": "27 °C / 20 °C. Unas 14,5 h de luz. Principios de mes favorables, servicios amplios y mayor demanda; posible meltemi."
       },
       "07": {
-        "status": "conditional",
-        "description": "27 °C / 22 °C. Calor, afluencia elevada y meltemi; prever retrasos y sombra."
+        "status": "avoid",
+        "description": "29 °C / 22 °C. Unas 14,5 h de luz. Calor en Atenas y Rodas, meltemi frecuente y alta demanda; precios altos."
       },
       "08": {
         "status": "avoid",
-        "description": "27 °C / 22 °C. Temporada alta, viento intenso y precios elevados; poco conveniente para este recorrido."
+        "description": "29 °C / 22 °C. Unas 13,5 h de luz. Pico de calor, afluencia y precios; meltemi y feriados de agosto presionan el transporte."
       },
       "09": {
         "status": "recommended",
-        "description": "25 °C / 20 °C. Buen equilibrio entre clima y servicios; comprobar conexiones Creta–Rodas y viento."
+        "description": "27 °C / 20 °C. Unas 12,5 h de luz. Calor moderado, servicios turísticos activos y demanda todavía alta. Posible viento meltemi; deja margen entre ferris."
       }
     }
   },
@@ -64,24 +64,3964 @@
     "Naxos",
     "Delos",
     "Míkonos",
-    "Paros",
     "Santorini",
-    "Creta",
-    "Rodas"
+    "La Canea",
+    "Rétino",
+    "Heraclión",
+    "Rodas",
+    "Lindos"
   ],
   "introHighlights": [
+    "Acrópolis",
     "Atenas",
+    "Partenón",
     "Cícladas",
     "Naxos",
+    "Portara",
+    "Kastro",
     "Delos",
     "Míkonos",
     "Paros",
     "Santorini",
+    "Oia",
+    "Akrotiri",
     "Creta",
-    "Cnosos",
-    "Rétino",
     "La Canea",
+    "Rétino",
+    "Cnosos",
+    "Heraclión",
     "Rodas",
     "Lindos"
-  ]
+  ],
+  "start": "2027-09-03",
+  "end": "2027-09-23",
+  "work": 14,
+  "bases": [
+    [
+      "Atenas",
+      2
+    ],
+    [
+      "Naxos",
+      5
+    ],
+    [
+      "Santorini",
+      3
+    ],
+    [
+      "La Canea",
+      2
+    ],
+    [
+      "Heraclión",
+      2
+    ],
+    [
+      "Rodas",
+      3
+    ],
+    [
+      "Atenas",
+      2
+    ]
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-09-03",
+      "title": "Salida desde Ciudad de México",
+      "base": "En vuelo",
+      "places": [],
+      "am": "Preparar pasaporte, documentos y equipaje de mano. Completar el registro en línea cuando se habilite y ajustar los bloques del día a la hora real de salida.",
+      "pm": "Traslado a MEX según la hora real del vuelo, con llegada tres horas antes; si la salida es matutina, adelantar esta actividad.",
+      "night": "Salida internacional y noche a bordo según el billete; la escala europea puede producirse el día siguiente.",
+      "mobility": "• *Aeropuerto:* Consultar terminal en el billete y elegir traslado con margen de tráfico.",
+      "spend": null,
+      "note": "• *Billete:* Contratar una sola reserva con escala protegida y confirmar llegada el 4 de septiembre.\n• *Equipaje:* Comparar franquicia de cabina de todos los aerolíneas que operan los vuelos, no solo la tarifa del primer tramo.",
+      "transportRefs": [
+        "flight-international"
+      ],
+      "headerPlaces": [
+        "Aeropuerto de Ciudad de México (MEX)",
+        "Conexión europea",
+        "Atenas (ATH)"
+      ]
+    },
+    {
+      "n": 2,
+      "date": "2027-09-04",
+      "title": "Llegada a Atenas",
+      "base": "Atenas",
+      "places": [
+        "monastiraki"
+      ],
+      "am": "Continuar el vuelo y la conexión europea; seguir señalización de tránsito y control fronterizo cuando corresponda.",
+      "pm": "Llegada a ATH en el horario que confirme el billete; migración cuando corresponda, equipaje si aplica y metro directo a Monastiraki.",
+      "night": "Registrarte en Attalos, cenar cerca de la plaza y descansar. Paseo breve solo si llegas con energía.",
+      "mobility": "• *Aeropuerto → hotel:* Línea 3 a Monastiraki; X95 a Syntagma si no opera el metro. Taxi autorizado si llegada muy tardía.",
+      "spend": null,
+      "note": "• *Llegada:* No reservar museo ni actividad con hora fija; avisar al hotel si el vuelo llega tarde.\n• *Descanso:* Si llegas muy temprano, confirmar custodia hasta el registro; si llegas tarde, omitir el paseo. No asumir hora de aterrizaje.",
+      "transportRefs": [
+        "flight-international",
+        "ath-arrival"
+      ],
+      "headerPlaces": [
+        "Aeropuerto ATH",
+        "Monastiraki",
+        "Plaka (opcional)"
+      ],
+      "hotel": "athens-first"
+    },
+    {
+      "n": 3,
+      "date": "2027-09-05",
+      "title": "Acrópolis, Museo de la Acrópolis y Plaka",
+      "base": "Atenas",
+      "places": [
+        "acropolis",
+        "acropolis-museum",
+        "plaka-insular"
+      ],
+      "am": "Visitar Acrópolis temprano: Propileos, Partenón, Erecteion y miradores, con pausas y agua.",
+      "pm": "Comer cerca de Makrygianni y recorrer el Museo de la Acrópolis, especialmente cariátides originales y galería del Partenón.",
+      "night": "Pasear por Plaka y Anafiotika si queda energía; cenar y preparar equipaje para el ferry.",
+      "mobility": "• *Recorrido a pie:* Desde Monastiraki, subir a la Acrópolis una sola vez y continuar hacia el museo en Makrygianni; regresar por Plaka sin repetir el recorrido cuesta arriba.",
+      "spend": null,
+      "note": "• *Entradas:* Acrópolis y museo se compran por separado; confirmar franja y cierres por calor. Reservar primero la Acrópolis.\n• *Horarios orientativos:* Acrópolis 09:00–11:30 y museo 13:30–16:00, sujetos a apertura y cupos; evitar repetir la subida.\n• *Plan B:* Si se suspende la entrada a la Acrópolis, visitar el museo si está abierto y consultar una nueva franja para el 22, solo si se conserva el margen del vuelo internacional.",
+      "headerPlaces": [
+        "Acrópolis",
+        "Museo de la Acrópolis",
+        "Plaka"
+      ],
+      "hotel": "athens-first",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Acrópolis",
+          "url": "https://www.google.com/maps/search/?api=1&query=Acropolis%20of%20Athens%20Greece"
+        }
+      ],
+      "noteLinks": [
+        {
+          "label": "Entradas Acrópolis",
+          "url": "https://www.hh.gr/en/destinations/acropolis-of-athens/"
+        },
+        {
+          "label": "Museo de la Acrópolis",
+          "url": "https://www.theacropolismuseum.gr/en/plan-your-visit"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "date": "2027-09-06",
+      "title": "Traslado a Naxos",
+      "base": "Naxos",
+      "places": [
+        "naxos-chora-kastro"
+      ],
+      "am": "Salir hacia El Pireo con margen y embarcar en el ferry convencional si existe salida diurna adecuada; rápido como respaldo.",
+      "pm": "Travesía a Naxos y llegada a Chora según horario definitivo. Contactar al hotel para recogida si está disponible.",
+      "night": "Registro en Hotel Grotta, cena cerca del puerto y descanso; ninguna visita de pago.",
+      "mobility": "• *Hotel → puerto:* Metro línea 1 desde Monastiraki; verificar puerta exacta y llegar al menos una hora antes o según operador. En Naxos, traslado hotelero confirmado o taxi.",
+      "spend": null,
+      "note": "• *Conexión:* No contratar un horario de llegada ni traslado hotelero sin confirmar el ferry del 6.\n• *Embarque:* Comprobar la puerta del Pireo antes de salir del hotel y añadir margen para recorrer el puerto; no confundir hora límite de embarque con salida.",
+      "transportRefs": [
+        "ath-port",
+        "piraeus-naxos"
+      ],
+      "headerPlaces": [
+        "El Pireo",
+        "Puerto de Naxos",
+        "Chora"
+      ],
+      "hotel": "naxos-grotta"
+    },
+    {
+      "n": 5,
+      "date": "2027-09-07",
+      "title": "Portara, Kastro y casco histórico",
+      "base": "Naxos",
+      "places": [
+        "naxos-chora-kastro",
+        "naxos-portara"
+      ],
+      "am": "Recorrer el casco antiguo de Chora y el Kastro veneciano, con calles y patios históricos.",
+      "pm": "Comer y recorrer talleres y callejones. Si está abierta, visitar la exposición arqueológica temporal del antiguo convento de las Ursulinas en Kastro; confirmar si el museo principal ya reabrió.",
+      "night": "Acercarte a Portara con luz de atardecer si hay buen tiempo; cenar en Chora.",
+      "mobility": "• *Casco histórico:* A pie desde Grotta; evitar pendientes repetidas y regresar por calles iluminadas. Portara tiene terreno irregular.",
+      "spend": null,
+      "note": "• *Prioridad:* Casco histórico y Portara; si hay viento fuerte, elegir miradores resguardados.",
+      "headerPlaces": [
+        "Kastro",
+        "Chora",
+        "Portara"
+      ],
+      "hotel": "naxos-grotta",
+      "transportRefs": [],
+      "noteLinks": [
+        {
+          "label": "Museo Arqueológico de Naxos",
+          "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-naxos/"
+        }
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Kastro de Naxos",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kastro%20Naxos%20Greece"
+        },
+        {
+          "label": "Mapa: Portara",
+          "url": "https://www.google.com/maps/search/?api=1&query=Portara%20Naxos%20Greece"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "date": "2027-09-08",
+      "title": "Excursión a Delos y Míkonos",
+      "base": "Naxos",
+      "places": [
+        "delos-leones",
+        "mykonos-molinos",
+        "mykonos-pequena-venecia"
+      ],
+      "am": "Embarcar en excursión combinada desde Chora; visita arqueológica de Delos: santuario de Apolo, Terraza de los Leones y mosaicos accesibles.",
+      "pm": "Continuar a Míkonos: comer, recorrer Pequeña Venecia, molinos y Paraportiani, y regresar al puerto antiguo antes de la hora límite indicada por el operador (salida de referencia 17:00).",
+      "night": "Regreso a Naxos según horario del operador, cena ligera y descanso.",
+      "mobility": "• *Excursión marítima:* Excursión completa en un billete; confirmar muelle de salida y regreso. No contratar ferris independientes ni pagar otra vez transporte incluido.",
+      "spend": null,
+      "note": "• *Viento:* Confirma la excursión 48–72 h antes. El miércoles es la única salida compatible con el horario publicado; el viernes no está garantizado.\n• *Horario de referencia:* Salida alrededor de las 09:00 y regreso a las 19:00. Comprueba muelle y hora límite de embarque.\n• *Cancelación:* Si se suspende, visita Chora o sus pueblos y busca otra excursión confirmada para el 9 o 10. Lleva agua y protección solar; verifica si la entrada de Delos está incluida.",
+      "transportRefs": [
+        "delos-mykonos"
+      ],
+      "headerPlaces": [
+        "Delos",
+        "Míkonos"
+      ],
+      "hotel": "naxos-grotta",
+      "noteLinks": [
+        {
+          "label": "Horario Alexander",
+          "url": "https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html"
+        },
+        {
+          "label": "Recinto arqueológico de Delos",
+          "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-and-museum-of-delos/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "date": "2027-09-09",
+      "title": "Pueblos tradicionales de montaña",
+      "base": "Naxos",
+      "places": [
+        "halki-insular",
+        "apiranthos-insular"
+      ],
+      "am": "Autobús desde Chora hacia Halki; pasear entre casas neoclásicas y comercios tradicionales.",
+      "pm": "Continuar a Apíranthos si los horarios permiten regresar sin prisas; comer y explorar callejones de mármol. Filoti solo como sustituto.",
+      "night": "Regresar a Chora en un servicio confirmado anterior al último autobús y cenar cerca del alojamiento.",
+      "mobility": "• *KTEL Naxos:* Comprobar conexiones y regreso antes de comprar; si no encajan, excursión organizada o un solo pueblo.",
+      "spend": null,
+      "note": "• *Ritmo:* No intentar tres pueblos con conexiones débiles; priorizar Halki y Apíranthos.\n• *Respaldo:* Si no hay enlace directo entre los pueblos, elegir uno o excursión organizada, sin regresar a Chora para iniciar otro recorrido.",
+      "headerPlaces": [
+        "Halki",
+        "Apíranthos"
+      ],
+      "hotel": "naxos-grotta",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "KTEL Naxos",
+          "url": "https://naxosbuses.com/"
+        },
+        {
+          "label": "Mapa: Halki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Halki%20Naxos%20Greece"
+        },
+        {
+          "label": "Mapa: Apíranthos",
+          "url": "https://www.google.com/maps/search/?api=1&query=Apeiranthos%20Naxos%20Greece"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "date": "2027-09-10",
+      "title": "Jornada flexible o Paros opcional",
+      "base": "Naxos",
+      "places": [
+        "naxos-chora-kastro",
+        "parikia-insular",
+        "paros-basilica-insular"
+      ],
+      "am": "Plan principal: recorrer el paseo marítimo de Chora y visitar la exposición arqueológica de las Ursulinas si está abierta y quedó pendiente. Alternativa de día completo: ferry temprano a Paros, solo si Delos ya se visitó y el regreso está asegurado.",
+      "pm": "En Naxos, comer, descansar y preparar el traslado. Si elegiste Paros, visitar Parikia y la basílica de Panagia Ekatontapiliani; regresar al puerto con margen para el ferry de vuelta.",
+      "night": "Cena en Naxos y preparación de equipaje; regresar de Paros antes de la última conexión disponible, sin pernoctar fuera.",
+      "mobility": "• *Plan principal y alternativa:* Plan principal a pie; Paros exige ferry de ida y vuelta confirmado y margen. No depender del último barco disponible.",
+      "spend": null,
+      "note": "• *Prioridad:* Proteger el ferry a Santorini; Paros queda fuera del costo principal y se cancela ante incertidumbre marítima.\n• *Decisión:* Elegir el plan antes de salir del hotel; no añadir Paros a una mañana completa en Naxos.",
+      "headerPlaces": [
+        "Chora",
+        "Paros (opcional)"
+      ],
+      "hotel": "naxos-grotta",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        }
+      ],
+      "optionalPlaces": [
+        "parikia-insular",
+        "paros-basilica-insular"
+      ]
+    },
+    {
+      "n": 9,
+      "date": "2027-09-11",
+      "title": "Traslado a Santorini y miradores de Fira",
+      "base": "Santorini",
+      "places": [
+        "fira-insular"
+      ],
+      "am": "Salir hacia el puerto para el ferry rápido matutino de referencia 10:35–11:55 vía Ios; confirmar salida y embarcar con margen. Alternativa publicada 14:00–15:05, sujeta a confirmación.",
+      "pm": "Al llegar a Athinios, tomar KTEL a Fira o traslado compartido. Si llegas antes de la entrada al hotel, confirmar custodia de equipaje y comer antes del registro; si utilizas el ferry de la tarde, ajustar el programa.",
+      "night": "Paseo por miradores de Fira si queda luz y energía; cena cerca del hotel.",
+      "mobility": "• *Grotta → puerto:* Consultar traslado; Athinios → Fira en KTEL si coincide con llegada. Evitar puerto antiguo y teleférico.",
+      "spend": null,
+      "note": "• *Ferry:* Preferir convencional solo si se publica una salida diurna adecuada; no reservar actividades rígidas.\n• *Retraso:* Si el ferry se cancela, consultar reubicación con el operador y avisar a Antonia; no pagar otro transporte hasta confirmar su viabilidad.",
+      "transportRefs": [
+        "naxos-santorini",
+        "athinios-fira"
+      ],
+      "headerPlaces": [
+        "Puerto de Naxos",
+        "Athinios",
+        "Fira"
+      ],
+      "hotel": "santorini-antonia"
+    },
+    {
+      "n": 10,
+      "date": "2027-09-12",
+      "title": "Oia, Imerovigli y la caldera",
+      "base": "Santorini",
+      "places": [
+        "oia-insular",
+        "imerovigli-caldera",
+        "fira-insular"
+      ],
+      "am": "Autobús desde Fira a Oia temprano para contemplar las casas blancas, cúpulas y miradores de la caldera.",
+      "pm": "Desde Oia, bajar en Imerovigli únicamente si el servicio permite esa parada; de lo contrario regresar a Fira y tomar un autobús local o caminar un tramo corto según energía. Evitar descenso a Skaros.",
+      "night": "Regresar a Fira antes del último autobús, si corresponde; contemplar el atardecer desde un mirador cercano al alojamiento y cenar.",
+      "mobility": "• *Autobuses de Santorini:* KTEL con nodo en Fira; verificar paradas y horarios. No realizar la caminata integral Fira–Oia ni depender de un último autobús.",
+      "spend": null,
+      "note": "• *Calor:* Recorrer Oia temprano y evitar escaleras innecesarias; si hay saturación, elegir un mirador alternativo.",
+      "headerPlaces": [
+        "Oia",
+        "Imerovigli",
+        "Fira"
+      ],
+      "hotel": "santorini-antonia",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Mapa: Oia",
+          "url": "https://www.google.com/maps/search/?api=1&query=Oia%20Santorini%20Greece"
+        },
+        {
+          "label": "Mapa: Imerovigli",
+          "url": "https://www.google.com/maps/search/?api=1&query=Imerovigli%20Santorini%20Greece"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "date": "2027-09-13",
+      "title": "Akrotiri y patrimonio de Thera",
+      "base": "Santorini",
+      "places": [
+        "akrotiri-insular",
+        "thera-museo-fresco"
+      ],
+      "am": "Tomar el autobús a Akrotiri con margen para el horario orientativo; visitar las estructuras de la ciudad prehistórica bajo cubierta.",
+      "pm": "Regresar a Fira antes del cierre del Museo de la Prehistoria de Thera; contemplar frescos y piezas de Akrotiri. Prever refrigerio si la comida debe esperar al cierre.",
+      "night": "Cena tranquila y preparar equipaje para Creta.",
+      "mobility": "• *Autobús a Akrotiri:* KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja.",
+      "spend": null,
+      "note": "• *Lunes:* Referencia de cierre 15:30 para ambos recintos. Si no encajan, anticipar el museo al domingo 12 y dejar Akrotiri para el lunes, si ambos horarios lo permiten; no confundir el museo prehistórico con el arqueológico.\n• *Horario orientativo:* Akrotiri 08:30–10:30 y museo 12:00–14:00; son ventanas de visita, no horarios de transporte ni reservas. Confirmar última entrada.",
+      "headerPlaces": [
+        "Akrotiri",
+        "Museo de la Prehistoria de Thera"
+      ],
+      "hotel": "santorini-antonia",
+      "transportRefs": [],
+      "mobilityLinks": [],
+      "noteLinks": [
+        {
+          "label": "Akrotiri",
+          "url": "https://www.hh.gr/en/destinations/akrotiri-thera/"
+        },
+        {
+          "label": "Museo de la Prehistoria de Thera",
+          "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "date": "2027-09-14",
+      "title": "Ferry a Heraclión y traslado a La Canea",
+      "base": "La Canea",
+      "places": [
+        "chania-puerto-veneciano"
+      ],
+      "am": "Desayunar, dejar habitación y disponer de tiempo cerca del hotel sin excursiones; custodiar equipaje hasta salida.",
+      "pm": "Ir a Athinios con margen; ferry a Heraclión, referencia publicada 15:45–17:25, pendiente reconfirmar. Desembarcar y dirigirte a estación A.",
+      "night": "Autobús hacia La Canea si hay salida viable desde las 19:00; registro tardío en Arkadi y cena sencilla.",
+      "mobility": "• *Fira → Athinios:* KTEL o traslado cotizado. Puerto Heraclión → estación A; autobús separado del ferry, 95 minutos de margen previsto. Hotel cerca de estación KTEL.\n• *Conexión en Creta:* Verificar la última salida antes de embarcar en Santorini. Si el ferry se retrasa, recalcular el margen real en lugar de dar por segura una salida a las 19:00.",
+      "spend": null,
+      "note": "• *Plan B:* Traslado compartido o privado cotizado; pernocta excepcional en Heraclión solo si no hay conexión segura. Avisar a Arkadi.\n• *Equipaje:* Confirmar custodia en Antonia tras dejar la habitación y recepción tardía en Arkadi; llevar agua y una comida ligera para el trayecto.\n• *Respaldo marítimo:* Rétino solo sustituye a Heraclión si el ferry del 14 y su conexión completa a La Canea están confirmados antes de comprar; no sumar ambos itinerarios.",
+      "transportRefs": [
+        "fira-athinios",
+        "santorini-heraklion",
+        "heraklion-chania"
+      ],
+      "headerPlaces": [
+        "Athinios",
+        "Puerto de Heraclión",
+        "La Canea"
+      ],
+      "hotel": "chania-arkadi"
+    },
+    {
+      "n": 13,
+      "date": "2027-09-15",
+      "title": "Puerto veneciano y casco histórico de La Canea",
+      "base": "La Canea",
+      "places": [
+        "chania-puerto-veneciano",
+        "chania-museo-insular"
+      ],
+      "am": "Recorrer casco antiguo, barrio de Topanas, puerto veneciano y exterior de la mezquita de los Jenízaros.",
+      "pm": "Comer en el centro. Si el museo está abierto y hay energía, visitar el Museo Arqueológico de La Canea en Halepa y regresar; de lo contrario, continuar por Splantzia y el mercado o plazas accesibles.",
+      "night": "Paseo por el puerto y cena cretense cerca del hotel.",
+      "mobility": "• *Casco histórico y Halepa:* Casco a pie; autobús urbano hacia Halepa si visitas el museo. Evitar caminar todo el rompeolas si hace calor.",
+      "spend": null,
+      "note": "• *Prioridad:* Centro histórico; museo opcional según apertura y exposición del mosaico de Dioniso y Ariadna.",
+      "headerPlaces": [
+        "Puerto veneciano",
+        "Casco antiguo de La Canea",
+        "Museo Arqueológico (opcional)"
+      ],
+      "hotel": "chania-arkadi",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: puerto veneciano",
+          "url": "https://www.google.com/maps/search/?api=1&query=Old%20Venetian%20Harbor%20Chania%20Greece"
+        }
+      ],
+      "noteLinks": [
+        {
+          "label": "Museo Arqueológico de La Canea",
+          "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c161/archaeological-museum-of-chania"
+        }
+      ],
+      "optionalPlaces": [
+        "chania-museo-insular"
+      ]
+    },
+    {
+      "n": 14,
+      "date": "2027-09-16",
+      "title": "Rétino (condicionado) y traslado a Heraclión",
+      "base": "Heraclión",
+      "places": [
+        "rethymno-puerto-veneciano",
+        "rethymno-fortezza-insular"
+      ],
+      "am": "Salir de Arkadi hacia KTEL; detenerte en Rétino solo si custodia de equipaje y siguiente autobús están confirmados.",
+      "pm": "Si hay custodia confirmada, recorrer el puerto veneciano y visitar Fortezza solo si queda margen; recuperar equipaje y tomar el autobús a Heraclión. Si viajas directo, registrarte en Kastro o dejar equipaje y pasear por el centro.",
+      "night": "Cenar cerca de la plaza de los Leones y descansar; evitar añadir otra visita de pago.",
+      "mobility": "• *Autobuses interurbanos:* KTEL La Canea–Rétino y Rétino–Heraclión con billetes separados; directo si no se confirma custodia. No presupuestar ambas alternativas.",
+      "spend": null,
+      "note": "• *Equipaje:* Confirma custodia en la oficina KTEL de Rétino (+30 28310 22785); la consigna publicada corresponde a La Canea. Si no hay custodia, viaja directo.\n• *Margen:* Confirma un autobús posterior de respaldo hacia Heraclión y avisa al hotel si cambia la llegada.",
+      "transportRefs": [
+        "chania-heraklion"
+      ],
+      "headerPlaces": [
+        "Rétino (condicionado)",
+        "Fortezza (opcional)",
+        "Heraclión"
+      ],
+      "hotel": "heraklion-kastro",
+      "mobilityLinks": [
+        {
+          "label": "Contacto KTEL Rétino",
+          "url": "https://e-ktel.com/en/news/2-uncategorised/19-contact"
+        },
+        {
+          "label": "Mapa: estación KTEL Rétino",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20bus%20station%20Rethymno%20Greece"
+        }
+      ],
+      "optionalPlaces": [
+        "rethymno-puerto-veneciano",
+        "rethymno-fortezza-insular"
+      ]
+    },
+    {
+      "n": 15,
+      "date": "2027-09-17",
+      "title": "Cnosos y Museo Arqueológico",
+      "base": "Heraclión",
+      "places": [
+        "knossos-insular",
+        "heraklion-disco-festos"
+      ],
+      "am": "Autobús a Cnosos temprano; recorrer el palacio, salón del trono y reconstrucciones de Arthur Evans.",
+      "pm": "Regresar a Heraclión, comer y visitar el Museo Arqueológico: disco de Festos, figurillas de las diosas de las serpientes y fresco del salto del toro, según exposición.",
+      "night": "Cena en el centro y preparar equipaje para el vuelo.",
+      "mobility": "• *Autobús a Cnosos:* Autobús urbano hacia Cnosos ida y vuelta; museo y hotel a pie en el centro. Confirmar parada y horario de regreso.",
+      "spend": null,
+      "note": "• *Entradas:* Verificar franjas de ambos recintos y si existe tarifa combinada vigente; evitar calor y reservar pausa.\n• *Horarios orientativos:* Cnosos 08:30–11:30 y museo 13:00–16:00, sujetos a apertura y disponibilidad.",
+      "headerPlaces": [
+        "Cnosos",
+        "Museo Arqueológico de Heraclión"
+      ],
+      "hotel": "heraklion-kastro",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Autobuses urbanos",
+          "url": "https://astiko-irakleiou.gr/en/"
+        }
+      ],
+      "noteLinks": [
+        {
+          "label": "Cnosos",
+          "url": "https://www.hh.gr/en/destinations/knossos/"
+        },
+        {
+          "label": "Museo Arqueológico",
+          "url": "https://www.heraklionmuseum.gr/en/visit-us/"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "date": "2027-09-18",
+      "title": "Traslado aéreo a Rodas",
+      "base": "Rodas",
+      "places": [],
+      "am": "Dejar Kastro y trasladarte a HER según la hora real de salida; llegar al menos dos horas antes o según el operador. Si el vuelo sale más tarde, conservar equipaje bajo custodia y evitar excursiones.",
+      "pm": "Vuelo directo a Rodas si opera; si no, conexión vía Atenas en un único billete protegido. Mantener toda la jornada libre.",
+      "night": "Traslado desde RHO, registro en Angela Downtown y cena cerca del hotel si el horario lo permite.",
+      "mobility": "• *Aeropuertos:* Autobús urbano a HER y RODA desde RHO si encajan; taxi autorizado para horarios extremos. No comprar dos vuelos independientes.",
+      "spend": null,
+      "note": "• *Conexión crítica:* Validar antes de comprar internacionales; si no hay directo ni escala viable, revisar ruta. No añadir visitas.\n• *Vuelo con escala:* Comprobar conexión protegida en una sola reserva, equipaje incluido y llegada a Rodas el mismo día; avisar a Angela si hay retraso.",
+      "transportRefs": [
+        "her-center-airport",
+        "heraklion-rhodes",
+        "rho-airport-center"
+      ],
+      "headerPlaces": [
+        "Aeropuerto HER",
+        "Aeropuerto RHO",
+        "Rodas"
+      ],
+      "hotel": "rhodes-angela"
+    },
+    {
+      "n": 17,
+      "date": "2027-09-19",
+      "title": "Ciudad medieval y puerto de Mandraki",
+      "base": "Rodas",
+      "places": [
+        "rhodes-palace-insular",
+        "rhodes-knights-insular",
+        "rhodes-mandraki-insular",
+        "rhodes-museo-insular"
+      ],
+      "am": "Entrar a la ciudad medieval y visitar Palacio del Gran Maestre y Calle de los Caballeros.",
+      "pm": "Comer en el casco y recorrer plazas y murallas exteriores; Museo Arqueológico solo si hay tiempo y está abierto.",
+      "night": "Pasear por Mandraki y sus molinos, cenar cerca del hotel.",
+      "mobility": "• *Recorrido a pie:* Recorrido a pie desde Angela Downtown; regresar por accesos cómodos al casco. Pausas por pavimento irregular.",
+      "spend": null,
+      "note": "• *Patrimonio:* Palacio reconstruido en el siglo XX; ubicación exacta del Coloso no demostrada. Confirmar apertura dominical.\n• *Horario orientativo:* Palacio 09:00–11:00; si el domingo no abre, intercambiar la jornada completa con Lindos solo tras confirmar ambas aperturas y cambiar transporte y entradas conjuntamente.",
+      "headerPlaces": [
+        "Palacio del Gran Maestre",
+        "Calle de los Caballeros",
+        "Mandraki"
+      ],
+      "hotel": "rhodes-angela",
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Mandraki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mandraki%20Harbor%20Rhodes%20Greece"
+        }
+      ],
+      "noteLinks": [
+        {
+          "label": "Palacio del Gran Maestre",
+          "url": "https://www.hh.gr/en/destinations/palace-of-the-grand-master/"
+        }
+      ],
+      "optionalPlaces": [
+        "rhodes-museo-insular"
+      ]
+    },
+    {
+      "n": 18,
+      "date": "2027-09-20",
+      "title": "Lindos y su acrópolis",
+      "base": "Rodas",
+      "places": [
+        "lindos-insular",
+        "lindos-templo-insular"
+      ],
+      "am": "Autobús temprano a Lindos; si la subida es segura, visitar primero la acrópolis antes de las horas de mayor calor. Después, recorrer el pueblo.",
+      "pm": "Comer en el pueblo, contemplar miradores y regresar a Rodas en un autobús confirmado anterior al último servicio.",
+      "night": "Cena en Rodas y preparar equipaje para vuelo del día siguiente.",
+      "mobility": "• *Autobús a Lindos:* KTEL ida y vuelta; verificar parada en Lindos y recorrido a pie desde ella. Evitar taxi o excursión con baño salvo necesidad.",
+      "spend": null,
+      "note": "• *Escaleras:* Templo de Atenea Lindia es prioridad si subida segura; pueblo y miradores constituyen alternativa completa.\n• *Horario orientativo:* Acrópolis 09:30–11:30 si el autobús y la entrada lo permiten.",
+      "transportRefs": [
+        "rhodes-lindos"
+      ],
+      "headerPlaces": [
+        "Lindos",
+        "Acrópolis de Lindos"
+      ],
+      "hotel": "rhodes-angela",
+      "mobilityLinks": [
+        {
+          "label": "KTEL Rodas",
+          "url": "https://www.ktelrodou.gr/en/"
+        }
+      ],
+      "noteLinks": [
+        {
+          "label": "Acrópolis de Lindos",
+          "url": "https://www.hh.gr/en/destinations/lindos/"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "date": "2027-09-21",
+      "title": "Vuelo a Atenas y descanso",
+      "base": "Atenas",
+      "places": [
+        "monastiraki"
+      ],
+      "am": "Dejar Angela Downtown y trasladarte a RHO según horario real del vuelo, con margen de dos horas o el que exija el operador.",
+      "pm": "Vuelo directo a Atenas, metro línea 3 a Monastiraki y registro en Attalos.",
+      "night": "Cena cerca del hotel y descanso; sin entradas con franja.",
+      "mobility": "• *Aeropuertos:* RODA o taxi a RHO; metro directo ATH–Monastiraki. Billete redondo de aeropuerto si también se utiliza metro el 23; contabilizarlo una vez.",
+      "spend": null,
+      "note": "• *Margen:* Conservar dos noches en Atenas, no mover el vuelo insular al día internacional.\n• *Cancelación:* Solicitar reubicación para el 21 o 22 y avisar a Attalos. Si se pierde el margen, priorizar el retorno a Atenas por encima de cualquier visita.",
+      "transportRefs": [
+        "rho-center-airport",
+        "rhodes-athens",
+        "ath-return-center"
+      ],
+      "headerPlaces": [
+        "Aeropuerto RHO",
+        "Atenas",
+        "Monastiraki"
+      ],
+      "hotel": "athens-final"
+    },
+    {
+      "n": 20,
+      "date": "2027-09-22",
+      "title": "Margen de seguridad y patrimonio de Atenas",
+      "base": "Atenas",
+      "places": [
+        "agora-insular",
+        "national-archaeological-athens"
+      ],
+      "am": "Si llegaste sin incidencias, recorrer el Ágora Antigua y templo de Hefesto; alternativa Museo Arqueológico Nacional, no ambos por obligación. Si la Acrópolis del día 3 quedó pendiente, priorizarla sobre ambos.",
+      "pm": "Comer en el centro, compras pequeñas o paseo por Monastiraki y Plaka; preparar maleta.",
+      "night": "Cena temprana, registro en línea y confirmar traslado al aeropuerto.",
+      "mobility": "• *Recorrido urbano:* A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida.",
+      "spend": null,
+      "note": "• *Contingencia:* Si se retrasa el vuelo desde Rodas, dedica el día a regresar a Atenas. No compres entradas no reembolsables antes de asegurar la llegada.",
+      "headerPlaces": [
+        "Ágora Antigua",
+        "Monastiraki",
+        "Museo Arqueológico Nacional (alternativa)"
+      ],
+      "hotel": "athens-final",
+      "transportRefs": [],
+      "optionalPlaces": [
+        "national-archaeological-athens"
+      ],
+      "mobilityLinks": [],
+      "noteLinks": [
+        {
+          "label": "Ágora Antigua",
+          "url": "https://www.hh.gr/en/destinations/ancient-agora-athens/"
+        },
+        {
+          "label": "Museo Arqueológico Nacional",
+          "url": "https://www.namuseum.gr/en/episkepsi/"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "date": "2027-09-23",
+      "title": "Regreso a Ciudad de México",
+      "base": "En vuelo",
+      "places": [],
+      "am": "Dejar Attalos y trasladarte a ATH según hora real del vuelo; llegar tres horas antes, incluso si esto exige salir de madrugada.",
+      "pm": "Vuelo hacia Europa y conexión protegida a MEX según billete; ajustar mañana, tarde y noche a las horas locales efectivas.",
+      "night": "Llegada a México el mismo día solo si el itinerario contratado lo confirma; traslado a casa.",
+      "mobility": "• *Hotel → aeropuerto:* Metro desde Monastiraki si opera; utilizar retorno del billete redondo si procede. X95 o taxi como respaldo.",
+      "spend": null,
+      "note": "• *Billete:* Confirma terminal, equipaje y llegada a México el 23. Si el vuelo solo permite llegar el 24, revisa el calendario antes de comprar.",
+      "transportRefs": [
+        "ath-departure",
+        "flight-international"
+      ],
+      "headerPlaces": [
+        "Aeropuerto ATH",
+        "Conexión europea",
+        "Aeropuerto MEX"
+      ]
+    }
+  ],
+  "budgetPreliminary": {
+    "model": "integrated",
+    "useBudgetRange": true,
+    "marginMXN": 27467.23,
+    "notes": "Estimación para una persona, sin compras: económico $103,000 MXN, recomendado $123,533 MXN y holgado $151,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana y aeropuertos: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro y ETIAS: $2,427 / $2,927 / $3,927; Imprevistos: $6,500 / $6,500 / $9,000. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Paros y museos secundarios quedan fuera. El rango contempla variación de vuelos, hoteles, ferris, comidas y conexiones; el fondo para taxis está en movilidad, no en imprevistos generales. Comprar metro redondo si ambos traslados finales se hacen en metro ahorra 2 € (≈ $43 MXN). Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027."
+  },
+  "sourceNote": "Viaje propuesto del 3 al 23 de septiembre de 2027: 21 días, 19 noches y 14 días laborales estimados, descontando el 16 de septiembre. Depende de vuelos que lleguen a Atenas el 4 y a México el 23, y de las conexiones insulares. Paros es opcional. No hay reservas ni tarifas confirmadas.",
+  "mapPoints": [
+    {
+      "name": "Atenas",
+      "localName": "Αθήνα",
+      "coords": [
+        37.9756,
+        23.7348
+      ],
+      "kind": "Dos noches al inicio y dos al final",
+      "optional": false,
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Naxos",
+      "localName": "Νάξος",
+      "coords": [
+        37.1021,
+        25.37611
+      ],
+      "kind": "Alojamiento en Chora; pueblos de montaña y excursiones marítimas",
+      "optional": false,
+      "base": true,
+      "order": 2
+    },
+    {
+      "name": "Delos",
+      "localName": "Δήλος",
+      "coords": [
+        37.39909,
+        25.26694
+      ],
+      "kind": "Excursión arqueológica desde Naxos",
+      "optional": false,
+      "base": false,
+      "order": 3
+    },
+    {
+      "name": "Míkonos",
+      "localName": "Μύκονος",
+      "coords": [
+        37.44529,
+        25.32872
+      ],
+      "kind": "Excursión combinada con Delos desde Naxos",
+      "optional": false,
+      "base": false,
+      "order": 4
+    },
+    {
+      "name": "Paros",
+      "localName": "Πάρος",
+      "coords": [
+        37.08531,
+        25.15037
+      ],
+      "kind": "Excursión opcional a Parikia desde Naxos",
+      "optional": true,
+      "base": false,
+      "order": 5
+    },
+    {
+      "name": "Santorini",
+      "localName": "Σαντορίνη",
+      "coords": [
+        36.42107,
+        25.43087
+      ],
+      "kind": "Alojamiento en la zona de Fira; caldera y Akrotiri",
+      "optional": false,
+      "base": true,
+      "order": 6
+    },
+    {
+      "name": "La Canea",
+      "localName": "Χανιά",
+      "coords": [
+        35.511236,
+        24.02921
+      ],
+      "kind": "Alojamiento en el oeste de Creta",
+      "optional": false,
+      "base": true,
+      "order": 7
+    },
+    {
+      "name": "Rétino",
+      "localName": "Ρέθυμνο",
+      "coords": [
+        35.36555,
+        24.48232
+      ],
+      "kind": "Parada condicionada a custodia del equipaje",
+      "optional": true,
+      "base": false,
+      "order": 8
+    },
+    {
+      "name": "Heraclión",
+      "localName": "Ηράκλειο",
+      "coords": [
+        35.32787,
+        25.14341
+      ],
+      "kind": "Alojamiento para Cnosos y el Museo Arqueológico",
+      "optional": false,
+      "base": true,
+      "order": 9
+    },
+    {
+      "name": "Rodas",
+      "localName": "Ρόδος",
+      "coords": [
+        36.435564,
+        28.221985
+      ],
+      "kind": "Alojamiento en la ciudad de Rodas",
+      "optional": false,
+      "base": true,
+      "order": 10
+    },
+    {
+      "name": "Lindos",
+      "localName": "Λίνδος",
+      "coords": [
+        36.09102,
+        28.08571
+      ],
+      "kind": "Excursión desde Rodas a la acrópolis",
+      "optional": false,
+      "base": false,
+      "order": 11
+    }
+  ],
+  "experiences": [
+    {
+      "city": "Atenas",
+      "description": "Contempla el Partenón y las cariátides del Museo de la Acrópolis; recorre Plaka y, si queda libre la última jornada, el Ágora Antigua. Prueba el koulouri de sésamo y los loukoumades con miel."
+    },
+    {
+      "city": "Naxos",
+      "description": "Recorre el Kastro veneciano y contempla la Portara; descubre las calles de mármol de Apíranthos y las casas neoclásicas de Halki. Prueba el rosto de cerdo y las patatas locales."
+    },
+    {
+      "city": "Delos",
+      "description": "Explora el santuario de Apolo, la Terraza de los Leones y las casas helenísticas con mosaicos accesibles, vestigios de un importante centro religioso y comercial del Mediterráneo."
+    },
+    {
+      "city": "Míkonos",
+      "description": "Pasea entre los molinos de Kato Mili, las fachadas de Pequeña Venecia y la iglesia de Paraportiani. Prueba la louza, lomo curado tradicional, o el queso picante kopanisti."
+    },
+    {
+      "city": "Paros",
+      "description": "Como excursión opcional, descubre la basílica bizantina de Panagia Ekatontapiliani y las callejuelas de Parikia. Prueba la revithada, un guiso tradicional de garbanzos cocidos lentamente."
+    },
+    {
+      "city": "Santorini",
+      "description": "Contempla la caldera desde Fira, Oia e Imerovigli; descubre las casas prehistóricas de Akrotiri y sus frescos en el museo de Thera. Prueba la fava y los buñuelos de tomate."
+    },
+    {
+      "city": "La Canea",
+      "description": "Recorre el puerto veneciano, la mezquita de los Jenízaros y los barrios antiguos; si hay tiempo, visita el Museo Arqueológico en Halepa. Prueba el boureki de calabacín y patata."
+    },
+    {
+      "city": "Rétino",
+      "description": "Si se confirma la custodia del equipaje, recorre el puerto veneciano y contempla la Fortezza durante la parada hacia Heraclión. Prueba el apaki, cerdo ahumado tradicional."
+    },
+    {
+      "city": "Heraclión",
+      "description": "Explora Cnosos y descubre el disco de Festos, las diosas de las serpientes y el fresco del salto del toro en el Museo Arqueológico. Prueba el dakos cretense."
+    },
+    {
+      "city": "Rodas",
+      "description": "Recorre las fortificaciones medievales, la Calle de los Caballeros y el Palacio del Gran Maestre; continúa hasta Mandraki. Prueba pitaroudia de garbanzo y melekouni, dulce de sésamo y miel."
+    },
+    {
+      "city": "Lindos",
+      "description": "Descubre las casas blancas y los miradores de la bahía de San Pablo; si las condiciones lo permiten, sube a la acrópolis para contemplar el templo de Atenea Lindia."
+    }
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Todos los servicios están sin contratar. Verifica primero las conexiones Creta–Rodas y Santorini–Heraclión–La Canea; después, vuelos internacionales y alojamientos cancelables; finalmente, ferris y entradas. Las ventanas de visita son orientativas, en hora local. Confirma apertura de venta, precio final, equipaje, entradas incluidas, idioma y cancelaciones. Hellenic Heritage permite hasta dos cambios gratuitos de franja, sujetos a disponibilidad, hasta dos horas antes; no implica reembolso. Conserva comprobantes e identificación. Museos independientes y operadores marítimos tienen sus propias condiciones."
+  },
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales · 3–4 y 23 de septiembre",
+          "description": "SIN COMPRAR. Confirmar ida y vuelta MEX–ATH en un billete con escala protegida, llegada el 4 y retorno efectivo a México el 23. Comprobar equipaje de mano y condiciones de cambio. Antes de comprar, validar que Creta–Rodas y los ferris permiten mantener el calendario.",
+          "links": [
+            {
+              "label": "Air France México",
+              "url": "https://wwws.airfrance.com.mx/"
+            },
+            {
+              "label": "Lufthansa",
+              "url": "https://www.lufthansa.com/mx/es/homepage"
+            },
+            {
+              "label": "KLM México",
+              "url": "https://www.klm.com.mx/"
+            }
+          ]
+        },
+        {
+          "title": "Conexión Creta–Rodas · sábado 18 de septiembre",
+          "description": "SIN COMPRAR. Comprobar primero vuelo directo HER–RHO; si no opera, buscar conexión vía ATH en un solo billete. Reservar toda la jornada. No usar una conexión comercializada como prueba de vuelo directo. Si ambas opciones resultan inviables, revisar ruta antes de comprar vuelos internacionales.",
+          "links": [
+            {
+              "label": "Aegean",
+              "url": "https://en.aegeanair.com/"
+            },
+            {
+              "label": "SKY express",
+              "url": "https://www.skyexpress.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Ferris y llegada a Creta · 6, 11 y 14 de septiembre",
+          "description": "SIN COMPRAR. Verificar Atenas–Naxos el 6, Naxos–Santorini el 11 y Santorini–Heraclión el 14. Priorizar buques grandes cuando sea viable y comparar horarios, puertos, equipaje y reembolso. El 14 confirmar autobús a La Canea con margen; respaldo traslado privado cotizado o pernocta excepcional. No asumir conexión protegida entre ferry y autobús. Para el 11 hay ferris rápidos publicados; convencional pendiente de calendario. Para el 14, evaluar Rétino solo si se confirma conexión completa y ahorro. Buscar KTEL desde 19:00 si el ferry llega 17:25.",
+          "links": [
+            {
+              "label": "SeaJets",
+              "url": "https://www.seajets.com/"
+            },
+            {
+              "label": "Blue Star Ferries",
+              "url": "https://www.bluestarferries.com/en-gb"
+            },
+            {
+              "label": "KTEL Heraclión–Lasithi",
+              "url": "https://www.ktelherlas.gr/en/"
+            }
+          ]
+        },
+        {
+          "title": "Alojamientos · 4–23 de septiembre",
+          "description": "SIN RESERVAR. Siete alojamientos, 19 noches: Atenas 2+2, Naxos 5, Santorini 3, La Canea 2, Heraclión 2 y Rodas 3. Habitación privada, cancelación flexible y recepción tardía en La Canea y Atenas. Confirmar plazo de cancelación y acceso al transporte público.",
+          "links": []
+        },
+        {
+          "title": "Rodas–Atenas · martes 21 de septiembre",
+          "description": "SIN COMPRAR. Preferir vuelo directo durante el día; conservar dos noches en Atenas antes del regreso internacional. Confirmar equipaje y cambios. No trasladar este vuelo al día 23 para ahorrar una noche.",
+          "links": [
+            {
+              "label": "Aegean",
+              "url": "https://en.aegeanair.com/"
+            },
+            {
+              "label": "SKY express",
+              "url": "https://www.skyexpress.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Acrópolis · domingo 5 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:00–11:30, entrada con franja; llegar 30 min antes. Confirmar horario 2027 y disponibilidad. Si cierra por calor o se agota la franja, cambiar por el museo o utilizar el miércoles 22 si se conserva el margen. No confundir con entrada al museo.",
+          "links": [
+            {
+              "label": "Acrópolis oficial",
+              "url": "https://www.hh.gr/en/destinations/acropolis-of-athens/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            },
+            {
+              "label": "Condiciones",
+              "url": "https://www.hh.gr/en/terms/"
+            }
+          ]
+        },
+        {
+          "title": "Delos y Míkonos · miércoles 8 de septiembre",
+          "description": "SIN RESERVAR. Excursión de día completo desde Naxos, salida de referencia 09:00. Confirma muelle, regreso, idioma, entrada arqueológica y cancelación por viento. El miércoles 8 es la única salida compatible con el patrón publicado; el viernes 10 no está garantizado. Si se cancela, busca otra excursión confirmada y renuncia primero a Paros. No compres la entrada de Delos por separado hasta verificar si está incluida.",
+          "links": [
+            {
+              "label": "Alexander Boat",
+              "url": "https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html"
+            },
+            {
+              "label": "Cycladic Cruises",
+              "url": "https://www.cycladicruises.gr/en/routes-delos-mykonos"
+            },
+            {
+              "label": "Recinto y museo de Delos",
+              "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-and-museum-of-delos/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "Museo de la Acrópolis · domingo 5 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 13:30–16:00 después de la Acrópolis y comida. Horario dominical de verano publicado hasta las 20:00; confirmar 2027. Entrada independiente. Si cambia la visita arqueológica, intercambiar el orden o utilizar el 22.",
+          "links": [
+            {
+              "label": "Museo oficial",
+              "url": "https://www.theacropolismuseum.gr/en/plan-your-visit"
+            }
+          ]
+        },
+        {
+          "title": "Akrotiri y Museo de la Prehistoria de Thera · lunes 13 de septiembre",
+          "description": "SIN COMPRAR. Ambos tienen horario de referencia 08:30–15:30 el lunes; el museo cierra los martes. Priorizar Akrotiri 08:30–10:30 y museo en Fira 12:00–14:00, dejando margen de autobús y última entrada. No confundir el museo prehistórico con el Museo Arqueológico de Thera, que cierra los lunes. Si no encajan los dos, intercambiar parte del domingo 12. Confirmar entradas individuales y horarios 2027.",
+          "links": [
+            {
+              "label": "Akrotiri",
+              "url": "https://www.hh.gr/en/destinations/akrotiri-thera/"
+            },
+            {
+              "label": "Museo de la Prehistoria de Thera",
+              "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/"
+            },
+            {
+              "label": "Horarios de las Cícladas",
+              "url": "https://cyclades.culture.gov.gr/en/hours-prices/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Cnosos y Museo Arqueológico de Heraclión · viernes 17 de septiembre",
+          "description": "SIN COMPRAR. Objetivo Cnosos 08:30–11:30 y museo 13:00–16:00. Verificar horarios y franjas, tiempo de autobús, entradas independientes o combinación vigente; no dar por hecho pase conjunto. Si hay cierre parcial, priorizar museo y conservar visita al palacio si reabre.",
+          "links": [
+            {
+              "label": "Cnosos",
+              "url": "https://www.hh.gr/en/destinations/knossos/"
+            },
+            {
+              "label": "Museo oficial",
+              "url": "https://www.heraklionmuseum.gr/en/visit-us/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Palacio del Gran Maestre · domingo 19 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:00–11:00; confirmar horario dominical, entrada y acceso a dependencias o murallas. Si no abre, intercambiar con Lindos el lunes 20, previa verificación de ambos horarios. Museo Arqueológico de Rodas solo si queda tiempo.",
+          "links": [
+            {
+              "label": "Palacio oficial",
+              "url": "https://www.hh.gr/en/destinations/palace-of-the-grand-master/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Acrópolis de Lindos · lunes 20 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:30–11:30, ajustar al autobús desde Rodas. Confirmar horario de segunda mitad de septiembre, franja y última entrada. Hay pendientes y escalones expuestos al sol; si el calor o el cansancio impiden subir, conservar pueblo y miradores. Evitar excursión con baño obligatorio.",
+          "links": [
+            {
+              "label": "Lindos oficial",
+              "url": "https://www.hh.gr/en/destinations/lindos/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Pueblos de Naxos · jueves 9 de septiembre",
+          "description": "SIN RESERVAR. Comparar autobús y excursión organizada que priorice Halki y Apíranthos; Filoti solo si encaja. Confirmar transporte de regreso, idioma y duración. No contratar antes de asegurar Delos.",
+          "links": [
+            {
+              "label": "KTEL Naxos",
+              "url": "https://naxosbuses.com/"
+            }
+          ]
+        },
+        {
+          "title": "Paros · viernes 10 de septiembre (opcional)",
+          "description": "SIN COMPRAR. Alternativa de día completo si Delos ya se visitó y el mar permite regresar con margen. Prioriza Parikia y su basílica; Naoussa o Lefkes solo si sobra tiempo. No depende del último ferry ni forma parte del presupuesto principal.",
+          "links": [
+            {
+              "label": "Blue Star Ferries",
+              "url": "https://www.bluestarferries.com/en-gb"
+            },
+            {
+              "label": "SeaJets",
+              "url": "https://www.seajets.com/"
+            }
+          ]
+        },
+        {
+          "title": "La Canea y Rétino · 15–16 de septiembre",
+          "description": "SIN COMPRAR. Museo Arqueológico de La Canea el 15 solo si cabe en la jornada, considerando traslado a Halepa. Fortezza el 16 solo si hay custodia confirmada de equipaje y conexión a Heraclión. Si no, mantener paseo exterior o traslado directo.",
+          "links": [
+            {
+              "label": "Museo Arqueológico de La Canea",
+              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c161/archaeological-museum-of-chania"
+            },
+            {
+              "label": "Fortezza",
+              "url": "https://www.visitgreece.gr/en/experiences/culture/fortifications/fortezza"
+            }
+          ]
+        },
+        {
+          "title": "Atenas · miércoles 22 de septiembre",
+          "description": "SIN COMPRAR. Mantener la jornada como contingencia del retorno insular. Si queda libre, elegir Ágora Antigua o Museo Arqueológico Nacional; no reservar una entrada rígida antes de asegurar las prioridades del día 5.",
+          "links": [
+            {
+              "label": "Ágora Antigua",
+              "url": "https://www.hh.gr/en/destinations/ancient-agora-athens/"
+            },
+            {
+              "label": "Museo Arqueológico Nacional",
+              "url": "https://www.namuseum.gr/en/episkepsi/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos internacionales · México ↔ Atenas",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Air France",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "CDG",
+                  "operator": "Air France",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "ATH",
+                  "operator": "Air France / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "CDG",
+                  "operator": "Air France / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "MEX",
+                  "operator": "Air France",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                21
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Estimación $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
+        },
+        {
+          "id": "B",
+          "provider": "Lufthansa",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "FRA",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "ATH",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "FRA",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "MEX",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                21
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Estimación $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
+        }
+      ],
+      "links": [
+        {
+          "label": "Air France México",
+          "url": "https://wwws.airfrance.com.mx/"
+        },
+        {
+          "label": "Lufthansa México",
+          "url": "https://www.lufthansa.com/mx/es/homepage"
+        },
+        {
+          "label": "Equipaje Air France",
+          "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
+        }
+      ],
+      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador del vuelo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta."
+    },
+    {
+      "id": "ath-arrival",
+      "type": "bus",
+      "title": "Aeropuerto de Atenas → centro",
+      "day": 2,
+      "selectedOption": "B",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Syntagma",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5,5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Monastiraki",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Preferir metro línea 3 directo a Monastiraki, cerca de Attalos, si opera a la llegada. Billete de aeropuerto sencillo 9 € (≈ $192 MXN), referencia OASA consultada 2 diciembre 2026. X95 a Syntagma es alternativa económica o nocturna; no añadir taxi por defecto."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Aeropuerto de Atenas",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
+        },
+        {
+          "label": "Tarifas y vigencia OASA",
+          "url": "https://www.oasa.gr/en/tickets/prices-of-products/"
+        }
+      ],
+      "ticketGuide": "Billete específico de aeropuerto, validar según modalidad. Taxi autorizado como respaldo si llegada tardía o cansancio; cotizar según zona.",
+      "boardingLocations": [
+        {
+          "name": "Athens International Airport arrivals",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20arrivals%2C%20Greece"
+        },
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Monastiraki Metro Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "ath-port",
+      "type": "train",
+      "title": "Atenas centro → puerto del Pireo",
+      "day": 4,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas centro",
+                  "to": "Pireo",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 1.2,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso. Billete urbano 90 minutos 1,2 € (≈ $26 MXN) (OASA, referencia 2026)."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Puerto del Pireo",
+          "url": "https://www.olp.gr/en/"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
+        }
+      ],
+      "ticketGuide": "Llegar al puerto con margen recomendado de 60 min antes del ferry o el exigido por operador; comprobar puerta, no solo estación.",
+      "boardingLocations": [
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Port of Piraeus",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "piraeus-naxos",
+      "type": "ferry",
+      "title": "Pireo → Naxos",
+      "day": 4,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Pireo",
+                  "to": "Naxos (Chora)",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 60,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no dar por hecho que horario hasta el 5 aplica al 6. Tarifa publicada desde 52,5 € (≈ $1,121 MXN) el 1 diciembre 2026, no cotización del 6 septiembre. Si no se publica una salida diurna compatible, comparar ferry rápido antes de pagar alojamiento no reembolsable."
+        },
+        {
+          "id": "B",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Pireo",
+                  "to": "Naxos (Chora)",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 80,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable. Desde 77,7 € (≈ $1,660 MXN) en la misma referencia; comparar ahorro de tiempo."
+        }
+      ],
+      "links": [
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Horarios de referencia",
+          "url": "https://www.gtp.gr/ferries/piraeusport/naxosport"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Comparativa de tarifas",
+          "url": "https://greekferrytravel.com/piraeus-to-naxos-ferry"
+        }
+      ],
+      "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere registro. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
+      "boardingLocations": [
+        {
+          "name": "Port of Piraeus",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
+        },
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "delos-mykonos",
+      "type": "ferry",
+      "title": "Naxos → Delos → Míkonos → Naxos",
+      "day": 6,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Alexander Boat",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Naxos",
+                  "to": "Naoussa (Paros)",
+                  "operator": "Alexander Boat",
+                  "service": "Escala de recogida",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Naoussa (Paros)",
+                  "to": "Delos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Delos",
+                  "to": "Míkonos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Míkonos",
+                  "to": "Naxos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 75,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia comercial Naxos Island Tours consultada 2 diciembre 2026: lunes, miércoles y domingo, salida 08:45–09:00, escala breve en Naoussa, Delos unas 3 h, Míkonos unas 3,5 h, regreso 18:50–19:00. Adulto 75 € (≈ $1,602 MXN) por excursión, sin entradas, guía ni comidas. Miércoles 8 septiembre encaja en patrón, no confirmación de 2027. La escala en Paros no es una visita turística."
+        }
+      ],
+      "links": [
+        {
+          "label": "Alexander Boat",
+          "url": "https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html"
+        },
+        {
+          "label": "Cycladic Cruises",
+          "url": "https://www.cycladicruises.gr/en/routes-delos-mykonos"
+        },
+        {
+          "label": "Operador en español",
+          "url": "https://alexander-boat.gr/es/"
+        },
+        {
+          "label": "Excursión y tarifa de referencia",
+          "url": "https://naxosislandtours.com/en/tours/boat-tours/delos-mykonos-boat-excursion-from-naxos"
+        }
+      ],
+      "ticketGuide": "Contrata la excursión completa desde el puerto de Chora y confirma muelle, regreso y cancelación por viento. El miércoles 8 es la única salida compatible con el patrón publicado; el viernes 10 no está garantizado. Revisa el pronóstico 48–72 h antes. Si se cancela, busca otra excursión confirmada o prescinde de ella; no añadas una noche ni ferris independientes.",
+      "boardingLocations": [
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        },
+        {
+          "name": "Delos harbour",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Delos%20harbour%2C%20Greece"
+        },
+        {
+          "name": "Mykonos Old Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mykonos%20Old%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "naxos-santorini",
+      "type": "ferry",
+      "title": "Naxos → Santorini",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Naxos (Chora)",
+                  "to": "Santorini (Athinios)",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 75,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "GTP, calendario consultado 2 diciembre 2026: el sábado 11 septiembre 2027 coincide con Olympic Champion Jet 10:35–11:55 vía Ios y Champions League Jet 2 directo 14:00–15:05. Preferir la salida matutina para disponer de margen ante incidencias; confirmar horario y plazas. Tarifa de referencia desde 68,7 € (≈ $1,467 MXN), sin cotización para el viaje."
+        },
+        {
+          "id": "B",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Naxos (Chora)",
+                  "to": "Santorini (Athinios)",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 35,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Convencional desde 31,5 € (≈ $673 MXN), ahorro potencial 37,2 € (≈ $795 MXN) frente a referencia rápida. El horario publicado Blue Star Delos termina el 5 de septiembre; todavía no hay servicio convencional durante el día publicado aplicable al 11. Cambiar solo si aparece una salida conveniente confirmada."
+        }
+      ],
+      "links": [
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "Horarios de referencia",
+          "url": "https://www.gtp.gr/ferries/naxosport/santoriniport"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Comparativa de tarifas",
+          "url": "https://greekferrytravel.com/naxos-to-santorini-ferry"
+        }
+      ],
+      "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere registro. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
+      "boardingLocations": [
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        },
+        {
+          "name": "Athinios Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "athinios-fira",
+      "type": "bus",
+      "title": "Puerto de Athinios → Fira",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Santorini",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Athinios",
+                  "to": "Fira",
+                  "operator": "KTEL Santorini",
+                  "service": "Autobús de puerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 2.7,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Horarios sujetos a llegadas de ferris; no dar por hecho plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2,7 € (≈ $58 MXN) por trayecto."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Tarifas y rutas KTEL",
+          "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
+        },
+        {
+          "label": "Tarifa oficial",
+          "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
+        }
+      ],
+      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
+    },
+    {
+      "id": "fira-athinios",
+      "type": "bus",
+      "title": "Fira → puerto de Athinios",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Santorini",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Fira",
+                  "to": "Athinios",
+                  "operator": "KTEL Santorini",
+                  "service": "Autobús de puerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 2.7,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2,7 € (≈ $58 MXN) por trayecto."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Tarifas y rutas KTEL",
+          "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
+        },
+        {
+          "label": "Tarifa oficial",
+          "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
+        }
+      ],
+      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
+    },
+    {
+      "id": "santorini-heraklion",
+      "type": "ferry",
+      "title": "Santorini → Heraclión",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Santorini (Athinios)",
+                  "to": "Heraclión puerto",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 115,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Horario publicado por Greek Travel Pages, consultado 2 diciembre 2026: Champions League Jet 1, días pares del 14 septiembre al 20 octubre 2027, salida 15:45 y llegada 17:25 (1 h 40 min). El martes 14 septiembre encaja expresamente en ese calendario. Horario publicado, no billete cotizado ni disponibilidad confirmada; puede cambiar. Estimación 100 € (≈ $2,136 MXN)–130 € (≈ $2,777 MXN), sin tarifa confirmada."
+        },
+        {
+          "id": "B",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Santorini (Athinios)",
+                  "to": "Heraclión puerto",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 115,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa solo si opera el día del viaje; no dar por hecho servicio diario ni llegada conveniente."
+        }
+      ],
+      "links": [
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "Corredor de referencia",
+          "url": "https://www.ferries.gr/en/ferry-companies/seajets/route/heraklion-cyclades/"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Calendario publicado 2027",
+          "url": "https://www.gtp.gr/ferries/santoriniport/heraklioport"
+        },
+        {
+          "label": "Alternativa estacional vía Rétino (comparar)",
+          "url": "https://greekferrytravel.com/santorini-to-rethymnon-ferry"
+        }
+      ],
+      "ticketGuide": "Antes de comprar, confirma el autobús a La Canea. Si el ferry llega a las 17:25, busca una salida desde las 19:00 (95 min de margen previsto) y comprueba el último servicio. Son billetes separados, sin conexión garantizada. Llega al puerto al menos una hora antes y lleva identificación y pase de embarque. Alternativa vía Rétino: referencia 17:00–19:20, desde 109,70 € (≈ $2,343 MXN); calendarios 2027 contradictorios. Elige esa ruta solo si se confirma el ferry del 14, el traslado a La Canea y el ahorro total. No sumes ambas rutas.",
+      "boardingLocations": [
+        {
+          "name": "Athinios Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
+        },
+        {
+          "name": "Heraklion Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "heraklion-chania",
+      "type": "bus",
+      "title": "Heraclión → La Canea",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Heraclión estación A",
+                  "to": "La Canea estación KTEL",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 18,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida. Referencia secundaria 2026 para ruta La Canea–Heraclión 17,6 € (≈ $376 MXN); confirmar sentido, tarifa y última salida."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Heraclión",
+          "url": "https://www.ktelherlas.gr/en/"
+        },
+        {
+          "label": "KTEL La Canea–Rétino",
+          "url": "https://www.e-ktel.com/en/"
+        },
+        {
+          "label": "Referencia de corredor",
+          "url": "https://creteislandguide.com/getting-around/"
+        }
+      ],
+      "ticketGuide": "Billete separado del ferry. Llegada marítima publicada 17:25; buscar autobús a partir de 19:00, con margen de 95 minutos para desembarcar y llegar a estación A; verificar última salida y recepción del hotel. No asumir horario 2027. Si no encaja, cotizar traslado compartido o privado y pernocta excepcional como último recurso; avisar al hotel y confirmar cancelación.",
+      "boardingLocations": [
+        {
+          "name": "Heraklion KTEL Bus Station A",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
+        },
+        {
+          "name": "Chania KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "chania-heraklion",
+      "type": "bus",
+      "title": "La Canea → Heraclión · vía Rétino",
+      "day": 14,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "La Canea estación KTEL",
+                  "to": "Rétino estación KTEL",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rétino estación KTEL",
+                  "to": "Heraclión estación A",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 17,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma. Referencia secundaria consultada 2 diciembre 2026: La Canea–Rétino 6,2 € (≈ $132 MXN)–7,8 € (≈ $167 MXN), Rétino–Heraclión alrededor de 9 € (≈ $192 MXN); total 15,2 € (≈ $325 MXN)–16,8 € (≈ $359 MXN)."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "La Canea estación KTEL",
+                  "to": "Heraclión estación A",
+                  "operator": "KTEL",
+                  "service": "Autobús directo",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 18,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio. Referencia secundaria del directo 17,6 € (≈ $376 MXN), no precio del día."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL La Canea–Rétino",
+          "url": "https://www.e-ktel.com/en/"
+        },
+        {
+          "label": "KTEL Heraclión",
+          "url": "https://www.ktelherlas.gr/en/"
+        },
+        {
+          "label": "Consigna de La Canea (no confirma Rétino)",
+          "url": "https://www.e-ktel.com/en/storehouse-services/"
+        },
+        {
+          "label": "Contacto oficina Rétino",
+          "url": "https://e-ktel.com/en/news/2-uncategorised/19-contact"
+        },
+        {
+          "label": "Referencias de tarifas",
+          "url": "https://www.creteimmersion.com/bus/chania-rethymno-heraklion"
+        }
+      ],
+      "ticketGuide": "Seleccionar una alternativa: el precio de A deberá incluir ambos billetes, el de B solo el directo. No sumar las dos opciones. Confirmar equipaje, horarios y custodia en Rétino; no dar por hecho que existe.",
+      "boardingLocations": [
+        {
+          "name": "Chania KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
+        },
+        {
+          "name": "Rethymno KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rethymno%20KTEL%20Bus%20Station%2C%20Greece"
+        },
+        {
+          "name": "Heraklion KTEL Bus Station A",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL."
+    },
+    {
+      "id": "her-center-airport",
+      "type": "bus",
+      "title": "Heraclión centro → aeropuerto HER",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano de Heraclión",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Heraclión centro",
+                  "to": "HER",
+                  "operator": "Autobús urbano de Heraclión",
+                  "service": "Autobús al aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+        }
+      ],
+      "links": [
+        {
+          "label": "Autobuses urbanos Heraclión",
+          "url": "https://astiko-irakleiou.gr/en/"
+        }
+      ],
+      "ticketGuide": "Validar billete y confirmar terminal."
+    },
+    {
+      "id": "heraklion-rhodes",
+      "type": "flight",
+      "title": "Heraclión → Rodas",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SKY express / Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "RHO",
+                  "operator": "SKY express / Aegean",
+                  "service": "Directo sujeto a operación",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 160,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027. Aegean publica oferta desde 54 € (≈ $1,153 MXN) en su página de la ruta y una referencia de 108 € (≈ $2,307 MXN) para 16 mayo 2027 (consulta 2 diciembre 2026, no fecha del viaje). No confundir frecuencias de primavera o invierno con el sábado 18 de septiembre; priorizar vuelo directo con maleta de cabina incluida, no tarifa básica sin equipaje."
+        },
+        {
+          "id": "B",
+          "provider": "Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "ATH",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "ATH",
+                  "to": "RHO",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 190,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado. Estimación de 150 € (≈ $3,204 MXN)–230 € (≈ $4,912 MXN) por reserva con escala, equipaje incluido según tarifa; no cotización."
+        },
+        {
+          "id": "C",
+          "provider": "SKY express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "ATH",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "ATH",
+                  "to": "RHO",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 190,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad. Misma estimación que opción B, comparar billete único."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aegean",
+          "url": "https://en.aegeanair.com/"
+        },
+        {
+          "label": "SKY express",
+          "url": "https://www.skyexpress.gr/en"
+        },
+        {
+          "label": "Referencia ruta directa",
+          "url": "https://www.flightsfrom.com/HER-RHO"
+        },
+        {
+          "label": "Tarifas de referencia Aegean",
+          "url": "https://flights.aegeanair.com/en/flights-from-heraklion-to-rhodes"
+        },
+        {
+          "label": "Calendario comparativo de vuelos",
+          "url": "https://zbordirect.com/en/tools/schedule/HER/RHO"
+        }
+      ],
+      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
+    },
+    {
+      "id": "rho-airport-center",
+      "type": "bus",
+      "title": "Aeropuerto RHO → ciudad de Rodas",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "RODA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "Rodas centro",
+                  "operator": "RODA",
+                  "service": "Autobús de aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto de Rodas · autobuses",
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
+        }
+      ],
+      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje."
+    },
+    {
+      "id": "rhodes-lindos",
+      "type": "bus",
+      "title": "Rodas ↔ Lindos",
+      "day": 18,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Rodas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Rodas estación KTEL",
+                  "to": "Lindos parada",
+                  "operator": "KTEL Rodas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Lindos parada",
+                  "to": "Rodas estación KTEL",
+                  "operator": "KTEL Rodas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 14,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido. Estimación 12 € (≈ $256 MXN)–16 € (≈ $342 MXN) por ambos sentidos, confirmar importe vigente."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Rodas",
+          "url": "https://www.ktelrodou.gr/en/"
+        }
+      ],
+      "ticketGuide": "Confirmar horario de regreso y distancia desde parada hasta acrópolis; billetes ida y vuelta por separado si corresponde.",
+      "boardingLocations": [
+        {
+          "name": "KTEL Rhodes bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Rhodes%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Lindos bus stop",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lindos%20bus%20stop%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "rho-center-airport",
+      "type": "bus",
+      "title": "Rodas centro → aeropuerto RHO",
+      "day": 19,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "RODA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodas centro",
+                  "to": "RHO",
+                  "operator": "RODA",
+                  "service": "Autobús de aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto de Rodas · autobuses",
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
+        }
+      ],
+      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto."
+    },
+    {
+      "id": "rhodes-athens",
+      "type": "flight",
+      "title": "Rodas → Atenas",
+      "day": 19,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "ATH",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 110,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia vuelo directo alrededor de 1 h; preferir durante el día 21 septiembre. Estimación 70 € (≈ $1,495 MXN)–130 € (≈ $2,777 MXN) con equipaje, sin tarifa confirmada."
+        },
+        {
+          "id": "B",
+          "provider": "SKY express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "ATH",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 110,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa directa sujeta a operación. Mismo objetivo de planificación que A."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aegean",
+          "url": "https://en.aegeanair.com/"
+        },
+        {
+          "label": "SKY express",
+          "url": "https://www.skyexpress.gr/en"
+        }
+      ],
+      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios."
+    },
+    {
+      "id": "ath-return-center",
+      "type": "bus",
+      "title": "Aeropuerto ATH → Atenas centro",
+      "day": 19,
+      "selectedOption": "B",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Syntagma",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "X95 a Syntagma, servicio de referencia 24 h, 5,5 € (≈ $117 MXN) por viaje. Comparar caminata al hotel, tráfico y hora de llegada."
+        },
+        {
+          "id": "B",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Monastiraki",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Preferir metro directo a Monastiraki. Si ambos traslados del 21 y 23 se hacen en metro, comprar billete redondo de 16 € (≈ $342 MXN), válido 30 días; contabilizarlo una sola vez. Sencillo 9 € (≈ $192 MXN). Si el vuelo internacional obliga a salir antes del servicio, comprar sencillo y usar X95 o taxi de respaldo. Referencia OASA 2026. Para el presupuesto se utiliza el billete sencillo de 9 € (≈ $192 MXN) por sentido; si ambos traslados se hacen en metro, el redondo permite ahorrar 2 € (≈ $43 MXN)."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Aeropuerto de Atenas",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
+        },
+        {
+          "label": "Tarifas y vigencia OASA",
+          "url": "https://www.oasa.gr/en/tickets/prices-of-products/"
+        }
+      ],
+      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia."
+    },
+    {
+      "id": "ath-departure",
+      "type": "bus",
+      "title": "Atenas centro → aeropuerto",
+      "day": 21,
+      "selectedOption": "B",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Syntagma",
+                  "to": "ATH",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Servicio de referencia 24 h; añadir margen de tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5,5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Monastiraki",
+                  "to": "ATH",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Usar retorno del billete redondo comprado el 21 si corresponde; no añadir otro cargo. Sencillo de referencia 9 € (≈ $192 MXN). Confirmar primer tren y llegar 3 h antes del vuelo; X95 o taxi si no encaja. Para el presupuesto se utiliza el billete sencillo de 9 € (≈ $192 MXN) por sentido; si ambos traslados se hacen en metro, el redondo permite ahorrar 2 € (≈ $43 MXN)."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
+        },
+        {
+          "label": "Tarifas y vigencia OASA",
+          "url": "https://www.oasa.gr/en/tickets/prices-of-products/"
+        }
+      ],
+      "ticketGuide": "Confirmar hora del vuelo; llegar al aeropuerto al menos 3 h antes de salida internacional. Taxi autorizado si el horario no permite transporte público.",
+      "boardingLocations": [
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Athens International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%2C%20Greece"
+        },
+        {
+          "name": "Monastiraki Metro Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    }
+  ],
+  "local": "Atenas: metro y autobús; Monastiraki conecta directamente con el aeropuerto y El Pireo. Naxos: autobuses KTEL desde Chora a Halki y Apíranthos. Delos y Míkonos: excursión combinada y paseos a pie. Paros opcional: ferry a Parikia. Santorini: autobuses desde Fira hacia Oia, Imerovigli, Akrotiri y Athinios. La Canea: casco a pie y autobús a Halepa. Rétino: parada condicionada a custodia del equipaje. Heraclión: autobús urbano a Cnosos. Rodas: RODA al aeropuerto y KTEL a Lindos. Verifica últimas salidas y recurre a taxi cuando el horario o el cansancio lo justifiquen. Los enlaces a aeropuertos y puertos ya tienen tarjetas propias; no sumarlos otra vez. Si usas metro al aeropuerto el 21 y el 23, contabiliza el billete redondo una sola vez.",
+  "ticketNotes": [
+    {
+      "title": "Vuelos · equipaje de mano",
+      "note": "Air France Economy: hasta una maleta de mano según tarifa, más artículo personal (12 kg combinados); Basic puede excluirla. SKY express anuncia 55 × 40 × 23 cm y 8 kg en tarifas elegibles. Lufthansa Economy Basic de corto y medio radio puede excluir la maleta. Comprueba también las condiciones de Aegean y de cada operador efectivo. Objetivo: maleta de hasta 8 kg que cumpla las dimensiones más restrictivas; confirmar si está incluida y si se admite artículo personal."
+    },
+    {
+      "title": "Ferris convencionales y rápidos",
+      "note": "Los ferris convencionales suelen ofrecer más espacio y cubierta; los rápidos ahorran tiempo, pero pueden ser más sensibles al oleaje. Ambos pueden cancelarse. Evita conexiones ajustadas con billetes separados. Confirma identificación, registro, pase de embarque, equipaje y condiciones de cambio. Llega al menos 60 minutos antes o según indique el operador."
+    },
+    {
+      "title": "Autobuses KTEL y OASA",
+      "note": "Cada región tiene su operador. Comprueba terminal, validación del billete, equipaje y última salida. El transporte al aeropuerto tiene tarifas específicas. Las conexiones con billetes separados no están protegidas. En Rétino, confirma custodia en el +30 28310 22785; la consigna publicada es de La Canea."
+    },
+    {
+      "title": "Excursiones y traslados privados",
+      "note": "Confirmar idioma, entradas incluidas, puntos de recogida y regreso, equipaje, cancelaciones por viento y precio final individual; no duplicar el costo de transporte incluido en excursión."
+    },
+    {
+      "title": "Previsión de movilidad y fuentes",
+      "note": "Movilidad estimada: $47,635 MXN, incluidos vuelos internacionales y nacionales, ferris, excursión Delos–Míkonos, autobuses, metro, traslados en México y margen para taxis. Cada servicio se contabiliza una sola vez en Presupuesto. Paros opcional queda fuera. Los importes son referencias del 2 de diciembre de 2026, no cotizaciones de 2027."
+    }
+  ],
+  "exchangeRates": {
+    "EUR": 21.358
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-01",
+    "baseCurrency": "MXN",
+    "description": "Referencia BCE, pesos por euro; no tasa bancaria ni pronóstico.",
+    "sources": {
+      "EUR": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-mxn.en.html"
+    }
+  },
+  "hotels": [
+    {
+      "id": "athens-first",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, Athens 10554",
+      "checkIn": "2027-09-04",
+      "checkOut": "2027-09-06",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136 –$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Monastiraki: metro directo al aeropuerto (línea 3) y El Pireo (línea 1). Solicita habitación interior tranquila y confirma ascensor y salida temprana. Alternativas: Central Athens Hotel y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.centralhotel.gr/"
+        },
+        {
+          "label": "Plaka Hotel",
+          "url": "https://www.plakahotel.gr/plaka-hotel-athens-transportation/"
+        },
+        {
+          "label": "Acceso en metro",
+          "url": "https://www.attaloshotel.com/transportation/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    },
+    {
+      "id": "naxos-grotta",
+      "city": "Naxos",
+      "name": "Hotel Grotta",
+      "address": "7, Grotta Area, Chora, Naxos, 84300",
+      "checkIn": "2027-09-06",
+      "checkOut": "2027-09-11",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 85–125 € (≈ $1,815 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Chora facilita ferris y excursiones. Confirma traslado gratuito al puerto, desayuno y acceso sin escaleras; el hotel está en una ladera. Alternativas: Adriani Hotel, cerca del puerto, y Saint George Hotel, más orientado a playa. Evita suplementos por vista.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.hotelgrotta.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.naxos.gr/adriani-hotel/?lang=en"
+        },
+        {
+          "label": "Traslados y servicios",
+          "url": "https://grotta.gr/naxos-hotels.php"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Grotta%207%2C%20Grotta%20Area%2C%20Chora%2C%20Naxos%2C%2084300%2C%20Grecia"
+    },
+    {
+      "id": "santorini-antonia",
+      "city": "Santorini",
+      "name": "Antonia Hotel",
+      "address": "Fira Town Center, Santorini, 84700",
+      "checkIn": "2027-09-11",
+      "checkOut": "2027-09-14",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 95–155 € (≈ $2,029 –$3,310 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Centro de Fira, a 200 m de la estación de autobuses según el hotel. Confirma acceso sin escaleras y traslado a Athinios. Alternativas: Hotel Leta y Hotel Thira (en una zona más elevada). Evita suplementos por vista a la caldera.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.hotelantonia.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.leta-santorini.gr/hotel-leta?lang=en"
+        },
+        {
+          "label": "Ubicación y autobuses",
+          "url": "https://www.hotelantonia.gr/location-fira-santorini"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Antonia%20Hotel%20Fira%20Town%20Center%2C%20Santorini%2C%2084700%2C%20Grecia"
+    },
+    {
+      "id": "chania-arkadi",
+      "city": "La Canea",
+      "name": "Arkadi Hotel",
+      "address": "1866 Square, Chania, 73100",
+      "checkIn": "2027-09-14",
+      "checkOut": "2027-09-16",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 85–125 € (≈ $1,815 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Plaza 1866, a 250 m de KTEL; recepción 24 h anunciada. Avisa de llegada tardía y solicita habitación posterior tranquila. Alternativas: Kriti Hotel y Porto Veneziano Hotel, este último más cerca del puerto histórico.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://arkadihotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.kriti-hotel.gr/"
+        },
+        {
+          "label": "Ubicación y estación KTEL",
+          "url": "https://www.arkadi-hotel.gr/arkadi-hotel-location/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arkadi%20Hotel%201866%20Square%2C%20Chania%2C%2073100%2C%20Grecia"
+    },
+    {
+      "id": "heraklion-kastro",
+      "city": "Heraclión",
+      "name": "Kastro Hotel",
+      "address": "Theotokopoulou 22, Heraklion, 71202",
+      "checkIn": "2027-09-16",
+      "checkOut": "2027-09-18",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 65–100 € (≈ $1,388 –$2,136 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Centro histórico, cerca del museo; confirma ascensor, desayuno y salida temprana al aeropuerto. Alternativas: Atrion Hotel, céntrico, y Marin Hotel, cerca del puerto. Compara el costo total, incluido el traslado.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.kastro-hotel.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.atrion.gr/en"
+        },
+        {
+          "label": "Marin Hotel",
+          "url": "https://marinhotel.gr/marin/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kastro%20Hotel%20Theotokopoulou%2022%2C%20Heraklion%2C%2071202%2C%20Grecia"
+    },
+    {
+      "id": "rhodes-angela",
+      "city": "Rodas",
+      "name": "Angela Downtown Hotel",
+      "address": "28is Oktovriou 7, Academia Square, Rhodes, 85100",
+      "checkIn": "2027-09-18",
+      "checkOut": "2027-09-21",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 80–125 € (≈ $1,709 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Ciudad moderna, cerca de Mandraki y el casco medieval. Confirma recepción tardía y parada hacia Lindos. Alternativas: Oktober Downtown Boutique Hotel y Best Western Plus Plaza Hotel. Prioriza habitación tranquila frente a servicios de playa.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://angeladowntown.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.rhodesplazahotel.com/hotel/"
+        },
+        {
+          "label": "Oktober Downtown Boutique Hotel",
+          "url": "https://www.oktoberhotel.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Angela%20Downtown%20Hotel%2028is%20Oktovriou%207%2C%20Academia%20Square%2C%20Rhodes%2C%2085100%2C%20Grecia"
+    },
+    {
+      "id": "athens-final",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, Athens 10554",
+      "checkIn": "2027-09-21",
+      "checkOut": "2027-09-23",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136 –$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
+      "notes": "Repetir Attalos facilita la orientación y el acceso directo al aeropuerto en metro. Confirma horario de salida y custodia de equipaje si la necesitas. Alternativas: Central Athens Hotel y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.centralhotel.gr/"
+        },
+        {
+          "label": "Plaka Hotel",
+          "url": "https://www.plakahotel.gr/plaka-hotel-athens-transportation/"
+        },
+        {
+          "label": "Acceso en metro",
+          "url": "https://www.attaloshotel.com/transportation/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "lodging-athens-first",
+      "category": "lodging",
+      "hotelId": "athens-first",
+      "concept": "Attalos Hotel · 2 noches",
+      "date": "2027-09-04",
+      "nights": 2,
+      "cost": {
+        "amount": 255,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 122,5 € (≈ $2,616 MXN) por noche más 5 € (≈ $107 MXN) de tasa climática de referencia para hotel de tres estrellas. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-naxos-grotta",
+      "category": "lodging",
+      "hotelId": "naxos-grotta",
+      "concept": "Hotel Grotta · 5 noches",
+      "date": "2027-09-06",
+      "nights": 5,
+      "cost": {
+        "amount": 575,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 105 € (≈ $2,243 MXN) por noche más 10 € (≈ $214 MXN) de provisión fiscal conservadora. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-santorini-antonia",
+      "category": "lodging",
+      "hotelId": "santorini-antonia",
+      "concept": "Antonia Hotel · 3 noches",
+      "date": "2027-09-11",
+      "nights": 3,
+      "cost": {
+        "amount": 405,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 125 € (≈ $2,670 MXN) por noche más 10 € (≈ $214 MXN) de provisión fiscal conservadora. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-chania-arkadi",
+      "category": "lodging",
+      "hotelId": "chania-arkadi",
+      "concept": "Arkadi Hotel · 2 noches",
+      "date": "2027-09-14",
+      "nights": 2,
+      "cost": {
+        "amount": 230,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 105 € (≈ $2,243 MXN) por noche más 10 € (≈ $214 MXN) de provisión fiscal conservadora. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-heraklion-kastro",
+      "category": "lodging",
+      "hotelId": "heraklion-kastro",
+      "concept": "Kastro Hotel · 2 noches",
+      "date": "2027-09-16",
+      "nights": 2,
+      "cost": {
+        "amount": 175,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 82,5 € (≈ $1,762 MXN) por noche más 5 € (≈ $107 MXN) de tasa climática de referencia para hotel de tres estrellas. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-rhodes-angela",
+      "category": "lodging",
+      "hotelId": "rhodes-angela",
+      "concept": "Angela Downtown Hotel · 3 noches",
+      "date": "2027-09-18",
+      "nights": 3,
+      "cost": {
+        "amount": 337.5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 102,5 € (≈ $2,189 MXN) por noche más 10 € (≈ $214 MXN) de provisión fiscal conservadora. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-athens-final",
+      "category": "lodging",
+      "hotelId": "athens-final",
+      "concept": "Attalos Hotel · 2 noches",
+      "date": "2027-09-21",
+      "nights": 2,
+      "cost": {
+        "amount": 255,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 122,5 € (≈ $2,616 MXN) por noche más 5 € (≈ $107 MXN) de tasa climática de referencia para hotel de tres estrellas. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "food-1",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "date": "2027-09-03",
+      "cost": {
+        "amount": 250,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Comida antes de salir y agua; comidas a bordo no duplicadas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-2",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "date": "2027-09-04",
+      "cost": {
+        "amount": 25,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Llegada: comida ligera y cena según horario. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-3",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-4",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "date": "2027-09-06",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, refrigerio en ferry y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-5",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "date": "2027-09-07",
+      "cost": {
+        "amount": 28,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena; desayuno de Grotta sujeto a confirmación. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-6",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "date": "2027-09-08",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida en Míkonos, agua y cena en Naxos; desayuno previsto en hotel. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-7",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "date": "2027-09-09",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida en pueblos y cena; desayuno previsto en hotel. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-8",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "date": "2027-09-10",
+      "cost": {
+        "amount": 28,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena en Chora; Paros excluida. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-9",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "date": "2027-09-11",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno previsto en Grotta, comida y cena en Fira. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-10",
+      "category": "food",
+      "concept": "Alimentación · día 10",
+      "date": "2027-09-12",
+      "cost": {
+        "amount": 45,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida y cena en Santorini; evitar restaurantes con prima de vista. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-11",
+      "category": "food",
+      "concept": "Alimentación · día 11",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 40,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, refrigerio, comida y cena en Fira. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-12",
+      "category": "food",
+      "concept": "Alimentación · día 12",
+      "date": "2027-09-14",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida ligera y cena de llegada. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-13",
+      "category": "food",
+      "concept": "Alimentación · día 13",
+      "date": "2027-09-15",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena en La Canea. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-14",
+      "category": "food",
+      "concept": "Alimentación · día 14",
+      "date": "2027-09-16",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida en ruta y cena en Heraclión. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-15",
+      "category": "food",
+      "concept": "Alimentación · día 15",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena; desayuno de Kastro sujeto a confirmación. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-16",
+      "category": "food",
+      "concept": "Alimentación · día 16",
+      "date": "2027-09-18",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comidas según vuelo, evitando duplicar las incluidas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-17",
+      "category": "food",
+      "concept": "Alimentación · día 17",
+      "date": "2027-09-19",
+      "cost": {
+        "amount": 36,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida y cena en Rodas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-18",
+      "category": "food",
+      "concept": "Alimentación · día 18",
+      "date": "2027-09-20",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida en Lindos, agua y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-19",
+      "category": "food",
+      "concept": "Alimentación · día 19",
+      "date": "2027-09-21",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comidas según vuelo y cena en Atenas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-20",
+      "category": "food",
+      "concept": "Alimentación · día 20",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-21",
+      "category": "food",
+      "concept": "Alimentación · día 21",
+      "date": "2027-09-23",
+      "cost": {
+        "amount": 18,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno o refrigerio de aeropuerto; comidas a bordo no duplicadas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "entry-acropolis",
+      "category": "admission",
+      "concept": "Acrópolis de Atenas",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa pública Hellenic Heritage 2026. Sin compra."
+    },
+    {
+      "id": "entry-acropolis-museum",
+      "category": "admission",
+      "concept": "Museo de la Acrópolis",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026; entrada independiente. Sin compra."
+    },
+    {
+      "id": "entry-delos",
+      "category": "admission",
+      "concept": "Recinto arqueológico de Delos",
+      "date": "2027-09-08",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de entrada independiente; eliminar si excursión la incluye. Sin compra."
+    },
+    {
+      "id": "entry-akrotiri",
+      "category": "admission",
+      "concept": "Akrotiri",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa publicada por la autoridad de las Cícladas. Sin compra."
+    },
+    {
+      "id": "entry-thera-museum",
+      "category": "admission",
+      "concept": "Museo de la Prehistoria de Thera",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 10,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-knossos",
+      "category": "admission",
+      "concept": "Cnosos",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia publicada 2026. Sin compra."
+    },
+    {
+      "id": "entry-heraklion-museum",
+      "category": "admission",
+      "concept": "Museo Arqueológico de Heraclión",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-rhodes-palace",
+      "category": "admission",
+      "concept": "Palacio del Gran Maestre",
+      "date": "2027-09-19",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de entrada; reconfirmar tarifa. Sin compra."
+    },
+    {
+      "id": "entry-lindos",
+      "category": "admission",
+      "concept": "Acrópolis de Lindos",
+      "date": "2027-09-20",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-athens-final-visit",
+      "category": "admission",
+      "concept": "Ágora Antigua o Museo Arqueológico Nacional",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Una sola visita, si se conserva el margen; referencia oficial. Sin compra."
+    },
+    {
+      "id": "local-7",
+      "category": "local_transport",
+      "concept": "Autobuses a pueblos de Naxos",
+      "date": "2027-09-09",
+      "cost": {
+        "amount": 12,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-10",
+      "category": "local_transport",
+      "concept": "Autobuses Oia e Imerovigli",
+      "date": "2027-09-12",
+      "cost": {
+        "amount": 12,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-11",
+      "category": "local_transport",
+      "concept": "Autobús Akrotiri ida y vuelta",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 6,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-13",
+      "category": "local_transport",
+      "concept": "Autobús urbano Halepa si se visita",
+      "date": "2027-09-15",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-15",
+      "category": "local_transport",
+      "concept": "Autobús Cnosos ida y vuelta",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-20",
+      "category": "local_transport",
+      "concept": "Movilidad urbana de Atenas",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 3,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-mex",
+      "category": "local_transport",
+      "concept": "Traslados al aeropuerto en Ciudad de México",
+      "cost": {
+        "amount": 600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Estimación ida y regreso; ajustar según transporte elegido.",
+      "dates": [
+        "2027-09-03",
+        "2027-09-23"
+      ]
+    },
+    {
+      "id": "transport-buffer",
+      "category": "local_transport",
+      "concept": "Margen para taxis y conexiones",
+      "cost": {
+        "amount": 65,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Reserva de movilidad para traslados que no encajen en autobús; no incluye imprevistos generales."
+    },
+    {
+      "id": "insurance",
+      "category": "other",
+      "concept": "Seguro de viaje · 21 días",
+      "cost": {
+        "amount": 2500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Estimación para una persona, 21 días; referencia pública IATI consultada el 2 de diciembre de 2026: $2,435.99 MXN. Confirmar cobertura, edad, exclusiones y condiciones de cancelación."
+    },
+    {
+      "id": "contingency",
+      "category": "contingency",
+      "concept": "Imprevistos generales",
+      "cost": {
+        "amount": 6500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Margen para gastos no previstos distintos de taxis y conexiones; no es gasto contratado."
+    },
+    {
+      "id": "paros-optional",
+      "category": "transport",
+      "concept": "Paros · excursión opcional",
+      "date": "2027-09-10",
+      "cost": {
+        "amount": 50,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de ferris y transporte local; excluida del escenario principal. La alimentación del día ya está contemplada.",
+      "optional": true
+    },
+    {
+      "id": "optional-museums",
+      "category": "activities",
+      "concept": "Museos y Fortezza opcionales",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación adicional para museos secundarios y Fortezza; no incluye transporte ya presupuestado. Fuera del escenario principal.",
+      "optional": true
+    },
+    {
+      "id": "etias",
+      "category": "other",
+      "concept": "Autorización ETIAS (si corresponde)",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Reserva de 20 € (≈ $427 MXN), misma referencia que Grecia clásica; retirar si no se exige. No es solicitud ni compra."
+    }
+  ],
+  "heroLodgingSummary": "19 noches, 7 alojamientos",
+  "lodgingSummary": "19 noches, 7 alojamientos (6 establecimientos distintos). Supuesto central 2232,5 € (≈ $47,682 MXN); rango 1810–2655 € (≈ $38,658 MXN–$56,705 MXN), con tasa de referencia o provisión fiscal incluida. Sin reservas; importes integrados en el presupuesto general.",
+  "placeDescriptions": {
+    "monastiraki": "La animada plaza de Monastiraki reúne vestigios otomanos, comercios tradicionales y vistas de la Acrópolis entre las calles del centro histórico.",
+    "acropolis": "El Partenón, el Erecteion y los Propileos dominan la colina sagrada, uno de los conjuntos monumentales más extraordinarios de la Antigüedad.",
+    "acropolis-museum": "Las cariátides originales y las esculturas del Partenón revelan la riqueza artística de la Acrópolis en un museo de arquitectura contemporánea.",
+    "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua.",
+    "oia-insular": "Las casas blancas y los molinos se escalonan sobre la caldera volcánica, formando uno de los paisajes arquitectónicos más reconocibles del Egeo.",
+    "naxos-chora-kastro": "El casco veneciano corona las casas blancas de Chora, mientras el paseo marítimo reúne pequeñas embarcaciones, comercios y terrazas frente al puerto.",
+    "naxos-portara": "El monumental umbral de mármol de un templo inacabado del siglo VI a. C. se alza sobre la pequeña península de Palatia.",
+    "delos-leones": "Las réplicas de los leones de mármol recuerdan la antigua ofrenda de Naxos al santuario de Apolo en la isla sagrada de Delos.",
+    "imerovigli-caldera": "Desde los miradores de Imerovigli se distinguen las islas volcánicas de la caldera, los acantilados de Santorini y el horizonte del mar Egeo.",
+    "mykonos-molinos": "Los molinos de Kato Mili recuerdan la tradición cerealista de la isla y dominan el litoral junto al barrio de Pequeña Venecia.",
+    "thera-museo-fresco": "El fresco de las recolectoras de azafrán, procedente de Akrotiri, conserva detalles de la vestimenta y las prácticas de la Edad del Bronce.",
+    "chania-puerto-veneciano": "Los antiguos astilleros, las fachadas del puerto y el faro evocan la historia marítima de La Canea durante los periodos veneciano y otomano.",
+    "rethymno-puerto-veneciano": "El pequeño puerto histórico conserva fachadas tradicionales alrededor de una dársena protegida, con vistas hacia el faro y las antiguas construcciones marítimas.",
+    "knossos-insular": "Las columnas rojas y la reproducción del relieve del toro ilustran la reconstrucción del palacio minoico impulsada por el arqueólogo Arthur Evans.",
+    "heraklion-disco-festos": "El disco de Festos conserva signos estampados en espiral cuyo significado sigue sin descifrarse, entre las piezas más singulares del patrimonio minoico.",
+    "akrotiri-insular": "Las pasarelas bajo la cubierta protegen y permiten observar calles y edificios de la ciudad prehistórica sepultada por una erupción volcánica.",
+    "rhodes-palace-insular": "Las torres de la entrada recuerdan el poder de los caballeros hospitalarios; el palacio medieval fue reconstruido durante la administración italiana.",
+    "rhodes-knights-insular": "La calle empedrada conserva las antiguas residencias de las lenguas de la Orden de San Juan, agrupadas a lo largo del recorrido hacia el palacio.",
+    "rhodes-mandraki-insular": "Los molinos de piedra del rompeolas recuerdan el comercio marítimo y el procesamiento de cereales junto al histórico puerto de Mandraki.",
+    "lindos-insular": "Las casas blancas se extienden bajo la acrópolis fortificada, donde sobreviven vestigios del templo de Atenea Lindia frente al mar Egeo.",
+    "parikia-insular": "El puerto de Parikia reúne casas blancas y pequeñas iglesias, con la histórica basílica de Ekatontapiliani entre los edificios del interior.",
+    "halki-insular": "Las fachadas tradicionales y los tranquilos callejones del antiguo centro comercial de Naxos contrastan con las poblaciones turísticas de la costa.",
+    "apiranthos-insular": "Las escalinatas y calles de piedra, flanqueadas por casas encaladas, distinguen este pueblo de montaña conocido por su arquitectura y tradición del mármol.",
+    "plaka-insular": "Las escalinatas y terrazas iluminadas de Plaka muestran el ambiente nocturno del barrio histórico, entre casas tradicionales y callejones junto a la Acrópolis.",
+    "agora-insular": "El templo de Hefesto sobresale entre los árboles del recinto donde se desarrollaba buena parte de la vida pública de la Atenas clásica.",
+    "mykonos-pequena-venecia": "Las casas de antiguos comerciantes se asoman directamente al mar, con balcones de colores que contrastan con las fachadas blancas de Míkonos.",
+    "paros-basilica-insular": "La histórica basílica bizantina de Parikia conserva fachadas de piedra y arcos que enmarcan el acceso a este importante santuario ortodoxo.",
+    "fira-insular": "Las casas blancas de Fira coronan los acantilados volcánicos sobre el antiguo puerto, una perspectiva que permite apreciar la magnitud de la caldera.",
+    "rethymno-fortezza-insular": "La fortaleza veneciana domina la península de Rétino; sus murallas y bastiones protegían la ciudad y ofrecen una amplia perspectiva del litoral.",
+    "lindos-templo-insular": "Los restos restaurados del pórtico dórico del santuario de Atenea Lindia se recortan contra el cielo y el mar desde la acrópolis.",
+    "chania-museo-insular": "El mosaico romano de la Casa de Dioniso, expuesto en la sede moderna del museo, conserva escenas mitológicas en un elaborado pavimento.",
+    "rhodes-museo-insular": "El patio porticado del antiguo hospital de los caballeros de San Juan forma parte del museo que conserva hallazgos arqueológicos de Rodas."
+  },
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "badge": "Moderado–activo",
+      "tone": "orange",
+      "text": "Viaje individual viable sin automóvil, con ferris, vuelos internos y autobuses. Seis cambios de alojamiento y excursiones sin maleta; jornadas culturales con pausas y días de traslado sin visitas obligatorias. Evitar pendientes prolongadas y conservar margen ante viento o retrasos marítimos."
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "badge": "Griego · EUR",
+      "tone": "green",
+      "text": "El griego es el idioma oficial; el inglés es útil en hoteles, puertos y zonas turísticas. Llevar algo de efectivo en euros para autobuses y pequeños comercios; pagar con tarjeta cuando convenga y rechazar la conversión a pesos del terminal."
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange",
+      "text": "Pasaporte mexicano expedido en los últimos diez años y válido al menos tres meses tras salir de Schengen; exención de visa para turismo hasta 90 días en 180. Llevar justificantes de alojamiento, regreso y fondos. EES registra entradas, salidas y datos biométricos. ETIAS aún no acepta solicitudes al 02/12/2026 (travel-europe.europa.eu/etias): verificar si se exige para septiembre de 2027, según su calendario y periodos de transición. Revisar requisitos si cambia la escala. Grecia: enchufes C/F, 230 V, 50 Hz; México: A/B, 127 V, 60 Hz. Llevar adaptador A/B a C/F con tierra si se requiere; verificar INPUT 100–240 V, 50/60 Hz. El adaptador no transforma voltaje."
+    }
+  ],
+  "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna). Atenas 28 °C / 20 °C, Cícladas 25 °C / 20 °C (Naxos), Creta 27 °C / 20 °C (Heraclión) y Rodas 28 °C / 21 °C, según normales HNMS 1955–2010. Puede haber calor, especialmente en Atenas y Rodas, y viento meltemi que altere los ferris en las Cícladas. Son medias históricas mensuales, no pronósticos.\n\n*Qué llevar:* Ropa transpirable, capa ligera cortaviento para ferris, impermeable plegable, gorra, protección solar, botella de agua y calzado estable para adoquines y recintos arqueológicos. Elegir prendas combinables para el equipaje de mano.\n\n*Horas de luz:* Amanecer entre 06:50 y 07:10 y puesta de sol entre 19:05 y 19:50 (hora local, UTC+3). En Naxos y Fira, el sol se pone alrededor de las 19:30–19:40; en Creta, 19:25–19:35; en Rodas, 19:05–19:10. En Atenas, hacia las 19:50 al inicio y 19:20–19:25 al regreso. Aprovecha las mañanas para recintos expuestos y las tardes para miradores. Cálculos astronómicos aproximados, redondeados a cinco minutos.",
+  "budgetNote": "Estimación para una persona, sin compras: económico $103,000 MXN, recomendado $123,533 MXN y holgado $151,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana y aeropuertos: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro y ETIAS: $2,427 / $2,927 / $3,927; Imprevistos: $6,500 / $6,500 / $9,000. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Paros y museos secundarios quedan fuera. El rango contempla variación de vuelos, hoteles, ferris, comidas y conexiones; el fondo para taxis está en movilidad, no en imprevistos generales. Comprar metro redondo si ambos traslados finales se hacen en metro ahorra 2 € (≈ $43 MXN). Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027.",
+  "budgetRange": [
+    103000,
+    151000
+  ],
+  "costs": [
+    [
+      "Vuelos",
+      28844,
+      42475
+    ],
+    [
+      "Alojamientos",
+      38658,
+      56705
+    ],
+    [
+      "Ferris, excursión y autobuses interurbanos",
+      7048,
+      10038
+    ],
+    [
+      "Movilidad urbana y aeropuertos",
+      3547,
+      5812
+    ],
+    [
+      "Alimentación",
+      12500,
+      17500
+    ],
+    [
+      "Entradas principales",
+      4058,
+      4912
+    ],
+    [
+      "Seguro y ETIAS",
+      2427,
+      3927
+    ],
+    [
+      "Imprevistos",
+      6500,
+      9000
+    ]
+  ],
+  "cover": "oia-insular",
+  "coverSlides": [
+    "oia-insular",
+    "acropolis",
+    "naxos-chora-kastro",
+    "delos-leones",
+    "mykonos-molinos",
+    "chania-puerto-veneciano",
+    "knossos-insular",
+    "rhodes-palace-insular",
+    "lindos-insular"
+  ],
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Jornadas culturales, seis cambios de alojamiento y varios ferris; escaleras y pendientes en Santorini y Lindos. Mantener pausas y evitar caminatas largas en calor.",
+    "solo": "Viable con planificación",
+    "soloWhy": "Sin automóvil: ferris, vuelos y autobuses. Confirmar enlaces marítimos, custodia de equipaje y billetes protegidos cuando corresponda.",
+    "weather": "Media",
+    "weatherWhy": "Septiembre ofrece calor moderado y servicios activos; el viento puede interrumpir ferris y limitar miradores.",
+    "why": "Islas del Egeo, calderas volcánicas, patrimonio minoico y ciudades medievales."
+  },
+  "solo": "Viaje individual sin automóvil de alquiler, con ferris, vuelos internos y autobuses. Conservar margen entre billetes separados, equipaje de mano y una jornada flexible en Atenas; confirmar conexiones insulares antes de pagar alojamientos no reembolsables."
 }

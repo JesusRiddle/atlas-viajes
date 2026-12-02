@@ -1,6 +1,6 @@
 {
   "id": "grecia-clasica",
-  "name": "Grecia clásica — La tierra de los dioses",
+  "name": "Grecia clásica · Mitología, arqueología y monasterios",
   "travelerCount": 1,
   "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Desde Kalamata se descubre la extensa ciudad arqueológica de Antigua Mesene, con su estadio, teatro y santuarios. En Olimpia revive la historia de los Juegos Olímpicos; en Delfos, el santuario de Apolo recuerda su oráculo. Desde Kalambaka, los monasterios de Meteora coronan pilares de roca. El viaje concluye nuevamente en Atenas.",
   "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, el casco antiguo de Nauplia y el legado de Micenas, Epidauro, Antigua Mesene y Olimpia. Contempla los monasterios de Meteora entre enormes pilares de roca.",
@@ -200,7 +200,7 @@
       "places": [
         "acropolis",
         "acropolis-museum",
-        "plaka"
+        "plaka-insular"
       ],
       "am": "09:00 desayuno sin prisa; llegar al acceso de la Acrópolis hacia las 10:00 para el horario propuesto de las 10:30. Recorrer Partenón, Erecteion y Propileos hasta las 12:45–13:00.",
       "pm": "13:00–13:45 comida cerca del museo; dejar 15 minutos para llegar y pasar controles. 14:00–16:30 Museo de la Acrópolis, con las cariátides y galería del Partenón. Plaka solo si no estás cansado.",
@@ -272,7 +272,7 @@
       "title": "Ágora Antigua, Monastiraki y cabo Sunión",
       "base": "Atenas",
       "places": [
-        "ancient-agora",
+        "agora-insular",
         "monastiraki",
         "sounion"
       ],
@@ -316,7 +316,7 @@
         "bourtzi-nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
-      "pm": "Comida y paseo por el casco antiguo; Si hay tiempo y energía, visitar la fortaleza de Palamidi tomando un taxi hasta la entrada.",
+      "pm": "Comida y paseo por el casco antiguo; si hay tiempo y energía, visitar la fortaleza de Palamidi tomando un taxi hasta la entrada.",
       "night": "Paseo por el puerto y cena.",
       "mobility": "• *Atenas → Nauplia:* Autobús directo; llegar a la terminal en taxi o transporte urbano. Taxi a Palamidi solo si se elige la visita.",
       "spend": null,
@@ -771,7 +771,7 @@
       "title": "Día flexible y Licabeto opcional",
       "base": "Atenas",
       "places": [
-        "plaka",
+        "plaka-insular",
         "monastiraki"
       ],
       "am": "09:30–12:00 paseo por Plaka y Monastiraki. Si quedó pendiente la Acrópolis o el Museo Arqueológico Nacional, dedicar la mañana a esa visita.",
@@ -845,8 +845,8 @@
   "budgetPreliminary": {
     "model": "integrated",
     "useBudgetRange": true,
-    "marginMXN": 6500,
-    "notes": "Presupuesto estimado $113,127.16 MXN para una persona. Costos mínimo y máximo estimados con las opciones de transporte seleccionadas: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango aproximado $100,000–$129,000 MXN. Incluye $6,500 MXN para imprevistos. Palamidi (entrada y taxi) y Licabeto excluidos. El rango se ajusta si eliges otras opciones de transporte, sin contar dos veces el mismo gasto. Tarifas y horarios 2027 no confirmados."
+    "marginMXN": 15385.4,
+    "notes": "Estimación para una persona, sin compras: económico $100,000 MXN, recomendado $112,615 MXN y holgado $128,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $24,000 / $30,000 / $37,000; Alojamientos: $29,047 / $35,614 / $42,182; Traslados interurbanos y excursiones: $17,411 / $17,411 / $17,411; Movilidad urbana y aeropuertos: $4,886 / $4,886 / $4,886; Alimentación: $12,025 / $12,025 / $12,925; Entradas principales: $3,951 / $3,951 / $4,806; Seguro y ETIAS: $2,227 / $2,227 / $2,227; Imprevistos: $6,500 / $6,500 / $6,500. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Palamidi y Licabeto son opcionales y quedan fuera. El rango varía por vuelos, hoteles, comidas y entradas; los traslados seleccionados se conservan. Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027."
   },
   "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; los autobuses de fin de semana requieren confirmación. Fuentes y supuestos en bitácora.",
   "mapPoints": [
@@ -2907,11 +2907,11 @@
       "id": "athens-attalos-first",
       "city": "Atenas",
       "name": "Attalos Hotel",
-      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "address": "Athinas 29, Monastiraki, Athens 10554",
       "checkIn": "2027-05-15",
       "checkOut": "2027-05-19",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Recepción 24 h confirmada por el hotel; avisar llegada después de medianoche sin cambiar la fecha de inicio. Solicitar habitación interior tranquila; confirmar ascensor, baño privado y guarda de equipaje. Alternativas: Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -2929,8 +2929,8 @@
       "address": "Akti Miaouli 3, 21100, Nauplia",
       "checkIn": "2027-05-19",
       "checkOut": "2027-05-21",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 80–120 € (≈ $1,709–$2,563 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 80–120 € (≈ $1,709–$2,563 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Frente al puerto y Bourtzi, recepción 24 h. Confirmar punto de recogida del conductor, ascensor y habitación silenciosa; no pagar suplemento por vista sin comparar. Alternativa Park Hotel (recepción 24 h, borde del casco antiguo). Rex Hotel (Bouboulinas 21, recepción 24 h) ofrece otra opción céntrica; comparar ruido, baño privado y tarifa cancelable.",
       "links": [
@@ -2952,8 +2952,8 @@
       "address": "Aristomenous, centro de Kalamata",
       "checkIn": "2027-05-21",
       "checkOut": "2027-05-23",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Objetivo de planeación 80 € (≈ $1,709 MXN)–120 € (≈ $2,563 MXN) por noche con tasa climática incluida; central 100 € (≈ $2,136 MXN). No cotizado ni reservado.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 80 € (≈ $1,709 MXN)–120 € (≈ $2,563 MXN) por noche con tasa climática incluida; central 100 € (≈ $2,136 MXN). No cotizado ni reservado.",
       "rateConditions": "Habitación y baño privados, confirmar categoría, tasa, cancelación y recepción.",
       "notes": "Candidato céntrico; confirmar recepción y acceso a estación de autobuses.",
       "links": [
@@ -2971,8 +2971,8 @@
       "address": "Tsoureka 1, 27065, Antigua Olimpia",
       "checkIn": "2027-05-23",
       "checkOut": "2027-05-24",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 65–95 € (≈ $1,388–$2,029 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 65–95 € (≈ $1,388–$2,029 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Ubicación céntrica cerca de antigüedades; categoría oficial de tres estrellas confirmada; verificar baño privado, recepción y guarda de equipaje. Alternativas Hotel Pelops (Varela 2, zona tranquila) y Europa Hotel (en una elevación, menos conveniente sin coche).",
       "links": [
@@ -2990,8 +2990,8 @@
       "address": "Vasileos Pavlou & Friderikis 46, 33054, Delfos",
       "checkIn": "2027-05-24",
       "checkOut": "2027-05-25",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 70–105 € (≈ $1,495–$2,243 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 70–105 € (≈ $1,495–$2,243 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "En la localidad moderna; habitaciones con baño privado anunciadas. Confirmar acceso sin escaleras, recepción, guarda de equipaje hasta terminar museo y recogida posterior. Alternativas Parnassos Delphi y Acropole Delphi (Filellinon 13).",
       "links": [
@@ -3009,8 +3009,8 @@
       "address": "Trikalon 144, 42200, Kalambaka",
       "checkIn": "2027-05-25",
       "checkOut": "2027-05-28",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 75–115 € (≈ $1,602–$2,456 MXN) por habitación/noche, más tasa climática estimada de 10 € (≈ $214 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 75–115 € (≈ $1,602–$2,456 MXN) por habitación/noche, más tasa climática estimada de 10 € (≈ $214 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Hotel de cuatro estrellas en avenida de acceso; confirmar habitación tranquila, ascensor, baño privado, recogida de excursiones y distancia a terminal de autobuses. Alternativas Galaxy Hotel (centro) y Alexiou Hotel; comparar tasa de categoría y precio total.",
       "links": [
@@ -3025,11 +3025,11 @@
       "id": "athens-attalos-return",
       "city": "Atenas",
       "name": "Attalos Hotel",
-      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "address": "Athinas 29, Monastiraki, Athens 10554",
       "checkIn": "2027-05-28",
       "checkOut": "2027-05-30",
-      "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); sin cotización ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Mismo establecimiento que primera estancia, reserva independiente. Recepción 24 h; confirmar salida alrededor de las 03:00, taxi nocturno y liquidación la víspera. Alternativas Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -3150,7 +3150,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida antes de salir y agua; no duplicar comidas a bordo. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-02",
@@ -3162,7 +3162,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Refrigerios en conexión y cena ligera si la llegada lo permite. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-03",
@@ -3174,7 +3174,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Desayuno, comida cerca de la Acrópolis y cena. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-04",
@@ -3186,7 +3186,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comidas en Atenas y agua. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-05",
@@ -3194,11 +3194,11 @@
       "concept": "Alimentación · día 5",
       "date": "2027-05-18",
       "cost": {
-        "amount": 38,
+        "amount": 40,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida antes de Sunión, refrigerio y cena al regresar. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-06",
@@ -3206,11 +3206,11 @@
       "concept": "Alimentación · día 6",
       "date": "2027-05-19",
       "cost": {
-        "amount": 38,
+        "amount": 34,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comidas en ruta y cena en Nauplia. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-07",
@@ -3218,11 +3218,11 @@
       "concept": "Alimentación · día 7",
       "date": "2027-05-20",
       "cost": {
-        "amount": 38,
+        "amount": 34,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida tras Micenas y cena en Nauplia. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-08",
@@ -3230,11 +3230,11 @@
       "concept": "Alimentación · día 8",
       "date": "2027-05-21",
       "cost": {
-        "amount": 38,
+        "amount": 40,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida tras Epidauro y cena antes del autobús nocturno. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-09",
@@ -3242,11 +3242,11 @@
       "concept": "Alimentación · día 9",
       "date": "2027-05-22",
       "cost": {
-        "amount": 38,
+        "amount": 34,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comidas en Kalamata y refrigerio para Mesene. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-10",
@@ -3254,11 +3254,11 @@
       "concept": "Alimentación · día 10",
       "date": "2027-05-23",
       "cost": {
-        "amount": 38,
+        "amount": 35,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida en ruta y cena en Olimpia. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-11",
@@ -3266,11 +3266,11 @@
       "concept": "Alimentación · día 11",
       "date": "2027-05-24",
       "cost": {
-        "amount": 38,
+        "amount": 35,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida durante transbordos y cena en Delfos. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-12",
@@ -3282,7 +3282,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Desayuno, comida antes del traslado y cena en Kalambaka. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-13",
@@ -3290,11 +3290,11 @@
       "concept": "Alimentación · día 13",
       "date": "2027-05-26",
       "cost": {
-        "amount": 38,
+        "amount": 35,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida tras los monasterios y cena. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-14",
@@ -3302,11 +3302,11 @@
       "concept": "Alimentación · día 14",
       "date": "2027-05-27",
       "cost": {
-        "amount": 38,
+        "amount": 34,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comidas en Kalambaka y agua para miradores. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-15",
@@ -3314,11 +3314,11 @@
       "concept": "Alimentación · día 15",
       "date": "2027-05-28",
       "cost": {
-        "amount": 38,
+        "amount": 35,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comida en ruta y cena en Atenas. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-16",
@@ -3330,7 +3330,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Comidas en Atenas durante jornada flexible. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "food-day-17",
@@ -3342,7 +3342,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Presupuesto para comidas, agua y refrigerios de una persona. En días de vuelo se contempla un gasto menor; ajustar si el hotel incluye desayuno o la aerolínea ofrece comida."
+      "notes": "Refrigerio en aeropuerto y comida al llegar a México; no duplicar comidas a bordo. Estimación; ajustar si el desayuno está incluido."
     },
     {
       "id": "ticket-acropolis",
@@ -3686,10 +3686,8 @@
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
     "acropolis-museum": "Sus galerías reúnen esculturas, cariátides originales y hallazgos de las laderas de la Acrópolis bajo una arquitectura contemporánea.",
-    "plaka": "Calles estrechas, casas neoclásicas y pequeñas iglesias forman un barrio histórico a los pies de la Acrópolis ateniense.",
     "national-archaeological-athens": "Sus colecciones recorren la Grecia antigua desde la civilización micénica hasta las grandes obras de escultura clásica.",
     "syntagma": "La plaza central de Atenas reúne el Parlamento y la Tumba del Soldado Desconocido, símbolos de la historia moderna griega.",
-    "ancient-agora": "El templo de Hefesto y la estoa reconstruida permiten imaginar la vida política, comercial y social de la antigua Atenas.",
     "monastiraki": "Mercados, pequeñas plazas y vistas de la Acrópolis conviven en uno de los barrios comerciales más animados del centro histórico.",
     "delphi-museum": "El auriga de bronce, las esfinges y las ofrendas conservadas ilustran la riqueza artística y religiosa del santuario de Apolo.",
     "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
@@ -3712,7 +3710,9 @@
     "epidaurus-clasica": "El teatro de notable acústica forma parte del santuario de Asclepio, importante centro de curación y peregrinación de la Antigüedad.",
     "meteora-clasica": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
     "palamidi-clasica": "La fortaleza veneciana domina la bahía de Nauplia desde sus bastiones de piedra y ofrece panorámicas del golfo Argólico.",
-    "great-meteoron-clasica": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia."
+    "great-meteoron-clasica": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia.",
+    "plaka-insular": "Calles estrechas, casas neoclásicas y pequeñas iglesias forman un barrio histórico a los pies de la Acrópolis ateniense.",
+    "agora-insular": "El templo de Hefesto y la estoa reconstruida permiten imaginar la vida política, comercial y social de la antigua Atenas."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3761,9 +3761,9 @@
   },
   "budgetRange": [
     100000,
-    129000
+    128000
   ],
-  "budgetNote": "Presupuesto estimado $113,127.16 MXN para una persona. Costos mínimo y máximo estimados con las opciones de transporte seleccionadas: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango aproximado $100,000–$129,000 MXN. Incluye $6,500 MXN para imprevistos. Palamidi (entrada y taxi) y Licabeto excluidos. El rango se ajusta si eliges otras opciones de transporte, sin contar dos veces el mismo gasto. Tarifas y horarios 2027 no confirmados.",
+  "budgetNote": "Estimación para una persona, sin compras: económico $100,000 MXN, recomendado $112,615 MXN y holgado $128,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $24,000 / $30,000 / $37,000; Alojamientos: $29,047 / $35,614 / $42,182; Traslados interurbanos y excursiones: $17,411 / $17,411 / $17,411; Movilidad urbana y aeropuertos: $4,886 / $4,886 / $4,886; Alimentación: $12,025 / $12,025 / $12,925; Entradas principales: $3,951 / $3,951 / $4,806; Seguro y ETIAS: $2,227 / $2,227 / $2,227; Imprevistos: $6,500 / $6,500 / $6,500. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Palamidi y Licabeto son opcionales y quedan fuera. El rango varía por vuelos, hoteles, comidas y entradas; los traslados seleccionados se conservan. Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027.",
   "cover": "acropolis",
   "coverSlides": [
     "acropolis",
@@ -3772,5 +3772,47 @@
     "ancient-messene",
     "delphi-apollo",
     "meteora-clasica"
+  ],
+  "costs": [
+    [
+      "Vuelos",
+      24000,
+      37000
+    ],
+    [
+      "Alojamientos",
+      29047,
+      42182
+    ],
+    [
+      "Traslados interurbanos y excursiones",
+      17411,
+      17411
+    ],
+    [
+      "Movilidad urbana y aeropuertos",
+      4886,
+      4886
+    ],
+    [
+      "Alimentación",
+      12025,
+      12925
+    ],
+    [
+      "Entradas principales",
+      3951,
+      4806
+    ],
+    [
+      "Seguro y ETIAS",
+      2227,
+      2227
+    ],
+    [
+      "Imprevistos",
+      6500,
+      6500
+    ]
   ]
 }
