@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 08 · Alojamientos verificados y auditoría B conforme para planeación
-**Siguiente acción autónoma:** Etapa 09 · Día por día, con autorización del usuario.
+**Etapa actual:** 09 · Día por día desarrollado; auditoría y CI pendientes
+**Siguiente acción autónoma:** Auditar etapa 09, completar enlaces y referencias, comprobar CI; no iniciar 10.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -228,3 +228,7 @@ CI 07 #1030 aprobado https://github.com/JesusRiddle/atlas-viajes/actions/runs/46
 ## Certificación etapa 08 y auditoría B · 2026-12-01
 
 CI 46781400088 (#1034) aprobado para 1e6703f; job 143120246266: alcance 5/5, editorial 101/102 (1 omitida), funcional 48/48, catálogo y fixture a 1440 y 390 px aprobados. Conciliación independiente del JSON: todos los destinos de routeCities cubiertos por mapa y experiencias, 13 fichas de reservas, 14 tarjetas de transporte, 7 alojamientos y 7 partidas de hospedaje; 15 noches únicas, todas coinciden con ciudad y fecha del itinerario. Provisión central 1657.50 EUR sin duplicidades; no es cotización. B conforme para planeación y QA automatizado; no se han verificado cupos ni precios exactos de 2027, cancelación por tarifa, Place IDs o inspección visual humana independiente. 9/14 etapas verificadas (64.3%). Cierre exclusivamente documental; no iniciar 09 ni merge.
+
+## Etapa 09 · Desarrollo diario · 2026-12-01
+
+Commit 5ef501cb581c37e304953326d47cb40f02508e17: 17 jornadas con mañana, tarde, noche, movilidad y consejos; 15 referencias de hotel conciliadas con fecha y ciudad, referencias de transporte válidas y pies para lugares existentes. Ventanas propuestas de visita diferenciadas de horarios de servicio no confirmados; spend permanece null para etapa 11. Se conserva la ruta y las demás secciones. Fuentes contrastadas: https://www.hh.gr/en/destinations/delphi/, https://www.hh.gr/en/destinations/delphi-museum/, https://www.hh.gr/en/destinations/mystras/, https://meteora.com/meteora-monasteries-opening-hours/, https://www.kalampaka.com/en/meteora-monasteries/time-table/, https://www.ktelargolida.gr/en/festival-epidavros/. Pendiente auditoría de enlaces diarios, cobertura de lugares sin ID existente (fotografías en etapa 12), revisión de alternativas y CI. No se certifica todavía; 9/14 etapas (64.3%). No iniciar 10 ni merge.
