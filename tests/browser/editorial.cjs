@@ -27,6 +27,13 @@ async function visibleContract(page,t,viewport){
   return {primary:primary?Number(getComputedStyle(primary).fontWeight):0,secondary:secondary?Number(getComputedStyle(secondary).fontWeight):0};
  }));
  assert.ok(names.every(n=>n.primary>=700&&n.secondary<=400),id+': jerarquía mapa');
+ const localPoints=(t.mapPoints||[]).filter(p=>Array.isArray(p.coords)&&p.coords.length===2&&p.coords.every(Number.isFinite)&&typeof p.localName==='string'&&p.localName.trim()&&p.localName.trim()!==p.name.trim());
+ if(localPoints.length){
+  const cards=page.locator('#mapa .map-city-local');
+  assert.deepEqual((await cards.allInnerTexts()).map(s=>s.trim()),localPoints.map(p=>'('+p.localName.trim()+')'),id+': nombres locales');
+  assert.ok(await cards.evaluateAll(nodes=>nodes.every(n=>Number(getComputedStyle(n).fontWeight)<=400&&!n.closest('strong'))),id+': nombre local sin negritas');
+  assert.ok(await page.locator('#mapa .map-city-bilingual').evaluateAll(nodes=>nodes.every(n=>n.scrollWidth<=n.clientWidth+1&&n.scrollHeight<=n.clientHeight+1)),id+': nombres locales sin desbordar');
+ }
  assert.ok(await page.locator('#alojamientos .hotel-card h4').evaluateAll(nodes=>nodes.every(n=>n.scrollWidth<=n.clientWidth+3)),id+': título hotel');
  if(t.seasonality?.months){
   assert.equal(await page.locator('#temporadas .season-month').count(),12,id+': meses');
