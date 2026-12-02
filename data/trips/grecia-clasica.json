@@ -2,10 +2,10 @@
   "id": "grecia-clasica",
   "name": "Grecia clásica — La tierra de los dioses",
   "travelerCount": 1,
-  "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Tras cruzar Corinto, las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Las iglesias bizantinas de Mistrá y la ciudad de Esparta preceden a Olimpia, cuna de los Juegos Olímpicos antiguos. En Delfos, el santuario de Apolo recuerda el poder de su oráculo; en Kalambaka y Kastraki, los monasterios de Meteora coronan enormes pilares de roca. El viaje concluye nuevamente en Atenas.",
-  "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, las fortalezas de Nauplia y el legado de Micenas, Epidauro y Olimpia. Descubre las iglesias bizantinas de Mistrá y los monasterios levantados sobre los pilares de roca de Meteora.",
+  "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Las iglesias bizantinas de Mistrá preceden a Kalamata y la extensa ciudad arqueológica de Antigua Mesene. En Olimpia revive la historia de los Juegos Olímpicos; en Delfos, el santuario de Apolo recuerda su oráculo. Desde Kalambaka, los monasterios de Meteora coronan pilares de roca. El viaje concluye nuevamente en Atenas.",
+  "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, las fortalezas de Nauplia y el legado de Micenas, Epidauro, Antigua Mesene y Olimpia. Descubre Mistrá y los monasterios de Meteora.",
   "seasonality": {
-    "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Corinto, Micenas y Epidauro pertenecen al entorno regional de Nauplia; Mistrá y los monasterios elevados pueden ser más frescos; Termópilas pertenece a Grecia central. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
+    "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), referencia histórica de la ruta anterior; pendiente recalcular ponderación con Atenas 6, Nauplia 2, Kalamata 2, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Micenas y Epidauro pertenecen al entorno regional de Nauplia; Mistrá y los monasterios elevados pueden ser más frescos. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
     "months": {
       "10": {
         "status": "recommended",
@@ -62,34 +62,31 @@
   "routeCities": [
     "Atenas",
     "Cabo Sunión",
-    "Corinto",
     "Nauplia",
     "Micenas",
     "Epidauro",
     "Mistrá",
-    "Esparta",
+    "Kalamata",
+    "Antigua Mesene",
     "Olimpia",
     "Delfos",
     "Kalambaka",
     "Meteora",
-    "Kastraki",
-    "Termópilas",
     "Atenas"
   ],
   "introHighlights": [
     "Atenas",
     "Acrópolis",
     "cabo Sunión",
-    "Corinto",
     "Nauplia",
     "Micenas",
     "Epidauro",
     "Mistrá",
-    "Esparta",
+    "Kalamata",
+    "Antigua Mesene",
     "Olimpia",
     "Delfos",
     "Kalambaka",
-    "Kastraki",
     "Meteora"
   ],
   "start": "2027-05-14",
@@ -102,11 +99,11 @@
     ],
     [
       "Nauplia",
-      3
+      2
     ],
     [
-      "Esparta",
-      1
+      "Kalamata",
+      2
     ],
     [
       "Olimpia",
@@ -313,24 +310,24 @@
     {
       "n": 6,
       "date": "2027-05-19",
-      "title": "Corinto y llegada a Nauplia",
+      "title": "Nauplia y Palamidi",
       "base": "Nauplia",
       "places": [
-        "nafplio"
+        "nafplio",
+        "palamidi"
       ],
-      "am": "08:00 desayuno y salida del alojamiento; recogida objetivo 09:00. Parada de 20–30 min en un mirador autorizado del canal de Corinto; continuar al recinto arqueológico hacia las 11:00.",
-      "pm": "Completar la visita al recinto y museo hacia las 13:00–13:30, incluida una pausa; comida y continuación a Nauplia. Objetivo de llegada 16:00–17:00, registro en Agamemnon Hotel.",
-      "night": "Paseo por el puerto y plaza Syntagma de Nauplia; cena junto al casco antiguo.",
-      "mobility": "• *Atenas → Nauplia:* Contratar conductor con ambas paradas, custodia de equipaje y espera pactadas. Alternativa KTEL vía Istmo y taxi únicamente con enlaces y custodia confirmados.",
+      "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
+      "pm": "Comida, casco antiguo y taxi por carretera a Palamidi; objetivo 15:00–17:00, sujeto a admisión.",
+      "night": "Paseo por el puerto y cena.",
+      "mobility": "• *Atenas → Nauplia:* KTEL directo; taxi urbano para terminal y fortaleza.",
       "spend": null,
-      "note": "• *Margen:* No confundir canal con Corinto arqueológico; confirmar duración y última admisión. Si hay retraso, reducir paseo nocturno, no la visita principal.\n• *Excursión compartida:* Consultar Ammon Express para terminar en Nauplia con maleta, sin volver a Atenas; confirmar visita al canal además de Corinto arqueológico. No contratar sin autorización expresa del operador.",
+      "note": "• *Prioridad:* Palamidi hoy; evitar escalera larga. Sin paradas en Corinto.",
       "transportRefs": [
         "athens-nafplio"
       ],
       "headerPlaces": [
-        "Canal de Corinto",
-        "Corinto arqueológico",
-        "Nauplia"
+        "Nauplia",
+        "Fortaleza de Palamidi"
       ],
       "hotel": "nafplio-agamemnon",
       "mobilityLinks": [
@@ -339,136 +336,90 @@
           "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kifissos%20Athens%2C%20Greece"
         },
         {
-          "label": "Mapa: Isthmos Corinth KTEL bus stop",
-          "url": "https://www.google.com/maps/search/?api=1&query=Isthmos%20Corinth%20KTEL%20bus%20stop%2C%20Greece"
-        },
-        {
-          "label": "Mapa: Ancient Corinth archaeological site",
-          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Corinth%20archaeological%20site%2C%20Greece"
-        },
-        {
           "label": "Mapa: KTEL Nafplio bus station",
           "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
         },
         {
-          "label": "Mapa: Canal de Corinto",
-          "url": "https://www.google.com/maps/search/?api=1&query=Corinth%20Canal%20viewpoint%20Greece"
+          "label": "KTEL · horarios",
+          "url": "https://www.ktelargolida.gr/en/3226-2/"
         },
         {
-          "label": "Mapa: Agamemnon Hotel",
-          "url": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Akti%20Miaouli%203%20Nafplio%20Greece"
-        },
-        {
-          "label": "Ammon Express · excursión Corinto y Nauplia",
-          "url": "https://www.ammonexpress.gr/tours/athens/ancient-corinth-nafplio/"
+          "label": "KTEL · tarifas",
+          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
         }
       ]
     },
     {
       "n": 7,
       "date": "2027-05-20",
-      "title": "Micenas y casco antiguo de Nauplia",
+      "title": "Micenas y Epidauro",
       "base": "Nauplia",
       "places": [
         "mycenae",
-        "nafplio"
+        "epidaurus"
       ],
-      "am": "08:30 recogida objetivo en taxi; 09:15–12:15 Micenas: Puerta de los Leones, círculo funerario, museo y Tesoro de Atreo, dejando margen para desplazarse entre accesos.",
-      "pm": "13:00 comida en Nauplia; descanso y paseo de 15:30–17:30 por casco antiguo, puerto y vistas de Bourtzi desde tierra.",
-      "night": "Cena tranquila en Nauplia; regreso temprano al Agamemnon.",
-      "mobility": "• *Nauplia ↔ Micenas:* Taxi redondo con recogida pactada; alternativa bus a Fichti y taxi previamente coordinado para ambos sentidos.",
+      "am": "Recogida temprana; dedicar 2–3 h a Micenas, museo y Tesoro de Atreo.",
+      "pm": "Traslado a Epidauro, comida y 1.5–2 h en teatro, santuario y museo; regresar a Nauplia.",
+      "night": "Cena y preparar equipaje.",
+      "mobility": "• *Excursión:* Vehículo con conductor durante seis horas o ampliación pactada.",
       "spend": null,
-      "note": "• *Terreno:* No subir por zonas cerradas ni caminar por carretera desde Fichti. Si antes del jueves se prevé una conexión difícil a Epidauro el viernes, adelantar Palamidi a esta tarde sustituyendo el paseo.\n• *Excursión combinada:* Existe traslado colectivo Micenas–Epidauro de cinco horas; no se selecciona porque el tiempo de visita es menor al previsto. Si se amplía, reorganizar ambas jornadas y sustituir sus dos partidas, no duplicarlas.",
+      "note": "• *Condición:* Confirmar duración real y no duplicar entradas incluidas. Si seis horas no bastan, pactar ampliación.",
       "transportRefs": [
-        "mycenae"
+        "mycenae-epidaurus"
       ],
       "headerPlaces": [
         "Micenas",
         "Tesoro de Atreo",
-        "Casco antiguo de Nauplia"
+        "Epidauro"
       ],
       "hotel": "nafplio-agamemnon",
       "mobilityLinks": [
         {
-          "label": "Mapa: KTEL Nafplio bus station",
-          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+          "label": "Mapa: Agamemnon Hotel Nafplio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Nafplio%2C%20Greece"
         },
         {
-          "label": "Mapa: Fichti road junction",
-          "url": "https://www.google.com/maps/search/?api=1&query=Fichti%20road%20junction%2C%20Greece"
+          "label": "Mapa: Archaeological Site of Mycenae",
+          "url": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Mycenae%2C%20Greece"
         },
         {
-          "label": "Mapa: Mycenae archaeological site",
-          "url": "https://www.google.com/maps/search/?api=1&query=Mycenae%20archaeological%20site%2C%20Greece"
+          "label": "Mapa: Ancient Theatre of Epidaurus",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Theatre%20of%20Epidaurus%2C%20Greece"
         },
         {
-          "label": "Mapa: Tesoro de Atreo",
-          "url": "https://www.google.com/maps/search/?api=1&query=Treasury%20of%20Atreus%20Mycenae%20Greece"
+          "label": "KapaTours",
+          "url": "https://kapatours.com/tours/from-nafplio-mycenae-epidaurus/"
+        },
+        {
+          "label": "Discover Nafplio",
+          "url": "https://www.discovernafplio.gr/en/listings/private-tours/discover-mycenae-epidaurus"
         }
       ]
     },
     {
       "n": 8,
       "date": "2027-05-21",
-      "title": "Epidauro y fortaleza de Palamidi",
-      "base": "Nauplia",
-      "places": [
-        "epidaurus",
-        "palamidi"
-      ],
-      "am": "Desayuno y paseo corto; llegar a la estación hacia las 10:10 para la salida de referencia de las 10:30, si opera en 2027. Tras llegar, dedicar unas dos horas al teatro, santuario de Asclepio y museo, aunque la visita termine después de mediodía.",
-      "pm": "Acordar taxi después de la visita; objetivo de regreso 14:00–15:00, comida y pausa. 16:30–18:00 Palamidi si hay energía y horario compatible; la referencia oficial desde el 2 de mayo es cierre a las 20:00, última entrada 19:40.",
-      "night": "Cena y equipaje listo para salida del sábado.",
-      "mobility": "• *Epidauro:* Autobús al teatro/santuario si opera; reservar taxi de retorno antes de salir.\n• *Palamidi:* Taxi por carretera a la entrada superior, con regreso acordado.",
-      "spend": null,
-      "note": "• *Plan B:* Si el bus no opera, taxi redondo. No confundir el teatro con el pueblo costero. Evitar la escalera de acceso desde la ciudad; si hay retraso, priorizar Epidauro y omitir Palamidi si no se adelantó el día 20.",
-      "transportRefs": [
-        "epidaurus"
-      ],
-      "headerPlaces": [
-        "Teatro y santuario de Epidauro",
-        "Fortaleza de Palamidi"
-      ],
-      "hotel": "nafplio-agamemnon",
-      "mobilityLinks": [
-        {
-          "label": "Mapa: KTEL Nafplio bus station",
-          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
-        },
-        {
-          "label": "Mapa: Asklepieion Epidaurus archaeological site",
-          "url": "https://www.google.com/maps/search/?api=1&query=Asklepieion%20Epidaurus%20archaeological%20site%2C%20Greece"
-        },
-        {
-          "label": "Mapa: Palamidi",
-          "url": "https://www.google.com/maps/search/?api=1&query=Palamidi%20Fortress%20upper%20entrance%20Nafplio%20Greece"
-        }
-      ]
-    },
-    {
-      "n": 9,
-      "date": "2027-05-22",
-      "title": "Mistrá y Esparta",
-      "base": "Esparta",
+      "title": "Mistrá y traslado a Kalamata",
+      "base": "Kalamata",
       "places": [],
-      "am": "08:00 salida objetivo de Agamemnon Hotel; unas dos horas de conducción hasta Mistrá. 10:30–13:30 visita selectiva a la ciudad bizantina, iglesias y palacio si abierto.",
-      "pm": "Comida y continuación a Esparta; registro en Maniatis Hotel hacia 15:00–16:00. Paseo corto al monumento de Leónidas si hay energía.",
-      "night": "Cena y descanso; acordar recogida temprana hacia Olimpia.",
-      "mobility": "• *Nauplia → Mistrá → Esparta:* Contratar conductor con espera y recogida en puerta inferior pactadas; equipaje custodiado. Alternativa vía Trípoli solo con taxi inicial y enlaces comprobados.",
+      "am": "Salida objetivo 07:00; visita selectiva de Mistrá desde 09:30 durante unas tres horas.",
+      "pm": "Comida ligera y traslado a estación de Esparta antes de 14:30; autobús de referencia 15:00 a Kalamata. Si no encaja, conductor directo.",
+      "night": "Registro en Rex Hotel, cena y descanso.",
+      "mobility": "• *Traslado:* Conductor a Mistrá y estación; autobús a Kalamata o respaldo directo.",
       "spend": null,
-      "note": "• *Desnivel:* Empezar por acceso superior solo si es seguro; reducir recorrido a sectores accesibles si hay calor o cansancio. No contar con bus Nauplia–Trípoli el sábado sin verificación.\n• *Accesos:* El recinto tiene horario estival de referencia 08:00–20:00; acordar ambas puertas con el conductor antes de salir. No dar por garantizada la apertura de todos los edificios.\n• *Autobús:* El horario oficial consultado no ofrece Nauplia–Trípoli los sábados; no seleccionar alternativa sin taxi inicial, enlaces y visita a Mistrá confirmados.",
+      "note": "• *Prioridad:* Mistrá completa; Esparta solo conexión. Acordar ambas puertas, equipaje y espera.",
       "transportRefs": [
-        "nafplio-sparta"
+        "nafplio-mystras-kalamata"
       ],
       "headerPlaces": [
         "Mistrá",
-        "Esparta"
+        "Kalamata"
       ],
-      "hotel": "sparta-maniatis",
+      "hotel": "kalamata-rex",
       "mobilityLinks": [
         {
-          "label": "Mapa: KTEL Tripoli bus station",
-          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Tripoli%20bus%20station%2C%20Greece"
+          "label": "Mapa: Agamemnon Hotel Nafplio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Nafplio%2C%20Greece"
         },
         {
           "label": "Mapa: Mystras archaeological site",
@@ -479,8 +430,55 @@
           "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Sparta%20bus%20station%2C%20Greece"
         },
         {
-          "label": "Mapa: Maniatis Hotel",
-          "url": "https://www.google.com/maps/search/?api=1&query=Maniatis%20Hotel%20Sparta%20Greece"
+          "label": "Mapa: KTEL Kalamata bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalamata%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "KTEL Messinias · Esparta",
+          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
+        },
+        {
+          "label": "Spartans VIP Transfers",
+          "url": "https://spartansvip.gr/en/private-transfers-in-nafplio"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "date": "2027-05-22",
+      "title": "Antigua Mesene",
+      "base": "Kalamata",
+      "places": [],
+      "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
+      "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si hay energía.",
+      "night": "Cena y descanso.",
+      "mobility": "• *Excursión:* Taxi ida y vuelta; consultar grupo con plaza individual.",
+      "spend": null,
+      "note": "• *Entradas:* Recinto y museo; verificar inclusión y horarios. No confundir Mesene antigua con Messini moderna.",
+      "transportRefs": [
+        "ancient-messene"
+      ],
+      "headerPlaces": [
+        "Antigua Mesene",
+        "Museo de Antigua Mesene"
+      ],
+      "hotel": "kalamata-rex",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Rex Hotel Kalamata",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rex%20Hotel%20Kalamata%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Ancient Messene archaeological site",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Messene%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "label": "Turismo oficial · Antigua Mesene",
+          "url": "https://www.visitgreece.gr/en/experiences/culture/archaeological-sites-monuments/ancient-messene"
+        },
+        {
+          "label": "Excursión candidata",
+          "url": "https://mygreecetours.org/ancient-messene-tour/"
         }
       ]
     },
@@ -490,14 +488,14 @@
       "title": "Olimpia y su museo",
       "base": "Olimpia",
       "places": [],
-      "am": "07:30–08:00 salida objetivo de Maniatis; traslado privado de unas tres horas más parada de descanso. Dejar equipaje en Hotel Kronio si todavía no admite registro.",
-      "pm": "12:00–13:00 comida; 13:00–15:15 recinto arqueológico, con estadio y templo de Zeus; 15:15–15:30 pausa y traslado al museo; 15:30–17:00 museo arqueológico, incluido el Hermes atribuido a Praxíteles. Invertir el orden si el calor lo aconseja.",
-      "night": "Registro si quedó pendiente, cena y descanso en Olimpia.",
-      "mobility": "• *Esparta → Olimpia:* Contratar conductor, con recogida temprana y pausa. Desde Kronio al recinto, caminar o taxi según energía.",
+      "am": "Salida de referencia 08:30 Kalamata–Pyrgos; confirmar horario dominical y enlace a Olimpia. Taxi desde Pyrgos si hace falta.",
+      "pm": "Dejar equipaje, comer y visitar recinto y museo; objetivo 13:00–17:30, ajustar según llegada.",
+      "night": "Registro en Kronio, cena y descanso.",
+      "mobility": "• *KTEL:* Vía Pyrgos; respaldo directo si no hay enlace compatible.",
       "spend": null,
-      "note": "• *Entrada:* Comprobar inclusiones de museos; no duplicar billete. En caso de retraso, priorizar sitio y museo arqueológico sobre museos adicionales.\n• *Horario:* Recinto y museo tienen referencia estival hasta las 20:00. El museo de historia de los Juegos es adicional dentro de la entrada conjunta vigente; solo si queda tiempo y energía.\n• *Alternativa descartada:* El autobús dominical Esparta–Kalamata sale a las 16:30 según horario oficial consultado; continuar vía Pyrgos impediría visitar Olimpia ese día. Comparar dos conductores profesionales, no alquiler.",
+      "note": "• *Prioridad:* Recinto y museo; no añadir visitas rígidas.",
       "transportRefs": [
-        "sparta-olympia"
+        "kalamata-olympia"
       ],
       "headerPlaces": [
         "Olimpia arqueológica",
@@ -506,20 +504,24 @@
       "hotel": "olympia-kronio",
       "mobilityLinks": [
         {
-          "label": "Mapa: Hotel Kronio",
-          "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Kronio%20Ancient%20Olympia%20Greece"
+          "label": "Mapa: KTEL Kalamata bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalamata%20bus%20station%2C%20Greece"
         },
         {
-          "label": "Mapa: Recinto de Olimpia",
-          "url": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Olympia%20Greece"
+          "label": "Mapa: KTEL Pyrgos bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Pyrgos%20bus%20station%2C%20Greece"
         },
         {
-          "label": "Daytrip · cotizar Esparta–Olimpia",
-          "url": "https://daytrip.com/en/transfers/sparta-gr/olympia-gr"
+          "label": "Mapa: Ancient Olympia bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Olympia%20bus%20station%2C%20Greece"
         },
         {
-          "label": "KTEL · horarios Esparta–Kalamata",
-          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
+          "label": "Horario Kalamata–Pyrgos",
+          "url": "https://ktelbusesgreece.com/ileia/kalamata-to-pyrgos-bus/"
+        },
+        {
+          "label": "KTEL Ileias · rutas locales",
+          "url": "https://ktelileias.gr/topika-dromologia/"
         }
       ]
     },
@@ -665,16 +667,15 @@
     {
       "n": 14,
       "date": "2027-05-27",
-      "title": "San Esteban, Kastraki y miradores",
+      "title": "San Esteban y miradores",
       "base": "Kalambaka",
       "places": [
-        "st-stephen-meteora",
-        "kastraki"
+        "st-stephen-meteora"
       ],
       "am": "09:00 taxi objetivo a San Esteban; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
-      "pm": "12:00–14:00 comida y paseo por Kastraki; regreso a Kalambaka para descansar. Si quedó un monasterio pendiente el miércoles, reorganizar el jueves antes de salir: visitar el recinto pendiente por la mañana y San Esteban tras su reapertura, solo con horarios y transporte compatibles; abreviar Kastraki.",
+      "pm": "Comida y descanso en Kalambaka; recuperar un monasterio pendiente si horarios y transporte lo permiten.",
       "night": "Cena y preparación del equipaje para Atenas.",
-      "mobility": "• *Kalambaka → San Esteban → Kastraki:* Taxi con espera y regreso pactados; autobús local de vuelta solo si horario comprobado.",
+      "mobility": "• *Taxi:* Ida y vuelta pactada a San Esteban, miradores seguros si incluidos.",
       "spend": null,
       "note": "• *Plan B:* San Esteban tiene acceso más sencillo, aunque no se garantiza ausencia de barreras. Si hay tormenta o niebla, evitar bordes de roca y sustituir miradores por descanso. Confirmar horario estival.",
       "transportRefs": [
@@ -682,17 +683,13 @@
       ],
       "headerPlaces": [
         "Monasterio de San Esteban",
-        "Kastraki"
+        "Meteora"
       ],
       "hotel": "kalambaka-kosta",
       "mobilityLinks": [
         {
           "label": "Mapa: San Esteban",
           "url": "https://www.google.com/maps/search/?api=1&query=St%20Stephen%20Monastery%20Meteora%20Greece"
-        },
-        {
-          "label": "Mapa: Kastraki",
-          "url": "https://www.google.com/maps/search/?api=1&query=Kastraki%20village%20Meteora%20Greece"
         },
         {
           "label": "Mapa: Kalambaka",
@@ -703,15 +700,15 @@
     {
       "n": 15,
       "date": "2027-05-28",
-      "title": "Regreso a Atenas y parada opcional en Termópilas",
+      "title": "Regreso a Atenas",
       "base": "Atenas",
       "places": [],
       "am": "Desayuno y salida de Kosta Famissi; objetivo de tomar conexión diurna Kalambaka–Tríkala–Atenas, con billete y margen comprobados.",
-      "pm": "Prever 5–6 h de viaje más traslados urbanos; comida flexible y registro en Attalos Hotel. Termópilas únicamente si se elige conductor con parada pactada.",
+      "pm": "Prever 5–6 h de viaje más traslados urbanos; comida flexible y registro en Attalos Hotel.",
       "night": "Cena cerca del hotel y descanso; sin visita imprescindible.",
       "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Directo vespertino solo si se acepta llegada tardía.",
       "spend": null,
-      "note": "• *Opcional:* Termópilas no es una parada turística del servicio en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.\n• *Otra opción para Termópilas:* Preguntar si el traslado Delfos–Kalambaka del día 25 permite una parada con suplemento razonable; si se realiza allí, no repetirla el día 28.",
+      "note": "• *Margen:* Confirmar enlaces y conservar el día final flexible en Atenas.",
       "transportRefs": [
         "kalambaka-athens"
       ],
@@ -736,10 +733,6 @@
         {
           "label": "Mapa: Attalos Hotel",
           "url": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%2029%20Athinas%20Athens%20Greece"
-        },
-        {
-          "label": "Mapa: Termópilas (opcional)",
-          "url": "https://www.google.com/maps/search/?api=1&query=Leonidas%20Monument%20Thermopylae%20Greece"
         }
       ]
     },
@@ -824,9 +817,9 @@
     "model": "integrated",
     "useBudgetRange": true,
     "marginMXN": 6500,
-    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Rango base para las opciones seleccionadas: inferior $116,883.50 (vuelo $24,000 y alojamiento €1,355 (≈ $28,940 MXN)), superior $144,559.41 (vuelo $37,000, alojamiento €1,960, €40 (≈ $854 MXN) si pierde gratuidad del 18 de mayo y $900 adicionales); redondeo hacia fuera $116,000–$145,000. No incluye cambios de ruta: el motor desplaza el rango por diferencia de tarifa seleccionada, evitando contar dos veces el ahorro o el sobrecosto. El margen de $6,500 está incluido. Tasas climáticas ya incluidas en alojamiento; Licabeto fuera del total. Traslado compartido Delfos–Kalambaka desde 65 EUR (≈ $1,388 MXN): ahorro ilustrativo $4,378.39 MXN, no garantizado por horarios. Si falla Olimpia–Delfos, el traslado directo eleva el total $6,685.05 MXN. Comparar precios finales, no sumar alternativas."
+    "notes": "Escenario central 122,274.79 MXN para una persona; estimaciones sin reservas. Rango orientativo para opciones seleccionadas 110000–139000 MXN, sujeto a vuelos, hoteles y conductores. Contingencia de $6,500 MXN incluida. Los respaldos se sustituyen, no se suman. Excursión conjunta: descontar entradas si están incluidas. Pendiente justificar extremos y confirmar horarios de viernes y domingo."
   },
-  "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Termópilas es complementaria. Fuentes y supuestos en bitácora.",
+  "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Los autobuses de fin de semana requieren confirmación. Fuentes y supuestos en bitácora.",
   "mapPoints": [
     {
       "name": "Atenas",
@@ -851,17 +844,6 @@
       "order": 2
     },
     {
-      "name": "Corinto (sitio arqueológico)",
-      "coords": [
-        37.904935,
-        22.878805
-      ],
-      "kind": "Visita durante el traslado",
-      "optional": false,
-      "base": false,
-      "order": 3
-    },
-    {
       "name": "Nauplia",
       "coords": [
         37.568632,
@@ -870,7 +852,7 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 4
+      "order": 3
     },
     {
       "name": "Micenas",
@@ -881,7 +863,7 @@
       "kind": "Excursión desde Nauplia",
       "optional": false,
       "base": false,
-      "order": 5
+      "order": 4
     },
     {
       "name": "Epidauro",
@@ -892,7 +874,7 @@
       "kind": "Excursión desde Nauplia",
       "optional": false,
       "base": false,
-      "order": 6
+      "order": 5
     },
     {
       "name": "Mistrá",
@@ -900,20 +882,31 @@
         37.080561111111116,
         22.366669444444444
       ],
-      "kind": "Visita durante el traslado a Esparta",
+      "kind": "Visita durante el traslado a Kalamata",
       "optional": false,
       "base": false,
+      "order": 6
+    },
+    {
+      "name": "Kalamata",
+      "coords": [
+        37.0389,
+        22.1142
+      ],
+      "kind": "Alojamiento para visitar Antigua Mesene",
+      "optional": false,
+      "base": true,
       "order": 7
     },
     {
-      "name": "Esparta",
+      "name": "Antigua Mesene",
       "coords": [
-        37.0744,
-        22.4302
+        37.175,
+        21.92
       ],
-      "kind": "Alojamiento",
+      "kind": "Excursión arqueológica desde Kalamata",
       "optional": false,
-      "base": true,
+      "base": false,
       "order": 8
     },
     {
@@ -959,28 +952,6 @@
       "optional": false,
       "base": false,
       "order": 12
-    },
-    {
-      "name": "Kastraki",
-      "coords": [
-        39.71648,
-        21.61831
-      ],
-      "kind": "Visita desde Kalambaka",
-      "optional": false,
-      "base": false,
-      "order": 13
-    },
-    {
-      "name": "Termópilas",
-      "coords": [
-        38.79594,
-        22.53617
-      ],
-      "kind": "Parada complementaria",
-      "optional": true,
-      "base": false,
-      "order": 14
     }
   ],
   "experiences": [
@@ -991,10 +962,6 @@
     {
       "city": "Cabo Sunión",
       "description": "Contempla las columnas dóricas del templo de Poseidón sobre el acantilado del Egeo. Si el cielo y el horario lo permiten, observa cómo cambia la luz sobre el mar al atardecer."
-    },
-    {
-      "city": "Corinto",
-      "description": "Contempla el canal que comunica los golfos de Corinto y Sarónico; si el traslado permite ambas paradas, recorre el templo de Apolo y el museo de la antigua ciudad. Prueba las pasas de Corinto."
     },
     {
       "city": "Nauplia",
@@ -1013,8 +980,12 @@
       "description": "Recorre las iglesias bizantinas y sus frescos entre las laderas fortificadas del monte Taigeto; descubre la arquitectura de la antigua capital del Despotado de Morea y las vistas sobre la llanura espartana."
     },
     {
-      "city": "Esparta",
-      "description": "Explora la ciudad moderna vinculada a la antigua polis espartana y busca, si el tiempo lo permite, el monumento a Leónidas. Saborea especialidades de Laconia como el syglino (cerdo ahumado), las lalangia (masa frita) y las salchichas con naranja."
+      "city": "Kalamata",
+      "description": "Pasea por el centro histórico si queda tiempo y prueba las aceitunas de Kalamata y el aceite de Mesenia. Alojamiento estratégico para la excursión arqueológica."
+    },
+    {
+      "city": "Antigua Mesene",
+      "description": "Descubre el estadio monumental, teatro, ágora, santuario y museo de una extensa ciudad antigua al pie del monte Itome."
     },
     {
       "city": "Olimpia",
@@ -1025,16 +996,12 @@
       "description": "Asciende por la Vía Sacra hasta el templo de Apolo, contempla el paisaje del Parnaso y descubre el Auriga de Delfos en el museo. Prueba las aceitunas Konservolia de Ámfisa, originarias de Fócide."
     },
     {
-      "city": "Kalambaka y Kastraki",
-      "description": "Pasea por Kastraki y contempla los pilares rocosos desde Kalambaka. Prueba plastos (pastel de verduras y maíz), batzina (pastel de calabaza sin masa de filo) y prasotigania (cerdo con puerro)."
+      "city": "Kalambaka",
+      "description": "Contempla los pilares rocosos de Meteora desde la localidad y prueba especialidades de Tesalia."
     },
     {
       "city": "Meteora",
       "description": "Visita el Gran Meteoro, Varlaam y San Esteban según sus horarios; admira frescos y miradores entre pilares rocosos. Los dos primeros requieren subir escaleras; San Esteban ofrece un acceso más sencillo."
-    },
-    {
-      "city": "Termópilas (opcional)",
-      "description": "Si el traslado permite detenerte, contempla el monumento a Leónidas y reconoce el escenario del antiguo paso costero frente al ejército persa, hoy separado del mar por una llanura aluvial."
     },
     {
       "city": "Atenas (opcional)",
@@ -1065,12 +1032,12 @@
         },
         {
           "title": "Alojamientos · 15–30 de mayo",
-          "description": "SIN RESERVAR. Siete estancias, 15 noches: Atenas 4+2, Nauplia 3, Esparta, Olimpia y Delfos una cada una, Kalambaka 3. Priorizar habitación privada, cancelación flexible, recepción nocturna el 15 y salida de madrugada el 30. No pagar opciones no reembolsables antes de comprobar conexiones.",
+          "description": "SIN RESERVAR. Siete alojamientos, 15 noches: Atenas 4+2, Nauplia 2, Kalamata 2, Olimpia y Delfos una cada una, Kalambaka 3. Habitación privada, cancelación flexible y recepción nocturna en Atenas.",
           "links": []
         },
         {
-          "title": "Traslados esenciales · 19, 22–25 de mayo",
-          "description": "SIN COMPRAR. Acordar Atenas–Nauplia con canal y Corinto arqueológico el 19; Nauplia–Mistrá–Esparta el 22; Esparta–Olimpia el 23; enlace Olimpia–Delfos el 24; Delfos–Kalambaka después de museo el 25. Solicitar precio total individual, espera, custodia de equipaje, cancelación y hora de recogida. Autobuses solo si preservan visitas; si ningún enlace es viable, revisar ruta antes de comprar entradas.",
+          "title": "Traslados esenciales · 19–25 de mayo",
+          "description": "SIN COMPRAR. Confirmar autobús a Nauplia, excursión conjunta Micenas–Epidauro, conductor a Mistrá y conexión a Kalamata el viernes, Antigua Mesene, enlace dominical vía Pyrgos, Olimpia–Delfos y Delfos–Kalambaka después del museo. Cotizar tarifa individual y respaldos.",
           "links": [
             {
               "label": "Landlife Travel",
@@ -1156,13 +1123,9 @@
           ]
         },
         {
-          "title": "Corinto, Micenas, Epidauro y Palamidi · 19–21 de mayo",
-          "description": "SIN COMPRAR. Corinto el 19 durante traslado, 15 € (≈ $320 MXN) por recinto y museo; Micenas el 20 por la mañana, 2–3 h, 20 € (≈ $427 MXN) con museo y Tesoro de Atreo según referencia; Epidauro el 21 por la mañana, 1.5–2 h, 20 € (≈ $427 MXN) con santuario, teatro y museo; Palamidi por la tarde, 20 € (≈ $427 MXN), acceder por carretera. Tarifas ordinarias de referencia 2026. Confirmar inclusiones y franjas antes de pagar. Si hay retrasos, mover Palamidi al 20 o abreviar paseo.",
+          "title": "Palamidi, Micenas y Epidauro · 19–20 de mayo",
+          "description": "SIN COMPRAR. Palamidi el 19; Micenas y Epidauro el 20, 20 € (≈ $427 MXN) por recinto según referencia 2026. Confirmar inclusión de entradas en excursión, museo y Tesoro de Atreo; no duplicarlas.",
           "links": [
-            {
-              "label": "Corinto arqueológico",
-              "url": "https://www.hh.gr/en/destinations/ancient-corinth/"
-            },
             {
               "label": "Micenas",
               "url": "https://www.hh.gr/en/destinations/mycenae/"
@@ -1182,8 +1145,8 @@
           ]
         },
         {
-          "title": "Mistrá y Olimpia · 22–23 de mayo",
-          "description": "SIN COMPRAR. Mistrá el 22 tras traslado, 3 h; Olimpia el 23 por la tarde, 3–4 h. Referencia 2026: 20 € cada recinto (≈ $427 MXN), Mistrá incluye museo y Olimpia incluye sitio y museos; no duplicar entradas. Confirmar última admisión, acceso por ambas puertas de Mistrá y recogida con conductor antes de pagar. Si falla conexión, revisar ruta antes de comprar entradas rígidas.",
+          "title": "Mistrá y Olimpia · 21 y 23 de mayo",
+          "description": "SIN COMPRAR. Mistrá el 21 tras traslado, 3 h; Olimpia el 23 por la tarde, 3–4 h. Referencia 2026: 20 € cada recinto (≈ $427 MXN), Mistrá incluye museo y Olimpia incluye sitio y museos; no duplicar entradas. Confirmar última admisión, acceso por ambas puertas de Mistrá y recogida con conductor antes de pagar. Si falla conexión, revisar ruta antes de comprar entradas rígidas.",
           "links": [
             {
               "label": "Mistrá",
@@ -1199,6 +1162,24 @@
             },
             {
               "label": "Taquilla estatal oficial",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Antigua Mesene · 22 de mayo",
+          "description": "SIN COMPRAR. Recinto y museo, provisión 20 € (≈ $427 MXN); confirmar tarifas oficiales e inclusión. Horario estival de referencia 08:00–20:00.",
+          "links": [
+            {
+              "label": "Información arqueológica",
+              "url": "https://www.ancientmessene.gr/en/information/"
+            },
+            {
+              "label": "Museo oficial",
+              "url": "https://www.hh.gr/en/destinations/ancient-messene-museum/"
+            },
+            {
+              "label": "Taquilla estatal",
               "url": "https://tickets.hh.gr/en"
             }
           ]
@@ -1240,16 +1221,6 @@
     [
       "Planificación flexible",
       [
-        {
-          "title": "Termópilas · viernes 28 de mayo (opcional)",
-          "description": "SIN COMPRAR. No contratar un traslado privado únicamente por esta parada sin comparar coste. Si no encaja, regresar en autobús a Atenas; conservar margen para vuelo. Monumento y posible centro interpretativo tienen condiciones diferentes.",
-          "links": [
-            {
-              "label": "KTEL Tríkala",
-              "url": "https://ktel-trikala.gr/en/"
-            }
-          ]
-        },
         {
           "title": "Licabeto · sábado 29 de mayo (opcional)",
           "description": "SIN COMPRAR. Decidir según energía, visibilidad y visitas pendientes. Comprobar operación y tarifa del funicular; conservar el día como respaldo para Atenas y preparar salida nocturna al aeropuerto.",
@@ -1592,13 +1563,13 @@
     {
       "id": "athens-nafplio",
       "type": "bus",
-      "title": "Atenas → Corinto → Nauplia",
+      "title": "Atenas → Nauplia",
       "day": 6,
       "selectedOption": "A",
       "options": [
         {
           "id": "A",
-          "provider": "Vehículo con conductor",
+          "provider": "KTEL Argolidas",
           "status": "planning",
           "selectedFare": "pending",
           "journeys": [
@@ -1606,24 +1577,218 @@
               "direction": "oneway",
               "segments": [
                 {
-                  "from": "Atenas",
-                  "to": "Canal de Corinto",
-                  "operator": "Conductor contratado",
-                  "service": "Parada",
+                  "from": "Atenas Kifissos",
+                  "to": "Nauplia",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús directo",
                   "departure": null,
                   "arrival": null
-                },
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 19,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Referencia comercial 2026; confirmar tarifa oficial, salida matutina y equipaje. Provisión 19 € (≈ $406 MXN), no cotización 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL · horarios",
+          "url": "https://www.ktelargolida.gr/en/3226-2/"
+        },
+        {
+          "label": "KTEL · tarifas",
+          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+        }
+      ],
+      "ticketGuide": "Comprar billete directo; no bajar en Isthmos.",
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Kifissos Athens",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kifissos%20Athens%2C%20Greece"
+        },
+        {
+          "name": "KTEL Nafplio bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Confirmar terminal, recogida y equipaje."
+    },
+    {
+      "id": "mycenae-epidaurus",
+      "type": "bus",
+      "title": "Nauplia → Micenas → Epidauro → Nauplia",
+      "day": 7,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KapaTours / Discover Nafplio",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
                 {
-                  "from": "Canal de Corinto",
-                  "to": "Corinto arqueológico",
+                  "from": "Nauplia",
+                  "to": "Micenas",
                   "operator": "Conductor contratado",
                   "service": "Visita",
                   "departure": null,
                   "arrival": null
                 },
                 {
-                  "from": "Corinto arqueológico",
+                  "from": "Micenas",
+                  "to": "Epidauro",
+                  "operator": "Conductor contratado",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Epidauro",
                   "to": "Nauplia",
+                  "operator": "Conductor contratado",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 210,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Excursión de seis horas; pedir tiempo suficiente para Tesoro de Atreo, museo y santuario. Provisión solo transporte; si incluye entradas, descontarlas del presupuesto. Provisión 210 € (≈ $4,485 MXN), no cotización 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "KapaTours",
+          "url": "https://kapatours.com/tours/from-nafplio-mycenae-epidaurus/"
+        },
+        {
+          "label": "Discover Nafplio",
+          "url": "https://www.discovernafplio.gr/en/listings/private-tours/discover-mycenae-epidaurus"
+        }
+      ],
+      "ticketGuide": "Cotizar precio para uno y duración efectiva; ampliar si hace falta.",
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "Agamemnon Hotel Nafplio",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Nafplio%2C%20Greece"
+        },
+        {
+          "name": "Archaeological Site of Mycenae",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Mycenae%2C%20Greece"
+        },
+        {
+          "name": "Ancient Theatre of Epidaurus",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Theatre%20of%20Epidaurus%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Confirmar terminal, recogida y equipaje."
+    },
+    {
+      "id": "nafplio-mystras-kalamata",
+      "type": "bus",
+      "title": "Nauplia → Mistrá → Kalamata",
+      "day": 8,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Conductor + KTEL Messinias",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Mistrá",
+                  "operator": "Conductor contratado",
+                  "service": "Visita con espera",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Mistrá",
+                  "to": "Esparta",
+                  "operator": "Conductor contratado",
+                  "service": "Conexión en estación",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Esparta",
+                  "to": "Kalamata",
+                  "operator": "KTEL Messinias",
+                  "service": "Autobús viernes 15:00 de referencia",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 310,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Salir temprano; llegada a estación antes de 14:30. Esparta exclusivamente transbordo. Precio incluye provisión de autobús. Provisión 310 € (≈ $6,621 MXN), no cotización 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Spartans VIP Transfers",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Mistrá",
+                  "operator": "Conductor contratado",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Mistrá",
+                  "to": "Kalamata",
                   "operator": "Conductor contratado",
                   "service": "Continuación",
                   "departure": null,
@@ -1637,18 +1802,58 @@
               "id": "pending",
               "name": "Provisión de planeación · no cotizada",
               "price": {
-                "amount": 260,
+                "amount": 390,
                 "currency": "EUR"
               },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Supuesto de planeación 200–320 EUR (≈ $4,272–$6,835 MXN), no cotización. Acordar espera y equipaje bajo custodia. Provisión presupuestaria: 260 EUR (≈ $5,553 MXN); supuesto de planeación, no cotización."
+          "notes": "Respaldo directo si no encaja autobús; cotizar espera y equipaje. Provisión 390 € (≈ $8,330 MXN), no cotización 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Messinias · Esparta",
+          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
         },
         {
-          "id": "B",
-          "provider": "KTEL Argolidas",
+          "label": "Spartans VIP Transfers",
+          "url": "https://spartansvip.gr/en/private-transfers-in-nafplio"
+        }
+      ],
+      "ticketGuide": "Confirmar viernes y margen; no recortar Mistrá.",
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "Agamemnon Hotel Nafplio",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Nafplio%2C%20Greece"
+        },
+        {
+          "name": "Mystras archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mystras%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "name": "KTEL Sparta bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Sparta%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Kalamata bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalamata%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Confirmar terminal, recogida y equipaje."
+    },
+    {
+      "id": "ancient-messene",
+      "type": "bus",
+      "title": "Kalamata → Antigua Mesene → Kalamata",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi local con conductor",
           "status": "planning",
           "selectedFare": "pending",
           "journeys": [
@@ -1656,286 +1861,17 @@
               "direction": "oneway",
               "segments": [
                 {
-                  "from": "Atenas Kifissos",
-                  "to": "Istmo de Corinto",
-                  "operator": "KTEL Argolidas",
-                  "service": "Autobús",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Istmo de Corinto",
-                  "to": "Corinto arqueológico",
-                  "operator": "Taxi local",
-                  "service": "Visita y custodia pactada",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Corinto arqueológico",
-                  "to": "Istmo de Corinto",
-                  "operator": "Taxi local",
-                  "service": "Regreso",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Istmo de Corinto",
-                  "to": "Nauplia",
-                  "operator": "KTEL Argolidas",
-                  "service": "Autobús",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 75,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico. Provisión presupuestaria: 75 EUR (≈ $1,602 MXN); supuesto de planeación, no cotización."
-        }
-      ],
-      "links": [
-        {
-          "label": "KTEL Argolidas · rutas",
-          "url": "https://www.ktelargolida.gr/en/routes/"
-        },
-        {
-          "label": "KTEL Argolidas · tarifas",
-          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
-        },
-        {
-          "label": "Landlife Travel",
-          "url": "https://landlifetravel.com/"
-        },
-        {
-          "label": "Ammon Express · excursión colectiva (consultar fin en Nauplia)",
-          "url": "https://www.ammonexpress.gr/tours/athens/ancient-corinth-nafplio/"
-        }
-      ],
-      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo. Consultar Ammon Express: excursión colectiva con dos horas en Corinto y visita a Nauplia, normalmente redonda; solicitar desembarque definitivo, custodia de maleta y parada en canal. No es un traslado confirmado ni se incluye en la suma hasta conocer condiciones y tarifa.",
-      "previewType": "transfer",
-      "boardingLocations": [
-        {
-          "name": "KTEL Kifissos Athens",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kifissos%20Athens%2C%20Greece"
-        },
-        {
-          "name": "Isthmos Corinth KTEL bus stop",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Isthmos%20Corinth%20KTEL%20bus%20stop%2C%20Greece"
-        },
-        {
-          "name": "Ancient Corinth archaeological site",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Corinth%20archaeological%20site%2C%20Greece"
-        },
-        {
-          "name": "KTEL Nafplio bus station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
-        }
-      ],
-      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
-    },
-    {
-      "id": "mycenae",
-      "type": "bus",
-      "title": "Nauplia ↔ Micenas",
-      "day": 7,
-      "selectedOption": "A",
-      "options": [
-        {
-          "id": "A",
-          "provider": "Taxi local",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "outbound",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Micenas",
-                  "operator": "Taxi autorizado",
+                  "from": "Kalamata",
+                  "to": "Antigua Mesene",
+                  "operator": "Taxi contratado",
                   "service": "Ida",
                   "departure": null,
                   "arrival": null
-                }
-              ]
-            },
-            {
-              "direction": "return",
-              "segments": [
-                {
-                  "from": "Micenas",
-                  "to": "Nauplia",
-                  "operator": "Taxi autorizado",
-                  "service": "Regreso pactado",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 130,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR (≈ $854–$1,495 MXN) por sentido, no tarifa redonda; 80–140 EUR (≈ $1,709–$2,990 MXN) si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 130 EUR (≈ $2,777 MXN); supuesto de planeación, no cotización."
-        },
-        {
-          "id": "B",
-          "provider": "KTEL Argolidas",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "outbound",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Fichti",
-                  "operator": "KTEL Argolidas",
-                  "service": "Autobús",
-                  "departure": null,
-                  "arrival": null
                 },
                 {
-                  "from": "Fichti",
-                  "to": "Micenas",
-                  "operator": "Taxi local",
-                  "service": "Último tramo",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            },
-            {
-              "direction": "return",
-              "segments": [
-                {
-                  "from": "Micenas",
-                  "to": "Fichti",
-                  "operator": "Taxi local",
-                  "service": "Último tramo",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Fichti",
-                  "to": "Nauplia",
-                  "operator": "KTEL Argolidas",
-                  "service": "Autobús",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 65,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR (≈ $75 MXN) por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente. Provisión presupuestaria: 65 EUR (≈ $1,388 MXN); supuesto de planeación, no cotización."
-        }
-      ],
-      "links": [
-        {
-          "label": "KTEL · corredor Fichti",
-          "url": "https://www.ktelargolida.gr/en/athina-isthmos-fichti-mikines-argos-nafplio/"
-        },
-        {
-          "label": "KTEL Argolidas · tarifas",
-          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
-        },
-        {
-          "label": "Referencia de traslado local",
-          "url": "https://www.ippoliti.gr/nafplio-transfers/"
-        },
-        {
-          "label": "KTEL · Micenas",
-          "url": "https://www.ktelargolida.gr/en/mikines/"
-        },
-        {
-          "label": "Nafplio Travel Guide · traslado colectivo combinado",
-          "url": "https://nafpliotravelguide.com/tours/shared-transfer-to-mycenae-epidaurus-from-nafplio/"
-        }
-      ],
-      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio. Excursión colectiva conjunta Micenas–Epidauro de 5 h con aproximadamente 90 min por recinto, entradas aparte; solo reconsiderar si permite visitar museo y Tesoro de Atreo sin prisa. Sustituir ambos traslados, no sumar el circuito a los dos.",
-      "previewType": "transfer",
-      "boardingLocations": [
-        {
-          "name": "KTEL Nafplio bus station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
-        },
-        {
-          "name": "Fichti road junction",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fichti%20road%20junction%2C%20Greece"
-        },
-        {
-          "name": "Mycenae archaeological site",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mycenae%20archaeological%20site%2C%20Greece"
-        }
-      ],
-      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
-    },
-    {
-      "id": "epidaurus",
-      "type": "bus",
-      "title": "Nauplia ↔ santuario de Epidauro",
-      "day": 8,
-      "selectedOption": "C",
-      "options": [
-        {
-          "id": "A",
-          "provider": "Taxi local",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "outbound",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Santuario de Asclepio",
-                  "operator": "Taxi autorizado",
-                  "service": "Ida",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            },
-            {
-              "direction": "return",
-              "segments": [
-                {
-                  "from": "Santuario de Asclepio",
-                  "to": "Nauplia",
-                  "operator": "Taxi autorizado",
+                  "from": "Antigua Mesene",
+                  "to": "Kalamata",
+                  "operator": "Taxi contratado",
                   "service": "Regreso",
                   "departure": null,
                   "arrival": null
@@ -1955,289 +1891,43 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR (≈ $854–$1,495 MXN) por sentido, no tarifa redonda; 80–140 EUR (≈ $1,709–$2,990 MXN) si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 120 EUR (≈ $2,563 MXN); supuesto de planeación, no cotización."
-        },
-        {
-          "id": "B",
-          "provider": "KTEL Argolidas",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "outbound",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Santuario de Asclepio",
-                  "operator": "KTEL Argolidas",
-                  "service": "Servicio directo si disponible",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            },
-            {
-              "direction": "return",
-              "segments": [
-                {
-                  "from": "Santuario de Asclepio",
-                  "to": "Nauplia",
-                  "operator": "KTEL Argolidas",
-                  "service": "Regreso por verificar",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
-              "price": {
-                "amount": 7,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR (≈ $75 MXN) por sentido. Provisión presupuestaria: 7 EUR (≈ $150 MXN); referencia 2026, no tarifa confirmada para la fecha."
-        },
-        {
-          "id": "C",
-          "provider": "KTEL + taxi de regreso",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "outbound",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Santuario de Asclepio",
-                  "operator": "KTEL Argolidas",
-                  "service": "Servicio directo si disponible",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            },
-            {
-              "direction": "return",
-              "segments": [
-                {
-                  "from": "Santuario de Asclepio",
-                  "to": "Nauplia",
-                  "operator": "Taxi autorizado",
-                  "service": "Recogida pactada después de visita",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 60,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Autobús 10:30 de referencia (3.50 EUR (≈ $75 MXN)) y taxi de regreso pactado (40–70 EUR (≈ $854–$1,495 MXN) por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR (≈ $929–$1,570 MXN) sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR (≈ $780–$1,420 MXN) frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir. Provisión presupuestaria: 60 EUR (≈ $1,281 MXN); supuesto de planeación, no cotización."
+          "notes": "Pactar regreso tras cuatro horas de visita; precio de planeación, incluye margen para espera. Provisión 120 € (≈ $2,563 MXN), no cotización 2027."
         }
       ],
       "links": [
         {
-          "label": "KTEL Argolidas · rutas",
-          "url": "https://www.ktelargolida.gr/en/routes/"
+          "label": "Turismo oficial · Antigua Mesene",
+          "url": "https://www.visitgreece.gr/en/experiences/culture/archaeological-sites-monuments/ancient-messene"
         },
         {
-          "label": "KTEL · Epidauro",
-          "url": "https://www.ktelargolida.gr/en/archaea-epidavros/"
-        },
-        {
-          "label": "Referencia de traslado local",
-          "url": "https://www.ippoliti.gr/nafplio-transfers/"
-        },
-        {
-          "label": "Horario oficial al teatro de Epidauro",
-          "url": "https://www.ktelargolida.gr/en/asklipiio-epidavros-theater/"
-        },
-        {
-          "label": "KTEL · tarifa al santuario",
-          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+          "label": "Excursión candidata",
+          "url": "https://mygreecetours.org/ancient-messene-tour/"
         }
       ],
-      "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto.",
+      "ticketGuide": "Consultar excursión colectiva para una plaza; no asumir salida ni mínimo.",
       "previewType": "transfer",
       "boardingLocations": [
         {
-          "name": "KTEL Nafplio bus station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+          "name": "Rex Hotel Kalamata",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rex%20Hotel%20Kalamata%2C%20Greece"
         },
         {
-          "name": "Asklepieion Epidaurus archaeological site",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asklepieion%20Epidaurus%20archaeological%20site%2C%20Greece"
+          "name": "Ancient Messene archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Messene%20archaeological%20site%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
+      "boardingNote": "Confirmar terminal, recogida y equipaje."
     },
     {
-      "id": "nafplio-sparta",
+      "id": "kalamata-olympia",
       "type": "bus",
-      "title": "Nauplia → Mistrá → Esparta",
-      "day": 9,
-      "selectedOption": "A",
-      "options": [
-        {
-          "id": "A",
-          "provider": "Landlife Travel",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Mistrá",
-                  "operator": "Landlife Travel",
-                  "service": "Traslado privado",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Mistrá",
-                  "to": "Esparta",
-                  "operator": "Landlife Travel",
-                  "service": "Continuación a pactar",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 300,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Desde 220 EUR (≈ $4,699 MXN) por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional. Provisión presupuestaria: 300 EUR (≈ $6,407 MXN); supuesto de planeación, no cotización."
-        },
-        {
-          "id": "B",
-          "provider": "Taxi + KTEL Lakonias",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Nauplia",
-                  "to": "Trípoli",
-                  "operator": "Taxi contratado",
-                  "service": "Primer tramo",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Trípoli",
-                  "to": "Esparta",
-                  "operator": "KTEL Lakonias",
-                  "service": "Autobús si hay enlace",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Esparta",
-                  "to": "Mistrá",
-                  "operator": "Taxi autorizado",
-                  "service": "Visita",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Mistrá",
-                  "to": "Esparta",
-                  "operator": "Taxi autorizado",
-                  "service": "Regreso pactado",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 125,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR (≈ $2,670 MXN); supuesto de planeación, no cotización. Verificado horario oficial 01/12/2026: sábado sin servicio Nauplia ni Argos–Trípoli. Si se cotiza taxi inicial, incluir enlace a Esparta y taxi local a ambas puertas de Mistrá, además de custodia de maleta; los 125 EUR (≈ $2,670 MXN) son una provisión sin verificar."
-        }
-      ],
-      "links": [
-        {
-          "label": "Landlife Travel · traslados",
-          "url": "https://landlifetravel.com/tour-type/transfers/"
-        },
-        {
-          "label": "KTEL Argolidas",
-          "url": "https://www.ktelargolida.gr/en/"
-        },
-        {
-          "label": "Horario oficial Nauplia–Trípoli",
-          "url": "https://www.ktelargolida.gr/en/tripoli/"
-        }
-      ],
-      "ticketGuide": "Confirmar tarifa total, recogida, espera durante visita, acceso superior/inferior y equipaje.",
-      "previewType": "transfer",
-      "boardingLocations": [
-        {
-          "name": "KTEL Tripoli bus station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Tripoli%20bus%20station%2C%20Greece"
-        },
-        {
-          "name": "Mystras archaeological site",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mystras%20archaeological%20site%2C%20Greece"
-        },
-        {
-          "name": "KTEL Sparta bus station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Sparta%20bus%20station%2C%20Greece"
-        }
-      ],
-      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
-    },
-    {
-      "id": "sparta-olympia",
-      "type": "bus",
-      "title": "Esparta → Olimpia",
+      "title": "Kalamata → Pyrgos → Olimpia",
       "day": 10,
       "selectedOption": "A",
       "options": [
         {
           "id": "A",
-          "provider": "Landlife Travel",
+          "provider": "KTEL Ileias + taxi de respaldo",
           "status": "planning",
           "selectedFare": "pending",
           "journeys": [
@@ -2245,10 +1935,18 @@
               "direction": "oneway",
               "segments": [
                 {
-                  "from": "Esparta",
+                  "from": "Kalamata",
+                  "to": "Pyrgos",
+                  "operator": "KTEL Ileias",
+                  "service": "Autobús domingo 08:30 de referencia",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Pyrgos",
                   "to": "Olimpia",
-                  "operator": "Landlife Travel",
-                  "service": "Traslado privado",
+                  "operator": "KTEL Ileias / taxi",
+                  "service": "Enlace",
                   "departure": null,
                   "arrival": null
                 }
@@ -2260,32 +1958,77 @@
               "id": "pending",
               "name": "Provisión de planeación · no cotizada",
               "price": {
-                "amount": 300,
+                "amount": 55,
                 "currency": "EUR"
               },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Desde 265 EUR (≈ $5,660 MXN) por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto. Provisión presupuestaria: 300 EUR (≈ $6,407 MXN); supuesto de planeación, no cotización."
+          "notes": "Provisión conservadora para autobús y taxi si el enlace dominical no encaja. Confirmar llegada y salida; no es tarifa publicada. Provisión 55 € (≈ $1,175 MXN), no cotización 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Conductor privado",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalamata",
+                  "to": "Olimpia",
+                  "operator": "Conductor contratado",
+                  "service": "Directo",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Provisión de planeación · no cotizada",
+              "price": {
+                "amount": 220,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Respaldo no cotizado; comparar con presupuesto antes de contratar. Provisión 220 € (≈ $4,699 MXN), no cotización 2027."
         }
       ],
       "links": [
         {
-          "label": "Landlife Travel · traslados",
-          "url": "https://landlifetravel.com/tour-type/transfers/"
+          "label": "Horario Kalamata–Pyrgos",
+          "url": "https://ktelbusesgreece.com/ileia/kalamata-to-pyrgos-bus/"
         },
         {
-          "label": "Daytrip · traslado privado alternativo",
-          "url": "https://daytrip.com/en/transfers/sparta-gr/olympia-gr"
-        },
-        {
-          "label": "KTEL Messinias · horario Esparta–Kalamata",
-          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
+          "label": "KTEL Ileias · rutas locales",
+          "url": "https://ktelileias.gr/topika-dromologia/"
         }
       ],
-      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados. La conexión por autobuses vía Kalamata y Pyrgos no preserva el itinerario del domingo: el horario oficial consultado sale de Esparta a las 16:30. Comparar cotización privada Daytrip y Landlife; no alquilar coche.",
-      "previewType": "transfer"
+      "ticketGuide": "Confirmar domingo; taxi desde Pyrgos si evita perder museo.",
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Kalamata bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalamata%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Pyrgos bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Pyrgos%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Ancient Olympia bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Olympia%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Confirmar terminal, recogida y equipaje."
     },
     {
       "id": "olympia-delphi",
@@ -2716,7 +2459,7 @@
     {
       "id": "meteora-day2",
       "type": "bus",
-      "title": "Kalambaka → San Esteban → Kastraki → Kalambaka",
+      "title": "Kalambaka → San Esteban → Kalambaka",
       "selectedOption": "A",
       "options": [
         {
@@ -2731,23 +2474,15 @@
                 {
                   "from": "Kalambaka",
                   "to": "San Esteban",
-                  "operator": "Taxi autorizado",
-                  "service": "27 mayo · ida",
+                  "operator": "Taxi contratado",
+                  "service": "Ida",
                   "departure": null,
                   "arrival": null
                 },
                 {
                   "from": "San Esteban",
-                  "to": "Kastraki",
-                  "operator": "Taxi autorizado",
-                  "service": "Traslado por confirmar",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Kastraki",
                   "to": "Kalambaka",
-                  "operator": "Taxi / autobús local",
+                  "operator": "Taxi contratado",
                   "service": "Regreso",
                   "departure": null,
                   "arrival": null
@@ -2760,64 +2495,14 @@
               "id": "pending",
               "name": "Provisión de planeación · no cotizada",
               "price": {
-                "amount": 65,
+                "amount": 50,
                 "currency": "EUR"
               },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente. Provisión presupuestaria: 65 EUR (≈ $1,388 MXN); supuesto de planeación, no cotización."
-        },
-        {
-          "id": "B",
-          "provider": "Taxi + autobús local",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Kalambaka",
-                  "to": "San Esteban",
-                  "operator": "Taxi autorizado",
-                  "service": "Ida",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "San Esteban",
-                  "to": "Kastraki",
-                  "operator": "Taxi autorizado",
-                  "service": "Traslado",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Kastraki",
-                  "to": "Kalambaka",
-                  "operator": "KTEL Trikalon",
-                  "service": "Autobús local si disponible",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 40,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo. Provisión presupuestaria: 40 EUR (≈ $854 MXN); supuesto de planeación, no cotización."
+          "notes": "Pactar miradores y regreso, no excursión adicional. Provisión 50 € (≈ $1,068 MXN), no cotización 2027."
         }
       ],
       "links": [
@@ -2885,48 +2570,6 @@
             }
           ],
           "notes": "Referencia 32.50 EUR (≈ $694 MXN) Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Provisión presupuestaria: 32.5 EUR (≈ $694 MXN); referencia 2026, no tarifa confirmada para la fecha."
-        },
-        {
-          "id": "B",
-          "provider": "Vehículo con conductor",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Kalambaka",
-                  "to": "Termópilas",
-                  "operator": "Conductor contratado",
-                  "service": "Parada opcional",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Termópilas",
-                  "to": "Atenas",
-                  "operator": "Conductor contratado",
-                  "service": "Continuación",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
-              "price": {
-                "amount": 450,
-                "currency": "EUR"
-              },
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Consultar política del operador."
-            }
-          ],
-          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas. Provisión presupuestaria: 450 EUR (≈ $9,611 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "C",
@@ -3095,7 +2738,7 @@
       "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     }
   ],
-  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR (≈ $26 MXN); 24 h 4.10 EUR (≈ $88 MXN); aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
+  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR (≈ $26 MXN); 24 h 4.10 EUR (≈ $88 MXN); aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Kalamata, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
   "ticketNotes": [
     {
       "title": "Vuelos y equipaje",
@@ -3140,7 +2783,7 @@
       "name": "Agamemnon Hotel",
       "address": "Akti Miaouli 3, 21100, Nauplia",
       "checkIn": "2027-05-19",
-      "checkOut": "2027-05-22",
+      "checkOut": "2027-05-21",
       "status": "Candidato principal · NO reservado",
       "rate": "Por cotizar. Objetivo de planeación 80–120 € (≈ $1,709–$2,563 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
@@ -3158,27 +2801,23 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Akti%20Miaouli%203%2C%2021100%2C%20Nauplia%2C%20Grecia"
     },
     {
-      "id": "sparta-maniatis",
-      "city": "Esparta",
-      "name": "Maniatis Hotel",
-      "address": "Konstantinou Palaiologou 72–76, 23100, Esparta",
-      "checkIn": "2027-05-22",
+      "id": "kalamata-rex",
+      "city": "Kalamata",
+      "name": "Rex Hotel",
+      "address": "Aristomenous, centro de Kalamata",
+      "checkIn": "2027-05-21",
       "checkOut": "2027-05-23",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 65–95 € (≈ $1,388–$2,029 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
-      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
-      "notes": "En el centro, conveniente para cena y salida temprana hacia Olimpia. Confirmar recepción, desayuno temprano o para llevar, baño privado y acceso del conductor. Alternativa Menelaion Hotel. Lakonia Hotel (Palaiologou 61) es otra alternativa céntrica; comparar precio final y salida temprana.",
+      "rate": "Provisión 100 € (≈ $2,136 MXN) por noche con tasa climática incluida; no cotización.",
+      "rateConditions": "Habitación y baño privados, confirmar categoría, tasa, cancelación y recepción.",
+      "notes": "Candidato céntrico; confirmar recepción y acceso a estación de autobuses.",
       "links": [
         {
-          "label": "Sitio oficial y reservaciones",
-          "url": "https://maniatishotel.adorehotels.com/"
-        },
-        {
-          "label": "Alternativa · Lakonia Hotel",
-          "url": "https://www.lakoniahotel.gr/en/"
+          "label": "Sitio oficial y reservas",
+          "url": "https://rexhotel.gr/"
         }
       ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maniatis%20Hotel%20Konstantinou%20Palaiologou%2072%E2%80%9376%2C%2023100%2C%20Esparta%2C%20Grecia"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rex%20Hotel%20Kalamata%2C%20Greece"
     },
     {
       "id": "olympia-kronio",
@@ -3276,29 +2915,29 @@
       "id": "lodging-nafplio-agamemnon",
       "category": "lodging",
       "hotelId": "nafplio-agamemnon",
-      "concept": "Agamemnon Hotel · 3 noches",
+      "concept": "Agamemnon Hotel · 2 noches",
       "date": "2027-05-19",
-      "nights": 3,
+      "nights": 2,
       "cost": {
-        "amount": 315,
+        "amount": 210,
         "currency": "EUR"
       },
       "status": "estimated",
       "notes": "Supuesto explícito de planeación: 100.00 € (≈ $2,136 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
-      "id": "lodging-sparta-maniatis",
+      "id": "lodging-kalamata-rex",
       "category": "lodging",
-      "hotelId": "sparta-maniatis",
-      "concept": "Maniatis Hotel · 1 noche",
-      "date": "2027-05-22",
-      "nights": 1,
+      "hotelId": "kalamata-rex",
+      "concept": "Rex Hotel · 2 noches",
+      "date": "2027-05-21",
+      "nights": 2,
       "cost": {
-        "amount": 85,
+        "amount": 200,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 80.00 € (≈ $1,709 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Provisión total 200 € (≈ $4,272 MXN) con tasa climática incluida; no cotización."
     },
     {
       "id": "lodging-olympia-kronio",
@@ -3609,18 +3248,6 @@
       "notes": "Gratuidad estatal vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR (≈ $854 MXN) adicionales."
     },
     {
-      "id": "ticket-corinth",
-      "category": "admission",
-      "concept": "Corinto · recinto y museo",
-      "date": "2027-05-19",
-      "cost": {
-        "amount": 15,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027."
-    },
-    {
       "id": "ticket-mycenae",
       "category": "admission",
       "concept": "Micenas · conjunto",
@@ -3636,7 +3263,7 @@
       "id": "ticket-epidaurus",
       "category": "admission",
       "concept": "Epidauro · conjunto",
-      "date": "2027-05-21",
+      "date": "2027-05-20",
       "cost": {
         "amount": 20,
         "currency": "EUR"
@@ -3648,7 +3275,7 @@
       "id": "ticket-palamidi",
       "category": "admission",
       "concept": "Palamidi",
-      "date": "2027-05-21",
+      "date": "2027-05-19",
       "cost": {
         "amount": 20,
         "currency": "EUR"
@@ -3660,7 +3287,7 @@
       "id": "ticket-mystras",
       "category": "admission",
       "concept": "Mistrá",
-      "date": "2027-05-22",
+      "date": "2027-05-21",
       "cost": {
         "amount": 20,
         "currency": "EUR"
@@ -3746,19 +3373,7 @@
       "concept": "Movilidad urbana · día 6",
       "date": "2027-05-19",
       "cost": {
-        "amount": 5,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Supuesto para metro, autobús o taxi local; excluye trayectos ya incluidos en Movilidad y conexiones."
-    },
-    {
-      "id": "local-day-8",
-      "category": "local_transport",
-      "concept": "Movilidad urbana · día 8",
-      "date": "2027-05-21",
-      "cost": {
-        "amount": 25,
+        "amount": 35,
         "currency": "EUR"
       },
       "status": "estimated",
@@ -3893,9 +3508,21 @@
       "status": "estimated",
       "notes": "Provisión no cotizada; excluida del total principal.",
       "optional": true
+    },
+    {
+      "id": "ticket-ancient-messene",
+      "category": "admission",
+      "concept": "Antigua Mesene · recinto y museo",
+      "date": "2027-05-22",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Provisión conservadora; confirmar tarifa e inclusión."
     }
   ],
-  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € (≈ $35,401 MXN) y rango de planeación 1355–1960 € (≈ $28,940–$41,862 MXN), incluida tasa climática estimada, sin cotización de fechas exactas. Los demás gastos se estiman por separado; no representa presupuesto total del viaje.",
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Provisión central 1667.5 € (≈ $35,614 MXN) con tasas estimadas incluidas; candidatos sin reservar.",
   "heroLodgingSummary": "15 noches, 7 alojamientos",
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
@@ -3915,7 +3542,6 @@
     "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
     "meteora": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
     "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
-    "kastraki": "El pueblo tradicional se extiende al pie de las columnas de Meteora, entre casas de piedra y vistas de los monasterios.",
     "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico."
   },
   "profile": {
@@ -3932,7 +3558,7 @@
     {
       "id": "style",
       "title": "Estilo de viaje",
-      "text": "Recorrido cultural independiente de 17 días, 15 noches y 7 alojamientos. Combina autobuses, taxis, excursiones y traslados privados propuestos; no requiere automóvil de alquiler. Hay tres alojamientos consecutivos de una noche (Esparta, Olimpia y Delfos) y visitas con desniveles. Priorizar pausas, accesos por carretera en Palamidi y Mistrá, y transporte entre monasterios; confirmar recogidas y tarifas individuales.",
+      "text": "Recorrido cultural independiente de 17 días, 15 noches y 7 alojamientos. Combina autobuses, taxis, excursiones y conductores; no requiere automóvil de alquiler. Kalamata permite dos noches consecutivas y visitar Antigua Mesene. Olimpia y Delfos son las únicas estancias consecutivas de una noche. Priorizar pausas y accesos por carretera.",
       "badge": "Moderado–activo",
       "tone": "orange"
     },
@@ -3951,7 +3577,7 @@
       "tone": "orange"
     }
   ],
-  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, el recorrido tiene una referencia ponderada de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; el cabo Sunión está expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
+  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, el recorrido tiene una referencia regional provisional de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; el cabo Sunión está expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
   "exchangeRates": {
     "EUR": 21.358
   },
@@ -3964,8 +3590,8 @@
     }
   },
   "budgetRange": [
-    116000,
-    145000
+    110000,
+    139000
   ],
-  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Rango base para las opciones seleccionadas: inferior $116,883.50 (vuelo $24,000 y alojamiento €1,355 (≈ $28,940 MXN)), superior $144,559.41 (vuelo $37,000, alojamiento €1,960, €40 (≈ $854 MXN) si pierde gratuidad del 18 de mayo y $900 adicionales); redondeo hacia fuera $116,000–$145,000. No incluye cambios de ruta: el motor desplaza el rango por diferencia de tarifa seleccionada, evitando contar dos veces el ahorro o el sobrecosto. El margen de $6,500 está incluido. Tasas climáticas ya incluidas en alojamiento; Licabeto fuera del total. Traslado compartido Delfos–Kalambaka desde 65 EUR (≈ $1,388 MXN): ahorro ilustrativo $4,378.39 MXN, no garantizado por horarios. Si falla Olimpia–Delfos, el traslado directo eleva el total $6,685.05 MXN. Comparar precios finales, no sumar alternativas."
+  "budgetNote": "Escenario central 122,274.79 MXN para una persona; estimaciones sin reservas. Rango orientativo para opciones seleccionadas 110000–139000 MXN, sujeto a vuelos, hoteles y conductores. Contingencia de $6,500 MXN incluida. Los respaldos se sustituyen, no se suman. Excursión conjunta: descontar entradas si están incluidas. Pendiente justificar extremos y confirmar horarios de viernes y domingo."
 }
