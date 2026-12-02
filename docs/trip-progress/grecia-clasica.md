@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 12 · Primer lote validado; miniaturas optimizadas
-**Siguiente acción autónoma:** Mejorar encuadres, completar cobertura editorial y verificar carga de fotos reutilizadas y portada Desktop/Mobile; no iniciar 13.
+**Etapa actual:** 12 · Cobertura fotográfica ampliada; auditoría final pendiente
+**Siguiente acción autónoma:** Comprobar CI del nuevo lote y revisar carga visual de las galerías y portada; no iniciar 13.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -305,3 +305,7 @@ Ocho imágenes externas de Wikimedia Commons añadidas al catálogo, con archivo
 ## Etapa 12 · Validación de recursos externos
 
 CI #1066 (46819358205) aprobado para 7e84c29. Se abrieron las ocho fichas Commons y los ocho recursos exactos (seis miniaturas de 960/1280 px y dos originales ligeros). Confirmados autor, licencia, color y tema de cada imagen. Se sustituyen seis originales de 1.22–8.33 MB por miniaturas que respondieron como imagen; Kalamata (257 KB) y Kalambaka (474 KB) conservan original. Pendiente mejorar composición de Olimpia y Tesoro de Atreo, revisar cobertura y fotografías reutilizadas; CI del nuevo cambio pendiente. No se modifica itinerario, presupuesto, pruebas ni archivos fotográficos.
+
+## Etapa 12 · Ampliación de cobertura
+
+Añadidas tres fotografías de Wikimedia Commons con miniaturas abiertas y visualizadas en color: Bourtzi (George E. Koronaios, CC0 1.0), teatro de Mesene (Peulle, CC BY-SA 4.0) y estadio de Olimpia (Anna Tziaki, CC BY-SA 4.0). Bourtzi se muestra como vista desde el puerto, no excursión adicional. Reordenadas fotos de Micenas; rotación de portada sustituye la fachada municipal de Nauplia por Bourtzi. 29 referencias únicas, todas con descripción y foto; no se cambia itinerario, presupuesto ni otros viajes. CI #1067 aprobado para lote anterior; nuevo CI pendiente. No se ha efectuado inspección visual completa de las fichas reutilizadas ni navegador real con imágenes externas; pendientes para cierre. No iniciar 13 ni merge.

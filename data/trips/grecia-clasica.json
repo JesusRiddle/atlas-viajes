@@ -312,7 +312,8 @@
       "title": "Nauplia y Palamidi opcional",
       "base": "Nauplia",
       "places": [
-        "nafplio"
+        "nafplio",
+        "bourtzi-nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
       "pm": "Comida y paseo por el casco antiguo; Palamidi opcional por carretera si hay tiempo y energía.",
@@ -361,8 +362,8 @@
       "base": "Nauplia",
       "places": [
         "mycenae",
-        "nafplio",
-        "treasury-atreus"
+        "treasury-atreus",
+        "nafplio"
       ],
       "am": "Salida matutina con conexión y recogida pactadas; dedicar 2–3 h al recinto, museo y Tesoro de Atreo.",
       "pm": "Regreso a Nauplia, comida y tarde libre en el casco antiguo; Palamidi opcional si no se visitó el día anterior.",
@@ -468,6 +469,7 @@
       "base": "Kalamata",
       "places": [
         "ancient-messene",
+        "messene-theatre",
         "ancient-messene-museum"
       ],
       "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
@@ -510,6 +512,7 @@
       "base": "Olimpia",
       "places": [
         "olympia",
+        "olympia-stadium",
         "olympia-museum"
       ],
       "am": "Salida de referencia 08:30 Kalamata–Pyrgos; confirmar horario dominical y enlace a Olimpia. Taxi desde Pyrgos si hace falta.",
@@ -3695,7 +3698,10 @@
     "ancient-messene-museum": "Las esculturas recuperadas en la ciudad, como el Hermes de mármol, muestran la riqueza artística de Mesene durante la Antigüedad.",
     "treasury-atreus": "La monumental entrada de esta tumba micénica conduce a una cámara circular de falsa cúpula, notable por su ingeniería de la Edad del Bronce.",
     "kalamata": "La iglesia de los Santos Apóstoles y las calles del centro histórico conservan la identidad de esta ciudad de Mesenia.",
-    "kalambaka": "La ciudad se extiende al pie de Meteora, entre la llanura de Tesalia y el horizonte montañoso de la cordillera del Pindo."
+    "kalambaka": "La ciudad se extiende al pie de Meteora, entre la llanura de Tesalia y el horizonte montañoso de la cordillera del Pindo.",
+    "bourtzi-nafplio": "La fortaleza marítima de origen veneciano protege la entrada del puerto y ofrece una estampa característica de Nauplia desde el paseo costero.",
+    "messene-theatre": "El graderío semicircular y los restos del edificio escénico revelan la importancia de las representaciones públicas en la antigua ciudad.",
+    "olympia-stadium": "La pista de tierra y sus taludes naturales conservan el escenario donde se disputaban las carreras de los antiguos Juegos Olímpicos."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3751,7 +3757,7 @@
   "coverSlides": [
     "acropolis",
     "sounion",
-    "nafplio",
+    "bourtzi-nafplio",
     "ancient-messene",
     "delphi",
     "meteora"
