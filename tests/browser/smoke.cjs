@@ -46,6 +46,7 @@ async function home(page){
 }
 async function catalog(page,viewport){
  await home(page);
+ const homeOrder=await page.locator('#viajes .atlas-home-card, #ideas-viajes .atlas-home-card').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href').replace('#viaje/','')));
        const heroBounds = await page.locator('.atlas-home-hero-immersive .atlas-home-hero-image').boundingBox();
       assert.ok(heroBounds, 'El hero de Inicio debe estar visible');
       await page.waitForFunction(() => {
@@ -162,6 +163,8 @@ async function catalog(page,viewport){
  assert.ok(await hero.evaluate(img=>img.naturalWidth>0));
  for(const {module,trip} of all){
   await openTrip(page,module.id);
+  assert.deepEqual(await page.locator('#dest-select option').evaluateAll(nodes=>nodes.map(n=>n.value)),homeOrder,'Selector debe conservar el orden de Inicio');
+  assert.equal(await page.locator('#dest-select').inputValue(),module.id,'Destino actual seleccionado');
   await visibleContract(page,{...trip,homeGroup:module.homeGroup},viewport);
  }
 }
