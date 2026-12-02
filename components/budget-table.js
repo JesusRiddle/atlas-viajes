@@ -32,16 +32,17 @@ window.AtlasBudgetTable = (() => {
         const transports = new Map((trip.majorTransport || []).map(t => [t.id, t]));
         const expenses = new Map((trip.expenses || []).map(e => [e.id, e]));
         const grouped = new Map(groups.map(([key]) => [key, []]));
+        const integrated = trip.budgetPreliminary?.model === 'integrated';
         for (const entry of result.entries) {
             const transport = transports.get(entry.id);
             // Los traslados por tierra están presupuestados en expenses. No duplicar sus rutas.
-            if (transport && transport.type !== 'flight') continue;
-            const category = transport ? 'flight' : (expenses.get(entry.id)?.category || 'other');
+            if (transport && transport.type !== 'flight' && !integrated) continue;
+            const category = transport ? (transport.type === 'flight' ? 'flight' : 'intercity_transport') : (expenses.get(entry.id)?.category || 'other');
             if (!grouped.has(category)) grouped.set(category, []);
             grouped.get(category).push({
                 ...entry, label: (transport?.title || expenses.get(entry.id)?.concept || entry.id) +
                     (expenses.get(entry.id)?.status === 'estimated' ? ' · estimado' :
-                    expenses.get(entry.id)?.status === 'quoted' ? ' · cotizado' : '')
+                    expenses.get(entry.id)?.status === 'quoted' ? ' · cotizado' : transport && integrated ? ' · estimado' : '')
             });
         }
         const referenceFlight = trip.majorTransport?.find(t => t.id === 'flight-international');

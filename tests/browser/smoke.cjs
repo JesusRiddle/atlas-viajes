@@ -46,6 +46,7 @@ async function home(page){
 }
 async function catalog(page,viewport){
  await home(page);
+ const homeOrder=await page.locator('#viajes .atlas-home-card, #ideas-viajes .atlas-home-card').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href').replace('#viaje/','')));
        const heroBounds = await page.locator('.atlas-home-hero-immersive .atlas-home-hero-image').boundingBox();
       assert.ok(heroBounds, 'El hero de Inicio debe estar visible');
       await page.waitForFunction(() => {
@@ -162,6 +163,8 @@ async function catalog(page,viewport){
  assert.ok(await hero.evaluate(img=>img.naturalWidth>0));
  for(const {module,trip} of all){
   await openTrip(page,module.id);
+  assert.deepEqual(await page.locator('#dest-select option').evaluateAll(nodes=>nodes.map(n=>n.value)),homeOrder,'Selector debe conservar el orden de Inicio');
+  assert.equal(await page.locator('#dest-select').inputValue(),module.id,'Destino actual seleccionado');
   await visibleContract(page,{...trip,homeGroup:module.homeGroup},viewport);
  }
 }
@@ -209,6 +212,25 @@ async function fixture(page,viewport){
  assert.ok(layout.citiesWidth>=layout.width*.55);assert.ok(layout.citiesLeft>layout.introRight);assert.ok(layout.cards.every(w=>w>=90));
  }
  assert.match(await page.locator('#mapa').innerText(),/1 noche/);
+ // A city may be revisited: map nights accumulate without duplicating its pin.
+ const mapLabels=await page.evaluate(()=>{
+  const trip={id:'map-night-regression',name:'Mapa de prueba',bases:[['Puerto',4],['Valle',1],['Puerto',2]],mapPoints:[
+   {name:'Puerto (centro)',stayName:'Puerto',coords:[40,20],base:true,optional:false,order:1,kind:'Alojamiento'},
+   {name:'Valle',coords:[41,21],base:true,optional:false,order:2,kind:'Alojamiento'},
+   {name:'Puerto',coords:[40.1,20.1],base:false,optional:true,order:3,kind:'Excursión'}
+  ]};
+  const root=document.createElement('div');root.innerHTML=window.AtlasTravel.mapSection(trip);
+  return [...root.querySelectorAll('.map-city-select')].map(node=>({label:node.querySelector('.map-city-stay').textContent.trim(),bed:!!node.querySelector('.map-city-bed')}));
+ });
+ assert.deepEqual(mapLabels,[{label:'6 noches',bed:true},{label:'1 noche',bed:true},{label:'Excursión · opcional',bed:false}],'Mapa: acumular noches y no mostrar cama en excursiones');
+ // Undated flights must not mix outbound and return on the same day.
+ const pendingRoutes=await page.evaluate(()=>{
+  const trip={id:'pending-flight-regression',days:[],majorTransport:[{id:'flight-international',type:'flight',title:'Vuelos de prueba',selectedOption:'A',options:[{id:'A',provider:'Operador',selectedFare:'pending',fares:[{id:'pending',name:'Pendiente',price:null}],journeys:[{direction:'outbound',days:[1,2],segments:[{from:'AAA',to:'BBB',departure:null,arrival:null}]},{direction:'return',days:[5],segments:[{from:'BBB',to:'AAA',departure:null,arrival:null}]}]}]}]};
+  return [1,2,5].map(n=>{const root=document.createElement('div');root.innerHTML=window.AtlasDayTransport.render(trip,{n,date:'2027-05-0'+n,transportRefs:['flight-international']});return [...root.querySelectorAll('.flight-leg')].map(x=>x.getAttribute('aria-label'));});
+ });
+ assert.deepEqual(pendingRoutes,[['AAA → BBB'],['AAA → BBB'],['BBB → AAA']],'Vuelos pendientes: cada jornada muestra su sentido');
+
+
  await page.locator('.subnav a[href="#viaje/'+full.id+'/temporadas"]').click();
  await page.waitForURL('**#viaje/'+full.id+'/temporadas');
  const expand=page.locator('#expand');

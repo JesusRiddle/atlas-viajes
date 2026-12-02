@@ -138,6 +138,15 @@ window.AtlasBudget = (() => {
         const plan = trip.budgetPreliminary;
         if (!plan || typeof plan !== 'object' || !Number.isFinite(plan.marginMXN)) return null;
         const overrides = window.AtlasSelections?.get(trip.id) || {};
+        // Integral: la misma contabilidad alimenta el total y el rango de selección.
+        if (plan.model === 'integrated' && Array.isArray(trip.budgetRange)) {
+            const base = summary(trip).knownTotalMXN;
+            const current = summary(trip, overrides);
+            const delta = round(current.knownTotalMXN - base);
+            return { totalMXN: current.knownTotalMXN,
+                low: round(trip.budgetRange[0] + delta), high: round(trip.budgetRange[1] + delta),
+                referenceOnly: true };
+        }
         const selected = overrides['flight-international']?.option ||
             trip.majorTransport?.find(t => t.id === 'flight-international')?.selectedOption;
         const scenario = ['B', 'D'].includes(selected) ? 'kix' : 'tokyo';
