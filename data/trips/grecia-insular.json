@@ -268,7 +268,8 @@
       "spend": null,
       "note": null,
       "transportRefs": [
-        "naxos-santorini"
+        "naxos-santorini",
+        "athinios-fira"
       ]
     },
     {
@@ -317,6 +318,7 @@
       "spend": null,
       "note": "Jornada exclusiva de traslado. Confirmar ferry y autobús con margen; si se pierde la conexión, traslado privado cotizado o pernocta excepcional en Heraclión.",
       "transportRefs": [
+        "fira-athinios",
         "santorini-heraklion",
         "heraklion-chania"
       ]
@@ -352,8 +354,7 @@
       "spend": null,
       "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo.\nNo te pierdas las murallas de la Fortezza y el puerto veneciano; interior de la fortaleza sujeto a custodia, tiempo y horario.",
       "transportRefs": [
-        "chania-rethymno",
-        "rethymno-heraklion"
+        "chania-heraklion"
       ]
     },
     {
@@ -386,7 +387,9 @@
       "spend": null,
       "note": "Preferir vuelo directo HER–RHO si opera; alternativa vía ATH en un solo billete. Jornada completa reservada para traslado.",
       "transportRefs": [
-        "heraklion-rhodes"
+        "her-center-airport",
+        "heraklion-rhodes",
+        "rho-airport-center"
       ]
     },
     {
@@ -437,7 +440,9 @@
       "spend": null,
       "note": null,
       "transportRefs": [
-        "rhodes-athens"
+        "rho-center-airport",
+        "rhodes-athens",
+        "ath-return-center"
       ]
     },
     {
@@ -1140,7 +1145,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa durante horario operativo, confirmar última salida."
+          "notes": "Alternativa durante horario operativo, confirmar última salida. El tipo de tarjeta agrupa traslados de aeropuerto; esta opción es metro, no autobús."
         }
       ],
       "links": [
@@ -1312,7 +1317,7 @@
           "url": "https://www.gtp.gr/ferries/piraeusport/naxosport"
         }
       ],
-      "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación.",
+      "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
       "boardingLocations": [
         {
           "name": "Port of Piraeus",
@@ -1398,9 +1403,13 @@
         {
           "label": "Cycladic Cruises",
           "url": "https://www.cycladicruises.gr/en/routes-delos-mykonos"
+        },
+        {
+          "label": "Operador en español",
+          "url": "https://alexander-boat.gr/es/"
         }
       ],
-      "ticketGuide": "Contratar excursión completa, no tres billetes independientes. Confirmar cancelación meteorológica, puerto y regreso; viernes 10 no garantiza repetición.",
+      "ticketGuide": "Contratar excursión completa, no tres billetes independientes. Confirmar cancelación meteorológica, puerto y regreso; viernes 10 no garantiza repetición. El operador confirma salida desde el puerto de Naxos (Chora); verificar muelle exacto y no asumir Agia Anna. Presentarse según instrucciones del billete.",
       "boardingLocations": [
         {
           "name": "Naxos Port",
@@ -1501,7 +1510,7 @@
           "url": "https://www.gtp.gr/ferries/naxosport/santoriniport"
         }
       ],
-      "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira.",
+      "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
       "boardingLocations": [
         {
           "name": "Naxos Port",
@@ -1513,6 +1522,100 @@
         }
       ],
       "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "fira-athinios",
+      "type": "bus",
+      "title": "Fira → puerto de Athinios",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Santorini",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Fira",
+                  "to": "Athinios",
+                  "operator": "KTEL Santorini",
+                  "service": "Autobús de puerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        }
+      ],
+      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
+    },
+    {
+      "id": "athinios-fira",
+      "type": "bus",
+      "title": "Puerto de Athinios → Fira",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Santorini",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Athinios",
+                  "to": "Fira",
+                  "operator": "KTEL Santorini",
+                  "service": "Autobús de puerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Horarios sujetos a llegadas de ferris; no asumir plaza. Taxi o traslado compartido como respaldo."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        }
+      ],
+      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
     },
     {
       "id": "santorini-heraklion",
@@ -1598,7 +1701,7 @@
           "url": "https://www.ferries.gr/en/ferry-companies/seajets/route/heraklion-cyclades/"
         }
       ],
-      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario.",
+      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo. Para conexión separada con KTEL buscar al menos 90 minutos desde llegada programada del ferry hasta salida del autobús; ampliar si hay viento. No garantizar el enlace.",
       "boardingLocations": [
         {
           "name": "Athinios Port",
@@ -1674,9 +1777,9 @@
       "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
-      "id": "chania-rethymno",
+      "id": "chania-heraklion",
       "type": "bus",
-      "title": "La Canea → Rétino",
+      "title": "La Canea → Heraclión · vía Rétino",
       "day": 14,
       "selectedOption": "A",
       "options": [
@@ -1698,56 +1801,7 @@
                   "arrival": null
                 }
               ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
-              "changes": "Confirmar condiciones de cambio.",
-              "refunds": "Confirmar política de reembolso."
-            }
-          ],
-          "notes": "Aproximadamente 1–1.5 h. Parada cultural solo con custodia de equipaje y horario confirmados."
-        }
-      ],
-      "links": [
-        {
-          "label": "KTEL La Canea–Rétino",
-          "url": "https://www.e-ktel.com/en/"
-        },
-        {
-          "label": "KTEL Heraclión",
-          "url": "https://www.ktelherlas.gr/en/"
-        }
-      ],
-      "ticketGuide": "Confirmar salida y depósito de equipaje antes de contratar. Si no hay custodia, elegir autobús directo a Heraclión y omitir parada.",
-      "boardingLocations": [
-        {
-          "name": "Chania KTEL Bus Station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
-        },
-        {
-          "name": "Rethymno KTEL Bus Station",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rethymno%20KTEL%20Bus%20Station%2C%20Greece"
-        }
-      ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
-    },
-    {
-      "id": "rethymno-heraklion",
-      "type": "bus",
-      "title": "Rétino → Heraclión",
-      "day": 14,
-      "selectedOption": "A",
-      "options": [
-        {
-          "id": "A",
-          "provider": "KTEL",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
+            },
             {
               "direction": "oneway",
               "segments": [
@@ -1767,11 +1821,42 @@
               "id": "pending",
               "name": "Tarifa por cotizar",
               "price": null,
-              "changes": "Confirmar condiciones de cambio.",
-              "refunds": "Confirmar política de reembolso."
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Aproximadamente 1–1.5 h; prever margen tras recuperar equipaje."
+          "notes": "Dos billetes separados; parada cultural de unas horas. KTEL confirma servicio de consigna en Rétino; verificar horario y capacidad con la oficina +30 28310 22659."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "La Canea estación KTEL",
+                  "to": "Heraclión estación A",
+                  "operator": "KTEL",
+                  "service": "Autobús directo",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio."
         }
       ],
       "links": [
@@ -1782,10 +1867,18 @@
         {
           "label": "KTEL Heraclión",
           "url": "https://www.ktelherlas.gr/en/"
+        },
+        {
+          "label": "Consigna oficial",
+          "url": "https://www.e-ktel.com/en/storehouse-services/"
         }
       ],
-      "ticketGuide": "Billete independiente; si se omite Rétino, sustituir ambos boletos del día por uno directo La Canea–Heraclión.",
+      "ticketGuide": "Seleccionar una alternativa: el precio de A deberá incluir ambos billetes, el de B solo el directo. No sumar las dos opciones. Confirmar equipaje, horarios y consigna.",
       "boardingLocations": [
+        {
+          "name": "Chania KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
+        },
         {
           "name": "Rethymno KTEL Bus Station",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rethymno%20KTEL%20Bus%20Station%2C%20Greece"
@@ -1795,7 +1888,54 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL."
+    },
+    {
+      "id": "her-center-airport",
+      "type": "bus",
+      "title": "Heraclión centro → aeropuerto HER",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano de Heraclión",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Heraclión centro",
+                  "to": "HER",
+                  "operator": "Autobús urbano de Heraclión",
+                  "service": "Autobús al aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo."
+        }
+      ],
+      "links": [
+        {
+          "label": "Autobuses urbanos Heraclión",
+          "url": "https://astiko-irakleiou.gr/en/"
+        }
+      ],
+      "ticketGuide": "Validar billete y confirmar terminal."
     },
     {
       "id": "heraklion-rhodes",
@@ -1931,6 +2071,53 @@
       "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
     },
     {
+      "id": "rho-airport-center",
+      "type": "bus",
+      "title": "Aeropuerto RHO → ciudad de Rodas",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "RODA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "Rodas centro",
+                  "operator": "RODA",
+                  "service": "Autobús de aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto de Rodas · autobuses",
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-529/nd_id-1052"
+        }
+      ],
+      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje."
+    },
+    {
       "id": "rhodes-lindos",
       "type": "bus",
       "title": "Rodas ↔ Lindos",
@@ -2000,6 +2187,53 @@
         }
       ],
       "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "rho-center-airport",
+      "type": "bus",
+      "title": "Rodas centro → aeropuerto RHO",
+      "day": 19,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "RODA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodas centro",
+                  "to": "RHO",
+                  "operator": "RODA",
+                  "service": "Autobús de aeropuerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto de Rodas · autobuses",
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-529/nd_id-1052"
+        }
+      ],
+      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto."
     },
     {
       "id": "rhodes-athens",
@@ -2084,6 +2318,57 @@
       "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios."
     },
     {
+      "id": "ath-return-center",
+      "type": "bus",
+      "title": "Aeropuerto ATH → Atenas centro",
+      "day": 19,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Syntagma",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Servicio 24 h de referencia; metro línea 3 como alternativa durante servicio."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Aeropuerto de Atenas",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        }
+      ],
+      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro."
+    },
+    {
       "id": "ath-departure",
       "type": "bus",
       "title": "Atenas centro → aeropuerto",
@@ -2150,7 +2435,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Solo si horario del vuelo permite usar metro."
+          "notes": "Solo si horario del vuelo permite usar metro. Esta opción es metro, no autobús."
         }
       ],
       "links": [
@@ -2173,19 +2458,19 @@
       "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     }
   ],
-  "local": "Atenas: metro OASA/STASY y autobuses; caminar en Plaka y Monastiraki. Naxos: KTEL desde Chora para Halki y Apíranthos; confirmar regreso antes de salir. Delos y Míkonos: excursión marítima, recorridos a pie con pausas. Paros opcional: ferry a Parikia y autobús a Naoussa o Lefkes, no ambos por obligación. Santorini: KTEL con nodo en Fira para Oia, Imerovigli, Akrotiri y Athinios; confirmar si la conexión al puerto coincide con ferry, taxi compartido como respaldo. La Canea: casco histórico a pie y autobús urbano a Halepa. Rétino: caminar desde estación solo si se confirma custodia de equipaje. Heraclión: autobús urbano a Cnosos y al aeropuerto, centro a pie. Rodas: autobús urbano RODA al aeropuerto, KTEL a Lindos; evitar subir a pie en horas de calor. Preferir taxi cuando el horario, equipaje o fatiga lo justifiquen. Confirmar horarios y tarifas de 2027.",
+  "local": "Atenas: metro OASA/STASY y autobuses; caminar en Plaka y Monastiraki. Naxos: KTEL desde Chora para Halki y Apíranthos; confirmar regreso antes de salir. Delos y Míkonos: excursión marítima, recorridos a pie con pausas. Paros opcional: ferry a Parikia y autobús a Naoussa o Lefkes, no ambos por obligación. Santorini: KTEL con nodo en Fira para Oia, Imerovigli, Akrotiri y Athinios; confirmar si la conexión al puerto coincide con ferry, taxi compartido como respaldo. La Canea: casco histórico a pie y autobús urbano a Halepa. Rétino: caminar desde estación solo si se confirma custodia de equipaje. Heraclión: autobús urbano a Cnosos y al aeropuerto, centro a pie. Rodas: autobús urbano RODA al aeropuerto, KTEL a Lindos; evitar subir a pie en horas de calor. Preferir taxi cuando el horario, equipaje o fatiga lo justifiquen. Confirmar horarios y tarifas de 2027. Los traslados aeroportuarios de Heraclión, Rodas y Atenas, y los enlaces de Athinios, se detallan en sus tarjetas; no presupuestarlos otra vez como movilidad urbana. Paros permanece fuera del transporte principal por su carácter opcional.",
   "ticketNotes": [
     {
       "title": "Vuelos · equipaje de mano",
-      "note": "Air France Economy: de 0 a 1 maleta de mano según tarifa más artículo personal, máximo combinado 12 kg; Basic puede excluir maleta. SKY express publica franquicias de cabina de 8 kg para productos elegibles. Aegean y Lufthansa: confirmar dimensiones, peso, producto y operador efectivo antes de pagar. Objetivo conservador: maleta de hasta 8 kg, sin asumir que está incluida."
+      "note": "Air France Economy: de 0 a 1 maleta de mano según tarifa más artículo personal, máximo combinado 12 kg; Basic puede excluir maleta. SKY express publica franquicias de cabina de 8 kg para productos elegibles. Aegean y Lufthansa: confirmar dimensiones, peso, producto y operador efectivo antes de pagar. Objetivo conservador: maleta de hasta 8 kg, sin asumir que está incluida. SKY express Economy publica 55 × 40 × 23 cm y 8 kg. Elegir maleta que también cumpla dimensiones de la tarifa más restrictiva y comprobar artículo personal, no solo peso. Lufthansa Economy Basic de corto/medio radio puede excluir maleta de cabina."
     },
     {
       "title": "Ferris convencionales y rápidos",
-      "note": "Convencionales suelen ofrecer más espacio, cubierta y menor sensibilidad al oleaje, pero tardan más; rápidos reducen tiempo de travesía, con mayor sensibilidad según buque y estado del mar. Consultar avisos, política de cancelación, asiento, embarque y equipaje; ambos pueden cancelarse. No planificar conexiones rígidas separadas."
+      "note": "Convencionales suelen ofrecer más espacio, cubierta y menor sensibilidad al oleaje, pero tardan más; rápidos reducen tiempo de travesía, con mayor sensibilidad según buque y estado del mar. Consultar avisos, política de cancelación, asiento, embarque y equipaje; ambos pueden cancelarse. No planificar conexiones rígidas separadas. Billetes nominativos: comprobar identificación, check-in y pase de embarque. Llegar al menos 60 min antes o el margen superior que indique el operador."
     },
     {
       "title": "Autobuses KTEL y OASA",
-      "note": "Operadores independientes por región. Comprobar terminal, billete, validación, asiento, equipaje y última salida. Metro y autobús de aeropuerto tienen tarifa específica; no confundir con billete urbano. Las conexiones separadas no están protegidas."
+      "note": "Operadores independientes por región. Comprobar terminal, billete, validación, asiento, equipaje y última salida. Metro y autobús de aeropuerto tienen tarifa específica; no confundir con billete urbano. Las conexiones separadas no están protegidas. Rétino: KTEL publica consigna; confirmar horario con +30 28310 22659 antes de comprar los dos billetes."
     },
     {
       "title": "Excursiones y traslados privados",
