@@ -273,7 +273,8 @@
       "base": "Atenas",
       "places": [
         "ancient-agora",
-        "monastiraki"
+        "monastiraki",
+        "sounion"
       ],
       "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
       "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
@@ -460,7 +461,10 @@
       "date": "2027-05-22",
       "title": "Antigua Mesene",
       "base": "Kalamata",
-      "places": [],
+      "places": [
+        "ancient-messene",
+        "ancient-messene-museum"
+      ],
       "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
       "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si hay energía.",
       "night": "Cena y descanso.",
@@ -499,7 +503,10 @@
       "date": "2027-05-23",
       "title": "Olimpia y su museo",
       "base": "Olimpia",
-      "places": [],
+      "places": [
+        "olympia",
+        "olympia-museum"
+      ],
       "am": "Salida de referencia 08:30 Kalamata–Pyrgos; confirmar horario dominical y enlace a Olimpia. Taxi desde Pyrgos si hace falta.",
       "pm": "Dejar equipaje, comer y visitar recinto y museo; objetivo 13:00–17:30, ajustar según llegada.",
       "night": "Registro en Kronio, cena y descanso.",
@@ -1138,24 +1145,6 @@
           ]
         },
         {
-          "title": "Olimpia · 23 de mayo",
-          "description": "SIN COMPRAR. Recinto y museo por la tarde, 3–4 h. Referencia 20 € (≈ $427 MXN) por entrada conjunta; comprobar inclusiones, llegada y última admisión.",
-          "links": [
-            {
-              "label": "Olimpia",
-              "url": "https://www.hh.gr/en/destinations/ancient-olympia/"
-            },
-            {
-              "label": "Museo e inclusiones de Olimpia",
-              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c1cf/museum-of-the-history-of-the-olympic-games"
-            },
-            {
-              "label": "Taquilla estatal oficial",
-              "url": "https://tickets.hh.gr/en"
-            }
-          ]
-        },
-        {
           "title": "Antigua Mesene · 22 de mayo",
           "description": "SIN COMPRAR. Recinto y museo, provisión 20 € (≈ $427 MXN); confirmar tarifas oficiales e inclusión. Horario estival de referencia 08:00–20:00.",
           "links": [
@@ -1169,6 +1158,24 @@
             },
             {
               "label": "Taquilla estatal",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Olimpia · 23 de mayo",
+          "description": "SIN COMPRAR. Recinto y museo por la tarde, 3–4 h. Referencia 20 € (≈ $427 MXN) por entrada conjunta; comprobar inclusiones, llegada y última admisión.",
+          "links": [
+            {
+              "label": "Olimpia",
+              "url": "https://www.hh.gr/en/destinations/ancient-olympia/"
+            },
+            {
+              "label": "Museo e inclusiones de Olimpia",
+              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c1cf/museum-of-the-history-of-the-olympic-games"
+            },
+            {
+              "label": "Taquilla estatal oficial",
               "url": "https://tickets.hh.gr/en"
             }
           ]
@@ -3676,7 +3683,9 @@
     "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico.",
     "ancient-messene": "La extensa ciudad antigua conserva el estadio, el teatro, el ágora y santuarios al pie del monte Itome.",
     "olympia": "El santuario de Zeus y el estadio evocan los Juegos Olímpicos de la Antigüedad.",
-    "sounion": "El templo de Poseidón se alza sobre un acantilado frente al mar Egeo."
+    "sounion": "El templo de Poseidón se alza sobre un acantilado frente al mar Egeo.",
+    "olympia-museum": "Las esculturas del templo de Zeus y el Hermes atribuido a Praxíteles ilustran el arte de la Grecia antigua.",
+    "ancient-messene-museum": "Los hallazgos arqueológicos del recinto permiten conocer la vida y el arte de la antigua ciudad de Mesene."
   },
   "profile": {
     "pace": "Moderado–activo",
