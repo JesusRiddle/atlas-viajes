@@ -192,7 +192,9 @@ test('operadores y números de servicio sobreviven a la integración diaria', ()
     assert.ok(ravenna.includes('Regionale 17543'));
     assert.ok(ravenna.includes('Regionale 17558'));
     const flight = view.transportSummary(trip, trip.days[0]);
-    assert.ok(flight.includes('Precio ida y vuelta'));
+    // El fixture es multidestino: llega a MXP y regresa desde BLQ.
+    assert.ok(flight.includes('Precio del itinerario'));
+    assert.ok(!flight.includes('Precio ida y vuelta'));
 });
 
 test('trenes referenciados se asignan al día sin duplicar el subtotal global', () => {
