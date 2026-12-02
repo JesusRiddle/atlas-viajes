@@ -142,6 +142,12 @@
       "headerPlaces": [
         "AICM (MEX)",
         "París Charles de Gaulle (CDG)"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: AICM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20de%20la%20Ciudad%20de%20M%C3%A9xico"
+        }
       ]
     },
     {
@@ -153,7 +159,7 @@
       "am": "En vuelo; descansar y ajustar el reloj a la hora local europea.",
       "pm": "14:10 llegada candidata a CDG; escala de referencia de 4 h 35 min, control de entrada Schengen y traslado entre puertas según señalización. 18:45 salida candidata a Atenas.",
       "night": "23:00 llegada candidata a ATH; recoger equipaje si corresponde, taxi oficial y registro nocturno en Attalos Hotel. Posible llegada al alojamiento después de medianoche; dormir sin visitas.",
-      "mobility": "• *CDG:* Mantener conexión protegida en un único billete.\n• *ATH → alojamiento:* Taxi autorizado; X95 como alternativa nocturna si conviene. Reservar margen para desembarque y trayecto.",
+      "mobility": "• *CDG:* Contratar conexión protegida en un único billete.\n• *ATH → alojamiento:* Taxi autorizado; X95 como alternativa nocturna si conviene. Reservar margen para desembarque y trayecto.",
       "spend": null,
       "note": "• *Recepción:* Confirmar por escrito llegada después de medianoche con reserva desde el 15. No programar cena ni actividad con hora fija.",
       "transportRefs": [
@@ -165,7 +171,29 @@
         "Aeropuerto de Atenas",
         "Attalos Hotel"
       ],
-      "hotel": "athens-attalos-first"
+      "hotel": "athens-attalos-first",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Athens International Airport arrivals",
+          "url": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20arrivals%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Syntagma Square",
+          "url": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Aeropuerto de Atenas",
+          "url": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20arrivals%20Greece"
+        },
+        {
+          "label": "Mapa: Syntagma",
+          "url": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Attalos Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%2029%20Athinas%20Athens%20Greece"
+        }
+      ]
     },
     {
       "n": 3,
@@ -189,7 +217,21 @@
         "Plaka"
       ],
       "transportRefs": [],
-      "hotel": "athens-attalos-first"
+      "hotel": "athens-attalos-first",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Metro Acrópolis",
+          "url": "https://www.google.com/maps/search/?api=1&query=Acropoli%20metro%20station%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Entrada Acrópolis",
+          "url": "https://www.google.com/maps/search/?api=1&query=Acropolis%20main%20entrance%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Museo de la Acrópolis",
+          "url": "https://www.google.com/maps/search/?api=1&query=Acropolis%20Museum%20Athens%20Greece"
+        }
+      ]
     },
     {
       "n": 4,
@@ -211,7 +253,21 @@
         "Syntagma"
       ],
       "transportRefs": [],
-      "hotel": "athens-attalos-first"
+      "hotel": "athens-attalos-first",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Metro Victoria",
+          "url": "https://www.google.com/maps/search/?api=1&query=Victoria%20metro%20station%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Museo Arqueológico Nacional",
+          "url": "https://www.google.com/maps/search/?api=1&query=National%20Archaeological%20Museum%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Metro Syntagma",
+          "url": "https://www.google.com/maps/search/?api=1&query=Syntagma%20metro%20station%20Athens%20Greece"
+        }
+      ]
     },
     {
       "n": 5,
@@ -225,7 +281,7 @@
       "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
       "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
       "night": "Regreso con el operador; cena flexible tras la excursión y preparar equipaje para Nauplia.",
-      "mobility": "• *Ágora:* A pie desde Attalos. Sunión: Excursión de ida y vuelta; confirmar punto de recogida y regreso, sin depender de transporte espontáneo.",
+      "mobility": "• *Ágora:* A pie desde Attalos.\n• *Sunión:* Excursión de ida y vuelta; confirmar punto de recogida y regreso, sin depender de transporte espontáneo.",
       "spend": null,
       "note": "• *18 de mayo:* Gratuidad estatal según normativa vigente; obtener entradas en taquilla y prever fila. Confirmar reglas 2027 y exclusión de entrada en el tour.\n• *Plan B:* Priorizar templo de día si el atardecer no encaja; no apurar última admisión.",
       "transportRefs": [
@@ -236,7 +292,21 @@
         "Monastiraki",
         "Templo de Poseidón · Sunión"
       ],
-      "hotel": "athens-attalos-first"
+      "hotel": "athens-attalos-first",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Ágora Antigua",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Agora%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Monastiraki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Square%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Templo de Poseidón",
+          "url": "https://www.google.com/maps/search/?api=1&query=Temple%20of%20Poseidon%20Sounion%20Greece"
+        }
+      ]
     },
     {
       "n": 6,
@@ -249,7 +319,7 @@
       "am": "08:00 desayuno y salida del alojamiento; objetivo de recogida 09:00. Parada breve en mirador del canal de Corinto y llegada al recinto arqueológico hacia media mañana.",
       "pm": "Visita de 1.5–2 h al recinto y museo, incluido templo de Apolo; comida y continuación a Nauplia. Objetivo de llegada 16:00–17:00, registro en Agamemnon Hotel.",
       "night": "Paseo por el puerto y plaza Syntagma de Nauplia; cena junto al casco antiguo.",
-      "mobility": "• *Atenas → Nauplia:* Conductor contratado con ambas paradas, custodia de equipaje y espera pactadas. Alternativa KTEL vía Istmo y taxi únicamente con enlaces y custodia confirmados.",
+      "mobility": "• *Atenas → Nauplia:* Contratar conductor con ambas paradas, custodia de equipaje y espera pactadas. Alternativa KTEL vía Istmo y taxi únicamente con enlaces y custodia confirmados.",
       "spend": null,
       "note": "• *Margen:* No confundir canal con Corinto arqueológico; confirmar duración y última admisión. Si hay retraso, reducir paseo nocturno, no la visita principal.",
       "transportRefs": [
@@ -260,7 +330,33 @@
         "Corinto arqueológico",
         "Nauplia"
       ],
-      "hotel": "nafplio-agamemnon"
+      "hotel": "nafplio-agamemnon",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: KTEL Kifissos Athens",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kifissos%20Athens%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Isthmos Corinth KTEL bus stop",
+          "url": "https://www.google.com/maps/search/?api=1&query=Isthmos%20Corinth%20KTEL%20bus%20stop%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Ancient Corinth archaeological site",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Corinth%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Nafplio bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Canal de Corinto",
+          "url": "https://www.google.com/maps/search/?api=1&query=Corinth%20Canal%20viewpoint%20Greece"
+        },
+        {
+          "label": "Mapa: Agamemnon Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Akti%20Miaouli%203%20Nafplio%20Greece"
+        }
+      ]
     },
     {
       "n": 7,
@@ -285,7 +381,25 @@
         "Tesoro de Atreo",
         "Casco antiguo de Nauplia"
       ],
-      "hotel": "nafplio-agamemnon"
+      "hotel": "nafplio-agamemnon",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: KTEL Nafplio bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Fichti road junction",
+          "url": "https://www.google.com/maps/search/?api=1&query=Fichti%20road%20junction%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Mycenae archaeological site",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mycenae%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Tesoro de Atreo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Treasury%20of%20Atreus%20Mycenae%20Greece"
+        }
+      ]
     },
     {
       "n": 8,
@@ -299,7 +413,7 @@
       "am": "Desayuno y paseo corto; llegar a la estación antes de la salida de referencia de las 10:30. Visitar teatro de Epidauro, santuario de Asclepio y museo durante unas dos horas tras la llegada.",
       "pm": "Taxi pactado tras la visita, objetivo de regreso a Nauplia hacia 14:00–15:00; comer y descansar. 16:00–18:00 Palamidi si última admisión y energía lo permiten.",
       "night": "Cena y equipaje listo para salida del sábado.",
-      "mobility": "• *Epidauro:* Autobús al teatro/santuario si opera; taxi de retorno reservado antes de salir. Palamidi: Taxi por carretera a la entrada superior, con regreso acordado.",
+      "mobility": "• *Epidauro:* Autobús al teatro/santuario si opera; reservar taxi de retorno antes de salir.\n• *Palamidi:* Taxi por carretera a la entrada superior, con regreso acordado.",
       "spend": null,
       "note": "• *Plan B:* Si el bus no opera, taxi redondo. No confundir el teatro con el pueblo costero. Evitar la escalera de acceso desde la ciudad; si hay retraso, priorizar Epidauro y omitir Palamidi o adelantarlo el día 20.",
       "transportRefs": [
@@ -309,7 +423,21 @@
         "Teatro y santuario de Epidauro",
         "Fortaleza de Palamidi"
       ],
-      "hotel": "nafplio-agamemnon"
+      "hotel": "nafplio-agamemnon",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: KTEL Nafplio bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Asklepieion Epidaurus archaeological site",
+          "url": "https://www.google.com/maps/search/?api=1&query=Asklepieion%20Epidaurus%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Palamidi",
+          "url": "https://www.google.com/maps/search/?api=1&query=Palamidi%20Fortress%20upper%20entrance%20Nafplio%20Greece"
+        }
+      ]
     },
     {
       "n": 9,
@@ -320,7 +448,7 @@
       "am": "08:00 salida objetivo de Agamemnon Hotel; unas dos horas de conducción hasta Mistrá. 10:30–13:30 visita selectiva a la ciudad bizantina, iglesias y palacio si abierto.",
       "pm": "Comida y continuación a Esparta; registro en Maniatis Hotel hacia 15:00–16:00. Paseo corto al monumento de Leónidas si hay energía.",
       "night": "Cena y descanso; acordar recogida temprana hacia Olimpia.",
-      "mobility": "• *Nauplia → Mistrá → Esparta:* Conductor con espera y recogida en puerta inferior pactadas; equipaje custodiado. Alternativa vía Trípoli solo con taxi inicial y enlaces comprobados.",
+      "mobility": "• *Nauplia → Mistrá → Esparta:* Contratar conductor con espera y recogida en puerta inferior pactadas; equipaje custodiado. Alternativa vía Trípoli solo con taxi inicial y enlaces comprobados.",
       "spend": null,
       "note": "• *Desnivel:* Empezar por acceso superior solo si es seguro; reducir recorrido a sectores accesibles si hay calor o cansancio. No contar con bus Nauplia–Trípoli el sábado sin verificación.",
       "transportRefs": [
@@ -330,7 +458,25 @@
         "Mistrá",
         "Esparta"
       ],
-      "hotel": "sparta-maniatis"
+      "hotel": "sparta-maniatis",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: KTEL Tripoli bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Tripoli%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Mystras archaeological site",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mystras%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Sparta bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Sparta%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Maniatis Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Maniatis%20Hotel%20Sparta%20Greece"
+        }
+      ]
     },
     {
       "n": 10,
@@ -341,7 +487,7 @@
       "am": "07:30–08:00 salida objetivo de Maniatis; traslado privado de unas tres horas más parada de descanso. Dejar equipaje en Hotel Kronio si todavía no admite registro.",
       "pm": "12:00–13:00 comida; 13:00–17:00 recinto de Olimpia y museo arqueológico, ajustando orden a calor y horario real. Ver estadio, templo de Zeus y Hermes de Praxíteles.",
       "night": "Registro si quedó pendiente, cena y descanso en Olimpia.",
-      "mobility": "• *Esparta → Olimpia:* Conductor contratado, con recogida temprana y pausa. Desde Kronio al recinto, caminar o taxi según energía.",
+      "mobility": "• *Esparta → Olimpia:* Contratar conductor, con recogida temprana y pausa. Desde Kronio al recinto, caminar o taxi según energía.",
       "spend": null,
       "note": "• *Entrada:* Comprobar inclusiones de museos; no duplicar billete. En caso de retraso, priorizar sitio y museo arqueológico sobre museos adicionales.",
       "transportRefs": [
@@ -351,7 +497,17 @@
         "Olimpia arqueológica",
         "Museo Arqueológico de Olimpia"
       ],
-      "hotel": "olympia-kronio"
+      "hotel": "olympia-kronio",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Hotel Kronio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Kronio%20Ancient%20Olympia%20Greece"
+        },
+        {
+          "label": "Mapa: Recinto de Olimpia",
+          "url": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Olympia%20Greece"
+        }
+      ]
     },
     {
       "n": 11,
@@ -360,7 +516,7 @@
       "base": "Delfos",
       "places": [],
       "am": "Desayuno temprano y salida del Kronio; jornada dedicada al enlace Olimpia–Pyrgos–Patras–Delfos. Ajustar hora al primer servicio y conexión confirmada.",
-      "pm": "Prever seis horas o más de transporte y 60–90 min en Patras si cambia la terminal; comida en transbordo. Registro en Fedriades Delphi Hotel al llegar.",
+      "pm": "Prever seis horas o más de viaje, con 60–90 min en Patras si cambia la terminal; comida en transbordo. Registro en Fedriades Delphi Hotel al llegar.",
       "night": "Cena en Delfos y descanso; paseo por el pueblo solo con luz y tiempo suficiente.",
       "mobility": "• *Olimpia → Delfos:* KTEL en tres tramos únicamente si todos encajan; verificar terminal de Fokidas en Patras. Si no, contratar Daytrip directo, referencia de conducción 3 h 37 min.",
       "spend": null,
@@ -373,7 +529,29 @@
         "Patras",
         "Delfos"
       ],
-      "hotel": "delphi-fedriades"
+      "hotel": "delphi-fedriades",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Ancient Olympia bus stop",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ancient%20Olympia%20bus%20stop%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Pyrgos bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Pyrgos%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Fokidas Patras bus stop",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Fokidas%20Patras%20bus%20stop%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Delphi bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=Delphi%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Fedriades Delphi Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Fedriades%20Delphi%20Hotel%20Greece"
+        }
+      ]
     },
     {
       "n": 12,
@@ -384,10 +562,10 @@
         "delphi",
         "delphi-museum"
       ],
-      "am": "07:30 desayuno y salida del alojamiento, dejar equipaje bajo custodia. 08:00–10:00 santuario de Apolo y vía sagrada; 10:00–12:00 Museo de Delfos, incluido auriga.",
+      "am": "07:30 desayuno y salida del alojamiento, dejar equipaje bajo custodia. 08:00–09:45 santuario de Apolo y vía sagrada; 10:00–12:00 Museo de Delfos, incluido auriga.",
       "pm": "12:00–13:30 comida y recuperación de equipaje; objetivo de recogida 13:30–14:00 en traslado privado. Llegada a Kalambaka al final de la tarde con margen para pausas.",
       "night": "Registro en Kosta Famissi Hotel, cena y descanso.",
-      "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel. Delfos → Kalambaka: Meteora Trip con recogida después del museo; autobús vía Lamía solo con enlace compatible.",
+      "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel.\n• *Delfos → Kalambaka:* Meteora Trip con recogida después del museo; autobús vía Lamía solo con enlace compatible.",
       "spend": null,
       "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.",
       "transportRefs": [
@@ -398,7 +576,37 @@
         "Museo de Delfos",
         "Kalambaka"
       ],
-      "hotel": "kalambaka-kosta"
+      "hotel": "kalambaka-kosta",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Delphi bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=Delphi%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Lamia bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Lamia%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Trikala bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Trikala%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Kalambaka bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Santuario de Delfos",
+          "url": "https://www.google.com/maps/search/?api=1&query=Delphi%20archaeological%20site%20Greece"
+        },
+        {
+          "label": "Mapa: Museo de Delfos",
+          "url": "https://www.google.com/maps/search/?api=1&query=Delphi%20Archaeological%20Museum%20Greece"
+        },
+        {
+          "label": "Mapa: Kosta Famissi Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kosta%20Famissi%20Hotel%20Kalambaka%20Greece"
+        }
+      ]
     },
     {
       "n": 13,
@@ -415,7 +623,7 @@
       "night": "Cena tranquila en Kalambaka; descansar piernas.",
       "mobility": "• *Meteora:* Excursión colectiva que confirme ambos monasterios y transporte entre ellos. Alternativa autobús local y taxi pactado si el recorrido y regreso son viables.",
       "spend": null,
-      "note": "• *Horario:* Gran Meteoro cierra a las 15:00 y Varlaam a las 16:00 según referencia estival; confirmar 2027. Llevar efectivo, pantalón largo y hombros cubiertos; evitar escaleras mojadas.",
+      "note": "• *Horario:* Gran Meteoro cierra a las 15:00 y comprobar la última admisión de Varlaam según horario estival; confirmar 2027. Llevar efectivo, pantalón largo y hombros cubiertos; evitar escaleras mojadas.",
       "transportRefs": [
         "meteora-day1"
       ],
@@ -424,7 +632,21 @@
         "Varlaam",
         "Miradores de Meteora"
       ],
-      "hotel": "kalambaka-kosta"
+      "hotel": "kalambaka-kosta",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Gran Meteoro",
+          "url": "https://www.google.com/maps/search/?api=1&query=Great%20Meteoron%20Monastery%20Greece"
+        },
+        {
+          "label": "Mapa: Varlaam",
+          "url": "https://www.google.com/maps/search/?api=1&query=Varlaam%20Monastery%20Greece"
+        },
+        {
+          "label": "Mapa: Estación de autobuses",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20bus%20station%20Greece"
+        }
+      ]
     },
     {
       "n": 14,
@@ -448,7 +670,21 @@
         "Monasterio de San Esteban",
         "Kastraki"
       ],
-      "hotel": "kalambaka-kosta"
+      "hotel": "kalambaka-kosta",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: San Esteban",
+          "url": "https://www.google.com/maps/search/?api=1&query=St%20Stephen%20Monastery%20Meteora%20Greece"
+        },
+        {
+          "label": "Mapa: Kastraki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kastraki%20village%20Meteora%20Greece"
+        },
+        {
+          "label": "Mapa: Kalambaka",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20bus%20station%20Greece"
+        }
+      ]
     },
     {
       "n": 15,
@@ -461,7 +697,7 @@
       "night": "Cena cerca del hotel y descanso; sin visita imprescindible.",
       "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Directo vespertino solo si se acepta llegada tardía.",
       "spend": null,
-      "note": "• *Opcional:* Termópilas no forma parte del trayecto en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.",
+      "note": "• *Opcional:* Termópilas no es una parada turística del servicio en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.",
       "transportRefs": [
         "kalambaka-athens"
       ],
@@ -469,7 +705,29 @@
         "Kalambaka",
         "Atenas"
       ],
-      "hotel": "athens-attalos-return"
+      "hotel": "athens-attalos-return",
+      "mobilityLinks": [
+        {
+          "label": "Mapa: KTEL Kalambaka K Oikonomou Averof",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20K%20Oikonomou%20Averof%2C%20Greece"
+        },
+        {
+          "label": "Mapa: KTEL Trikala bus station",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20Trikala%20bus%20station%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Liosion bus station Athens",
+          "url": "https://www.google.com/maps/search/?api=1&query=Liosion%20bus%20station%20Athens%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Attalos Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%2029%20Athinas%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Termópilas (opcional)",
+          "url": "https://www.google.com/maps/search/?api=1&query=Leonidas%20Monument%20Thermopylae%20Greece"
+        }
+      ]
     },
     {
       "n": 16,
@@ -495,6 +753,16 @@
       "hotel": "athens-attalos-return",
       "optionalPlaces": [
         "lycabettus"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Metro Monastiraki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20metro%20station%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: Funicular de Licabeto",
+          "url": "https://www.google.com/maps/search/?api=1&query=Lycabettus%20cable%20car%20lower%20station%20Athens%20Greece"
+        }
       ]
     },
     {
@@ -503,10 +771,10 @@
       "title": "Regreso a Ciudad de México",
       "base": "Regreso",
       "places": [],
-      "am": "02:30 objetivo de salida de Attalos; llegar a ATH hacia 03:35 para vuelo candidato 06:35 a CDG. Llegada candidata a París 09:15; conexión protegida y control de salida Schengen.",
+      "am": "02:30 objetivo de salida de Attalos; llegar a ATH hacia 03:35 para vuelo candidato 06:35 a CDG. Llegada candidata a París 09:15; conexión por confirmar y control de salida Schengen.",
       "pm": "13:10 salida candidata CDG–MEX; llegada prevista 16:55 hora local mexicana. Migración, equipaje y regreso a casa sin compromisos.",
       "night": "Cena ligera y descanso en Ciudad de México.",
-      "mobility": "• *Hotel → ATH:* Taxi nocturno autorizado; X95 solo con salida verificada y margen suficiente. CDG: Confirmar puertas y conexión de referencia de 3 h 55 min.",
+      "mobility": "• *Hotel → ATH:* Taxi nocturno autorizado; X95 solo con salida verificada y margen suficiente.\n• *CDG:* Confirmar puertas y conexión de referencia de 3 h 55 min.",
       "spend": null,
       "note": "• *Vuelo:* Horarios de referencia sin billete comprado; recalcular taxi al confirmar itinerario. La noche del 29 está incluida en el alojamiento; confirmar salida anticipada.",
       "transportRefs": [
@@ -517,6 +785,24 @@
         "Aeropuerto de Atenas",
         "París Charles de Gaulle",
         "AICM (MEX)"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mapa: Syntagma Square",
+          "url": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Athens International Airport departures",
+          "url": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20departures%2C%20Greece"
+        },
+        {
+          "label": "Mapa: Attalos Hotel",
+          "url": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%2029%20Athinas%20Athens%20Greece"
+        },
+        {
+          "label": "Mapa: AICM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20de%20la%20Ciudad%20de%20M%C3%A9xico"
+        }
       ]
     }
   ],
