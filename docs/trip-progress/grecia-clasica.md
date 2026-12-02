@@ -7,9 +7,9 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 05 · Experiencias revisadas; CI de ajustes finales pendiente  
-**Siguiente acción autónoma:** Verificar CI de ajustes finales de 05; iniciar 06 únicamente con autorización.
-**Decisión que sí requiere al usuario (si existe):** Ninguna para etapa 04; calendario propuesto 14–30 mayo 2027, servicios sin reservar.
+**Etapa actual:** 05 · Experiencias verificadas; auditoría transversal 00–05 concluida
+**Siguiente acción autónoma:** Etapa 06 · Reservaciones importantes, con autorización del usuario.
+**Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
 
@@ -59,14 +59,14 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | En curso | Alta y alcance acordado | Temporadas y calendario pendientes |
-| 04–08 (Auditoría B) | Pendiente | — | — |
+| 00–03 (Auditoría A) | Verificado | CI 46771386595 y revisión transversal | Cotizaciones y horarios definitivos en etapas posteriores |
+| 04–08 (Auditoría B) | En curso | 04–05 verificadas; CI 46776067841 | 06–08 pendientes; B no procede aún |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
-**Pendientes externos no bloqueantes:** Año, fechas, circuito organizado, acceso a Mistrá, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Retomar desde auditoría A y revisión del mapa; investigar experiencias en paralelo.
+**Última auditoría:** Transversal 00–05; CI 46776067841 aprobado.
+**Pendientes externos no bloqueantes:** Cotización aérea conjunta, servicios terrestres en fechas exactas, entradas y hoteles; inspección visual humana y teselas externas; contraste climático homogéneo de década reciente no disponible.
+**Próxima ejecución autónoma:** Etapa 06, sin iniciar hasta autorización.
 
 ## Contrato de trabajo con el usuario
 
@@ -192,3 +192,7 @@ CI del commit 7517c22 aprobado: https://github.com/JesusRiddle/atlas-viajes/acti
 ## Certificación técnica de etapa 05 · 2026-12-01
 
 CI del commit bff60212aa5ce84640105e892a38b0f39ba64d31 aprobado: https://github.com/JesusRiddle/atlas-viajes/actions/runs/46773806483 (Atlas checks #1010, job 143093902580). Logs revisados: alcance 5/5, editorial 101 aprobadas de 102 (1 omitida, 0 fallos), funcional 48/48, catálogo y fixture Chromium aprobados a 1440 y 390 px. Etapa 05 verificada en contenido, estructura y QA automatizado; sin nuevas regresiones. Los horarios y cupos de mayo 2027 siguen sujetos a confirmación en etapa 06; no hay reservas ni revisión visual humana independiente. Progreso 6/14 (42.9%). Solo se modifica la bitácora para registrar cierre; no iniciar etapa 06 ni merge.
+
+## Auditoría transversal 00–05 · 2026-12-01
+
+CI 46776067841 aprobado para 85ffc72. Validación independiente del JSON: identidad registrada en modules.js; 17 fechas consecutivas, 11 laborables, 15 noches coincidentes con jornadas y seis ciudades; 12 meses con máximas ≥ mínimas y ponderación coherente con las noches; 14 pines en orden, coordenadas finitas y en rango; cobertura de todas las ciudades de routeCities por mapa (normalizando calificadores) y de todos los puntos por experiences (agrupación Kalambaka/Kastraki); 14 experiencias, Termópilas y Licabeto opcionales. Reconsultados https://www.meteoromonastery.gr/en/visit/ (cierres especiales), https://www.namuseum.gr/en/episkepsi/ (horario estival 2027), https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c17a/archaeological-museum-of-delphi (martes 10:00), https://zbordirect.com/en/tools/schedule/CDG/MEX (AF178 13:10–16:55 temporada marzo–agosto 2027, no billete cotizado). No se modifica JSON en esta revisión: no se detecta contradicción estructural. La visita de Corinto arqueológico debe conservarse como prioridad; condicionalidad de las dos paradas no equivale a eliminar el destino; confirmar transporte en 06–07. Tres noches consecutivas de una sola estancia y coste elevado de traslados son concesiones explícitas de la ruta, no óptimo económico demostrado. Pendientes: serie climática reciente homogénea, billete único y cupos reales, inspección humana. Se corrigen cabecera, resumen de evidencias y descripción PR desactualizados; A conforme para planeación, B pendiente hasta 08. 6/14 etapas verificadas; no iniciar 06 ni merge.
