@@ -7,7 +7,7 @@
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
-    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo.",
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje.",
     "referenceLinks": [
       {
         "label": "NOAA · normales mensuales Boston Logan 1991–2020",
@@ -118,13 +118,13 @@
     {
       "n": 2,
       "date": "2027-11-10",
-      "title": "Boston histórico · Freedom Trail y North End",
+      "title": "Freedom Trail · North End y Charlestown",
       "base": "Boston",
       "am": null,
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": null,
+      "note": "Priorizar USS Constitution antes del último acceso; llevar pasaporte y comprobar controles.",
       "spend": null,
       "places": [],
       "transportRefs": []
@@ -174,13 +174,13 @@
     {
       "n": 6,
       "date": "2027-11-14",
-      "title": "Boston marítimo · Charlestown y puerto",
+      "title": "Salem · historia y patrimonio",
       "base": "Boston",
       "am": null,
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Crucero sujeto a operación de noviembre; alternativa terrestre en el puerto y Tea Party Museum.",
+      "note": "Domingo 14, antes del cambio de horario de Witch House; Peabody Essex Museum opcional.",
       "spend": null,
       "places": [],
       "transportRefs": []
@@ -202,13 +202,13 @@
     {
       "n": 8,
       "date": "2027-11-16",
-      "title": "Salem · historia y patrimonio",
+      "title": "Boston marítimo · Tea Party y acuario",
       "base": "Boston",
       "am": null,
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Visita fuera del festival de Halloween; verificar horarios de temporada de las casas históricas.",
+      "note": "Crucero sujeto a operación; acuario o Harborwalk como alternativa.",
       "spend": null,
       "places": [],
       "transportRefs": []
@@ -311,7 +311,7 @@
   "experiences": [
     {
       "city": "Boston",
-      "description": "Recorrer el Freedom Trail, desde Boston Common hasta North End, descubrir Beacon Hill y la biblioteca pública, y contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
+      "description": "Recorrer el Freedom Trail, desde Boston Common hasta Charlestown, descubrir Beacon Hill y Public Garden y la biblioteca pública, y contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
     },
     {
       "city": "Cambridge",
@@ -323,7 +323,7 @@
     },
     {
       "city": "Boston · Puerto y Charlestown",
-      "description": "Visitar la fragata USS Constitution, recorrer el paseo marítimo y revivir el motín del té en Boston Tea Party Ships & Museum. Si opera, realizar un crucero histórico. Probar New England clam chowder (sopa cremosa de almejas y papas)."
+      "description": "Visitar la fragata USS Constitution durante el Freedom Trail, recorrer el paseo marítimo y revivir el motín del té en Boston Tea Party Ships & Museum. Si opera, realizar un crucero histórico. Probar New England clam chowder (sopa cremosa de almejas y papas)."
     },
     {
       "city": "Boston · Arte y arquitectura",
@@ -331,7 +331,7 @@
     },
     {
       "city": "Salem",
-      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables, vinculada a Nathaniel Hawthorne."
+      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables, vinculada a Nathaniel Hawthorne. Explorar el Peabody Essex Museum si el tiempo lo permite."
     }
   ],
   "reservations": [
@@ -393,7 +393,7 @@
         },
         {
           "title": "Salem · Witch House y House of the Seven Gables",
-          "description": "Martes 16 noviembre: verificar calendario invernal, entradas y último acceso. Si alguna mansión cierra, mantener memorial, casco histórico y puerto. Sin comprar.",
+          "description": "Domingo 14 noviembre: coordinar Witch House y Seven Gables antes del cambio de horario invernal. Confirmar calendario 2027; sin comprar.",
           "links": [
             {
               "label": "Witch House · turismo oficial",
@@ -422,7 +422,7 @@
         },
         {
           "title": "Boston Tea Party y crucero histórico",
-          "description": "Domingo 14 noviembre: verificar franjas de la visita inmersiva y operación del crucero; si no hay salida marítima, sustituir por acuario o paseo terrestre. Avistamiento de ballenas no forma parte del programa fijo. Sin comprar.",
+          "description": "Martes 16 noviembre: verificar franjas de Tea Party y operación del crucero; si no opera, acuario o paseo terrestre. Sin comprar.",
           "links": [
             {
               "label": "Tea Party Ships & Museum",
@@ -436,7 +436,7 @@
         },
         {
           "title": "Rockport y Salem · tren",
-          "description": "Sábado 13 y martes 16 noviembre: confirmar servicio ferroviario, posibles obras y tarifa de fin de semana. No comprar anticipadamente sin verificar vigencia y horarios.",
+          "description": "Sábado 13 Rockport y domingo 14 Salem: comparar un único pase de fin de semana frente a cuatro billetes sencillos; confirmar servicio y vigencia 2027.",
           "links": [
             {
               "label": "MBTA Commuter Rail",
