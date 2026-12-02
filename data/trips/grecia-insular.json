@@ -181,7 +181,7 @@
       "places": [
         "acropolis",
         "acropolis-museum",
-        "plaka"
+        "plaka-insular"
       ],
       "am": "Visitar Acrópolis temprano: Propileos, Partenón, Erecteion y miradores, con pausas y agua.",
       "pm": "Comer cerca de Makrygianni y recorrer el Museo de la Acrópolis, especialmente cariátides originales y galería del Partenón.",
@@ -218,7 +218,9 @@
       "date": "2027-09-06",
       "title": "Traslado a Naxos",
       "base": "Naxos",
-      "places": [],
+      "places": [
+        "naxos-chora-kastro"
+      ],
       "am": "Salir hacia El Pireo con margen y embarcar en el ferry convencional si existe salida diurna adecuada; rápido como respaldo.",
       "pm": "Travesía a Naxos y llegada a Chora según horario definitivo. Contactar al hotel para recogida si está disponible.",
       "night": "Registro en Hotel Grotta, cena cerca del puerto y descanso; ninguna visita de pago.",
@@ -282,7 +284,8 @@
       "base": "Naxos",
       "places": [
         "delos-leones",
-        "mykonos-molinos"
+        "mykonos-molinos",
+        "mykonos-pequena-venecia"
       ],
       "am": "Embarcar en excursión combinada desde Chora; visita arqueológica de Delos: santuario de Apolo, Terraza de los Leones y mosaicos accesibles.",
       "pm": "Continuar a Míkonos: comer, recorrer Pequeña Venecia, molinos y Paraportiani, y regresar al puerto antiguo antes de la hora límite indicada por el operador (salida de referencia 17:00).",
@@ -352,7 +355,8 @@
       "base": "Naxos",
       "places": [
         "naxos-chora-kastro",
-        "parikia-insular"
+        "parikia-insular",
+        "paros-basilica-insular"
       ],
       "am": "Plan principal: recorrer el paseo marítimo de Chora y visitar la exposición arqueológica de las Ursulinas si está abierta y quedó pendiente. Alternativa de día completo: ferry temprano a Paros, solo si Delos ya se visitó y el regreso está asegurado.",
       "pm": "En Naxos, comer, descansar y preparar el traslado. Si elegiste Paros, visitar Parikia y la basílica de Panagia Ekatontapiliani; regresar al puerto con margen para el ferry de vuelta.",
@@ -373,7 +377,8 @@
         }
       ],
       "optionalPlaces": [
-        "parikia-insular"
+        "parikia-insular",
+        "paros-basilica-insular"
       ]
     },
     {
@@ -381,7 +386,9 @@
       "date": "2027-09-11",
       "title": "Traslado a Santorini y miradores de Fira",
       "base": "Santorini",
-      "places": [],
+      "places": [
+        "fira-insular"
+      ],
       "am": "Salir hacia el puerto para el ferry rápido matutino de referencia 10:35–11:55 vía Ios; confirmar salida y embarcar con margen. Alternativa publicada 14:00–15:05, sujeta a confirmación.",
       "pm": "Al llegar a Athinios, tomar KTEL a Fira o traslado compartido. Si llegas antes de la entrada al hotel, confirmar custodia de equipaje y comer antes del registro; si utilizas el ferry de la tarde, ajustar el programa.",
       "night": "Paseo por miradores de Fira si queda luz y energía; cena cerca del hotel.",
@@ -406,7 +413,8 @@
       "base": "Santorini",
       "places": [
         "oia-insular",
-        "imerovigli-caldera"
+        "imerovigli-caldera",
+        "fira-insular"
       ],
       "am": "Autobús desde Fira a Oia temprano para contemplar las casas blancas, cúpulas y miradores de la caldera.",
       "pm": "Desde Oia, bajar en Imerovigli únicamente si el servicio permite esa parada; de lo contrario regresar a Fira y tomar un autobús local o caminar un tramo corto según energía. Evitar descenso a Skaros.",
@@ -474,7 +482,9 @@
       "date": "2027-09-14",
       "title": "Ferry a Heraclión y traslado a La Canea",
       "base": "La Canea",
-      "places": [],
+      "places": [
+        "chania-puerto-veneciano"
+      ],
       "am": "Desayunar, dejar habitación y disponer de tiempo cerca del hotel sin excursiones; custodiar equipaje hasta salida.",
       "pm": "Ir a Athinios con margen; ferry a Heraclión, referencia publicada 15:45–17:25, pendiente reconfirmar. Desembarcar y dirigirte a estación A.",
       "night": "Autobús hacia La Canea si hay salida viable desde las 19:00; registro tardío en Arkadi y cena sencilla.",
@@ -729,7 +739,7 @@
       "title": "Margen de seguridad y patrimonio de Atenas",
       "base": "Atenas",
       "places": [
-        "ancient-agora",
+        "agora-insular",
         "national-archaeological-athens"
       ],
       "am": "Si llegaste sin incidencias, recorrer el Ágora Antigua y templo de Hefesto; alternativa Museo Arqueológico Nacional, no ambos por obligación. Si la Acrópolis del día 5 quedó pendiente, priorizarla sobre ambos.",
@@ -4016,8 +4026,6 @@
     "monastiraki": "La animada plaza de Monastiraki reúne vestigios otomanos, comercios tradicionales y vistas de la Acrópolis entre las calles del centro histórico.",
     "acropolis": "El Partenón, el Erecteion y los Propileos dominan la colina sagrada, uno de los conjuntos monumentales más extraordinarios de la Antigüedad.",
     "acropolis-museum": "Las cariátides originales y las esculturas del Partenón revelan la riqueza artística de la Acrópolis en un museo de arquitectura contemporánea.",
-    "plaka": "Casas neoclásicas, pequeñas plazas y callejones sinuosos conservan el ambiente de uno de los barrios más antiguos de Atenas.",
-    "ancient-agora": "El templo de Hefesto y los vestigios de la antigua plaza pública evocan la vida política y comercial de la Atenas clásica.",
     "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua.",
     "oia-insular": "Las casas blancas y los molinos se escalonan sobre la caldera volcánica, formando uno de los paisajes arquitectónicos más reconocibles del Egeo.",
     "naxos-chora-kastro": "El casco veneciano corona las casas blancas de Chora, mientras el paseo marítimo reúne pequeñas embarcaciones, comercios y terrazas frente al puerto.",
@@ -4037,7 +4045,12 @@
     "lindos-insular": "Las casas blancas se extienden bajo la acrópolis fortificada, donde sobreviven vestigios del templo de Atenea Lindia frente al mar Egeo.",
     "parikia-insular": "El puerto de Parikia reúne casas blancas y pequeñas iglesias, con la histórica basílica de Ekatontapiliani entre los edificios del interior.",
     "halki-insular": "Las fachadas tradicionales y los tranquilos callejones del antiguo centro comercial de Naxos contrastan con las poblaciones turísticas de la costa.",
-    "apiranthos-insular": "Las escalinatas y calles de piedra, flanqueadas por casas encaladas, distinguen este pueblo de montaña conocido por su arquitectura y tradición del mármol."
+    "apiranthos-insular": "Las escalinatas y calles de piedra, flanqueadas por casas encaladas, distinguen este pueblo de montaña conocido por su arquitectura y tradición del mármol.",
+    "plaka-insular": "Las escalinatas y terrazas iluminadas de Plaka muestran el ambiente nocturno del barrio histórico, entre casas tradicionales y callejones junto a la Acrópolis.",
+    "agora-insular": "El templo de Hefesto sobresale entre los árboles del recinto donde se desarrollaba buena parte de la vida pública de la Atenas clásica.",
+    "mykonos-pequena-venecia": "Las casas de antiguos comerciantes se asoman directamente al mar, con balcones de colores que contrastan con las fachadas blancas de Míkonos.",
+    "paros-basilica-insular": "La histórica basílica bizantina de Parikia conserva fachadas de piedra y arcos que enmarcan el acceso a este importante santuario ortodoxo.",
+    "fira-insular": "Las casas blancas de Fira coronan los acantilados volcánicos sobre el antiguo puerto, una perspectiva que permite apreciar la magnitud de la caldera."
   },
   "practicalIndicators": [
     {
