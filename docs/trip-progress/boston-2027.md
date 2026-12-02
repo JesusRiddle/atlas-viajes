@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 05 · Experiencias (auditoría A pendiente de pruebas y conexiones)  
-**Siguiente acción autónoma:** Verificar conexiones ferroviarias oficiales y horarios de MIT/Salem, después completar experiencias y gastronomía.  
+**Etapa actual:** 07 · Movilidad y conexiones  
+**Siguiente acción autónoma:** Modelar vuelos y trenes de ida y vuelta, pases urbanos y regionales; verificar conexiones y horarios, cerrar auditoría A pendiente de pruebas.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -20,8 +20,8 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
 - [x] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
 - [x] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
-- [ ] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
-- [ ] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
+- [x] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
+- [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [ ] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
 - [ ] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
 - [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 05 · Experiencias; cerrar comprobaciones pendientes de auditoría A
+**Próxima ejecución autónoma:** 07 · Movilidad y conexiones; cerrar comprobaciones pendientes de auditoría A
 
 ## Contrato de trabajo con el usuario
 
@@ -83,3 +83,6 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 
 ## Hito 03–04 · 2026-12-02
 Calendario provisional 9–17 noviembre; Rockport sábado 13, Cambridge viernes 12, Salem martes 16; MFA y Gardner lunes 15 para evitar cierre habitual del martes. Veterans Day jueves 11; confirmar horarios. Coordenadas de localidades según https://www.listbase.org/en/geography/us-massachusetts-cities/. Mapa agregado; pruebas de navegador pendientes. Comparación hotelera histórica: https://engine.com/data/hotel-prices/boston-ma. Las excursiones no implican cambio de alojamiento. No se ha confirmado disponibilidad futura. Auditoría A no cerrada hasta verificar conexiones y pruebas.
+
+## Hito 05–06 · 2026-12-02
+Seis bloques editoriales y ocho fichas de reservaciones en tres prioridades. Gastronomía con explicación en español y atribución regional. CityPASS actualmente permite elegir cuatro atracciones; comparar condiciones y ahorro real en etapa 11. Gardner abre habitualmente lunes y cierra martes; Witch House opera normalmente hasta noviembre. Fuentes oficiales: Meet Boston, Destination Salem, Gardner, CityPASS y City Cruises. Ballenas excluidas del programa fijo por temporada; crucero histórico condicional, acuario como alternativa. MIT, Seven Gables, trenes y vuelos requieren comprobación adicional. Newport y Concord no se incorporan por ahora para conservar duración y ritmo. CI/navegador pendientes.
