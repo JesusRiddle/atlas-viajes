@@ -7,7 +7,7 @@
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
-    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026.",
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo.",
     "referenceLinks": [
       {
         "label": "NOAA · normales mensuales Boston Logan 1991–2020",
@@ -84,5 +84,208 @@
         "icon": "sun"
       }
     }
-  }
+  },
+  "start": "2027-11-09",
+  "end": "2027-11-17",
+  "work": 7,
+  "routeCities": [
+    "Boston",
+    "Cambridge",
+    "Rockport",
+    "Salem"
+  ],
+  "bases": [
+    [
+      "Boston",
+      8
+    ]
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-11-09",
+      "title": "CDMX → Boston · llegada",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": null,
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 2,
+      "date": "2027-11-10",
+      "title": "Boston histórico · Freedom Trail y North End",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": null,
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 3,
+      "date": "2027-11-11",
+      "title": "Boston de postal · Beacon Hill y Back Bay",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": "Veterans Day (festivo estadounidense); verificar horarios especiales y eventos locales.",
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 4,
+      "date": "2027-11-12",
+      "title": "Cambridge · Harvard y MIT",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": null,
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 5,
+      "date": "2027-11-13",
+      "title": "Rockport · costa de Nueva Inglaterra",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": "Excursión ferroviaria de sábado; priorizar luz diurna y comprobar comercios estacionales. Alternativa urbana si hay mal tiempo.",
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 6,
+      "date": "2027-11-14",
+      "title": "Boston marítimo · Charlestown y puerto",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": "Crucero sujeto a operación de noviembre; alternativa terrestre en el puerto y Tea Party Museum.",
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 7,
+      "date": "2027-11-15",
+      "title": "Arte y arquitectura · MFA y Gardner",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": "Ambos museos abren habitualmente el lunes; no programarlos el martes. Confirmar calendario 2027.",
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 8,
+      "date": "2027-11-16",
+      "title": "Salem · historia y patrimonio",
+      "base": "Boston",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": "Visita fuera del festival de Halloween; verificar horarios de temporada de las casas históricas.",
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    },
+    {
+      "n": 9,
+      "date": "2027-11-17",
+      "title": "Boston → CDMX · regreso",
+      "base": "Regreso",
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "note": null,
+      "spend": null,
+      "places": [],
+      "transportRefs": []
+    }
+  ],
+  "mapPoints": [
+    {
+      "name": "Boston",
+      "coords": [
+        42.35843,
+        -71.05977
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Cambridge",
+      "coords": [
+        42.3751,
+        -71.10561
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 2
+    },
+    {
+      "name": "Rockport",
+      "coords": [
+        42.65565,
+        -70.62032
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 3
+    },
+    {
+      "name": "Salem",
+      "coords": [
+        42.51954,
+        -70.89672
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 4
+    }
+  ],
+  "sources": [
+    {
+      "label": "Museum of Fine Arts · horarios",
+      "url": "https://www.mfa.org/visit"
+    },
+    {
+      "label": "Gardner Museum · horarios",
+      "url": "https://www.gardnermuseum.org/visit/hours"
+    },
+    {
+      "label": "House of the Seven Gables · entradas",
+      "url": "https://7gables.org/tickets/"
+    },
+    {
+      "label": "Boston Harbor City Cruises",
+      "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+    }
+  ]
 }
