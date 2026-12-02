@@ -90,7 +90,7 @@
     },
     {
       "city": "Grindelwald-First · pasarela y lago",
-      "description": "Subir al mirador First y recorrer su Cliff Walk. Bachalpsee requiere aproximadamente dos horas caminando ida y vuelta desde First; incluirlo únicamente si el sendero está abierto y las condiciones son seguras."
+      "description": "Subir al mirador First y recorrer su Cliff Walk. Bachalpsee requiere aproximadamente dos horas caminando ida y vuelta desde First; incluirlo únicamente si el sendero está abierto y las condiciones son seguras. Männlichen es alternativa a First o Brienz, con panorámicas alpinas y Royal Walk sujeto a apertura; no añadirlo a otra excursión completa."
     },
     {
       "city": "Brienz · lago turquesa y Giessbach",
@@ -204,11 +204,11 @@
       "date": "2027-06-15",
       "title": "Heididorf en Maienfeld y llegada a Lucerna",
       "base": "Lucerna",
-      "am": "1. Salida de Zúrich después de desayunar, con el equipaje ya resuelto.\n2. Tren Zürich HB → Maienfeld y visita de Heididorf a pie, si la apertura y el camino están confirmados.\n3. Reservar tiempo suficiente para la caminata de regreso a Maienfeld antes de continuar a Lucerna.",
-      "pm": "1. Regresar a la estación de Maienfeld y tomar tren hacia Lucerna con los transbordos que indique SBB.\n2. Llegada y check-in en Hotel Waldstätterhof, candidato cercano a Luzern Bahnhof.",
+      "am": "1. Salir temprano de Zürich HB hacia Sargans y dejar el equipaje en una consigna de la estación, si hay espacio.\n2. Continuar en tren regional a Maienfeld y subir a pie a Heididorf por el camino habilitado (unos 40 minutos de subida).\n3. Visitar Heididorf y reservar margen para volver a la estación.",
+      "pm": "1. Volver en tren de Maienfeld a Sargans y recuperar el equipaje.\n2. Continuar hacia Lucerna según las conexiones SBB, sin comprometer el check-in del Hotel Waldstätterhof.",
       "night": "1. Paseo breve junto al Reuss o Kapellbrücke y descanso después del día de traslados.",
-      "mobility": "• *Equipaje:* La consigna debe estar en un punto por el que realmente vuelva a pasar el tren. Si se deja en Zürich HB, recogerlo exige regresar a Zúrich antes de ir a Lucerna. Consultar taquillas en Maienfeld/Sargans o una opción de traslado, sin dar su disponibilidad por hecha.\n• *Zúrich → Maienfeld:* Consultar trayecto SBB, transbordos y estación de llegada.\n• *Heididorf:* Desde Maienfeld, caminar unos 40 minutos cuesta arriba; el Heidi Bus no debe darse por disponible el martes.\n• *Maienfeld → Lucerna:* Cotizar el itinerario final según lugar de recogida de equipaje, incluyendo cualquier desvío.",
-      "note": "• *Día más exigente:* Heididorf y cambio de alojamiento coinciden; no iniciar el sendero con la maleta.\n• *Decisión antes de reservar:* Confirmar una solución realista para el equipaje y tiempos de tren; si falla, mover Heididorf a otro día y actualizar reservas y noches.\n• *Apertura:* El horario publicado para 2026 no confirma automáticamente el 15 de junio de 2027.",
+      "mobility": "• *Zürich HB → Sargans → Maienfeld:* Confirmar conexiones y parar en Sargans para guardar equipaje; SBB documenta consignas allí.\n• *Heididorf:* Caminata de subida desde Maienfeld; no contar con Heidi Bus el martes.\n• *Maienfeld → Sargans → Luzern:* Recuperar equipaje antes de continuar en tren; verificar transbordos, dimensiones, tarifa y horario de consigna.\n• *Alternativa:* Si no hay consigna, consultar custodia con personal de estación o taxi local que acepte equipaje; si no se resuelve, omitir Heididorf antes que arriesgar el traslado.",
+      "note": "• *Día más exigente:* Heididorf y cambio de alojamiento coinciden; no iniciar el sendero con la maleta.\n• *Decisión antes de reservar:* Confirmar consigna y tiempos de tren; la disponibilidad de una taquilla no está garantizada. Si no se resuelve, aplicar la alternativa de movilidad.\n• *Apertura:* El horario publicado para 2026 no confirma automáticamente el 15 de junio de 2027.",
       "spend": null,
       "places": [
         "swissgreen-heididorf",
@@ -231,6 +231,10 @@
         {
           "label": "SBB · conexiones",
           "url": "https://www.sbb.ch/en"
+        },
+        {
+          "label": "SBB · consignas en Sargans",
+          "url": "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html"
         }
       ],
       "optionalPlaces": []
@@ -299,7 +303,7 @@
       "date": "2027-06-17",
       "title": "Lucerna y Luzern–Interlaken Express",
       "base": "Grindelwald",
-      "am": "1. Check-out y paseo final por Kapellbrücke y el casco histórico de Lucerna.\n2. Si el horario lo permite, navegación breve por el lago de los Cuatro Cantones; no comprometer el tren panorámico.",
+      "am": "1. Check-out y dejar equipaje en el hotel, si acepta custodia.\n2. Recorrer Kapellbrücke, el casco antiguo, la iglesia de los Jesuitas (si está abierta) y el paseo del lago.\n3. Recuperar equipaje antes del tren; navegación breve solo si queda margen suficiente.",
       "pm": "1. Tomar el Luzern–Interlaken Express a Interlaken Ost, aproximadamente 1 h 50 min como referencia de servicio, no horario reservado.\n2. Conectar con tren regional a Grindelwald y caminar al Hotel Tschuggen para check-in.",
       "night": "1. Primer paseo por Dorfstrasse y vistas del Eiger si está despejado.\n2. Primera de seis noches en Grindelwald.",
       "mobility": "• *Luzern → Interlaken Ost:* Billete ferroviario ordinario o pase válido; reserva de asiento opcional.\n• *Interlaken Ost → Grindelwald:* Conexión regional distinta; confirmar tren y andén en SBB.\n• *Estación → hotel:* Hotel Tschuggen es candidato, a distancia caminable del centro.",
@@ -384,7 +388,7 @@
       "pm": "1. Si el sendero está oficialmente abierto y libre de nieve peligrosa, caminata de ida y vuelta a Bachalpsee, unas dos horas de marcha como referencia.\n2. Regresar a First, descender antes del último teleférico y disfrutar una tarde tranquila en Grindelwald.",
       "night": "1. Cena y noche en Grindelwald; reservar margen para ajustar Jungfraujoch al mejor día de visibilidad.",
       "mobility": "• *Pueblo → Firstbahn:* Estación inferior en Grindelwald; comprobar enlace desde el hotel.\n• *First ↔ Grindelwald:* Billete de telecabina con descuentos por pase por verificar; no se necesita un paquete de deportes de aventura.",
-      "note": "• *Nieve residual:* Bachalpsee puede no ser accesible a mediados de junio; no recorrer sendero cerrado.\n• *Plan B:* Solo First y Cliff Walk, o día de valle si la montaña está cubierta.",
+      "note": "• *Nieve residual:* Bachalpsee puede no ser accesible a mediados de junio; no recorrer sendero cerrado.\n• *Plan B:* Solo First y Cliff Walk, o día de valle si la montaña está cubierta.\n• *Alternativa Männlichen:* Sustituir First si el remonte o la visibilidad no permiten disfrutarlo y Männlichen sí está operativo. Subir desde Grindelwald Terminal; Royal Walk solo con sendero abierto. Billete separado, no incluido como actividad adicional.",
       "spend": null,
       "places": [
         "first-cliff-walk",
@@ -403,6 +407,10 @@
         {
           "label": "First · operación",
           "url": "https://www.jungfrau.ch/en-gb/grindelwaldfirst/"
+        },
+        {
+          "label": "Männlichen · horarios de verano 2027",
+          "url": "https://www.maennlichen.ch/en/summer/information/timetable.html"
         }
       ],
       "optionalPlaces": [
@@ -418,7 +426,7 @@
       "pm": "1. Desembarcar en Giessbach See, utilizar el funicular histórico si opera y recorrer miradores de cascadas habilitados.\n2. Regresar con la conexión de barco o tren previamente comprobada; una alternativa es continuar hacia Brienz y volver en tren si el horario BLS lo permite.",
       "night": "1. Cena y noche en Grindelwald; revisar visibilidad para la jornada de Jungfraujoch.",
       "mobility": "• *Grindelwald → Interlaken Ost:* Tren regional.\n• *Barco BLS:* Comprobar embarcadero Giessbach See, dirección, horario de ida y sobre todo regreso antes de embarcar.\n• *Giessbach → hotel:* Funicular separado del billete BLS; regreso terrestre alternativo sujeto a conexiones.",
-      "note": "• *Barco:* El horario BLS 2026 muestra escalas Giessbach See, pero el itinerario del domingo 20 de junio de 2027 aún no está publicado: confirmar ida y vuelta antes de comprar.\n• *Funicular:* Consultar billete, temporada y enlace real con el barco.\n• *Plan B:* Si no hay navegación útil, priorizar Brienz y un recorrido terrestre sin contar el crucero como realizado.\n• *Flexibilidad:* Si First o Jungfraujoch requieren otra ventana de cielo despejado, intercambiar jornadas cuando las reservas lo permitan; si se cancela el barco, un paseo por Interlaken es una alternativa corta.",
+      "note": "• *Barco:* El horario BLS 2026 muestra escalas Giessbach See, pero el itinerario del domingo 20 de junio de 2027 aún no está publicado: confirmar ida y vuelta antes de comprar.\n• *Funicular:* Consultar billete, temporada y enlace real con el barco.\n• *Plan B:* Si no hay navegación útil, priorizar Brienz y un recorrido terrestre sin contar el crucero como realizado.\n• *Flexibilidad:* Si First o Jungfraujoch requieren otra ventana de cielo despejado, intercambiar jornadas cuando las reservas lo permitan; si se cancela el barco, un paseo por Interlaken es una alternativa corta.\n• *Alternativa cultural alpina:* El 20 de junio de 2027 está anunciado el festival de primavera de Männlichen. Si se prefiere, sustituir Brienz y Giessbach por Männlichen; no acumular ambas excursiones. Confirmar evento, operación y tarifa.",
       "spend": null,
       "places": [
         "swissgreen-brienz",
@@ -442,6 +450,10 @@
         {
           "label": "Grandhotel Giessbach · acceso",
           "url": "https://www.giessbach.ch/en/kontakt-anreise/"
+        },
+        {
+          "label": "Männlichen · festival de primavera",
+          "url": "https://www.maennlichen.ch/en/summer/experiences/mountain-spring-festival.html"
         }
       ],
       "optionalPlaces": [
@@ -757,7 +769,7 @@
         },
         {
           "title": "Heididorf · martes 15 junio",
-          "description": "SIN COMPRAR. Apertura diaria habitual de mediados de marzo a mediados de noviembre, sujeta a confirmación 2027. El Heidi Bus habitual funciona fines de semana y festivos: no asumir servicio el martes. Verificar subida a pie, manejo de equipaje y traslado posterior a Lucerna; si no resulta viable, reordenar la jornada.",
+          "description": "SIN COMPRAR. Apertura diaria habitual de mediados de marzo a mediados de noviembre, sujeta a confirmación 2027. El Heidi Bus habitual funciona fines de semana y festivos: no asumir servicio el martes. Verificar subida a pie, manejo de equipaje y traslado posterior a Lucerna; si no resulta viable, reordenar la jornada. Priorizar consigna SBB en Sargans y recuperar equipaje antes de continuar a Lucerna; confirmar disponibilidad.",
           "links": [
             {
               "label": "Heididorf oficial",
@@ -766,6 +778,10 @@
             {
               "label": "Acceso oficial en español",
               "url": "https://www.heididorf.ch/fileadmin/siteadministration/prospekte/Heididorf_Brochure_in_espanol.pdf"
+            },
+            {
+              "label": "Consignas Sargans",
+              "url": "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html"
             }
           ]
         },
@@ -1530,7 +1546,7 @@
     {
       "id": "zurich-maienfeld-luzern",
       "type": "train",
-      "title": "Zürich HB → Maienfeld → Luzern",
+      "title": "Zürich HB → Sargans → Maienfeld → Sargans → Luzern",
       "day": 4,
       "selectedOption": "A",
       "options": [
@@ -1545,6 +1561,13 @@
               "segments": [
                 {
                   "from": "Zürich HB",
+                  "to": "Sargans",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "SBB / operadores regionales"
+                },
+                {
+                  "from": "Sargans",
                   "to": "Maienfeld",
                   "departure": null,
                   "arrival": null,
@@ -1557,6 +1580,13 @@
               "segments": [
                 {
                   "from": "Maienfeld",
+                  "to": "Sargans",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "SBB / operadores regionales"
+                },
+                {
+                  "from": "Sargans",
                   "to": "Luzern",
                   "departure": null,
                   "arrival": null,
@@ -1577,19 +1607,27 @@
               "refunds": "Por confirmar antes de comprar"
             }
           ],
-          "notes": "Son DOS traslados del mismo día, NO un billete sencillo de Zúrich a Lucerna. El acceso a Heididorf desde Maienfeld es subida a pie o transporte local por definir; revisar equipaje y reserva de guarda."
+          "notes": "Dos etapas de viaje con parada de equipaje en Sargans antes y después de Heididorf. Los transbordos y la disponibilidad de consigna se verificarán antes del viaje."
         }
       ],
       "links": [
         {
           "label": "Horarios y billetes oficiales",
           "url": "https://www.sbb.ch/en"
+        },
+        {
+          "label": "Consignas de Sargans",
+          "url": "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html"
         }
       ],
       "boardingLocations": [
         {
           "name": "Zürich Hauptbahnhof",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Z%C3%BCrich%20Hauptbahnhof%20Switzerland"
+        },
+        {
+          "name": "Sargans Bahnhof",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sargans%20Bahnhof%20Switzerland"
         },
         {
           "name": "Maienfeld Bahnhof",
@@ -1601,7 +1639,7 @@
         }
       ],
       "ticketGuide": "Cotizar las dos etapas y comparar billetes individuales frente a pase o Saver Day Pass; comprobar posibilidad de paradas intermedias antes de comprar.",
-      "notes": "Son DOS traslados del mismo día, NO un billete sencillo de Zúrich a Lucerna. El acceso a Heididorf desde Maienfeld es subida a pie o transporte local por definir; revisar equipaje y reserva de guarda.",
+      "notes": "Dos etapas de viaje con parada de equipaje en Sargans antes y después de Heididorf. Los transbordos y la disponibilidad de consigna se verificarán antes del viaje.",
       "budgetIncludedIn": "rail-provision"
     },
     {
@@ -3218,7 +3256,10 @@
     "https://www.myswitzerland.com/en-us/destinations/geneva/",
     "https://www.gva.ch/en/passengers/access-and-transport/trains/train-access",
     "https://bern.com/en/news/stories-and-recommendations/bernese-specialities-to-cook-yourself",
-    "https://www.sbb.ch/en/offers/buy-swiss-travel-pass"
+    "https://www.sbb.ch/en/offers/buy-swiss-travel-pass",
+    "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html",
+    "https://www.maennlichen.ch/en/summer/information/timetable.html",
+    "https://www.maennlichen.ch/en/summer/experiences/mountain-spring-festival.html"
   ],
   "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz. Berna y Ginebra: turismo oficial, SBB y aeropuerto de Ginebra consultados el 2 diciembre 2026; horarios y billetes de junio 2027 pendientes.",
   "budgetRange": [
