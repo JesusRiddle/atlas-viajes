@@ -273,7 +273,8 @@
       "base": "Atenas",
       "places": [
         "ancient-agora",
-        "monastiraki"
+        "monastiraki",
+        "sounion"
       ],
       "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
       "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
@@ -348,6 +349,9 @@
           "label": "Mapa: Palamidi (opcional)",
           "url": "https://www.google.com/maps/search/?api=1&query=Palamidi+Fortress+Nafplio+Greece"
         }
+      ],
+      "optionalPlaces": [
+        "palamidi"
       ]
     },
     {
@@ -357,7 +361,8 @@
       "base": "Nauplia",
       "places": [
         "mycenae",
-        "nafplio"
+        "nafplio",
+        "treasury-atreus"
       ],
       "am": "Salida matutina con conexión y recogida pactadas; dedicar 2–3 h al recinto, museo y Tesoro de Atreo.",
       "pm": "Regreso a Nauplia, comida y tarde libre en el casco antiguo; Palamidi opcional si no se visitó el día anterior.",
@@ -399,7 +404,8 @@
       "title": "Epidauro y traslado a Kalamata",
       "base": "Kalamata",
       "places": [
-        "epidaurus"
+        "epidaurus",
+        "kalamata"
       ],
       "am": "Dejar equipaje bajo custodia en Agamemnon. Autobús de referencia 10:30 o taxi temprano; dedicar 1.5–2 h al teatro, santuario y museo.",
       "pm": "Regreso pactado antes de las 16:00, comida, recuperación de equipaje y cena temprana. Llegar a la terminal antes de las 19:30 para el autobús directo de referencia del viernes a las 20:00; confirmar la salida antes de contratar.",
@@ -460,7 +466,10 @@
       "date": "2027-05-22",
       "title": "Antigua Mesene",
       "base": "Kalamata",
-      "places": [],
+      "places": [
+        "ancient-messene",
+        "ancient-messene-museum"
+      ],
       "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
       "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si hay energía.",
       "night": "Cena y descanso.",
@@ -499,7 +508,10 @@
       "date": "2027-05-23",
       "title": "Olimpia y su museo",
       "base": "Olimpia",
-      "places": [],
+      "places": [
+        "olympia",
+        "olympia-museum"
+      ],
       "am": "Salida de referencia 08:30 Kalamata–Pyrgos; confirmar horario dominical y enlace a Olimpia. Taxi desde Pyrgos si hace falta.",
       "pm": "Dejar equipaje, comer y visitar recinto y museo; objetivo 13:00–17:30, ajustar según llegada.",
       "night": "Registro en Kronio, cena y descanso.",
@@ -588,7 +600,8 @@
       "base": "Kalambaka",
       "places": [
         "delphi",
-        "delphi-museum"
+        "delphi-museum",
+        "kalambaka"
       ],
       "am": "07:00 desayuno y salida del alojamiento, dejando equipaje bajo custodia; 07:40 objetivo de llegada al acceso. 08:00–10:00 santuario de Apolo y vía sagrada, con pausas. 10:00–10:20 transición y controles; 10:20–12:20 Museo de Delfos, incluido el auriga.",
       "pm": "12:20–13:45 comida y recuperación de equipaje; objetivo de recogida 14:00 en traslado privado o compartido con horario confirmado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
@@ -682,7 +695,8 @@
       "title": "San Esteban y miradores",
       "base": "Kalambaka",
       "places": [
-        "st-stephen-meteora"
+        "st-stephen-meteora",
+        "meteora"
       ],
       "am": "09:00 taxi objetivo a San Esteban; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
       "pm": "Comida y descanso en Kalambaka; recuperar un monasterio pendiente si horarios y transporte lo permiten.",
@@ -3674,11 +3688,14 @@
     "meteora": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
     "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
     "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico.",
-    "ancient-messene": "La extensa ciudad antigua conserva el estadio, el teatro, el ágora y santuarios al pie del monte Itome.",
-    "olympia": "El santuario de Zeus y el estadio evocan los Juegos Olímpicos de la Antigüedad.",
-    "sounion": "El templo de Poseidón se alza sobre un acantilado frente al mar Egeo.",
-    "olympia-museum": "Las esculturas del templo de Zeus y el Hermes atribuido a Praxíteles ilustran el arte de la Grecia antigua.",
-    "ancient-messene-museum": "Los hallazgos arqueológicos del recinto permiten conocer la vida y el arte de la antigua ciudad de Mesene."
+    "ancient-messene": "El estadio monumental, sus graderíos y columnatas conservan la escala de una extensa ciudad antigua al pie del monte Itome.",
+    "olympia": "Los restos del santuario de Zeus y sus edificios deportivos evocan las competiciones religiosas que dieron origen a los Juegos Olímpicos.",
+    "sounion": "El templo dórico dedicado a Poseidón domina un promontorio rocoso desde el que se abre una extensa panorámica del Egeo.",
+    "olympia-museum": "Las salas reúnen bronces, esculturas y ofrendas del santuario, entre ellas piezas fundamentales para comprender el arte de la antigua Grecia.",
+    "ancient-messene-museum": "Las esculturas recuperadas en la ciudad, como el Hermes de mármol, muestran la riqueza artística de Mesene durante la Antigüedad.",
+    "treasury-atreus": "La monumental entrada de esta tumba micénica conduce a una cámara circular de falsa cúpula, notable por su ingeniería de la Edad del Bronce.",
+    "kalamata": "La iglesia de los Santos Apóstoles y las calles del centro histórico conservan la identidad de esta ciudad de Mesenia.",
+    "kalambaka": "La ciudad se extiende al pie de Meteora, entre la llanura de Tesalia y el horizonte montañoso de la cordillera del Pindo."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3729,5 +3746,14 @@
     100000,
     129000
   ],
-  "budgetNote": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
+  "budgetNote": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados.",
+  "cover": "acropolis",
+  "coverSlides": [
+    "acropolis",
+    "sounion",
+    "nafplio",
+    "ancient-messene",
+    "delphi",
+    "meteora"
+  ]
 }

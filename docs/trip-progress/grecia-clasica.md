@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 00–11 · Revalidación cerrada para planeación; auditorías A/B/C conformes
-**Siguiente acción autónoma:** Etapa 12 · Fotografías y portada, cuando se autorice.
+**Etapa actual:** 12 · Fotografías y portada; primer lote integrado
+**Siguiente acción autónoma:** Auditar selección, resolución, fotos reutilizadas, cobertura, portada y CI Desktop/Mobile; no iniciar 13.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -297,3 +297,7 @@ CI #1063 (46817931148), job 143244137557, falló en pruebas 15 y 57 porque days.
 ## Cierre de revalidación 00–11
 
 CI #1064, https://github.com/JesusRiddle/atlas-viajes/actions/runs/46818344413, aprobado para 62406c5bd426f21cd286c3a4075cd40a72067c32. Job 143245501675: sintaxis JS, JSON, alcance PR, editorial V2, funcional V2 y navegador Chromium Desktop/Mobile (smoke y auditoría editorial), todos aprobados. A/B/C conformes para planeación según revisión transversal anterior; no implica verificación de disponibilidad ni cotizaciones de 2027. Etapa 12 pendiente de cinco nuevas fichas fotográficas, opcionales y portada; etapa 13 pendiente de auditoría D. No merge.
+
+## Etapa 12 · Lote inicial
+
+Ocho imágenes externas de Wikimedia Commons añadidas al catálogo, con archivo directo, fuente, autor, licencia y crédito: sounion, treasury-atreus, ancient-messene, olympia, olympia-museum, ancient-messene-museum, kalamata, kalambaka. Archivos originales abiertos individualmente como imágenes y revisados visualmente en color. Se reutilizan fichas existentes sin alterarlas. Palamidi queda en optionalPlaces día 6, Licabeto conserva optionalPlaces día 16; portada Acrópolis y rotación de seis imágenes. Sin fotos de vuelos ni cambios de texto diario, ruta, hoteles o presupuesto. Referencias válidas estructuralmente. Pendiente optimizar tamaño de recursos grandes mediante miniaturas verificadas, revisar calidad de fichas reutilizadas y rendering real, CI y cobertura final. No iniciar 13 ni merge.
