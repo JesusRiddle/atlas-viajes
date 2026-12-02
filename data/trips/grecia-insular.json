@@ -2,8 +2,8 @@
   "id": "grecia-insular",
   "name": "Grecia insular — Joyas del mar Egeo",
   "travelerCount": 1,
-  "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Como visita opcional, Paros reúne los callejones de Parikia, el puerto de Naoussa y las casas tradicionales de Lefkes. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
-  "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
+  "intro": "La Acrópolis de Atenas y las esculturas del Partenón abren un recorrido por el patrimonio del Egeo. En las Cícladas, Naxos reúne la Portara, el Kastro veneciano y los pueblos de Halki y Apíranthos; Delos conserva su santuario de Apolo y Míkonos, sus molinos frente al mar. Paros ofrece una escapada opcional a Parikia. En Santorini, Oia e Imerovigli dominan la caldera y Akrotiri revela una ciudad prehistórica. Creta combina los puertos venecianos de La Canea y Rétino con el palacio de Cnosos y el Museo Arqueológico de Heraclión. Rodas y Lindos cierran el circuito insular entre fortificaciones medievales, calles empedradas y templos antiguos, antes de regresar a Atenas.",
+  "introShort": "La Acrópolis de Atenas abre un viaje por Naxos, los santuarios de Delos, los molinos de Míkonos y la caldera de Santorini. Creta y Rodas reúnen palacios minoicos, puertos venecianos y fortalezas medievales.",
   "seasonality": {
     "summary": "Máximas y mínimas medias diarias aproximadas, ponderadas por las 19 noches del calendario candidato: Atenas 4, Cícladas 8 (Naxos como referencia de Naxos y Santorini), Creta 4 (Heraclión como referencia regional de Heraclión y La Canea), Rodas 3. Normales HNMS 1955–2010 redondeadas, recopilación https://mygreece.online/weather, cotejada 2026-12-02; fuente primaria https://www.emy.gr/en/climatic-data. Son referencias regionales, no pronósticos ni normales específicas de cada hotel. Atenas más calurosa en verano; La Canea más lluviosa en invierno. Finales de mayo, principios de junio y septiembre favorables; octubre condicionado por lluvia y reducción de frecuencias. Meltemi especialmente julio–agosto, posible también en septiembre. Horas de luz aproximadas a mitad de mes. Recalcular si cambian noches. Operación estacional: https://discovercyclades.gr/en/best-time-to-visit; horarios objetivo pendientes. Luz aproximada a mediados de mes, redondeada a media hora representativa del corredor (no horas de insolación); https://www.timeanddate.com/astronomy/greece. Cierres estatales y temporadas de apertura: https://cyclades.culture.gov.gr/en/hours-prices/; verificar cada sitio y año. Tendencias relativas de demanda y precios, no cotizaciones: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. Julio y agosto se desaconsejan por calor, viento y saturación, no por ausencia de servicios.",
     "months": {
@@ -72,19 +72,26 @@
     "Lindos"
   ],
   "introHighlights": [
-    "Atenas",
+    "Acrópolis de Atenas",
     "Cícladas",
     "Naxos",
+    "Portara",
+    "Halki",
+    "Apíranthos",
     "Delos",
     "Míkonos",
     "Paros",
     "Santorini",
+    "Oia",
+    "Akrotiri",
     "Creta",
-    "Cnosos",
-    "Rétino",
     "La Canea",
+    "Rétino",
+    "Cnosos",
+    "Heraclión",
     "Rodas",
-    "Lindos"
+    "Lindos",
+    "Atenas"
   ],
   "start": "2027-09-03",
   "end": "2027-09-23",
@@ -3216,5 +3223,30 @@
     "plaka": "Casas neoclásicas, pequeñas plazas y callejones sinuosos conservan el ambiente de uno de los barrios más antiguos de Atenas.",
     "ancient-agora": "El templo de Hefesto y los vestigios de la antigua plaza pública evocan la vida política y comercial de la Atenas clásica.",
     "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua."
-  }
+  },
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "badge": "Moderado–activo",
+      "tone": "orange",
+      "text": "Viaje individual con ferris, vuelos internos, autobuses y recorridos a pie, sin automóvil. Seis cambios de alojamiento, excursiones sin maleta y pausas entre visitas. Priorizar calzado estable, evitar pendientes prolongadas y reservar margen ante viento o retrasos marítimos."
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "badge": "Griego · EUR",
+      "tone": "green",
+      "text": "El griego es el idioma oficial; el inglés resulta útil en hoteles, puertos y zonas turísticas. Llevar algo de efectivo en euros para autobuses y comercios pequeños; pagar en moneda local y rechazar la conversión dinámica a pesos."
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange",
+      "text": "Con pasaporte mexicano, exención de visa Schengen para turismo hasta 90 días en 180; pasaporte expedido en los últimos diez años y válido tres meses tras salir de Schengen. Llevar justificantes de alojamiento, regreso y fondos. EES operativo desde abril de 2026; ETIAS aún no operativo al 2 de diciembre de 2026: verificar autorización y régimen de transición antes del viaje. Comprobar requisitos de tránsito si cambia la escala. Grecia usa enchufes C/F (230 V, 50 Hz): necesitas adaptador de clavijas mexicanas A/B a C/F, con tierra si el equipo la requiere. Verificar INPUT 100–240 V, 50/60 Hz; el adaptador no transforma voltaje."
+    }
+  ],
+  "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna), según las normales regionales HNMS 1955–2010 de Temporadas. Atenas y Rodas pueden registrar calor; en las Cícladas el meltemi puede afectar ferris y miradores. En Creta predomina el tiempo cálido, con posibilidad de lluvias hacia finales del mes. Son promedios históricos, no pronósticos.\n\n*Qué llevar:* Ropa ligera transpirable, una capa para cubiertas de ferris y noches ventosas, impermeable plegable, gorra, protector solar y calzado estable para adoquines, pendientes y recintos arqueológicos. Priorizar prendas combinables para viajar con equipaje de mano.\n\n*Horas de luz:* Durante el circuito, el amanecer se sitúa aproximadamente entre 06:45 y 07:15 y la puesta de sol entre 19:10 y 19:55, en hora local griega de verano (UTC+3). La luz disminuye de unas 13 a 12 horas; conviene visitar los recintos expuestos por la mañana y aprovechar la tarde para paseos y miradores. Horarios astronómicos orientativos, sujetos al relieve local.",
+  "budgetNote": "Presupuesto parcial: solo se han registrado las partidas estimadas de alojamiento. Faltan integrar vuelos, movilidad, alimentación, entradas, seguro e imprevistos en el presupuesto integral; no interpretar el subtotal como costo completo del viaje."
 }
