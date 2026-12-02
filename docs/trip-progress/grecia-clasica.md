@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 08 · Alojamientos auditados; CI de ajustes y cierre B pendientes
-**Siguiente acción autónoma:** Verificar CI del último ajuste hotelero y cerrar 08 y auditoría B antes de iniciar 09.
+**Etapa actual:** 08 · Alojamientos verificados y auditoría B conforme para planeación
+**Siguiente acción autónoma:** Etapa 09 · Día por día, con autorización del usuario.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -23,7 +23,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
 - [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
-- [ ] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
+- [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
 - [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
@@ -47,7 +47,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Control | Tras etapas | Evidencia imprescindible | Resultado |
 | --- | --- | --- | --- |
 | A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Conforme para planeación; CI 46771386595 aprobado |
-| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Pendiente |
+| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Conforme para planeación; CI 46781400088 aprobado |
 | C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Pendiente |
 | D · Visual y regresiones | 12–13 | Nueve secciones en orden visual, fotos, Inicio, sumas, links y CI Desktop/Mobile | Pendiente |
 
@@ -60,13 +60,13 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
 | 00–03 (Auditoría A) | Verificado | CI 46771386595 y revisión transversal | Cotizaciones y horarios definitivos en etapas posteriores |
-| 04–08 (Auditoría B) | En curso | 04–05 verificadas; CI 46776067841 | 06–08 pendientes; B no procede aún |
+| 04–08 (Auditoría B) | Verificado | CI 46781400088 y conciliación transversal | Disponibilidad, precios y condiciones de servicios 2027 pendientes de confirmación |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** Transversal 00–05; CI 46776067841 aprobado.
-**Pendientes externos no bloqueantes:** Cotización aérea conjunta, servicios terrestres en fechas exactas, entradas y hoteles; inspección visual humana y teselas externas; contraste climático homogéneo de década reciente no disponible.
-**Próxima ejecución autónoma:** Etapa 06, sin iniciar hasta autorización.
+**Última auditoría:** B · Etapas 04–08; CI 46781400088 aprobado.
+**Pendientes externos no bloqueantes:** Cotizaciones y disponibilidad de vuelos, traslados, entradas y hoteles para fechas exactas; condiciones de cancelación por tarifa, Place IDs y revisión visual humana; contraste climático homogéneo de década reciente no disponible.
+**Próxima ejecución autónoma:** Etapa 09, con autorización.
 
 ## Contrato de trabajo con el usuario
 
@@ -224,3 +224,7 @@ Autorizado adelantar mientras CI de 07 termina. Estado de CI 46780194657 al cons
 ## Certificación etapa 07 y revisión cruzada 08 · 2026-12-01
 
 CI 07 #1030 aprobado https://github.com/JesusRiddle/atlas-viajes/actions/runs/46780194657 para 4a26dd1. CI de implementación de 08 #1032 aprobado https://github.com/JesusRiddle/atlas-viajes/actions/runs/46780595934 para 250a389. 4609133 completa tres candidatos por ciudad con Rex (https://www.rex-hotel.gr/rex-hotel-nafplio-services/, Bouboulinas 21, recepción 24h) y Lakonia (https://www.lakoniahotel.gr/en/contact/, Palaiologou 61), confirma Kronio tres estrellas (https://hotelsolympia.gr/) y Kosta Famissi cuatro (https://kostafamissihotel.com/en/location/). Referencia legal AADE https://mylex.aade.gr/eli/sec/dec/2023/12/29/a-1217-29-12-2023/consolidated/20241231 y artículo 44 ley 5177/2025 https://nomosfek.gr/laws/5177/2025/articles/44?type=1, tasa 2/5/10/15 EUR por habitación y noche en abril–octubre. Provisión 90 EUR sin cambio. Reconciliación directa de los siete hotelId con siete partidas, 15 noches contiguas, 1657.50 EUR central, rango 1355–1960 EUR. Ejecutado AtlasTransportModel.validateTrip y AtlasBudget.summary sobre JSON vigente con tipo de cambio ilustrativo solo en memoria: {"transportErrors":[],"lodgingEntries":7,"lodgingMXN":{"totalMXN":35404.2,"count":7,"pending":0},"nights":15,"partial":true,"otherPending":["flight-international","airport-arrival","sounion","athens-nafplio","mycenae","epidaurus","nafplio-sparta","sparta-olympia","olympia-delphi","delphi-kalambaka","meteora-day1","meteora-day2","kalambaka-athens","airport-return"],"lodgingDuplicates":[]}. No se guarda tipo de cambio de prueba ni se afirma total del viaje. Alojamiento real depende de tarifa exacta y disponibilidad; no se obtuvo cotización 2027 ni verificación de cancelación por tarifa, ni inspección humana del DOM o Place IDs. Auditoría B estructural conforme; cierre técnico pendiente CI del nuevo ajuste. No iniciar etapa 09 ni merge.
+
+## Certificación etapa 08 y auditoría B · 2026-12-01
+
+CI 46781400088 (#1034) aprobado para 1e6703f; job 143120246266: alcance 5/5, editorial 101/102 (1 omitida), funcional 48/48, catálogo y fixture a 1440 y 390 px aprobados. Conciliación independiente del JSON: todos los destinos de routeCities cubiertos por mapa y experiencias, 13 fichas de reservas, 14 tarjetas de transporte, 7 alojamientos y 7 partidas de hospedaje; 15 noches únicas, todas coinciden con ciudad y fecha del itinerario. Provisión central 1657.50 EUR sin duplicidades; no es cotización. B conforme para planeación y QA automatizado; no se han verificado cupos ni precios exactos de 2027, cancelación por tarifa, Place IDs o inspección visual humana independiente. 9/14 etapas verificadas (64.3%). Cierre exclusivamente documental; no iniciar 09 ni merge.
