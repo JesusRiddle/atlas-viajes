@@ -2,8 +2,8 @@
   "id": "grecia-clasica",
   "name": "Grecia clásica — La tierra de los dioses",
   "travelerCount": 1,
-  "intro": "La Grecia continental reúne el legado de la Antigüedad y la historia bizantina entre montañas, valles y costas. Atenas y la Acrópolis evocan el nacimiento de la democracia, mientras el templo de Poseidón domina el cabo Sunión. En el Peloponeso, Corinto, Nauplia, Micenas y Epidauro reúnen fortalezas y vestigios de antiguas civilizaciones. Esparta y la ciudad fortificada de Mistrá contrastan con Olimpia, origen de los Juegos Olímpicos antiguos. Delfos conserva la memoria del oráculo de Apolo y los monasterios de Meteora se alzan sobre enormes pilares de roca.",
-  "introShort": "Explora Atenas y el templo de Poseidón, el oráculo de Delfos y los monasterios de Meteora. Descubre Nauplia, Micenas, Epidauro y Olimpia, junto al patrimonio bizantino de Mistrá, en un recorrido por la Grecia continental.",
+  "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Tras cruzar Corinto, las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Esparta y las iglesias bizantinas de Mistrá preceden a Olimpia, cuna de los Juegos Olímpicos antiguos. En Delfos, el santuario de Apolo recuerda el poder de su oráculo; en Kalambaka y Kastraki, los monasterios de Meteora coronan enormes pilares de roca. El viaje concluye nuevamente en Atenas.",
+  "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, las fortalezas de Nauplia y el legado de Micenas, Epidauro y Olimpia. Descubre las iglesias bizantinas de Mistrá y los monasterios suspendidos sobre las rocas de Meteora.",
   "seasonality": {
     "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Corinto, Micenas y Epidauro pertenecen al entorno regional de Nauplia; Mistrá y los monasterios elevados pueden ser más frescos; Termópilas pertenece a Grecia central. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
     "months": {
@@ -88,6 +88,8 @@
     "Mistrá",
     "Olimpia",
     "Delfos",
+    "Kalambaka",
+    "Kastraki",
     "Meteora"
   ],
   "start": "2027-05-14",
@@ -3218,5 +3220,39 @@
     "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
     "kastraki": "El pueblo tradicional se extiende al pie de las columnas de Meteora, entre casas de piedra y vistas de los monasterios.",
     "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico."
-  }
+  },
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Jornadas culturales con pausas y varios traslados consecutivos; escaleras y superficies irregulares en Acrópolis, Mistrá, Palamidi y Meteora. Accesos por carretera y taxi reducen el esfuerzo, pero no eliminan los desniveles.",
+    "solo": "Viable con planificación",
+    "soloWhy": "Atenas es sencilla sin automóvil; en el Peloponeso y Grecia central algunos enlaces requieren conductor o taxi pactado. Cotizar el costo individual antes de contratar.",
+    "weather": "Media",
+    "weatherWhy": "Mayo ofrece temperaturas generalmente moderadas y días largos; chubascos, viento costero, calor puntual o niebla pueden modificar visitas exteriores.",
+    "why": "Arqueología clásica, patrimonio bizantino y monasterios entre paisajes montañosos, sin recorrer las islas."
+  },
+  "solo": "Viaje individual sin automóvil de alquiler, con transporte público, excursiones y conductores en los enlaces de menor frecuencia. Confirmar recogidas, custodia de equipaje y tarifa total para una persona; reservar jornadas flexibles en Atenas y evitar subir escaleras innecesarias.",
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "text": "Recorrido cultural independiente de 17 días y 15 noches en 7 alojamientos. Combina autobuses, taxis, excursiones y traslados privados propuestos; no requiere automóvil de alquiler. Hay tres alojamientos consecutivos de una noche y visitas con desniveles. Priorizar pausas, accesos por carretera en Palamidi y Mistrá, y transporte entre monasterios; confirmar recogidas y tarifas individuales.",
+      "badge": "Moderado–activo",
+      "tone": "orange"
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "text": "El inglés suele ser útil en hoteles, museos y zonas turísticas; guardar nombres de estaciones en griego para los enlaces regionales. Pagar con tarjeta cuando sea posible y llevar efectivo en euros para monasterios, taxis y pequeños comercios. Elegir cobro en EUR y rechazar la conversión a MXN del terminal.",
+      "badge": "Griego · EUR",
+      "tone": "green"
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "text": "*Pasaporte* mexicano expedido en los últimos 10 años y válido al menos hasta el 30 de agosto de 2027 si sales de Schengen el 30 de mayo. Turismo sin *visa* hasta 90 días en cualquier período de 180. *ETIAS*: anunciado para el último trimestre de 2026; la web oficial aún no acepta solicitudes al consultar el 1 de diciembre de 2026. Verificar inicio y régimen transitorio antes de viajar y tramitarlo si se exige. *EES*: registro fronterizo electrónico y biométrico; con la ruta candidata se entra y sale de Schengen en París. Llevar billete de regreso, alojamientos, prueba de fondos y seguro médico recomendado. Grecia y Francia utilizan tomas europeas, principalmente F y E respectivamente, incompatibles con clavijas mexicanas A/B. Llevar *adaptador* A/B a E/F compatible con ambos países y con tierra si el equipo la requiere. Red de 230 V/50 Hz; comprobar INPUT 100–240 V y 50/60 Hz: el adaptador no transforma voltaje.",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange"
+    }
+  ],
+  "climate": "Del 14 al 30 de mayo, el recorrido tiene una referencia ponderada de 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. Atenas ronda 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos; Sunión es expuesto al viento y Meteora puede presentar niebla o temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra y el calor puntual puede superar las medias.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 a 14.8 horas en la segunda mitad de mayo, con amaneceres alrededor de las 06:05–06:25 y atardeceres hacia las 20:25–20:55 (hora local de verano, UTC+3). Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol."
 }
