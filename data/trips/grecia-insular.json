@@ -753,7 +753,7 @@
         "agora-insular",
         "national-archaeological-athens"
       ],
-      "am": "Si llegaste sin incidencias, recorrer el Ágora Antigua y templo de Hefesto; alternativa Museo Arqueológico Nacional, no ambos por obligación. Si la Acrópolis del día 5 quedó pendiente, priorizarla sobre ambos.",
+      "am": "Si llegaste sin incidencias, recorrer el Ágora Antigua y templo de Hefesto; alternativa Museo Arqueológico Nacional, no ambos por obligación. Si la Acrópolis del día 3 quedó pendiente, priorizarla sobre ambos.",
       "pm": "Comer en el centro, compras pequeñas o paseo por Monastiraki y Plaka; preparar maleta.",
       "night": "Cena temprana, registro en línea y confirmar traslado al aeropuerto.",
       "mobility": "• *Recorrido urbano:* A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida.",
@@ -807,8 +807,8 @@
   "budgetPreliminary": {
     "model": "integrated",
     "useBudgetRange": true,
-    "marginMXN": 26336.39,
-    "notes": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,606 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027. Los dos traslados finales al aeropuerto se estiman como billetes sencillos; comprar el redondo si ambos se realizan en metro reduce 2 € (≈ $43 MXN). Los precios de las alternativas son estimados y el total cambia con la selección."
+    "marginMXN": 27467.23,
+    "notes": "Estimación para una persona, sin compras: económico $103,000 MXN, recomendado $123,533 MXN y holgado $151,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana y aeropuertos: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro y ETIAS: $2,427 / $2,927 / $3,927; Imprevistos: $6,500 / $6,500 / $9,000. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Paros y museos secundarios quedan fuera. El rango contempla variación de vuelos, hoteles, ferris, comidas y conexiones; el fondo para taxis está en movilidad, no en imprevistos generales. Comprar metro redondo si ambos traslados finales se hacen en metro ahorra 2 € (≈ $43 MXN). Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027."
   },
   "sourceNote": "Viaje propuesto del 3 al 23 de septiembre de 2027: 21 días, 19 noches y 14 días laborales estimados, descontando el 16 de septiembre. Depende de vuelos que lleguen a Atenas el 4 y a México el 23, y de las conexiones insulares. Paros es opcional. No hay reservas ni tarifas confirmadas.",
   "mapPoints": [
@@ -904,7 +904,7 @@
         24.48232
       ],
       "kind": "Parada condicionada a custodia del equipaje",
-      "optional": false,
+      "optional": true,
       "base": false,
       "order": 8
     },
@@ -3076,8 +3076,8 @@
       "address": "Athinas 29, Monastiraki, Athens 10554",
       "checkIn": "2027-09-04",
       "checkOut": "2027-09-06",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 100–145 € (≈ $2,136 MXN–$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136 –$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Monastiraki: metro directo al aeropuerto (línea 3) y El Pireo (línea 1). Solicita habitación interior tranquila y confirma ascensor y salida temprana. Alternativas: Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -3107,8 +3107,8 @@
       "address": "7, Grotta Area, Chora, Naxos, 84300",
       "checkIn": "2027-09-06",
       "checkOut": "2027-09-11",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 85–125 € (≈ $1,815 MXN–$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 85–125 € (≈ $1,815 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Chora facilita ferris y excursiones. Confirma traslado gratuito al puerto, desayuno y acceso sin escaleras; el hotel está en una ladera. Alternativas: Adriani Hotel, cerca del puerto, y Saint George Hotel, más orientado a playa. Evita suplementos por vista.",
       "links": [
@@ -3134,8 +3134,8 @@
       "address": "Fira Town Center, Santorini, 84700",
       "checkIn": "2027-09-11",
       "checkOut": "2027-09-14",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 95–155 € (≈ $2,029 MXN–$3,310 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 95–155 € (≈ $2,029 –$3,310 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Centro de Fira, a 200 m de la estación de autobuses según el hotel. Confirma acceso sin escaleras y traslado a Athinios. Alternativas: Hotel Leta y Hotel Thira (en una zona más elevada). Evita suplementos por vista a la caldera.",
       "links": [
@@ -3161,8 +3161,8 @@
       "address": "1866 Square, Chania, 73100",
       "checkIn": "2027-09-14",
       "checkOut": "2027-09-16",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 85–125 € (≈ $1,815 MXN–$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 85–125 € (≈ $1,815 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Plaza 1866, a 250 m de KTEL; recepción 24 h anunciada. Avisa de llegada tardía y solicita habitación posterior tranquila. Alternativas: Kriti Hotel y Porto Veneziano Hotel, este último más cerca del puerto histórico.",
       "links": [
@@ -3188,8 +3188,8 @@
       "address": "Theotokopoulou 22, Heraklion, 71202",
       "checkIn": "2027-09-16",
       "checkOut": "2027-09-18",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 65–100 € (≈ $1,388 MXN–$2,136 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 65–100 € (≈ $1,388 –$2,136 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Centro histórico, cerca del museo; confirma ascensor, desayuno y salida temprana al aeropuerto. Alternativas: Atrion Hotel, céntrico, y Marin Hotel, cerca del puerto. Compara el costo total, incluido el traslado.",
       "links": [
@@ -3215,8 +3215,8 @@
       "address": "28is Oktovriou 7, Academia Square, Rhodes, 85100",
       "checkIn": "2027-09-18",
       "checkOut": "2027-09-21",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 80–125 € (≈ $1,709 MXN–$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 80–125 € (≈ $1,709 –$2,670 MXN) por habitación/noche, más 10 € (≈ $214 MXN) de margen para tasa climática; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Ciudad moderna, cerca de Mandraki y el casco medieval. Confirma recepción tardía y parada hacia Lindos. Alternativas: Oktober Downtown Boutique Hotel y Best Western Plus Plaza Hotel. Prioriza habitación tranquila frente a servicios de playa.",
       "links": [
@@ -3242,8 +3242,8 @@
       "address": "Athinas 29, Monastiraki, Athens 10554",
       "checkIn": "2027-09-21",
       "checkOut": "2027-09-23",
-      "status": "Candidato · no reservado",
-      "rate": "Por cotizar. Estimación 100–145 € (≈ $2,136 MXN–$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
+      "status": "Candidato principal · no reservado",
+      "rate": "Estimación 100–145 € (≈ $2,136 –$3,097 MXN) por habitación/noche, más 5 € (≈ $107 MXN) de tasa climática de referencia; sin cotización.",
       "rateConditions": "Una persona, habitación y baño privados. Confirmar aire acondicionado, desayuno, impuestos, cancelación flexible, pago y recepción antes de reservar.",
       "notes": "Repetir Attalos facilita la orientación y el acceso directo al aeropuerto en metro. Confirma horario de salida y custodia de equipaje si la necesitas. Alternativas: Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -3852,7 +3852,7 @@
       "category": "contingency",
       "concept": "Imprevistos generales",
       "cost": {
-        "amount": 4000,
+        "amount": 6500,
         "currency": "MXN"
       },
       "status": "estimated",
@@ -3882,6 +3882,17 @@
       "status": "estimated",
       "notes": "Estimación adicional para museos secundarios y Fortezza; no incluye transporte ya presupuestado. Fuera del escenario principal.",
       "optional": true
+    },
+    {
+      "id": "etias",
+      "category": "other",
+      "concept": "Autorización ETIAS (si corresponde)",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Reserva de 20 € (≈ $427 MXN), misma referencia que Grecia clásica; retirar si no se exige. No es solicitud ni compra."
     }
   ],
   "heroLodgingSummary": "19 noches, 7 alojamientos",
@@ -3944,10 +3955,10 @@
     }
   ],
   "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna). Atenas 28 °C / 20 °C, Cícladas 25 °C / 20 °C (Naxos), Creta 27 °C / 20 °C (Heraclión) y Rodas 28 °C / 21 °C, según normales HNMS 1955–2010. Puede haber calor, especialmente en Atenas y Rodas, y viento meltemi que altere los ferris en las Cícladas. Son medias históricas mensuales, no pronósticos.\n\n*Qué llevar:* Ropa transpirable, capa ligera cortaviento para ferris, impermeable plegable, gorra, protección solar, botella de agua y calzado estable para adoquines y recintos arqueológicos. Elegir prendas combinables para el equipaje de mano.\n\n*Horas de luz:* Amanecer entre 06:50 y 07:10 y puesta de sol entre 19:05 y 19:50 (hora local, UTC+3). En Naxos y Fira, el sol se pone alrededor de las 19:30–19:40; en Creta, 19:25–19:35; en Rodas, 19:05–19:10. En Atenas, hacia las 19:50 al inicio y 19:20–19:25 al regreso. Aprovecha las mañanas para recintos expuestos y las tardes para miradores. Cálculos astronómicos aproximados, redondeados a cinco minutos.",
-  "budgetNote": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,606 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027. Los dos traslados finales al aeropuerto se estiman como billetes sencillos; comprar el redondo si ambos se realizan en metro reduce 2 € (≈ $43 MXN). Los precios de las alternativas son estimados y el total cambia con la selección.",
+  "budgetNote": "Estimación para una persona, sin compras: económico $103,000 MXN, recomendado $123,533 MXN y holgado $151,000 MXN. Desglose por categoría (económico / recomendado / holgado): Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana y aeropuertos: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro y ETIAS: $2,427 / $2,927 / $3,927; Imprevistos: $6,500 / $6,500 / $9,000. Rango redondeado hacia fuera al millar. El seguro y la reserva para ETIAS están incluidos; retirar ETIAS si no corresponde. Paros y museos secundarios quedan fuera. El rango contempla variación de vuelos, hoteles, ferris, comidas y conexiones; el fondo para taxis está en movilidad, no en imprevistos generales. Comprar metro redondo si ambos traslados finales se hacen en metro ahorra 2 € (≈ $43 MXN). Los importes de las alternativas modifican el total al seleccionarlas. Tarifas de referencia, sin cotización para 2027.",
   "budgetRange": [
-    99655,
-    146942
+    103000,
+    151000
   ],
   "costs": [
     [
@@ -3966,7 +3977,7 @@
       10038
     ],
     [
-      "Movilidad urbana, aeropuertos y taxis",
+      "Movilidad urbana y aeropuertos",
       3547,
       5812
     ],
@@ -3981,14 +3992,14 @@
       4912
     ],
     [
-      "Seguro",
-      2000,
-      3500
+      "Seguro y ETIAS",
+      2427,
+      3927
     ],
     [
       "Imprevistos",
-      3000,
-      6000
+      6500,
+      9000
     ]
   ],
   "cover": "oia-insular",
@@ -4002,5 +4013,15 @@
     "knossos-insular",
     "rhodes-palace-insular",
     "lindos-insular"
-  ]
+  ],
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Jornadas culturales, seis cambios de alojamiento y varios ferris; escaleras y pendientes en Santorini y Lindos. Mantener pausas y evitar caminatas largas en calor.",
+    "solo": "Viable con planificación",
+    "soloWhy": "Sin automóvil: ferris, vuelos y autobuses. Confirmar enlaces marítimos, custodia de equipaje y billetes protegidos cuando corresponda.",
+    "weather": "Media",
+    "weatherWhy": "Septiembre ofrece calor moderado y servicios activos; el viento puede interrumpir ferris y limitar miradores.",
+    "why": "Islas del Egeo, calderas volcánicas, patrimonio minoico y ciudades medievales."
+  },
+  "solo": "Viaje individual sin automóvil de alquiler, con ferris, vuelos internos y autobuses. Conservar margen entre billetes separados, equipaje de mano y una jornada flexible en Atenas; confirmar conexiones insulares antes de pagar alojamientos no reembolsables."
 }
