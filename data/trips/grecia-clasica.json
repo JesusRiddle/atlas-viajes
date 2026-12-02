@@ -127,125 +127,189 @@
     {
       "n": 1,
       "date": "2027-05-14",
-      "title": "salida desde Ciudad de México",
+      "title": "Salida desde Ciudad de México",
       "base": "En vuelo",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "Revisar pasaporte, documentos de entrada vigentes y franquicia real de cabina; hacer check-in cuando se habilite.",
+      "pm": "15:00–16:15 como objetivo de llegada al AICM para la salida candidata de las 19:15; dejar margen adicional desde casa según tráfico.",
+      "night": "19:15 salida candidata MEX–CDG; cena y descanso a bordo, llegada al día siguiente.",
+      "mobility": "• *AICM:* Confirmar terminal en el billete y llegar al menos tres horas antes del vuelo.",
       "spend": null,
-      "note": null,
+      "note": "• *Billete:* Los horarios Air France son referencias estacionales, no reservas. Si cambia el vuelo, recalcular llegada y noche inicial.",
       "transportRefs": [
         "flight-international"
+      ],
+      "headerPlaces": [
+        "AICM (MEX)",
+        "París Charles de Gaulle (CDG)"
       ]
     },
     {
       "n": 2,
       "date": "2027-05-15",
-      "title": "llegada a Atenas y descanso",
+      "title": "Llegada a Atenas y descanso",
       "base": "Atenas",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "En vuelo; descansar y ajustar el reloj a la hora local europea.",
+      "pm": "14:10 llegada candidata a CDG; escala de referencia de 4 h 35 min, control de entrada Schengen y traslado entre puertas según señalización. 18:45 salida candidata a Atenas.",
+      "night": "23:00 llegada candidata a ATH; recoger equipaje si corresponde, taxi oficial y registro nocturno en Attalos Hotel. Posible llegada al alojamiento después de medianoche; dormir sin visitas.",
+      "mobility": "• *CDG:* Mantener conexión protegida en un único billete.\n• *ATH → alojamiento:* Taxi autorizado; X95 como alternativa nocturna si conviene. Reservar margen para desembarque y trayecto.",
       "spend": null,
-      "note": "• *Llegada:* El vuelo candidato llega a las 23:00; reservar el alojamiento desde el 15 de mayo y confirmar recepción nocturna. No programar visitas.",
+      "note": "• *Recepción:* Confirmar por escrito llegada después de medianoche con reserva desde el 15. No programar cena ni actividad con hora fija.",
       "transportRefs": [
         "flight-international",
         "airport-arrival"
-      ]
+      ],
+      "headerPlaces": [
+        "París Charles de Gaulle",
+        "Aeropuerto de Atenas",
+        "Attalos Hotel"
+      ],
+      "hotel": "athens-attalos-first"
     },
     {
       "n": 3,
       "date": "2027-05-16",
       "title": "Acrópolis, su museo y Plaka",
       "base": "Atenas",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "acropolis",
+        "acropolis-museum",
+        "plaka"
+      ],
+      "am": "09:00 desayuno sin prisa; objetivo de entrada a la Acrópolis 10:30, llegar 30 min antes. Recorrer Partenón, Erecteion y Propileos hasta aproximadamente 13:00.",
+      "pm": "13:00–14:00 comida y pausa; 14:00–16:30 Museo de la Acrópolis, con las cariátides y galería del Partenón. Paseo breve por Plaka si hay energía.",
+      "night": "18:00–20:00 cena temprana y descanso en Attalos.",
+      "mobility": "• *Alojamiento → Acrópolis:* Metro o taxi hasta el acceso elegido; caminar solo el tramo necesario. Museo y Plaka a pie, taxi de vuelta si hay fatiga.",
       "spend": null,
-      "note": "• *Ritmo:* Tras la llegada nocturna, reservar una entrada a media mañana, con pausa para comer; Plaka queda como paseo breve si hay energía."
+      "note": "• *Entradas:* Recinto y museo son independientes; confirmar franja y horario dominical.\n• *Ritmo:* Piedra pulida y desniveles; calzado adherente, agua y sombra. Si hay cierre o fatiga, recuperar la visita el 17 o 29.",
+      "headerPlaces": [
+        "Acrópolis",
+        "Museo de la Acrópolis",
+        "Plaka"
+      ],
+      "transportRefs": [],
+      "hotel": "athens-attalos-first"
     },
     {
       "n": 4,
       "date": "2027-05-17",
       "title": "Museo Arqueológico Nacional y Syntagma",
       "base": "Atenas",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "national-archaeological-athens",
+        "syntagma"
+      ],
+      "am": "09:30–13:00 Museo Arqueológico Nacional: escultura arcaica y clásica, máscara de Agamenón y piezas de Anticitera; pausa intermedia.",
+      "pm": "13:00–14:30 comida; 15:00–17:00 plaza Syntagma y exterior del Parlamento, con Jardín Nacional si apetece.",
+      "night": "Cena en el centro y descanso; preparar la excursión del martes.",
+      "mobility": "• *Museo:* Metro hasta Omonia o Victoria y tramo a pie; taxi si se prefiere evitar caminata. Syntagma por metro o taxi.",
       "spend": null,
-      "note": null
+      "note": "• *Horario:* El lunes permite visita matutina según el horario estival publicado; verificar 2027. Si se pierde la Acrópolis el domingo, intercambiar prioridades y recuperar museo el 29.",
+      "headerPlaces": [
+        "Museo Arqueológico Nacional",
+        "Syntagma"
+      ],
+      "transportRefs": [],
+      "hotel": "athens-attalos-first"
     },
     {
       "n": 5,
       "date": "2027-05-18",
       "title": "Ágora Antigua, Monastiraki y cabo Sunión",
       "base": "Atenas",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "ancient-agora",
+        "monastiraki"
+      ],
+      "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
+      "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
+      "night": "Regreso con el operador; cena flexible tras la excursión y preparar equipaje para Nauplia.",
+      "mobility": "• *Ágora:* A pie desde Attalos. Sunión: Excursión de ida y vuelta; confirmar punto de recogida y regreso, sin depender de transporte espontáneo.",
       "spend": null,
-      "note": "• *Organización de visitas:* Visitar el Ágora temprano y reservar la tarde para Sunión; verificar recogida y tiempo disponible. El 18 de mayo suele haber acceso gratuito a recintos estatales, sujeto a confirmación.",
+      "note": "• *18 de mayo:* Gratuidad estatal según normativa vigente; obtener entradas en taquilla y prever fila. Confirmar reglas 2027 y exclusión de entrada en el tour.\n• *Plan B:* Priorizar templo de día si el atardecer no encaja; no apurar última admisión.",
       "transportRefs": [
         "sounion"
-      ]
+      ],
+      "headerPlaces": [
+        "Ágora Antigua",
+        "Monastiraki",
+        "Templo de Poseidón · Sunión"
+      ],
+      "hotel": "athens-attalos-first"
     },
     {
       "n": 6,
       "date": "2027-05-19",
       "title": "Corinto y llegada a Nauplia",
       "base": "Nauplia",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "nafplio"
+      ],
+      "am": "08:00 desayuno y salida del alojamiento; objetivo de recogida 09:00. Parada breve en mirador del canal de Corinto y llegada al recinto arqueológico hacia media mañana.",
+      "pm": "Visita de 1.5–2 h al recinto y museo, incluido templo de Apolo; comida y continuación a Nauplia. Objetivo de llegada 16:00–17:00, registro en Agamemnon Hotel.",
+      "night": "Paseo por el puerto y plaza Syntagma de Nauplia; cena junto al casco antiguo.",
+      "mobility": "• *Atenas → Nauplia:* Conductor contratado con ambas paradas, custodia de equipaje y espera pactadas. Alternativa KTEL vía Istmo y taxi únicamente con enlaces y custodia confirmados.",
       "spend": null,
-      "note": "• *Conexión:* Priorizar un traslado con parada en el canal y Corinto arqueológico, espera y custodia de equipaje pactadas; existe servicio Atenas–Nauplia con paradas personalizables. Autobús y taxi local como alternativa, solo con custodia confirmada.",
+      "note": "• *Margen:* No confundir canal con Corinto arqueológico; confirmar duración y última admisión. Si hay retraso, reducir paseo nocturno, no la visita principal.",
       "transportRefs": [
         "athens-nafplio"
-      ]
+      ],
+      "headerPlaces": [
+        "Canal de Corinto",
+        "Corinto arqueológico",
+        "Nauplia"
+      ],
+      "hotel": "nafplio-agamemnon"
     },
     {
       "n": 7,
       "date": "2027-05-20",
       "title": "Micenas y casco antiguo de Nauplia",
       "base": "Nauplia",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "mycenae",
+        "nafplio"
+      ],
+      "am": "08:30 recogida objetivo en taxi; 09:15–12:15 Micenas: Puerta de los Leones, círculo funerario, museo y Tesoro de Atreo, dejando margen para desplazarse entre accesos.",
+      "pm": "13:00 comida en Nauplia; descanso y paseo de 15:30–17:30 por casco antiguo, puerto y vistas de Bourtzi desde tierra.",
+      "night": "Cena tranquila en Nauplia; regreso temprano al Agamemnon.",
+      "mobility": "• *Nauplia ↔ Micenas:* Taxi redondo con recogida pactada; alternativa bus a Fichti y taxi previamente coordinado para ambos sentidos.",
       "spend": null,
-      "note": null,
+      "note": "• *Terreno:* No subir por zonas cerradas ni caminar por carretera desde Fichti. Si el viernes se complica, Palamidi puede adelantarse a esta tarde sustituyendo el paseo.",
       "transportRefs": [
         "mycenae"
-      ]
+      ],
+      "headerPlaces": [
+        "Micenas",
+        "Tesoro de Atreo",
+        "Casco antiguo de Nauplia"
+      ],
+      "hotel": "nafplio-agamemnon"
     },
     {
       "n": 8,
       "date": "2027-05-21",
       "title": "Epidauro y fortaleza de Palamidi",
       "base": "Nauplia",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "epidaurus",
+        "palamidi"
+      ],
+      "am": "Desayuno y paseo corto; llegar a la estación antes de la salida de referencia de las 10:30. Visitar teatro de Epidauro, santuario de Asclepio y museo durante unas dos horas tras la llegada.",
+      "pm": "Taxi pactado tras la visita, objetivo de regreso a Nauplia hacia 14:00–15:00; comer y descansar. 16:00–18:00 Palamidi si última admisión y energía lo permiten.",
+      "night": "Cena y equipaje listo para salida del sábado.",
+      "mobility": "• *Epidauro:* Autobús al teatro/santuario si opera; taxi de retorno reservado antes de salir. Palamidi: Taxi por carretera a la entrada superior, con regreso acordado.",
       "spend": null,
-      "note": null,
+      "note": "• *Plan B:* Si el bus no opera, taxi redondo. No confundir el teatro con el pueblo costero. Evitar la escalera de acceso desde la ciudad; si hay retraso, priorizar Epidauro y omitir Palamidi o adelantarlo el día 20.",
       "transportRefs": [
         "epidaurus"
-      ]
+      ],
+      "headerPlaces": [
+        "Teatro y santuario de Epidauro",
+        "Fortaleza de Palamidi"
+      ],
+      "hotel": "nafplio-agamemnon"
     },
     {
       "n": 9,
@@ -253,15 +317,20 @@
       "title": "Esparta y Mistrá",
       "base": "Esparta",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "08:00 salida objetivo de Agamemnon Hotel; unas dos horas de conducción hasta Mistrá. 10:30–13:30 visita selectiva a la ciudad bizantina, iglesias y palacio si abierto.",
+      "pm": "Comida y continuación a Esparta; registro en Maniatis Hotel hacia 15:00–16:00. Paseo corto al monumento de Leónidas si hay energía.",
+      "night": "Cena y descanso; acordar recogida temprana hacia Olimpia.",
+      "mobility": "• *Nauplia → Mistrá → Esparta:* Conductor con espera y recogida en puerta inferior pactadas; equipaje custodiado. Alternativa vía Trípoli solo con taxi inicial y enlaces comprobados.",
       "spend": null,
-      "note": "• *Traslado:* Priorizar vehículo con conductor de Nauplia a Mistrá (Landlife Travel ofrece el trayecto), con espera y continuación a Esparta acordadas por separado; usar accesos superior e inferior para reducir desniveles. Autobús vía Trípoli solo si los horarios permiten la visita.",
+      "note": "• *Desnivel:* Empezar por acceso superior solo si es seguro; reducir recorrido a sectores accesibles si hay calor o cansancio. No contar con bus Nauplia–Trípoli el sábado sin verificación.",
       "transportRefs": [
         "nafplio-sparta"
-      ]
+      ],
+      "headerPlaces": [
+        "Mistrá",
+        "Esparta"
+      ],
+      "hotel": "sparta-maniatis"
     },
     {
       "n": 10,
@@ -269,124 +338,185 @@
       "title": "Olimpia y su museo",
       "base": "Olimpia",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "07:30–08:00 salida objetivo de Maniatis; traslado privado de unas tres horas más parada de descanso. Dejar equipaje en Hotel Kronio si todavía no admite registro.",
+      "pm": "12:00–13:00 comida; 13:00–17:00 recinto de Olimpia y museo arqueológico, ajustando orden a calor y horario real. Ver estadio, templo de Zeus y Hermes de Praxíteles.",
+      "night": "Registro si quedó pendiente, cena y descanso en Olimpia.",
+      "mobility": "• *Esparta → Olimpia:* Conductor contratado, con recogida temprana y pausa. Desde Kronio al recinto, caminar o taxi según energía.",
       "spend": null,
-      "note": "• *Traslado:* Salir temprano de Esparta mediante traslado contratado para proteger la visita al yacimiento y museo de Olimpia.",
+      "note": "• *Entrada:* Comprobar inclusiones de museos; no duplicar billete. En caso de retraso, priorizar sitio y museo arqueológico sobre museos adicionales.",
       "transportRefs": [
         "sparta-olympia"
-      ]
+      ],
+      "headerPlaces": [
+        "Olimpia arqueológica",
+        "Museo Arqueológico de Olimpia"
+      ],
+      "hotel": "olympia-kronio"
     },
     {
       "n": 11,
       "date": "2027-05-24",
-      "title": "traslado a Delfos",
+      "title": "Traslado a Delfos",
       "base": "Delfos",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "Desayuno temprano y salida del Kronio; jornada dedicada al enlace Olimpia–Pyrgos–Patras–Delfos. Ajustar hora al primer servicio y conexión confirmada.",
+      "pm": "Prever seis horas o más de transporte y 60–90 min en Patras si cambia la terminal; comida en transbordo. Registro en Fedriades Delphi Hotel al llegar.",
+      "night": "Cena en Delfos y descanso; paseo por el pueblo solo con luz y tiempo suficiente.",
+      "mobility": "• *Olimpia → Delfos:* KTEL en tres tramos únicamente si todos encajan; verificar terminal de Fokidas en Patras. Si no, contratar Daytrip directo, referencia de conducción 3 h 37 min.",
       "spend": null,
-      "note": "• *Conexión:* Confirmar enlace de Pyrgos a Patras y servicio de KTEL Fokidas hacia Delfos. Daytrip ofrece traslado privado Olimpia–Delfos como respaldo, sin tarifa confirmada para la fecha.",
+      "note": "• *Conexión crítica:* Verificar los tres servicios antes de reservar; no improvisar el último enlace. No comprometer visitas con entrada horaria ese día.",
       "transportRefs": [
         "olympia-delphi"
-      ]
+      ],
+      "headerPlaces": [
+        "Pyrgos",
+        "Patras",
+        "Delfos"
+      ],
+      "hotel": "delphi-fedriades"
     },
     {
       "n": 12,
       "date": "2027-05-25",
       "title": "Santuario y Museo de Delfos; traslado a Kalambaka",
       "base": "Kalambaka",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "delphi",
+        "delphi-museum"
+      ],
+      "am": "07:30 desayuno y salida del alojamiento, dejar equipaje bajo custodia. 08:00–10:00 santuario de Apolo y vía sagrada; 10:00–12:00 Museo de Delfos, incluido auriga.",
+      "pm": "12:00–13:30 comida y recuperación de equipaje; objetivo de recogida 13:30–14:00 en traslado privado. Llegada a Kalambaka al final de la tarde con margen para pausas.",
+      "night": "Registro en Kosta Famissi Hotel, cena y descanso.",
+      "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel. Delfos → Kalambaka: Meteora Trip con recogida después del museo; autobús vía Lamía solo con enlace compatible.",
       "spend": null,
-      "note": "• *Horario del museo:* El museo abre a las 10:00 los martes según horario de referencia. Visitar santuario temprano y museo después; priorizar traslado privado por la tarde (Meteora Trip ofrece el trayecto). Autobús vía Lamía únicamente si preserva ambas visitas.",
+      "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.",
       "transportRefs": [
         "delphi-kalambaka"
-      ]
+      ],
+      "headerPlaces": [
+        "Santuario de Apolo",
+        "Museo de Delfos",
+        "Kalambaka"
+      ],
+      "hotel": "kalambaka-kosta"
     },
     {
       "n": 13,
       "date": "2027-05-26",
       "title": "Gran Meteoro y Varlaam",
       "base": "Kalambaka",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "great-meteoron",
+        "varlaam",
+        "meteora"
+      ],
+      "am": "09:00 recogida orientativa; Gran Meteoro desde 09:30 y Varlaam después, con unas 1–1.5 h por monasterio incluidos escalones y controles.",
+      "pm": "13:30–15:00 comida en Kalambaka o Kastraki según regreso del operador; tarde de descanso y miradores cercanos únicamente si están incluidos o hay taxi pactado.",
+      "night": "Cena tranquila en Kalambaka; descansar piernas.",
+      "mobility": "• *Meteora:* Excursión colectiva que confirme ambos monasterios y transporte entre ellos. Alternativa autobús local y taxi pactado si el recorrido y regreso son viables.",
       "spend": null,
-      "note": null,
+      "note": "• *Horario:* Gran Meteoro cierra a las 15:00 y Varlaam a las 16:00 según referencia estival; confirmar 2027. Llevar efectivo, pantalón largo y hombros cubiertos; evitar escaleras mojadas.",
       "transportRefs": [
         "meteora-day1"
-      ]
+      ],
+      "headerPlaces": [
+        "Gran Meteoro",
+        "Varlaam",
+        "Miradores de Meteora"
+      ],
+      "hotel": "kalambaka-kosta"
     },
     {
       "n": 14,
       "date": "2027-05-27",
       "title": "San Esteban, Kastraki y miradores",
       "base": "Kalambaka",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "st-stephen-meteora",
+        "kastraki"
+      ],
+      "am": "09:00 taxi objetivo a San Esteban; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
+      "pm": "12:00–14:00 comida y paseo por Kastraki; regreso a Kalambaka para descansar. Si hubo cierre el miércoles, dedicar esta tarde a recuperar una visita compatible.",
+      "night": "Cena y preparación del equipaje para Atenas.",
+      "mobility": "• *Kalambaka → San Esteban → Kastraki:* Taxi con espera y regreso pactados; autobús local de vuelta solo si horario comprobado.",
       "spend": null,
-      "note": null,
+      "note": "• *Plan B:* San Esteban tiene acceso más sencillo, aunque no se garantiza ausencia de barreras. Si hay tormenta o niebla, evitar bordes de roca y sustituir miradores por descanso. Confirmar horario estival.",
       "transportRefs": [
         "meteora-day2"
-      ]
+      ],
+      "headerPlaces": [
+        "Monasterio de San Esteban",
+        "Kastraki"
+      ],
+      "hotel": "kalambaka-kosta"
     },
     {
       "n": 15,
       "date": "2027-05-28",
-      "title": "regreso a Atenas y parada opcional en Termópilas",
+      "title": "Regreso a Atenas y parada opcional en Termópilas",
       "base": "Atenas",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "Desayuno y salida de Kosta Famissi; objetivo de tomar conexión diurna Kalambaka–Tríkala–Atenas, con billete y margen comprobados.",
+      "pm": "Prever 5–6 h de viaje más traslados urbanos; comida flexible y registro en Attalos Hotel. Termópilas únicamente si se elige conductor con parada pactada.",
+      "night": "Cena cerca del hotel y descanso; sin visita imprescindible.",
+      "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Directo vespertino solo si se acepta llegada tardía.",
       "spend": null,
-      "note": "• *Parada opcional:* Regresar a Atenas en autobús KTEL vía Tríkala; Termópilas solo si se contrata un traslado que permita detenerse, con precio y duración confirmados. No sacrificar el regreso ni la última noche.",
+      "note": "• *Opcional:* Termópilas no forma parte del trayecto en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.",
       "transportRefs": [
         "kalambaka-athens"
-      ]
+      ],
+      "headerPlaces": [
+        "Kalambaka",
+        "Atenas"
+      ],
+      "hotel": "athens-attalos-return"
     },
     {
       "n": 16,
       "date": "2027-05-29",
-      "title": "día flexible y Licabeto opcional",
+      "title": "Día flexible y Licabeto opcional",
       "base": "Atenas",
-      "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "places": [
+        "plaka",
+        "monastiraki"
+      ],
+      "am": "09:30–12:00 paseo por Plaka y Monastiraki o recuperar la Acrópolis/Museo Arqueológico si quedaron pendientes.",
+      "pm": "12:30–15:00 comida y descanso; 15:30–17:30 Licabeto opcional por funicular si hay visibilidad, operación confirmada y energía. Priorizar visita pendiente sobre mirador.",
+      "night": "Cena temprana, preparar documentos y equipaje, confirmar taxi nocturno y dormir lo antes posible.",
+      "mobility": "• *Centro:* A pie o metro; Licabeto en taxi hasta estación inferior del funicular y regreso, evitando subida a pie. No programar excursiones lejanas.",
       "spend": null,
-      "note": "• *Descanso:* Mantener esta jornada flexible para recuperar visitas pendientes o descansar; preparar la salida de madrugada."
+      "note": "• *Salida:* Pedir recepción y taxi para madrugada; comprobar ruta al aeropuerto, horario de vuelo y condiciones de equipaje. Si se usa el día para recuperar museos, omitir Licabeto.",
+      "headerPlaces": [
+        "Plaka",
+        "Monastiraki",
+        "Licabeto · opcional"
+      ],
+      "transportRefs": [],
+      "hotel": "athens-attalos-return",
+      "optionalPlaces": [
+        "lycabettus"
+      ]
     },
     {
       "n": 17,
       "date": "2027-05-30",
-      "title": "regreso a Ciudad de México",
+      "title": "Regreso a Ciudad de México",
       "base": "Regreso",
       "places": [],
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
+      "am": "02:30 objetivo de salida de Attalos; llegar a ATH hacia 03:35 para vuelo candidato 06:35 a CDG. Llegada candidata a París 09:15; conexión protegida y control de salida Schengen.",
+      "pm": "13:10 salida candidata CDG–MEX; llegada prevista 16:55 hora local mexicana. Migración, equipaje y regreso a casa sin compromisos.",
+      "night": "Cena ligera y descanso en Ciudad de México.",
+      "mobility": "• *Hotel → ATH:* Taxi nocturno autorizado; X95 solo con salida verificada y margen suficiente. CDG: Confirmar puertas y conexión de referencia de 3 h 55 min.",
       "spend": null,
-      "note": "• *Regreso:* Conexión candidata por París, salida de Atenas 06:35 y llegada a México 16:55 del mismo día; confirmar billete único, tarifa con maleta de cabina y traslado nocturno al aeropuerto.",
+      "note": "• *Vuelo:* Horarios de referencia sin billete comprado; recalcular taxi al confirmar itinerario. La noche del 29 está incluida en el alojamiento; confirmar salida anticipada.",
       "transportRefs": [
         "airport-return",
         "flight-international"
+      ],
+      "headerPlaces": [
+        "Aeropuerto de Atenas",
+        "París Charles de Gaulle",
+        "AICM (MEX)"
       ]
     }
   ],
@@ -2781,5 +2911,26 @@
     }
   ],
   "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Otros transportes y actividades aún sin precio confirmado; no representa presupuesto total del viaje.",
-  "heroLodgingSummary": "15 noches, 7 alojamientos"
+  "heroLodgingSummary": "15 noches, 7 alojamientos",
+  "placeDescriptions": {
+    "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
+    "acropolis-museum": "Sus galerías reúnen esculturas, cariátides originales y hallazgos de las laderas de la Acrópolis bajo una arquitectura contemporánea.",
+    "plaka": "Calles estrechas, casas neoclásicas y pequeñas iglesias forman un barrio histórico a los pies de la Acrópolis ateniense.",
+    "national-archaeological-athens": "Sus colecciones recorren la Grecia antigua desde la civilización micénica hasta las grandes obras de escultura clásica.",
+    "syntagma": "La plaza central de Atenas reúne el Parlamento y la Tumba del Soldado Desconocido, símbolos de la historia moderna griega.",
+    "ancient-agora": "El templo de Hefesto y la estoa reconstruida permiten imaginar la vida política, comercial y social de la antigua Atenas.",
+    "monastiraki": "Mercados, pequeñas plazas y vistas de la Acrópolis conviven en uno de los barrios comerciales más animados del centro histórico.",
+    "nafplio": "El casco antiguo conserva fachadas neoclásicas, callejuelas y un puerto protegido por fortalezas que recuerdan su pasado veneciano.",
+    "mycenae": "La Puerta de los Leones, tumbas monumentales y murallas ciclópeas revelan el poder de la civilización micénica de la Edad del Bronce.",
+    "epidaurus": "El teatro de notable acústica forma parte del santuario de Asclepio, importante centro de curación y peregrinación de la Antigüedad.",
+    "palamidi": "La fortaleza veneciana domina la bahía de Nauplia desde sus bastiones de piedra y ofrece panorámicas del golfo Argólico.",
+    "delphi": "La vía sagrada asciende entre tesoros y monumentos hacia el santuario de Apolo, antiguo centro religioso y oracular del mundo griego.",
+    "delphi-museum": "El auriga de bronce, las esfinges y las ofrendas conservadas ilustran la riqueza artística y religiosa del santuario de Apolo.",
+    "great-meteoron": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia.",
+    "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
+    "meteora": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
+    "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
+    "kastraki": "El pueblo tradicional se extiende al pie de las columnas de Meteora, entre casas de piedra y vistas de los monasterios.",
+    "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico."
+  }
 }
