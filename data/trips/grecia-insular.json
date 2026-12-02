@@ -314,7 +314,10 @@
       "date": "2027-09-09",
       "title": "Pueblos tradicionales de montaña",
       "base": "Naxos",
-      "places": [],
+      "places": [
+        "halki-insular",
+        "apiranthos-insular"
+      ],
       "am": "Autobús desde Chora hacia Halki; pasear entre casas neoclásicas y comercios tradicionales.",
       "pm": "Continuar a Apíranthos si los horarios permiten regresar sin prisas; comer y explorar callejones de mármol. Filoti solo como sustituto.",
       "night": "Regresar a Chora en un servicio confirmado anterior al último autobús y cenar cerca del alojamiento.",
@@ -347,7 +350,10 @@
       "date": "2027-09-10",
       "title": "Jornada flexible o Paros opcional",
       "base": "Naxos",
-      "places": [],
+      "places": [
+        "naxos-chora-kastro",
+        "parikia-insular"
+      ],
       "am": "Plan principal: recorrer el paseo marítimo de Chora y visitar la exposición arqueológica de las Ursulinas si está abierta y quedó pendiente. Alternativa de día completo: ferry temprano a Paros, solo si Delos ya se visitó y el regreso está asegurado.",
       "pm": "En Naxos, comer, descansar y preparar el traslado. Si elegiste Paros, visitar Parikia y la basílica de Panagia Ekatontapiliani; regresar al puerto con margen para el ferry de vuelta.",
       "night": "Cena en Naxos y preparación de equipaje; regresar de Paros antes de la última conexión disponible, sin pernoctar fuera.",
@@ -365,6 +371,9 @@
           "label": "Blue Star Ferries",
           "url": "https://www.bluestarferries.com/en-gb"
         }
+      ],
+      "optionalPlaces": [
+        "parikia-insular"
       ]
     },
     {
@@ -622,7 +631,11 @@
       "date": "2027-09-19",
       "title": "Ciudad medieval y puerto de Mandraki",
       "base": "Rodas",
-      "places": [],
+      "places": [
+        "rhodes-palace-insular",
+        "rhodes-knights-insular",
+        "rhodes-mandraki-insular"
+      ],
       "am": "Entrar a la ciudad medieval y visitar Palacio del Gran Maestre y Calle de los Caballeros.",
       "pm": "Comer en el casco y recorrer plazas y murallas exteriores; Museo Arqueológico solo si hay tiempo y está abierto.",
       "night": "Pasear por Mandraki y sus molinos, cenar cerca del hotel.",
@@ -654,7 +667,9 @@
       "date": "2027-09-20",
       "title": "Lindos y su acrópolis",
       "base": "Rodas",
-      "places": [],
+      "places": [
+        "lindos-insular"
+      ],
       "am": "Autobús temprano a Lindos; si la subida es segura, visitar primero la acrópolis antes de las horas de mayor calor. Después, recorrer el pueblo.",
       "pm": "Comer en el pueblo, contemplar miradores y regresar a Rodas en un autobús confirmado anterior al último servicio.",
       "night": "Cena en Rodas y preparar equipaje para vuelo del día siguiente.",
@@ -4015,7 +4030,14 @@
     "rethymno-puerto-veneciano": "El pequeño puerto histórico conserva fachadas tradicionales alrededor de una dársena protegida, con vistas hacia el faro y las antiguas construcciones marítimas.",
     "knossos-insular": "Las columnas rojas y la reproducción del relieve del toro ilustran la reconstrucción del palacio minoico impulsada por el arqueólogo Arthur Evans.",
     "heraklion-disco-festos": "El disco de Festos conserva signos estampados en espiral cuyo significado sigue sin descifrarse, entre las piezas más singulares del patrimonio minoico.",
-    "akrotiri-insular": "Las pasarelas bajo la cubierta protegen y permiten observar calles y edificios de la ciudad prehistórica sepultada por una erupción volcánica."
+    "akrotiri-insular": "Las pasarelas bajo la cubierta protegen y permiten observar calles y edificios de la ciudad prehistórica sepultada por una erupción volcánica.",
+    "rhodes-palace-insular": "Las torres de la entrada recuerdan el poder de los caballeros hospitalarios; el palacio medieval fue reconstruido durante la administración italiana.",
+    "rhodes-knights-insular": "La calle empedrada conserva las antiguas residencias de las lenguas de la Orden de San Juan, agrupadas a lo largo del recorrido hacia el palacio.",
+    "rhodes-mandraki-insular": "Los molinos de piedra del rompeolas recuerdan el comercio marítimo y el procesamiento de cereales junto al histórico puerto de Mandraki.",
+    "lindos-insular": "Las casas blancas se extienden bajo la acrópolis fortificada, donde sobreviven vestigios del templo de Atenea Lindia frente al mar Egeo.",
+    "parikia-insular": "El puerto de Parikia reúne casas blancas y pequeñas iglesias, con la histórica basílica de Ekatontapiliani entre los edificios del interior.",
+    "halki-insular": "Las fachadas tradicionales y los tranquilos callejones del antiguo centro comercial de Naxos contrastan con las poblaciones turísticas de la costa.",
+    "apiranthos-insular": "Las escalinatas y calles de piedra, flanqueadas por casas encaladas, distinguen este pueblo de montaña conocido por su arquitectura y tradición del mármol."
   },
   "practicalIndicators": [
     {
@@ -4091,12 +4113,13 @@
   "cover": "oia-insular",
   "coverSlides": [
     "oia-insular",
-    "naxos-chora-kastro",
-    "mykonos-molinos",
-    "delos-leones",
-    "imerovigli-caldera",
-    "chania-puerto-veneciano",
     "acropolis",
-    "knossos-insular"
+    "naxos-chora-kastro",
+    "delos-leones",
+    "mykonos-molinos",
+    "chania-puerto-veneciano",
+    "knossos-insular",
+    "rhodes-palace-insular",
+    "lindos-insular"
   ]
 }
