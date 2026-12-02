@@ -47,7 +47,7 @@
 ## Verificación de Experiencias · 2026-11-16
 - 12 fichas con localidad/región y relato de actividades; cobertura de Zúrich, Maienfeld, Lucerna, Titlis, Jungfrau, Brienz, Oeschinensee y Zermatt.
 - Actividades sujetas a clima, senderos y operación diferenciadas de visitas seguras; no se introdujeron Glacier/Bernina ni nuevas pernoctas.
-- Gastronomía contrastada con portales turísticos de Zúrich, Lucerna, Grisones y Valais; las especialidades son sugerencias, no comidas reservadas. Los platos con lácteos requieren precaución individual.
+- Gastronomía contrastada con portales turísticos de Zúrich, Lucerna, Grisones y Valais; las especialidades son sugerencias, no comidas reservadas. Las especialidades se proponen sin restricciones dietéticas personales.
 - 12/12 registros completos y sin URLs incrustadas; enlaces de investigación conservados en `sources`.
 - Pendiente prueba de renderizado Desktop/Mobile y CI, además de la auditoría B de consistencia tras alojamientos y transportes.
 
@@ -202,10 +202,15 @@
 
 ## Refinamiento · fase 3 · gastronomía · 2026-12-02
 - Confirmadas reglas existentes de guía y checklist: nombre original y descripción breve en español por sección/jornada, ingredientes/preparación, distinción regional y sin garantía de tolerancia.
-- Revisadas las 15 fichas de experiencias y 16 jornadas; añadidas recomendaciones contextualizadas en Zúrich, Maienfeld, Berna, Lucerna, Grindelwald, Zermatt y Ginebra. Fondue y raclette conservadas como sugerencias; precauciones sobre lactosa y porciones individuales. Fuentes oficiales de Suiza Turismo, Berna, Valais y Ginebra agregadas (0524a74).
+- Revisadas las 15 fichas de experiencias y 16 jornadas; añadidas recomendaciones contextualizadas en Zúrich, Maienfeld, Berna, Lucerna, Grindelwald, Zermatt y Ginebra. Fondue y raclette conservadas como sugerencias; recomendaciones sobre porciones individuales. Fuentes oficiales de Suiza Turismo, Berna, Valais y Ginebra agregadas (0524a74).
 - Control estático de menciones de 15 especialidades con explicación; fechas, alojamientos, mapa, transporte y partidas económicas intactos. Provisión de alimentación CHF 855; revisar suficiencia en fase 4. Sin cambios en otros itinerarios. Fase 3 cerrada editorialmente; CI pendiente de verificación global.
 
 ## Refinamiento · fase 4 · pases turísticos · 2026-12-02
 - Actualizada comparativa en railSummary: Half Fare y Swiss Travel Pass 15 días con tarifas 2027 confirmadas, combinación Jungfrau Travel Pass 4/6 días y Berner Oberland Pass 8 días con referencia 2026, y billetes sin pase. Matriz por fechas 13–27 junio, umbrales económicos, tarjetas urbanas y fuentes oficiales (d5ff3d9).
 - SBB ofrece Saver Day Pass hasta seis meses antes: consultar 13–27 diciembre 2026 según fecha de viaje. No asumir precios mínimos ni cupos. No se dispone de cotización completa de tarifas de cada trayecto y suplementos de verano 2027; no se ha seleccionado ni comprado pase.
 - Presupuesto principal intacto: CHF 5197 + vuelo MXN 23300.14 = MXN 138049.90 al tipo de cambio de planeación 22.08; pases comparativos no se suman. Pendientes: cotizar trayectos y suplementos, comprobar cobertura de tarjetas de hotel y terminar reconciliación integral/CI/visual. PR #35 único; no merge.
+
+## Refinamiento · cierre de fase 4 · 2026-12-02
+- Reconciliadas las nueve secciones; movilidad del día 7 incluye autobús Trümmelbach, teleférico Grütschalp y tren a Mürren, no solo tren de valle. Actualizadas reservaciones, notas monetarias, fuente de imagen y explicación económica (be6e2d2).
+- Control estático: {"consecutiveDays":true,"days":16,"hotelNights":14,"hotelContinuity":true,"mapUnique":true,"mapOrder":true,"missingPhotos":[],"missingRefs":[],"missingBudgetRefs":[],"invalidOptions":[],"indicators":["style","language","entry"],"total":138049.9}. Presupuesto íntegro provisional y alternativas excluidas; no hay pase comprado ni ganador económico demostrado. Fechas y cinco alojamientos intactos.
+- Fase 4 cerrada como planificación provisional. Cotización individual 2027, disponibilidad de hoteles y pases regionales son pendientes externos. Fase 5: CI del último commit, pruebas de navegador y revisión de imágenes; no aprobar merge sin resultados. PR #35 único.
