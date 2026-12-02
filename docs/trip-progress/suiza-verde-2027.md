@@ -47,7 +47,7 @@
 ## Verificación de Experiencias · 2026-11-16
 - 12 fichas con localidad/región y relato de actividades; cobertura de Zúrich, Maienfeld, Lucerna, Titlis, Jungfrau, Brienz, Oeschinensee y Zermatt.
 - Actividades sujetas a clima, senderos y operación diferenciadas de visitas seguras; no se introdujeron Glacier/Bernina ni nuevas pernoctas.
-- Gastronomía contrastada con portales turísticos de Zúrich, Lucerna, Grisones y Valais; las especialidades son sugerencias, no comidas reservadas. Los platos con lácteos requieren precaución individual.
+- Gastronomía contrastada con portales turísticos de Zúrich, Lucerna, Grisones y Valais; las especialidades son sugerencias, no comidas reservadas. Las especialidades se proponen sin restricciones dietéticas personales.
 - 12/12 registros completos y sin URLs incrustadas; enlaces de investigación conservados en `sources`.
 - Pendiente prueba de renderizado Desktop/Mobile y CI, además de la auditoría B de consistencia tras alojamientos y transportes.
 
@@ -178,3 +178,44 @@
 **Candidatos por ciudad:** Zúrich Marta/Bristol/Fred; Lucerna Alpha/Waldstätterhof/Central; Grindelwald Tschuggen/Bernerhof/Alpenblick; Zermatt Alphubel/Sarazena/Metropol; Ginebra ibis Genève Aéroport/Nash/ibis budget. Ninguno reservado ni cotizado en todas las fechas. Grindelwald es la prioridad económica por sus seis noches.
 
 **Control de calidad parcial:** JSON con 16 fechas consecutivas y 14 noches, sin importes inventados. No se ejecutó CI ni revisión visual en este cambio; no habilita merge.
+
+
+## Refinamiento de ruta y gastronomía · 2026-12-02 · PR #35
+- Berna el 16 junio desde Lucerna; Titlis queda como alternativa excluida del escenario principal. Ginebra el 26 junio antes del hotel de aeropuerto; omitir paseo si llegada tardía o equipaje sin custodia. Fechas, 14 noches, cinco hoteles y vuelos sin cambios; conservar respaldo de Gornergrat el 25 y seis noches en Grindelwald.
+- Guía y checklist: nombre original + explicación breve de cada recomendación gastronómica. Aplicada a Suiza verde; migración de otros viajes modernos pendiente de lote autorizado.
+- Provisiones: transporte regular CHF 710, actividades principales CHF 352, total calculado 138049.90 MXN, rango 118000–157000 MXN. Aumento de 2 CHF (44.16 MXN) netos como estimación; tarifas y comparativa de pases aún por cotizar. No se ha comprado ni reservado nada.
+- Fotos de Berna y Ginebra añadidas con licencias CC BY-SA; ambas miniaturas abiertas y verificadas fuera del navegador Atlas. Validación del motor real de transporte y presupuesto sin errores ni partidas pendientes no opcionales. Pendientes CI del PR y revisión DOM/visual Desktop/Mobile, cotizaciones de transporte y consigna. No merge.
+
+## Auditoría de refinamiento · fase 1 · 2026-12-02
+- Revisadas las 16 jornadas del JSON vigente y la distribución de 14 noches (2 Zúrich, 2 Lucerna, 6 Grindelwald, 3 Zermatt, 1 Ginebra). Conservar fechas, vuelos y alojamientos.
+- Berna desde Lucerna es viable con tren directo de referencia de aproximadamente una hora; Titlis sustituye la jornada completa y no se acumula. Lucerna requiere proteger el paseo del 17 antes del tren panorámico.
+- Heididorf: SBB documenta consignas en Sargans; utilizar como opción principal de custodia antes de continuar a Maienfeld y recuperar equipaje vía Sargans hacia Lucerna. Disponibilidad puntual, conexiones, dimensiones y tarifa pendientes; no afirmar reserva. Fuente: https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html y https://www.sbb.ch/en/travel-information/stations/services-station/store-luggage/lockers.html.
+- Männlichen: calendario estival 2027 publicado por operador (https://www.maennlichen.ch/en/summer/information/timetable.html); evaluar como sustitución de una excursión, no añadir otra jornada ni presupuestar doble. Senderos sujetos a apertura.
+- Grindelwald: priorizar Jungfraujoch y First según visibilidad; Brienz como intercambio condicionado a barcos y reservas. Oeschinensee prioritario frente a Blausee; no comprometer último descenso/autobús. Zermatt conserva día de respaldo de Gornergrat. Ginebra conserva noche aeroportuaria y paseo condicionado a llegada y equipaje.
+- Fase 1: auditoría de planificación realizada; fase 2: actualizar movilidad de Heididorf y evaluar integración de Männlichen, tiempos de Lucerna y calendario meteorológico flexible. Reconciliar mapa, reservas, gastos y fotos después. Horarios y precios 2027 no confirmados; CI y revisión visual todavía pendientes. No merge.
+
+## Refinamiento · fase 2 · 2026-12-02
+- Aplicada ruta vía Sargans para equipaje de Heididorf y visita urbana de Lucerna antes del tren panorámico (d9f9613).
+- Männlichen como sustitución opcional de First o Brienz/Giessbach, no suma de excursiones: pin, foto estival CC BY-SA 4.0 de W. Bulach (8 junio 2005), galerías 8/9, movilidad textual, reserva flexible y gasto opcional de importe desconocido (19d5325, 7c332c9). Horario del operador 2027: ascensos 08:30–16:30, último descenso 17:00; festival 20 junio anunciado por Suiza Turismo.
+- Verificación estática: 16 días, 14 noches, 5 hoteles, 27 puntos ordenados; referencias de galerías, opcionales y transporte existentes; presupuesto principal CHF 5197 sin sumar Männlichen. Foto abierta y revisada fuera del Atlas.
+- Fase 2 completada en contenido de planificación; pendiente CI y validación real de renderizado, así como cotización de alternativas en fase 4. Fase 3: auditar gastronomía frente a guía/checklist y completar recomendaciones. No merge; PR #35 único.
+
+## Refinamiento · fase 3 · gastronomía · 2026-12-02
+- Confirmadas reglas existentes de guía y checklist: nombre original y descripción breve en español por sección/jornada, ingredientes/preparación, distinción regional y sin garantía de tolerancia.
+- Revisadas las 15 fichas de experiencias y 16 jornadas; añadidas recomendaciones contextualizadas en Zúrich, Maienfeld, Berna, Lucerna, Grindelwald, Zermatt y Ginebra. Fondue y raclette conservadas como sugerencias; recomendaciones sobre porciones individuales. Fuentes oficiales de Suiza Turismo, Berna, Valais y Ginebra agregadas (0524a74).
+- Control estático de menciones de 15 especialidades con explicación; fechas, alojamientos, mapa, transporte y partidas económicas intactos. Provisión de alimentación CHF 855; revisar suficiencia en fase 4. Sin cambios en otros itinerarios. Fase 3 cerrada editorialmente; CI pendiente de verificación global.
+
+## Refinamiento · fase 4 · pases turísticos · 2026-12-02
+- Actualizada comparativa en railSummary: Half Fare y Swiss Travel Pass 15 días con tarifas 2027 confirmadas, combinación Jungfrau Travel Pass 4/6 días y Berner Oberland Pass 8 días con referencia 2026, y billetes sin pase. Matriz por fechas 13–27 junio, umbrales económicos, tarjetas urbanas y fuentes oficiales (d5ff3d9).
+- SBB ofrece Saver Day Pass hasta seis meses antes: consultar 13–27 diciembre 2026 según fecha de viaje. No asumir precios mínimos ni cupos. No se dispone de cotización completa de tarifas de cada trayecto y suplementos de verano 2027; no se ha seleccionado ni comprado pase.
+- Presupuesto principal intacto: CHF 5197 + vuelo MXN 23300.14 = MXN 138049.90 al tipo de cambio de planeación 22.08; pases comparativos no se suman. Pendientes: cotizar trayectos y suplementos, comprobar cobertura de tarjetas de hotel y terminar reconciliación integral/CI/visual. PR #35 único; no merge.
+
+## Refinamiento · cierre de fase 4 · 2026-12-02
+- Reconciliadas las nueve secciones; movilidad del día 7 incluye autobús Trümmelbach, teleférico Grütschalp y tren a Mürren, no solo tren de valle. Actualizadas reservaciones, notas monetarias, fuente de imagen y explicación económica (be6e2d2).
+- Control estático: {"consecutiveDays":true,"days":16,"hotelNights":14,"hotelContinuity":true,"mapUnique":true,"mapOrder":true,"missingPhotos":[],"missingRefs":[],"missingBudgetRefs":[],"invalidOptions":[],"indicators":["style","language","entry"],"total":138049.9}. Presupuesto íntegro provisional y alternativas excluidas; no hay pase comprado ni ganador económico demostrado. Fechas y cinco alojamientos intactos.
+- Fase 4 cerrada como planificación provisional. Cotización individual 2027, disponibilidad de hoteles y pases regionales son pendientes externos. Fase 5: CI del último commit, pruebas de navegador y revisión de imágenes; no aprobar merge sin resultados. PR #35 único.
+
+## Auditoría logística adicional · 2026-12-02
+- Revisadas las 16 jornadas y cinco alojamientos. Optimizado el día 7 mediante circuito Trümmelbach → Stechelberg → Mürren → Grütschalp, con regreso por Lauterbrunnen; alternativa por Grütschalp en ambos sentidos. Día 9: circuito por barco Giessbach → Brienz y tren de regreso, alternativa barco directo a Interlaken y acceso terrestre condicionado. Fuentes oficiales de Schilthornbahn, Giessbach, Oeschinensee y Accor consultadas; horarios específicos de junio 2027 sujetos a confirmación.
+- Corregido control fronterizo Schengen en Frankfurt (no Zúrich), acceso a Oeschinensee y reserva separada de franja si aplica; aclarada interrupción de lanzadera de ibis Ginebra entre 11:00 y 17:30. Berner Oberland Pass dejó de ofrecer descuento en telecabina Oeschinensee desde 2026; verificar 2027. Sin cambios de fechas, hoteles ni gastos; presupuesto provisional conservado.
+- Commit 9435998. Control estático: 16 jornadas, 14 noches, 12 meses, segmentos consecutivos y opciones/tarifas válidas, presupuesto central MXN 138049.90. No es certificación de disponibilidad. CI anterior 46983416170 superó pruebas editoriales y funcionales, pero la modificación exige repetir CI. No merge hasta aprobación del último commit.
