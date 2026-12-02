@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Rama / PR:** feat/grecia-insular-desarrollo / [#32](https://github.com/JesusRiddle/atlas-viajes/pull/32)  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 09 · Día por día desarrollado editorialmente; auditorías técnicas pendientes.
-**Siguiente acción autónoma:** Auditar etapa 09, comprobar render y CI; después etapa 10 si el usuario indica continuar.
+**Etapa actual:** 09 · Día por día auditado y corregido editorialmente; pruebas técnicas pendientes.
+**Siguiente acción autónoma:** Etapa 10 · Panorama, manteniendo pendientes CI y navegador.
 **Decisión que sí requiere al usuario (si existe):** Ninguna. Calendario candidato, sin compras ni reservas.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Auditoría editorial y técnica de etapa 09.
+**Próxima ejecución autónoma:** Etapa 10 · Panorama.
 
 ## Contrato de trabajo con el usuario
 
@@ -186,3 +186,7 @@ Se conserva calendario, 19 noches, siete alojamientos, destinos y mapa. Se revis
 ## Etapa 09 · Día por día · 2026-12-02
 
 21 jornadas con mañana, tarde, noche, movilidad, tips y encabezados; 19 referencias hoteleras, 19 noches, 7 alojamientos. Se conservan fechas, ruta, transportes y partidas; Paros opcional, Rétino condicionado a custodia, museo de La Canea opcional, 22 septiembre como margen. Horarios de vuelo y gastos diarios pendientes de cotización y etapa 11; no inventados. Descripciones de 10 lugares asociados a jornadas; imágenes y correspondencia con catálogo visual pendientes de etapa 12. Formato de tips y movilidad conforme a guía. Validaciones en memoria aprobadas: 21 días completos, 19 referencias hoteleras, referencias de transporte existentes, cobertura de descripciones, sintaxis de notas. Commit JSON 96d0bcd8a714854499f6c4ded41600a5e8252f40. No se ejecutó CI, navegador ni revisión visual; no certificar auditorías técnicas. No se inicia etapa 10.
+
+## Auditoría de etapa 09 · 2026-12-02
+
+Se corrigen encabezados de movilidad duplicados por ausencia de delimitador en la generación inicial (15 tarjetas ajustadas), referencias a fotografías inexistentes (el renderer accede directamente a places[key] y photos[key]), y se conservan únicamente claves de Atenas existentes; las demás jornadas conservan headerPlaces y programa completo sin galería hasta etapa 12. Se agregan ventanas objetivo coherentes con reservas, mapas y enlaces oficiales ya documentados, custodia antes de check-in, margen de conexión y alternativas de pueblos, museos y excursiones. Sin cambios de fechas, hoteles, transporte estructurado o presupuesto. Validación de JSON releído y catálogo: {"dates":true,"places":true,"hotelNights":true,"format":true,"spendPending":true,"complete":true}. Commit a642e40a001e1021bd1b6e9bbbb53ed07ac60ae2. CI del commit anterior sin ejecuciones recuperadas; navegador no ejecutado. Cierre editorial, no certificación técnica. Etapa 10 no iniciada.
