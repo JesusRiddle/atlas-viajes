@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Rama / PR:** feat/grecia-insular-desarrollo / [#32](https://github.com/JesusRiddle/atlas-viajes/pull/32)  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 00–08 revisadas integralmente; optimizaciones de movilidad aplicadas; auditoría B técnica pendiente.
-**Siguiente acción autónoma:** Comprobar CI y navegador de auditoría B; etapa 09 no iniciada.
+**Etapa actual:** 09 · Día por día desarrollado editorialmente; auditorías técnicas pendientes.
+**Siguiente acción autónoma:** Auditar etapa 09, comprobar render y CI; después etapa 10 si el usuario indica continuar.
 **Decisión que sí requiere al usuario (si existe):** Ninguna. Calendario candidato, sin compras ni reservas.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Verificar auditoría B técnica; etapa 09 no iniciada.
+**Próxima ejecución autónoma:** Auditoría editorial y técnica de etapa 09.
 
 ## Contrato de trabajo con el usuario
 
@@ -182,3 +182,7 @@ Se conservan seis establecimientos y siete estancias por conectividad sin autom�
 ## Auditoría integral de logística 00–08 · 2026-12-02
 
 Se conserva calendario, 19 noches, siete alojamientos, destinos y mapa. Se revisan referencias OASA https://www.oasa.gr/en/tickets/prices-of-products/ (metro sencillo 9 EUR, redondo 16 EUR válido 30 días); GTP https://www.gtp.gr/ferries/naxosport/santoriniport (11 septiembre 2027: rápido 10:35–11:55 vía Ios o 14:00–15:05 directo, convencional no publicado para fecha); https://www.gtp.gr/ferries/santoriniport/crete y https://greekferrytravel.com/santorini-to-rethymnon-ferry (fuentes contradictorias para Rétino, alternativa no incorporada al escenario principal); https://zbordirect.com/en/tools/schedule/HER/RHO (directo documentado, fecha pendiente); https://www.cycladiccruises.gr/en/routes-delos-mykonos (lunes, miércoles y domingo). Se prioriza metro directo a Monastiraki, ferry rápido matutino 11 septiembre, KTEL desde 19:00 si llegada marítima 17:25, billete protegido vía ATH solo si directo no opera. Paros excluida de escenario principal, Delos miércoles única salida compatible con patrón publicado, alternativa meteorológica no garantizada. No se altera la etapa 09, ni se compran servicios. Provisión movilidad 30000 MXN + 742 EUR, alojamiento 2232,5 EUR, subtotal aproximado 93530 MXN sin entradas ni alimentación. La referencia de ferris aumenta para no presupuestar un convencional sin horario publicado. Ahorro potencial 37,2 EUR si se publica opción convencional adecuada; no garantizado. Validación cruzada de datos releídos: {"mapExperience":true,"routeMap":true,"hotelExpenses":true,"lodging":true,"transportContinuity":true,"transportCount":true,"dates":true,"unpriced":true,"noStage09":true}. Commit JSON 05ece90ebff238122772140269dc488ad13470c9. CI y navegador pendientes; no afirmar certificación técnica ni disponibilidad. Sin PR adicional.
+
+## Etapa 09 · Día por día · 2026-12-02
+
+21 jornadas con mañana, tarde, noche, movilidad, tips y encabezados; 19 referencias hoteleras, 19 noches, 7 alojamientos. Se conservan fechas, ruta, transportes y partidas; Paros opcional, Rétino condicionado a custodia, museo de La Canea opcional, 22 septiembre como margen. Horarios de vuelo y gastos diarios pendientes de cotización y etapa 11; no inventados. Descripciones de 10 lugares asociados a jornadas; imágenes y correspondencia con catálogo visual pendientes de etapa 12. Formato de tips y movilidad conforme a guía. Validaciones en memoria aprobadas: 21 días completos, 19 referencias hoteleras, referencias de transporte existentes, cobertura de descripciones, sintaxis de notas. Commit JSON 96d0bcd8a714854499f6c4ded41600a5e8252f40. No se ejecutó CI, navegador ni revisión visual; no certificar auditorías técnicas. No se inicia etapa 10.
