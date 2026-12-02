@@ -312,7 +312,7 @@
       "title": "Nauplia y Palamidi opcional",
       "base": "Nauplia",
       "places": [
-        "nafplio",
+        "nafplio-clasica",
         "bourtzi-nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
@@ -352,7 +352,7 @@
         }
       ],
       "optionalPlaces": [
-        "palamidi"
+        "palamidi-clasica"
       ]
     },
     {
@@ -361,9 +361,9 @@
       "title": "Micenas y tarde en Nauplia",
       "base": "Nauplia",
       "places": [
-        "mycenae",
+        "mycenae-clasica",
         "treasury-atreus",
-        "nafplio"
+        "nafplio-clasica"
       ],
       "am": "Salida matutina con conexión y recogida pactadas; dedicar 2–3 h al recinto, museo y Tesoro de Atreo.",
       "pm": "Regreso a Nauplia, comida y tarde libre en el casco antiguo; Palamidi opcional si no se visitó el día anterior.",
@@ -405,7 +405,7 @@
       "title": "Epidauro y traslado a Kalamata",
       "base": "Kalamata",
       "places": [
-        "epidaurus",
+        "epidaurus-clasica",
         "kalamata"
       ],
       "am": "Dejar equipaje bajo custodia en Agamemnon. Autobús de referencia 10:30 o taxi temprano; dedicar 1.5–2 h al teatro, santuario y museo.",
@@ -658,9 +658,9 @@
       "title": "Gran Meteoro y Varlaam",
       "base": "Kalambaka",
       "places": [
-        "great-meteoron",
+        "great-meteoron-clasica",
         "varlaam",
-        "meteora"
+        "meteora-clasica"
       ],
       "am": "09:00 recogida orientativa; 09:30–11:00 Gran Meteoro; 11:00–11:30 desplazamiento y pausa; 11:30–13:00 Varlaam, sujetos al orden y horario confirmados por el operador.",
       "pm": "13:30–15:00 comida en Kalambaka según regreso del operador; tarde de descanso y miradores cercanos únicamente si están incluidos o hay taxi pactado.",
@@ -699,7 +699,7 @@
       "base": "Kalambaka",
       "places": [
         "st-stephen-meteora",
-        "meteora"
+        "meteora-clasica"
       ],
       "am": "09:00 taxi objetivo a San Esteban; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
       "pm": "Comida y descanso en Kalambaka; recuperar un monasterio pendiente si horarios y transporte lo permiten.",
@@ -3680,14 +3680,8 @@
     "syntagma": "La plaza central de Atenas reúne el Parlamento y la Tumba del Soldado Desconocido, símbolos de la historia moderna griega.",
     "ancient-agora": "El templo de Hefesto y la estoa reconstruida permiten imaginar la vida política, comercial y social de la antigua Atenas.",
     "monastiraki": "Mercados, pequeñas plazas y vistas de la Acrópolis conviven en uno de los barrios comerciales más animados del centro histórico.",
-    "nafplio": "El casco antiguo conserva fachadas neoclásicas, callejuelas y un puerto protegido por fortalezas que recuerdan su pasado veneciano.",
-    "mycenae": "La Puerta de los Leones, tumbas monumentales y murallas ciclópeas revelan el poder de la civilización micénica de la Edad del Bronce.",
-    "epidaurus": "El teatro de notable acústica forma parte del santuario de Asclepio, importante centro de curación y peregrinación de la Antigüedad.",
-    "palamidi": "La fortaleza veneciana domina la bahía de Nauplia desde sus bastiones de piedra y ofrece panorámicas del golfo Argólico.",
     "delphi-museum": "El auriga de bronce, las esfinges y las ofrendas conservadas ilustran la riqueza artística y religiosa del santuario de Apolo.",
-    "great-meteoron": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia.",
     "varlaam": "El monasterio corona un peñasco y alberga frescos, arquitectura monástica y vistas amplias de las formaciones rocosas vecinas.",
-    "meteora": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
     "st-stephen-meteora": "Este monasterio activo destaca por sus iglesias y panorámicas de Kalambaka desde una plataforma rocosa conectada mediante un puente.",
     "lycabettus": "La colina ofrece una vista elevada de la Acrópolis, la extensión urbana de Atenas y el horizonte del golfo Sarónico.",
     "ancient-messene": "El estadio monumental, sus graderíos y columnatas conservan la escala de una extensa ciudad antigua al pie del monte Itome.",
@@ -3701,7 +3695,13 @@
     "bourtzi-nafplio": "La fortaleza marítima de origen veneciano protege la entrada del puerto y ofrece una estampa característica de Nauplia desde el paseo costero.",
     "messene-theatre": "El graderío semicircular y los restos del edificio escénico revelan la importancia de las representaciones públicas en la antigua ciudad.",
     "olympia-stadium": "La pista de tierra y sus taludes naturales conservan el escenario donde se disputaban las carreras de los antiguos Juegos Olímpicos.",
-    "delphi-apollo": "La vía sagrada asciende entre tesoros y monumentos hacia el santuario de Apolo, antiguo centro religioso y oracular del mundo griego."
+    "delphi-apollo": "La vía sagrada asciende entre tesoros y monumentos hacia el santuario de Apolo, antiguo centro religioso y oracular del mundo griego.",
+    "nafplio-clasica": "El casco antiguo conserva fachadas neoclásicas, callejuelas y un puerto protegido por fortalezas que recuerdan su pasado veneciano.",
+    "mycenae-clasica": "La Puerta de los Leones, tumbas monumentales y murallas ciclópeas revelan el poder de la civilización micénica de la Edad del Bronce.",
+    "epidaurus-clasica": "El teatro de notable acústica forma parte del santuario de Asclepio, importante centro de curación y peregrinación de la Antigüedad.",
+    "meteora-clasica": "Grandes pilares de arenisca se elevan sobre la llanura de Tesalia y sostienen monasterios históricos en un paisaje singular.",
+    "palamidi-clasica": "La fortaleza veneciana domina la bahía de Nauplia desde sus bastiones de piedra y ofrece panorámicas del golfo Argólico.",
+    "great-meteoron-clasica": "El mayor monasterio de Meteora conserva iglesias, patios y colecciones históricas sobre una de las impresionantes columnas de roca de Tesalia."
   },
   "profile": {
     "pace": "Moderado–activo",
@@ -3760,6 +3760,6 @@
     "bourtzi-nafplio",
     "ancient-messene",
     "delphi-apollo",
-    "meteora"
+    "meteora-clasica"
   ]
 }
