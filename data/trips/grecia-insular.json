@@ -5,11 +5,11 @@
   "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Paros queda como excursión opcional, supeditada al margen marítimo. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
   "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
   "seasonality": {
-    "summary": "Referencia provisional Naxos; máximas y mínimas medias diarias redondeadas, normales HNMS 1955–2010 reproducidas en https://mygreece.online/weather (consulta 2026-12-02). Contraste regional mensual documentado en bitácora. Atenas presenta mayor calor estival; Creta y Rodas conservan temperaturas suaves en otoño. Finales de mayo/principios de junio y septiembre son ventanas prioritarias; octubre condicionado por reducción de servicios. Meltemi máximo habitual en julio–agosto, posible también en septiembre; reservar márgenes marítimos. Horas de luz aproximadas a mediados de mes, no horas de sol. Recalcular medias por noches al cerrar ruta. Horarios y tarifas objetivo aún no confirmados. La Canea registra inviernos más lluviosos que Heraclión (HNMS 1958–2010); Atenas presenta verano seco (ERA5 1991–2020, serie complementaria de precipitación, no utilizada para ponderar temperaturas). Mayo tardío y junio temprano ofrecen más luz y menor calor que septiembre; septiembre conserva buena operación estacional. No confundir medias con pronósticos.",
+    "summary": "Máximas y mínimas medias diarias aproximadas, ponderadas por las 19 noches del calendario candidato: Atenas 3, Cícladas 8 (Naxos como referencia de Naxos y Santorini), Creta 5 (Heraclión como referencia regional de Heraclión y La Canea), Rodas 3. Normales HNMS 1955–2010 redondeadas, recopilación https://mygreece.online/weather, cotejada 2026-12-02; fuente primaria https://www.emy.gr/en/climatic-data. Son referencias regionales, no pronósticos ni normales específicas de cada hotel. Atenas más calurosa en verano; La Canea más lluviosa en invierno. Finales de mayo, principios de junio y septiembre favorables; octubre condicionado por lluvia y reducción de frecuencias. Meltemi especialmente julio–agosto, posible también en septiembre. Horas de luz aproximadas a mitad de mes. Recalcular si cambian noches. Operación estacional: https://discovercyclades.gr/en/best-time-to-visit; horarios objetivo pendientes.",
     "months": {
       "10": {
         "status": "conditional",
-        "description": "22 °C / 17 °C. Unas 11 h de luz; Creta y Rodas templadas, más lluvia y reducción de frecuencias en Cícladas."
+        "description": "23 °C / 17 °C. Unas 11 h de luz; Creta y Rodas templadas, más lluvia y reducción de frecuencias en Cícladas."
       },
       "11": {
         "status": "avoid",
@@ -21,7 +21,7 @@
       },
       "01": {
         "status": "avoid",
-        "description": "14 °C / 10 °C. Invierno lluvioso y ventoso, unas 10 h de luz; ferris básicos y pocas excursiones."
+        "description": "14 °C / 9 °C. Invierno lluvioso y ventoso, unas 10 h de luz; ferris básicos y pocas excursiones."
       },
       "02": {
         "status": "avoid",
@@ -33,27 +33,27 @@
       },
       "04": {
         "status": "conditional",
-        "description": "19 °C / 13 °C. Clima suave, unas 13 h de luz; comprobar servicios de primavera y Semana Santa ortodoxa."
+        "description": "20 °C / 13 °C. Clima suave, unas 13 h de luz; comprobar servicios de primavera y Semana Santa ortodoxa."
       },
       "05": {
         "status": "recommended",
-        "description": "22 °C / 16 °C. Especialmente favorable a finales de mes: unas 14 h de luz, menor calor y afluencia; confirmar excursiones a Delos."
+        "description": "23 °C / 16 °C. Especialmente favorable a finales de mes: unas 14 h de luz, menor calor y afluencia; confirmar excursiones a Delos."
       },
       "06": {
         "status": "recommended",
-        "description": "26 °C / 20 °C. Unas 15 h de luz, servicios amplios; preferir principios de mes por calor y viento."
+        "description": "27 °C / 20 °C. Unas 15 h de luz, servicios amplios; preferir principios de mes por calor y viento."
       },
       "07": {
         "status": "conditional",
-        "description": "27 °C / 22 °C. Calor intenso en Atenas y Rodas, unas 14.5 h de luz, meltemi y alta ocupación."
+        "description": "29 °C / 22 °C. Calor intenso en Atenas y Rodas, unas 14.5 h de luz, meltemi y alta ocupación."
       },
       "08": {
         "status": "avoid",
-        "description": "27 °C / 22 °C. Máxima afluencia y precios, unas 13.5 h de luz; meltemi y calor penalizan las visitas."
+        "description": "29 °C / 22 °C. Máxima afluencia y precios, unas 13.5 h de luz; meltemi y calor penalizan las visitas."
       },
       "09": {
         "status": "recommended",
-        "description": "25 °C / 20 °C. Unas 12.5 h de luz, servicios amplios y calor decreciente; aún puede soplar el meltemi."
+        "description": "26 °C / 20 °C. Unas 12.5 h de luz, servicios amplios y calor decreciente; aún puede soplar el meltemi."
       }
     }
   },
