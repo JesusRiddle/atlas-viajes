@@ -1910,7 +1910,8 @@ footer.atlas-footer a:hover,footer.atlas-footer a:focus-visible{text-decoration:
 /* Home móvil: margen lateral discreto sin alterar las tarjetas ni la tabla. */
 @media(max-width:680px){
   #viajes.wrap,
-  .home-comparison.wrap{padding-left:12px;padding-right:12px}
+  .home-comparison.wrap,
+  .explore-home-teaser.wrap{padding-left:12px;padding-right:12px}
 }
 
 /* Home hero editorial: información esencial y fotografía sin títulos repetidos. */
@@ -2360,7 +2361,7 @@ footer.atlas-footer a:hover,footer.atlas-footer a:focus-visible{text-decoration:
 
 
 /* Destinos por explorar: archivo independiente de itinerarios fechados. */
-.explore-home-teaser{margin-top:38px;padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:28px}
+.explore-home-teaser{margin-top:38px;padding-top:32px;padding-bottom:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:28px}
 .explore-home-teaser h2{margin:5px 0 12px}.explore-home-teaser p:last-child{color:var(--muted);max-width:570px;font-size:15px}
 .explore-home-link{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-weight:700;text-decoration:none;border:1px solid var(--line);padding:14px 18px;border-radius:6px;white-space:nowrap}
 .explore-home-link:hover,.explore-home-link:focus-visible{border-color:var(--ink);background:var(--pale)}
