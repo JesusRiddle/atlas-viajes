@@ -6,9 +6,9 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **JSON:** `data/trips/grecia-clasica.json`  
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
-**Última actualización:** 2026-12-01  
-**Etapa actual:** 12 · CI aprobado; inspección fotográfica y optimización pendientes de cierre
-**Siguiente acción autónoma:** Comprobar CI del nuevo lote y revisar carga visual de las galerías y portada; no iniciar 13.
+**Última actualización:** 2026-12-02  
+**Etapa actual:** 13 · Auditoría integral y entrega
+**Siguiente acción autónoma:** Auditoría D, conciliación final y revisión del PR; propietario revisa fotografías manualmente.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -27,7 +27,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [x] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [x] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
-- [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
+- [x] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
 - [ ] **13 · Auditoría integral y entrega.** **Auditoría D:** nueve secciones en **orden visual**, datos, enlaces oficiales, mapa, fotografías, presupuesto, escenarios, rutas, noches, viaje aislado, comparación y portada; Node/JSON/JS y navegador Desktop/Mobile cuando disponible; reparar fallas, documentar pendientes y abrir PR. **Jamás hacer merge, compras o borrados sin aprobación.**
 
 ## Orden visual inmutable (independiente del orden de llenado)
@@ -63,11 +63,12 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | 04–08 (Auditoría B) | Verificado | CI 46818344413 y conciliación transversal | Disponibilidad, precios y condiciones de servicios 2027 pendientes de confirmación |
 | 09–10 | Verificado | CI 46818344413 | Horarios, disponibilidad y requisitos de entrada a reconfirmar antes de viajar; fotografías nuevas en 12 |
 | 11 (Auditoría C) | Verificado | CI 46818344413 | 27 opciones conciliadas; precios y horarios futuros por confirmar |
-| 12–13 (Auditoría D) | Pendiente | — | — |
+| 12 | Verificado estructuralmente | CI 46921578315; 29 referencias y seis diapositivas | Inspección de carga real y preferencias visuales a cargo del propietario |
+| 13 (Auditoría D) | En curso | CI 46921578315 | Conciliación final y revisión del PR |
 
 **Última auditoría:** A/B/C · ruta definitiva 00–11, CI 46818344413 aprobado.
 **Pendientes externos no bloqueantes:** Cotizaciones y disponibilidad de vuelos, traslados, entradas y hoteles para fechas exactas; condiciones de cancelación por tarifa, Place IDs y revisión visual humana; contraste climático homogéneo de década reciente no disponible.
-**Próxima ejecución autónoma:** Etapa 12 con autorización.
+**Próxima ejecución autónoma:** Etapa 13; inspección fotográfica manual delegada al propietario.
 
 ## Contrato de trabajo con el usuario
 
@@ -321,3 +322,7 @@ CI #1070 aprobado para 454ea02. Propietario confirma reutilización de fotos loc
 ## Etapa 12 · Optimización fotográfica final · 2026-12-02
 
 CI #1072 y #1073 aprobados para fff1014. Commits a593f57 y 115c396: seis miniaturas externas de las mismas fotografías originales (Nauplia 960 px, Micenas 960, Epidauro 960, Meteora 1280, Palamidi 960 y Gran Meteoro 960). Las seis URLs directas se abrieron como imágenes y se inspeccionaron visualmente en color; Delfos también se volvió a abrir y verificar. Se conservan autores/licencias originales y fichas locales compartidas sin alteración. 29 referencias diarias únicas, todas con fotografía y descripción; portada y rotación actualizadas. No se descargan archivos nuevos al repositorio. CI del nuevo lote y comprobación del renderizado de navegador pendientes; no se declara inspección visual del sitio real ni cierre definitivo todavía. No merge.
+
+## Cierre de etapa 12 · 2026-12-02
+
+CI #1075 (46921578315), job 143604169190, aprobado en sintaxis, JSON, alcance, editorial, funcional y Chromium escritorio/móvil. 29 referencias con foto y descripción, seis diapositivas, portada y módulo existentes. El propietario asume la inspección manual y los cambios de preferencias fotográficas. La carga real externa no queda certificada por las pruebas con imágenes simuladas; pendiente explícito de revisión manual, no bloquea avanzar a 13 por instrucción del propietario. 13/14 etapas implementadas. No merge.
