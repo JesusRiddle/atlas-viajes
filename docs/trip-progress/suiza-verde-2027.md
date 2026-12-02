@@ -178,3 +178,10 @@
 **Candidatos por ciudad:** Zúrich Marta/Bristol/Fred; Lucerna Alpha/Waldstätterhof/Central; Grindelwald Tschuggen/Bernerhof/Alpenblick; Zermatt Alphubel/Sarazena/Metropol; Ginebra ibis Genève Aéroport/Nash/ibis budget. Ninguno reservado ni cotizado en todas las fechas. Grindelwald es la prioridad económica por sus seis noches.
 
 **Control de calidad parcial:** JSON con 16 fechas consecutivas y 14 noches, sin importes inventados. No se ejecutó CI ni revisión visual en este cambio; no habilita merge.
+
+
+## Refinamiento de ruta y gastronomía · 2026-12-02 · PR #35
+- Berna el 16 junio desde Lucerna; Titlis queda como alternativa excluida del escenario principal. Ginebra el 26 junio antes del hotel de aeropuerto; omitir paseo si llegada tardía o equipaje sin custodia. Fechas, 14 noches, cinco hoteles y vuelos sin cambios; conservar respaldo de Gornergrat el 25 y seis noches en Grindelwald.
+- Guía y checklist: nombre original + explicación breve de cada recomendación gastronómica. Aplicada a Suiza verde; migración de otros viajes modernos pendiente de lote autorizado.
+- Provisiones: transporte regular CHF 710, actividades principales CHF 352, total calculado 138049.90 MXN, rango 118000–157000 MXN. Aumento de 2 CHF (44.16 MXN) netos como estimación; tarifas y comparativa de pases aún por cotizar. No se ha comprado ni reservado nada.
+- Fotos de Berna y Ginebra añadidas con licencias CC BY-SA; ambas miniaturas abiertas y verificadas fuera del navegador Atlas. Validación del motor real de transporte y presupuesto sin errores ni partidas pendientes no opcionales. Pendientes CI del PR y revisión DOM/visual Desktop/Mobile, cotizaciones de transporte y consigna. No merge.
