@@ -324,7 +324,7 @@
       "spend": null,
       "note": null,
       "transportRefs": [
-        "meteora-local"
+        "meteora-day1"
       ]
     },
     {
@@ -340,7 +340,7 @@
       "spend": null,
       "note": null,
       "transportRefs": [
-        "meteora-local"
+        "meteora-day2"
       ]
     },
     {
@@ -1007,7 +1007,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta."
+          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel."
         },
         {
           "id": "B",
@@ -1020,7 +1020,7 @@
               "segments": [
                 {
                   "from": "ATH",
-                  "to": "Atenas centro",
+                  "to": "Syntagma",
                   "operator": "OASA",
                   "service": "X95",
                   "departure": null,
@@ -1052,7 +1052,18 @@
         }
       ],
       "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "Athens International Airport arrivals",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20arrivals%2C%20Greece"
+        },
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "sounion",
@@ -1189,15 +1200,23 @@
                   "from": "Istmo de Corinto",
                   "to": "Corinto arqueológico",
                   "operator": "Taxi local",
-                  "service": "Ida y vuelta al istmo",
+                  "service": "Visita y custodia pactada",
                   "departure": null,
                   "arrival": null
                 },
                 {
                   "from": "Corinto arqueológico",
+                  "to": "Istmo de Corinto",
+                  "operator": "Taxi local",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Istmo de Corinto",
                   "to": "Nauplia",
-                  "operator": "Taxi / KTEL",
-                  "service": "Enlace a confirmar",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús",
                   "departure": null,
                   "arrival": null
                 }
@@ -1231,7 +1250,26 @@
         }
       ],
       "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Kifissos Athens",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kifissos%20Athens%2C%20Greece"
+        },
+        {
+          "name": "Isthmos Corinth KTEL bus stop",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Isthmos%20Corinth%20KTEL%20bus%20stop%2C%20Greece"
+        },
+        {
+          "name": "Ancient Corinth archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Corinth%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "name": "KTEL Nafplio bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "mycenae",
@@ -1282,7 +1320,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo."
+          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar."
         },
         {
           "id": "B",
@@ -1353,10 +1391,29 @@
         {
           "label": "KTEL Argolidas · tarifas",
           "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+        },
+        {
+          "label": "Referencia de traslado local",
+          "url": "https://www.ippoliti.gr/nafplio-transfers/"
         }
       ],
       "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Nafplio bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Fichti road junction",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fichti%20road%20junction%2C%20Greece"
+        },
+        {
+          "name": "Mycenae archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mycenae%20archaeological%20site%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "epidaurus",
@@ -1407,7 +1464,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi."
+          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar."
         },
         {
           "id": "B",
@@ -1462,10 +1519,25 @@
         {
           "label": "KTEL · Epidauro",
           "url": "https://www.ktelargolida.gr/en/archaea-epidavros/"
+        },
+        {
+          "label": "Referencia de traslado local",
+          "url": "https://www.ippoliti.gr/nafplio-transfers/"
         }
       ],
       "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Nafplio bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Nafplio%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Asklepieion Epidaurus archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asklepieion%20Epidaurus%20archaeological%20site%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "nafplio-sparta",
@@ -1515,7 +1587,7 @@
         },
         {
           "id": "B",
-          "provider": "KTEL regional",
+          "provider": "Taxi + KTEL Lakonias",
           "status": "planning",
           "selectedFare": "pending",
           "journeys": [
@@ -1525,8 +1597,8 @@
                 {
                   "from": "Nauplia",
                   "to": "Trípoli",
-                  "operator": "KTEL Argolidas",
-                  "service": "Autobús",
+                  "operator": "Taxi contratado",
+                  "service": "Primer tramo",
                   "departure": null,
                   "arrival": null
                 },
@@ -1534,15 +1606,23 @@
                   "from": "Trípoli",
                   "to": "Esparta",
                   "operator": "KTEL Lakonias",
-                  "service": "Enlace",
+                  "service": "Autobús si hay enlace",
                   "departure": null,
                   "arrival": null
                 },
                 {
                   "from": "Esparta",
                   "to": "Mistrá",
-                  "operator": "Taxi local",
-                  "service": "Visita y regreso a Esparta",
+                  "operator": "Taxi autorizado",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Mistrá",
+                  "to": "Esparta",
+                  "operator": "Taxi autorizado",
+                  "service": "Regreso pactado",
                   "departure": null,
                   "arrival": null
                 }
@@ -1558,7 +1638,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Solo si hay conexiones del sábado y margen para visita."
+          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo."
         }
       ],
       "links": [
@@ -1569,10 +1649,29 @@
         {
           "label": "KTEL Argolidas",
           "url": "https://www.ktelargolida.gr/en/"
+        },
+        {
+          "label": "Horario oficial Nauplia–Trípoli",
+          "url": "https://www.ktelargolida.gr/en/tripoli/"
         }
       ],
       "ticketGuide": "Confirmar tarifa total, recogida, espera durante visita, acceso superior/inferior y equipaje.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "KTEL Tripoli bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Tripoli%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Mystras archaeological site",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mystras%20archaeological%20site%2C%20Greece"
+        },
+        {
+          "name": "KTEL Sparta bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Sparta%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "sparta-olympia",
@@ -1718,7 +1817,26 @@
           "url": "https://daytrip.com/en/transfers/olympia-gr/delphi-gr"
         }
       ],
-      "ticketGuide": "Comprar por operador solo después de verificar todos los enlaces; confirmar equipaje y cambios."
+      "ticketGuide": "Comprar por operador solo después de verificar todos los enlaces; confirmar equipaje y cambios.",
+      "boardingLocations": [
+        {
+          "name": "Ancient Olympia bus stop",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ancient%20Olympia%20bus%20stop%2C%20Greece"
+        },
+        {
+          "name": "KTEL Pyrgos bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Pyrgos%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Fokidas Patras bus stop",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Fokidas%20Patras%20bus%20stop%2C%20Greece"
+        },
+        {
+          "name": "Delphi bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Delphi%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "delphi-kalambaka",
@@ -1821,12 +1939,31 @@
         }
       ],
       "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "Delphi bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Delphi%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Lamia bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Lamia%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Trikala bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Trikala%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "KTEL Kalambaka bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20bus%20station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
-      "id": "meteora-local",
+      "id": "meteora-day1",
       "type": "bus",
-      "title": "Kalambaka → monasterios de Meteora",
+      "title": "Kalambaka ↔ Gran Meteoro y Varlaam",
       "selectedOption": "A",
       "options": [
         {
@@ -1863,35 +2000,6 @@
                   "arrival": null
                 }
               ]
-            },
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Kalambaka",
-                  "to": "San Esteban",
-                  "operator": "Taxi autorizado",
-                  "service": "27 mayo · ida",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "San Esteban",
-                  "to": "Kastraki",
-                  "operator": "Taxi autorizado",
-                  "service": "Traslado por confirmar",
-                  "departure": null,
-                  "arrival": null
-                },
-                {
-                  "from": "Kastraki",
-                  "to": "Kalambaka",
-                  "operator": "Taxi / autobús local",
-                  "service": "Regreso",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
             }
           ],
           "fares": [
@@ -1903,7 +2011,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "26 mayo; confirmar monasterios incluidos, escalones y recogida. San Esteban el 27 en taxi o autobús según servicio."
+          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto."
         },
         {
           "id": "B",
@@ -1964,7 +2072,126 @@
           "url": "https://meteoratrip.com/"
         }
       ],
-      "ticketGuide": "Confirmar si excursión incluye transporte entre monasterios; entradas se pagan aparte salvo inclusión expresa."
+      "ticketGuide": "Confirmar si excursión incluye transporte entre monasterios; entradas se pagan aparte salvo inclusión expresa.",
+      "day": 13
+    },
+    {
+      "id": "meteora-day2",
+      "type": "bus",
+      "title": "Kalambaka → San Esteban → Kastraki → Kalambaka",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi local",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "San Esteban",
+                  "operator": "Taxi autorizado",
+                  "service": "27 mayo · ida",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "San Esteban",
+                  "to": "Kastraki",
+                  "operator": "Taxi autorizado",
+                  "service": "Traslado por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Kastraki",
+                  "to": "Kalambaka",
+                  "operator": "Taxi / autobús local",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente."
+        },
+        {
+          "id": "B",
+          "provider": "Taxi + autobús local",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "San Esteban",
+                  "operator": "Taxi autorizado",
+                  "service": "Ida",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "San Esteban",
+                  "to": "Kastraki",
+                  "operator": "Taxi autorizado",
+                  "service": "Traslado",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Kastraki",
+                  "to": "Kalambaka",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús local si disponible",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Trikalon · tarifas",
+          "url": "https://ktel-trikala.gr/en/informations/ticket-prices/"
+        },
+        {
+          "label": "KTEL · horarios de verano",
+          "url": "https://ktel-trikala.gr/en/summer-itineraries/"
+        },
+        {
+          "label": "Meteora Trip",
+          "url": "https://meteoratrip.com/"
+        }
+      ],
+      "ticketGuide": "Pactar recogida y regreso; pagar solo el transporte realmente utilizado, entradas aparte.",
+      "day": 14
     },
     {
       "id": "kalambaka-athens",
@@ -2050,6 +2277,37 @@
             }
           ],
           "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas."
+        },
+        {
+          "id": "C",
+          "provider": "KTEL Trikalon · servicio directo",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "Atenas",
+                  "operator": "KTEL Trikalon",
+                  "service": "Directo si opera",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde."
         }
       ],
       "links": [
@@ -2060,9 +2318,28 @@
         {
           "label": "KTEL Trikalon",
           "url": "https://ktel-trikala.gr/en/"
+        },
+        {
+          "label": "Servicio directo oficial",
+          "url": "https://ktel-trikala.gr/meteora/"
         }
       ],
-      "ticketGuide": "Comprar trayecto completo si disponible; confirmar transbordo, equipaje y terminal de llegada."
+      "ticketGuide": "Comprar trayecto completo si disponible; confirmar transbordo, equipaje y terminal de llegada.",
+      "boardingLocations": [
+        {
+          "name": "KTEL Kalambaka K Oikonomou Averof",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Kalambaka%20K%20Oikonomou%20Averof%2C%20Greece"
+        },
+        {
+          "name": "KTEL Trikala bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Trikala%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Liosion bus station Athens",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Liosion%20bus%20station%20Athens%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     },
     {
       "id": "airport-return",
@@ -2100,7 +2377,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen."
+          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel."
         },
         {
           "id": "B",
@@ -2112,7 +2389,7 @@
               "direction": "oneway",
               "segments": [
                 {
-                  "from": "Atenas centro",
+                  "from": "Syntagma",
                   "to": "ATH",
                   "operator": "OASA",
                   "service": "X95",
@@ -2145,7 +2422,18 @@
         }
       ],
       "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible.",
-      "previewType": "transfer"
+      "previewType": "transfer",
+      "boardingLocations": [
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Athens International Airport departures",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20departures%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     }
   ],
   "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR; 24 h 4.10 EUR; aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
