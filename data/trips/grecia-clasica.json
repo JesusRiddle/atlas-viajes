@@ -323,7 +323,7 @@
       "night": "Paseo por el puerto y plaza Syntagma de Nauplia; cena junto al casco antiguo.",
       "mobility": "• *Atenas → Nauplia:* Contratar conductor con ambas paradas, custodia de equipaje y espera pactadas. Alternativa KTEL vía Istmo y taxi únicamente con enlaces y custodia confirmados.",
       "spend": null,
-      "note": "• *Margen:* No confundir canal con Corinto arqueológico; confirmar duración y última admisión. Si hay retraso, reducir paseo nocturno, no la visita principal.",
+      "note": "• *Margen:* No confundir canal con Corinto arqueológico; confirmar duración y última admisión. Si hay retraso, reducir paseo nocturno, no la visita principal.\n• *Excursión compartida:* Consultar Ammon Express para terminar en Nauplia con maleta, sin volver a Atenas; confirmar visita al canal además de Corinto arqueológico. No contratar sin autorización expresa del operador.",
       "transportRefs": [
         "athens-nafplio"
       ],
@@ -357,6 +357,10 @@
         {
           "label": "Mapa: Agamemnon Hotel",
           "url": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Akti%20Miaouli%203%20Nafplio%20Greece"
+        },
+        {
+          "label": "Ammon Express · excursión Corinto y Nauplia",
+          "url": "https://www.ammonexpress.gr/tours/athens/ancient-corinth-nafplio/"
         }
       ]
     },
@@ -452,7 +456,7 @@
       "night": "Cena y descanso; acordar recogida temprana hacia Olimpia.",
       "mobility": "• *Nauplia → Mistrá → Esparta:* Contratar conductor con espera y recogida en puerta inferior pactadas; equipaje custodiado. Alternativa vía Trípoli solo con taxi inicial y enlaces comprobados.",
       "spend": null,
-      "note": "• *Desnivel:* Empezar por acceso superior solo si es seguro; reducir recorrido a sectores accesibles si hay calor o cansancio. No contar con bus Nauplia–Trípoli el sábado sin verificación.\n• *Accesos:* El recinto tiene horario estival de referencia 08:00–20:00; acordar ambas puertas con el conductor antes de salir. No dar por garantizada la apertura de todos los edificios.",
+      "note": "• *Desnivel:* Empezar por acceso superior solo si es seguro; reducir recorrido a sectores accesibles si hay calor o cansancio. No contar con bus Nauplia–Trípoli el sábado sin verificación.\n• *Accesos:* El recinto tiene horario estival de referencia 08:00–20:00; acordar ambas puertas con el conductor antes de salir. No dar por garantizada la apertura de todos los edificios.\n• *Autobús:* El horario oficial consultado no ofrece Nauplia–Trípoli los sábados; no seleccionar alternativa sin taxi inicial, enlaces y visita a Mistrá confirmados.",
       "transportRefs": [
         "nafplio-sparta"
       ],
@@ -491,7 +495,7 @@
       "night": "Registro si quedó pendiente, cena y descanso en Olimpia.",
       "mobility": "• *Esparta → Olimpia:* Contratar conductor, con recogida temprana y pausa. Desde Kronio al recinto, caminar o taxi según energía.",
       "spend": null,
-      "note": "• *Entrada:* Comprobar inclusiones de museos; no duplicar billete. En caso de retraso, priorizar sitio y museo arqueológico sobre museos adicionales.\n• *Horario:* Recinto y museo tienen referencia estival hasta las 20:00. El museo de historia de los Juegos es adicional dentro de la entrada conjunta vigente; solo si queda tiempo y energía.",
+      "note": "• *Entrada:* Comprobar inclusiones de museos; no duplicar billete. En caso de retraso, priorizar sitio y museo arqueológico sobre museos adicionales.\n• *Horario:* Recinto y museo tienen referencia estival hasta las 20:00. El museo de historia de los Juegos es adicional dentro de la entrada conjunta vigente; solo si queda tiempo y energía.\n• *Alternativa descartada:* El autobús dominical Esparta–Kalamata sale a las 16:30 según horario oficial consultado; continuar vía Pyrgos impediría visitar Olimpia ese día. Comparar dos conductores profesionales, no alquiler.",
       "transportRefs": [
         "sparta-olympia"
       ],
@@ -508,6 +512,14 @@
         {
           "label": "Mapa: Recinto de Olimpia",
           "url": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Olympia%20Greece"
+        },
+        {
+          "label": "Daytrip · cotizar Esparta–Olimpia",
+          "url": "https://daytrip.com/en/transfers/sparta-gr/olympia-gr"
+        },
+        {
+          "label": "KTEL · horarios Esparta–Kalamata",
+          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
         }
       ]
     },
@@ -1705,9 +1717,13 @@
         {
           "label": "Landlife Travel",
           "url": "https://landlifetravel.com/"
+        },
+        {
+          "label": "Ammon Express · excursión colectiva (consultar fin en Nauplia)",
+          "url": "https://www.ammonexpress.gr/tours/athens/ancient-corinth-nafplio/"
         }
       ],
-      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo.",
+      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo. Consultar Ammon Express: excursión colectiva con dos horas en Corinto y visita a Nauplia, normalmente redonda; solicitar desembarque definitivo, custodia de maleta y parada en canal. No es un traslado confirmado ni se incluye en la suma hasta conocer condiciones y tarifa.",
       "previewType": "transfer",
       "boardingLocations": [
         {
@@ -2173,7 +2189,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR; supuesto de planeación, no cotización."
+          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR; supuesto de planeación, no cotización. Verificado horario oficial 01/12/2026: sábado sin servicio Nauplia ni Argos–Trípoli. Si se cotiza taxi inicial, incluir enlace a Esparta y taxi local a ambas puertas de Mistrá, además de custodia de maleta; los 125 EUR son una provisión sin verificar."
         }
       ],
       "links": [
@@ -2254,9 +2270,17 @@
         {
           "label": "Landlife Travel · traslados",
           "url": "https://landlifetravel.com/tour-type/transfers/"
+        },
+        {
+          "label": "Daytrip · traslado privado alternativo",
+          "url": "https://daytrip.com/en/transfers/sparta-gr/olympia-gr"
+        },
+        {
+          "label": "KTEL Messinias · horario Esparta–Kalamata",
+          "url": "https://www.ktelmessinias.gr/en/routes/sparti-2/"
         }
       ],
-      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados.",
+      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados. La conexión por autobuses vía Kalamata y Pyrgos no preserva el itinerario del domingo: el horario oficial consultado sale de Esparta a las 16:30. Comparar cotización privada Daytrip y Landlife; no alquilar coche.",
       "previewType": "transfer"
     },
     {
