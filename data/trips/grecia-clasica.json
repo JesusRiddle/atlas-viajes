@@ -49,11 +49,11 @@
       },
       "08": {
         "status": "avoid",
-        "description": "32 °C / 21 °C. Calor intenso, mayor presión turística y riesgo de incendios; el Gran Meteoro anuncia cierre del 5 al 7."
+        "description": "32 °C / 21 °C. Calor intenso, más visitantes y riesgo de incendios; el Gran Meteoro anuncia cierre del 5 al 7."
       },
       "09": {
         "status": "recommended",
-        "description": "27 °C / 17 °C. Buena alternativa en la segunda mitad: días más cortos, calor residual y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
+        "description": "27 °C / 17 °C. Buena alternativa en la segunda mitad: días más cortos, temperaturas todavía cálidas y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
       }
     }
   },
@@ -127,9 +127,9 @@
       "title": "Salida desde Ciudad de México",
       "base": "En vuelo",
       "places": [],
-      "am": "Revisar pasaporte, documentos de entrada vigentes y franquicia real de cabina; hacer check-in cuando se habilite.",
-      "pm": "15:00–16:15 como objetivo de llegada al AICM para la salida candidata de las 19:15; dejar margen adicional desde casa según tráfico.",
-      "night": "19:15 salida candidata MEX–CDG; cena y descanso a bordo, llegada al día siguiente.",
+      "am": "Revisar pasaporte, documentos de entrada vigentes y equipaje de mano incluido en la tarifa; hacer check-in cuando se habilite.",
+      "pm": "15:00–16:15 como objetivo de llegada al AICM para la salida propuesta de las 19:15; dejar margen adicional desde casa según tráfico.",
+      "night": "19:15 salida propuesta MEX–CDG; cena y descanso a bordo, llegada al día siguiente.",
       "mobility": "• *AICM:* Confirmar terminal en el billete y llegar al menos tres horas antes del vuelo.",
       "spend": null,
       "note": "• *Billete:* Los horarios Air France son referencias estacionales, no reservas. Si cambia el vuelo, recalcular llegada y noche inicial.",
@@ -154,9 +154,9 @@
       "base": "Atenas",
       "places": [],
       "am": "En vuelo; descansar y ajustar el reloj a la hora local europea.",
-      "pm": "14:10 llegada candidata a CDG; escala de referencia de 4 h 35 min, control de entrada Schengen y traslado entre puertas según señalización. 18:45 salida candidata a Atenas.",
-      "night": "23:00 llegada candidata a ATH; recoger equipaje si corresponde, taxi oficial y registro nocturno en Attalos Hotel. Posible llegada al alojamiento después de medianoche; dormir sin visitas.",
-      "mobility": "• *CDG:* Contratar conexión protegida en un único billete.\n• *ATH → alojamiento:* Taxi autorizado; X95 como alternativa nocturna si conviene. Reservar margen para desembarque y trayecto.",
+      "pm": "14:10 llegada prevista según el horario de referencia a CDG; escala de referencia de 4 h 35 min, control de entrada Schengen y traslado entre puertas según señalización. 18:45 salida propuesta a Atenas.",
+      "night": "23:00 llegada prevista según el horario de referencia a ATH; recoger equipaje si corresponde, taxi oficial y registro nocturno en Attalos Hotel. Posible llegada al alojamiento después de medianoche; dormir sin visitas.",
+      "mobility": "• *CDG:* Contratar todos los vuelos en un solo boleto, con protección ante conexiones perdidas por retrasos.\n• *ATH → alojamiento:* Taxi autorizado; X95 como alternativa nocturna si conviene. Reservar margen para desembarque y trayecto.",
       "spend": null,
       "note": "• *Recepción:* Confirmar por escrito llegada después de medianoche con reserva desde el 15. No programar cena ni actividad con hora fija.",
       "transportRefs": [
@@ -202,12 +202,12 @@
         "acropolis-museum",
         "plaka"
       ],
-      "am": "09:00 desayuno sin prisa; llegar al acceso de la Acrópolis hacia las 10:00 para la franja objetivo de las 10:30. Recorrer Partenón, Erecteion y Propileos hasta las 12:45–13:00.",
-      "pm": "13:00–13:45 comida cerca del museo; dejar 15 minutos para llegar y pasar controles. 14:00–16:30 Museo de la Acrópolis, con las cariátides y galería del Partenón. Plaka solo si hay energía.",
+      "am": "09:00 desayuno sin prisa; llegar al acceso de la Acrópolis hacia las 10:00 para la horario propuesto de las 10:30. Recorrer Partenón, Erecteion y Propileos hasta las 12:45–13:00.",
+      "pm": "13:00–13:45 comida cerca del museo; dejar 15 minutos para llegar y pasar controles. 14:00–16:30 Museo de la Acrópolis, con las cariátides y galería del Partenón. Plaka solo si no estás cansado.",
       "night": "18:00–20:00 cena temprana y descanso en Attalos.",
       "mobility": "• *Alojamiento → Acrópolis:* Metro o taxi hasta el acceso elegido; caminar solo el tramo necesario. Museo y Plaka a pie, taxi de vuelta si hay fatiga.",
       "spend": null,
-      "note": "• *Entradas:* Recinto y museo son independientes; confirmar franja y horario dominical.\n• *Ritmo:* Piedra pulida y desniveles; calzado adherente, agua y sombra. Si hay cierre o fatiga, recuperar la visita el 17 o 29.\n• *Contingencia:* Si la llegada nocturna impide descansar, cambiar la franja antes del límite permitido por la entrada o trasladar la visita al 17 o 29; no asumir un cambio gratuito garantizado.",
+      "note": "• *Entradas:* Recinto y museo son independientes; confirmar franja y horario dominical.\n• *Ritmo:* Piedra pulida y desniveles; calzado con suela antideslizante, agua y sombra. Si hay cierre o fatiga, realizar la visita pendiente el 17 o 29.\n• *Contingencia:* Si la llegada nocturna impide descansar, cambiar la franja antes del límite permitido por la entrada o trasladar la visita al 17 o 29; no asumir un cambio gratuito garantizado.",
       "headerPlaces": [
         "Acrópolis",
         "Museo de la Acrópolis",
@@ -239,12 +239,12 @@
         "national-archaeological-athens",
         "syntagma"
       ],
-      "am": "09:30–13:00 Museo Arqueológico Nacional: escultura arcaica y clásica, máscara de Agamenón y piezas de Anticitera; pausa intermedia.",
+      "am": "09:30–13:00 Museo Arqueológico Nacional: escultura arcaica y clásica, máscara de Agamenón y piezas del mecanismo de Anticitera; pausa intermedia.",
       "pm": "13:00–14:30 comida; 15:00–17:00 plaza Syntagma y exterior del Parlamento, con Jardín Nacional si apetece.",
       "night": "Cena en el centro y descanso; preparar la excursión del martes.",
       "mobility": "• *Museo:* Metro hasta Omonia o Victoria y tramo a pie; taxi si se prefiere evitar caminata. Syntagma por metro o taxi.",
       "spend": null,
-      "note": "• *Horario:* El lunes permite visita matutina según el horario estival publicado; verificar 2027. Si se pierde la Acrópolis el domingo, intercambiar prioridades y recuperar museo el 29.",
+      "note": "• *Horario:* El lunes permite visita matutina según el horario estival publicado; verificar 2027. Si se pierde la Acrópolis el domingo, intercambiar prioridades y visitar el museo el 29.",
       "headerPlaces": [
         "Museo Arqueológico Nacional",
         "Syntagma"
@@ -279,9 +279,9 @@
       "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
       "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
       "night": "Regreso con el operador; cena flexible tras la excursión y preparar equipaje para Nauplia.",
-      "mobility": "• *Ágora:* A pie desde Attalos.\n• *Sunión:* Excursión de ida y vuelta; confirmar punto de recogida y regreso, sin depender de transporte espontáneo.",
+      "mobility": "• *Ágora:* A pie desde Attalos.\n• *Sunión:* Excursión de ida y vuelta; confirmar punto de recogida y regreso, sin depender de encontrar transporte de regreso sin haberlo acordado.",
       "spend": null,
-      "note": "• *18 de mayo:* Gratuidad estatal según normativa vigente; obtener entradas en taquilla y prever fila. Confirmar reglas 2027 y exclusión de entrada en el tour.\n• *Plan B:* Priorizar templo de día si el atardecer no encaja; no apurar última admisión.\n• *Recogida:* Confirmar si el operador admite la espera por entradas gratuitas; si no, elegir una excursión diurna compatible con la última admisión.",
+      "note": "• *18 de mayo:* Entrada gratuita a monumentos estatales según normativa vigente; obtener entradas en taquilla y prever fila. Confirmar reglas 2027 y si la excursión incluye la entrada.\n• *Plan B:* Priorizar templo de día si el atardecer no encaja; no apurar última hora de entrada.\n• *Recogida:* Confirmar si el operador admite la espera por entradas gratuitas; si no, elegir una excursión diurna compatible con la última hora de entrada.",
       "transportRefs": [
         "sounion"
       ],
@@ -316,9 +316,9 @@
         "bourtzi-nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
-      "pm": "Comida y paseo por el casco antiguo; Palamidi opcional por carretera si hay tiempo y energía.",
+      "pm": "Comida y paseo por el casco antiguo; Si hay tiempo y energía, visitar la fortaleza de Palamidi tomando un taxi hasta la entrada.",
       "night": "Paseo por el puerto y cena.",
-      "mobility": "• *Atenas → Nauplia:* Autobús directo; traslado urbano a la terminal. Taxi a Palamidi solo si se elige la visita.",
+      "mobility": "• *Atenas → Nauplia:* Autobús directo; llegar a la terminal en taxi o transporte urbano. Taxi a Palamidi solo si se elige la visita.",
       "spend": null,
       "note": "• *Opcional:* Palamidi no forma parte del presupuesto central; evitar la escalera larga.",
       "transportRefs": [
@@ -368,7 +368,7 @@
       "am": "Salida matutina con conexión y recogida pactadas; dedicar 2–3 h al recinto, museo y Tesoro de Atreo.",
       "pm": "Regreso a Nauplia, comida y tarde libre en el casco antiguo; Palamidi opcional si no se visitó el día anterior.",
       "night": "Cena y preparar equipaje.",
-      "mobility": "• *Micenas:* Autobús y taxi con conexión comprobada; respaldo taxi redondo.",
+      "mobility": "• *Micenas:* Autobús y taxi con conexión comprobada; respaldo taxi de ida y vuelta.",
       "spend": null,
       "note": "• *Prioridad:* No sacrificar museo ni Tesoro de Atreo por conexiones. Palamidi opcional, pagar solo una visita.",
       "transportRefs": [
@@ -409,7 +409,7 @@
         "kalamata"
       ],
       "am": "Dejar equipaje bajo custodia en Agamemnon. Autobús de referencia 10:30 o taxi temprano; dedicar 1.5–2 h al teatro, santuario y museo.",
-      "pm": "Regreso pactado antes de las 16:00, comida, recuperación de equipaje y cena temprana. Llegar a la terminal antes de las 19:30 para el autobús directo de referencia del viernes a las 20:00; confirmar la salida antes de contratar.",
+      "pm": "Regreso pactado antes de las 16:00, comida, recogida del equipaje y cena temprana. Llegar a la terminal antes de las 19:30 para el autobús directo de referencia del viernes a las 20:00; confirmar la salida antes de contratar.",
       "night": "Llegada orientativa hacia las 22:00 si se mantiene el servicio; confirmar recepción nocturna en Rex Hotel.",
       "mobility": "• *Epidauro:* Autobús y taxi de vuelta pactado.\n• *Nauplia → Kalamata:* KTEL directo; taxi de estación a hotel si necesario.",
       "spend": null,
@@ -472,8 +472,8 @@
         "messene-theatre",
         "ancient-messene-museum"
       ],
-      "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
-      "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si hay energía.",
+      "am": "Tomar un taxi hacia las 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
+      "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si no estás cansado.",
       "night": "Cena y descanso.",
       "mobility": "• *Excursión:* Taxi ida y vuelta; consultar grupo con plaza individual.",
       "spend": null,
@@ -520,7 +520,7 @@
       "night": "Registro en Kronio, cena y descanso.",
       "mobility": "• *KTEL:* Vía Pyrgos; respaldo directo si no hay enlace compatible.",
       "spend": null,
-      "note": "• *Prioridad:* Recinto y museo; no añadir visitas rígidas.",
+      "note": "• *Prioridad:* Recinto y museo; no añadir visitas con horario fijo.",
       "transportRefs": [
         "kalamata-olympia"
       ],
@@ -607,7 +607,7 @@
         "kalambaka"
       ],
       "am": "07:00 desayuno y salida del alojamiento, dejando equipaje bajo custodia; 07:40 objetivo de llegada al acceso. 08:00–10:00 santuario de Apolo y vía sagrada, con pausas. 10:00–10:20 transición y controles; 10:20–12:20 Museo de Delfos, incluido el auriga.",
-      "pm": "12:20–13:45 comida y recuperación de equipaje; objetivo de recogida 14:00 en traslado privado o compartido con horario confirmado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
+      "pm": "12:20–13:45 comida y recogida del equipaje; recogida propuesta a las 14:00 en traslado privado o compartido con horario confirmado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
       "night": "Registro en Kosta Famissi Hotel, cena y descanso.",
       "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel.\n• *Delfos → Kalambaka:* Consultar primero el traslado compartido de Visit Meteora después del museo; mantener traslado privado Meteora Trip como respaldo presupuestado. Autobús vía Lamía solo con enlace compatible.",
       "spend": null,
@@ -667,7 +667,7 @@
       "night": "Cena tranquila en Kalambaka; descansar piernas.",
       "mobility": "• *Meteora:* Excursión colectiva que confirme ambos monasterios y transporte entre ellos. Alternativa autobús local y taxi pactado si el recorrido y regreso son viables.",
       "spend": null,
-      "note": "• *Horario:* Gran Meteoro abre los miércoles de 09:30 a 15:00 en el calendario estival publicado; comprobar también horario y última admisión de Varlaam para 2027.\n• *Acceso:* Llevar efectivo para entradas separadas, pantalón largo y hombros cubiertos; evitar escaleras mojadas. Si un monasterio cierra, valorar su recuperación el jueves por la mañana.",
+      "note": "• *Horario:* Gran Meteoro abre los miércoles de 09:30 a 15:00 en el calendario estival publicado; comprobar también horario y última hora de entrada de Varlaam para 2027.\n• *Acceso:* Llevar efectivo para entradas separadas, pantalón largo y hombros cubiertos; evitar escaleras mojadas. Si un monasterio cierra, intentar visitarlo el jueves por la mañana.",
       "transportRefs": [
         "meteora-day1"
       ],
@@ -701,8 +701,8 @@
         "st-stephen-meteora",
         "meteora-clasica"
       ],
-      "am": "09:00 taxi objetivo a San Esteban; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
-      "pm": "Comida y descanso en Kalambaka; recuperar un monasterio pendiente si horarios y transporte lo permiten.",
+      "am": "Tomar un taxi hacia San Esteban a las 09:00; visita 09:30–11:00, antes de pausa de mediodía. Miradores seguros en carretera con conductor.",
+      "pm": "Comida y descanso en Kalambaka; visitar un monasterio que haya quedado pendiente si horarios y transporte lo permiten.",
       "night": "Cena y preparación del equipaje para Atenas.",
       "mobility": "• *Taxi:* Ida y vuelta pactada a San Esteban, miradores seguros si incluidos.",
       "spend": null,
@@ -735,7 +735,7 @@
       "am": "Desayuno y salida de Kosta Famissi; objetivo de tomar conexión diurna Kalambaka–Tríkala–Atenas, con billete y margen comprobados.",
       "pm": "Prever 5–6 h de viaje más traslados urbanos; comida flexible y registro en Attalos Hotel.",
       "night": "Cena cerca del hotel y descanso; sin visita imprescindible.",
-      "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Directo vespertino solo si se acepta llegada tardía.",
+      "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Autobús directo por la tarde solo si se acepta llegada tardía.",
       "spend": null,
       "note": "• *Margen:* Confirmar enlaces y conservar el día final flexible en Atenas.",
       "transportRefs": [
@@ -774,12 +774,12 @@
         "plaka",
         "monastiraki"
       ],
-      "am": "09:30–12:00 paseo por Plaka y Monastiraki o recuperar la Acrópolis/Museo Arqueológico si quedaron pendientes.",
-      "pm": "12:30–15:00 comida y descanso; 15:30–17:30 Licabeto opcional por funicular si hay visibilidad, operación confirmada y energía. Priorizar visita pendiente sobre mirador.",
+      "am": "09:30–12:00 paseo por Plaka y Monastiraki o visitar la Acrópolis o el Museo Arqueológico Nacional si quedaron pendientes.",
+      "pm": "12:30–15:00 comida y descanso; 15:30–17:30 Licabeto opcional por funicular si hay buena visibilidad, el funicular está abierto y no estás cansado. Priorizar visita pendiente sobre mirador.",
       "night": "Cena temprana, preparar documentos y equipaje, confirmar taxi nocturno y dormir lo antes posible.",
       "mobility": "• *Centro:* A pie o metro; Licabeto en taxi hasta estación inferior del funicular y regreso, evitando subida a pie. No programar excursiones lejanas.",
       "spend": null,
-      "note": "• *Salida:* Pedir recepción y taxi para madrugada; comprobar ruta al aeropuerto, horario de vuelo y condiciones de equipaje. Si se usa el día para recuperar museos, omitir Licabeto.\n• *Recuperación:* Si faltan Acrópolis y Museo de la Acrópolis, concentrarlos en esta jornada y suprimir Licabeto; si falta solo el Museo Arqueológico Nacional, dedicarle la mañana. No acumular tres museos y mirador.\n• *Gastos opcionales:* El funicular no está incluido en el total; confirmar ida y vuelta antes de pagar.",
+      "note": "• *Salida:* Pedir recepción y taxi para madrugada; comprobar ruta al aeropuerto, horario de vuelo y condiciones de equipaje. Si se usa el día para recuperar museos, omitir Licabeto.\n• *Recuperación:* Si faltan Acrópolis y Museo de la Acrópolis, concentrarlos en esta jornada y suprimir Licabeto; si falta solo el Museo Arqueológico Nacional, dedicarle la mañana. No intentar visitar todos los museos y el mirador en un solo día.\n• *Gastos opcionales:* El funicular no está incluido en el total; confirmar ida y vuelta antes de pagar.",
       "headerPlaces": [
         "Plaka",
         "Monastiraki",
@@ -807,8 +807,8 @@
       "title": "Regreso a Ciudad de México",
       "base": "Regreso",
       "places": [],
-      "am": "02:30 objetivo de salida de Attalos; llegar a ATH hacia 03:35 para vuelo candidato 06:35 a CDG. Llegada candidata a París 09:15; conexión por confirmar y control de salida Schengen.",
-      "pm": "13:10 salida candidata CDG–MEX; llegada prevista 16:55 hora local mexicana. Migración, equipaje y regreso a casa sin compromisos.",
+      "am": "02:30 objetivo de salida de Attalos; llegar a ATH hacia 03:35 para vuelo propuesto 06:35 a CDG. Llegada candidata a París 09:15; conexión por confirmar y control de salida Schengen.",
+      "pm": "13:10 salida propuesta CDG–MEX; llegada prevista 16:55 hora local mexicana. Migración, equipaje y regreso a casa sin compromisos.",
       "night": "Cena ligera y descanso en Ciudad de México.",
       "mobility": "• *Hotel → ATH:* Taxi nocturno autorizado; X95 solo con salida verificada y margen suficiente.\n• *CDG:* Confirmar puertas y conexión de referencia de 3 h 55 min.\n• *X95:* Si se elige el autobús, calcular una salida del hotel anterior a la del taxi para incluir el acceso a Syntagma, espera y viaje; no usar las 02:30 automáticamente.",
       "spend": null,
@@ -846,7 +846,7 @@
     "model": "integrated",
     "useBudgetRange": true,
     "marginMXN": 6500,
-    "notes": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
+    "notes": "Presupuesto estimado $113,127.16 MXN para una persona. Costos mínimo y máximo estimados con las opciones de transporte seleccionadas: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango aproximado $100,000–$129,000 MXN. Incluye $6,500 MXN para imprevistos. Palamidi (entrada y taxi) y Licabeto excluidos. El rango se ajusta si eliges otras opciones de transporte, sin contar dos veces el mismo gasto. Tarifas y horarios 2027 no confirmados."
   },
   "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; los autobuses de fin de semana requieren confirmación. Fuentes y supuestos en bitácora.",
   "mapPoints": [
@@ -995,7 +995,7 @@
     },
     {
       "city": "Kalamata",
-      "description": "Pasea por el centro histórico si queda tiempo y prueba las aceitunas de Kalamata y el aceite de Mesenia. Alojamiento estratégico para la excursión arqueológica."
+      "description": "Pasea por el centro histórico si queda tiempo y prueba las aceitunas de Kalamata y el aceite de Mesenia. La ciudad permite alojarse cerca de Antigua Mesene."
     },
     {
       "city": "Antigua Mesene",
@@ -1024,7 +1024,7 @@
   ],
   "planningDetails": {
     "reservationTitle": "Reservaciones importantes",
-    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las ventanas indicadas son objetivos locales, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten hasta dos cambios gratuitos de franja, sujetos a disponibilidad, como máximo dos horas antes; normalmente no hay reembolso. En días gratuitos las entradas estatales se emiten exclusivamente en taquilla. Cada entrada es individual; comprobar los datos requeridos, llevar identificación y guardar el PDF recibido por correo. El museo de la Acrópolis y los monasterios tienen condiciones propias. Los equivalentes en MXN usan 21.358 MXN/EUR como supuesto de planeación, no cotización bancaria."
+    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las horarios indicados son propuestas en hora local, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten hasta dos cambios gratuitos de franja, sujetos a disponibilidad, como máximo dos horas antes; normalmente no hay reembolso. En días gratuitos las entradas estatales se emiten exclusivamente en taquilla. Cada entrada es individual; comprobar los datos requeridos, llevar identificación y guardar el PDF recibido por correo. El museo de la Acrópolis y los monasterios tienen condiciones propias. Los equivalentes en MXN usan 21.358 MXN/EUR como estimación, no cotización confirmada bancaria."
   },
   "reservations": [
     [
@@ -1032,7 +1032,7 @@
       [
         {
           "title": "Vuelos internacionales · 14–15 y 30 de mayo",
-          "description": "SIN COMPRAR. Cotizar Air France vía París en una reserva MEX–ATH ida y vuelta. Confirmar llegada el 15 y regreso a México el 30, equipaje de cabina incluido, conexiones protegidas y condiciones de cambio. Si no encaja, comparar Lufthansa y otras conexiones que respeten las 15 noches.",
+          "description": "SIN COMPRAR. Cotizar Air France vía París en una reserva MEX–ATH ida y vuelta. Confirmar llegada el 15 y regreso a México el 30, equipaje de cabina incluido, conexiones cubiertas por la aerolínea en caso de retrasos y condiciones de cambio. Si no encaja, comparar Lufthansa y otras conexiones que respeten las 15 noches.",
           "links": [
             {
               "label": "Air France México",
@@ -1069,7 +1069,7 @@
         },
         {
           "title": "Acrópolis de Atenas · domingo 16 de mayo",
-          "description": "SIN COMPRAR. Objetivo 10:30, visita de 2–3 h. Entrada por franja horaria; llegar 30 min antes. Referencia 30 € (≈ $641 MXN) en diciembre 2026. Comprar solo tras asegurar vuelo; si se agota o cierra por calor, intentar el 17 o el 29 y ajustar museos. No comprar un supuesto acceso combinado con el museo.",
+          "description": "SIN COMPRAR. Horario propuesto: 10:30, visita de 2–3 h. Entrada por franja horaria; llegar 30 min antes. Referencia 30 € (≈ $641 MXN) en diciembre 2026. Comprar solo tras asegurar vuelo; si se agota o cierra por calor, intentar el 17 o el 29 y ajustar museos. No comprar un supuesto acceso combinado con el museo.",
           "links": [
             {
               "label": "Acrópolis oficial",
@@ -1092,7 +1092,7 @@
       [
         {
           "title": "Museo de la Acrópolis · 16 de mayo",
-          "description": "SIN COMPRAR. Objetivo 14:00–16:30, después del recinto y comida. Entrada independiente; referencia 20 € (≈ $427 MXN). El museo vende en línea y taquilla. Si cambia la Acrópolis, intercambiar con Museo Arqueológico Nacional o usar el 29. Confirmar condiciones propias.",
+          "description": "SIN COMPRAR. Horario propuesto: 14:00–16:30, después del recinto y comida. Entrada independiente; referencia 20 € (≈ $427 MXN). El museo vende en línea y taquilla. Si cambia la Acrópolis, intercambiar con Museo Arqueológico Nacional o usar el 29. Confirmar condiciones propias.",
           "links": [
             {
               "label": "Visita y entradas del museo",
@@ -1102,7 +1102,7 @@
         },
         {
           "title": "Museo Arqueológico Nacional · lunes 17 de mayo",
-          "description": "SIN COMPRAR. Objetivo 09:30–13:00. Horario oficial de verano 2027 publicado: lunes 08:00–20:00, última entrada 19:30; martes desde 13:00. Referencia 20 € (≈ $427 MXN). Si no encaja, utilizar el 29.",
+          "description": "SIN COMPRAR. Horario propuesto: 09:30–13:00. Horario oficial de verano 2027 publicado: lunes 08:00–20:00, última entrada 19:30; martes desde 13:00. Referencia 20 € (≈ $427 MXN). Si no encaja, utilizar el 29.",
           "links": [
             {
               "label": "Museo oficial",
@@ -1138,7 +1138,7 @@
         },
         {
           "title": "Micenas y Epidauro · 20–21 de mayo",
-          "description": "SIN COMPRAR. Micenas el 20 y Epidauro el 21; 20 € (≈ $427 MXN) por recinto según referencia 2026. Confirmar inclusiones de museo y Tesoro de Atreo y transporte de regreso antes del autobús a Kalamata.",
+          "description": "SIN COMPRAR. Micenas el 20 y Epidauro el 21; 20 € (≈ $427 MXN) por recinto según referencia 2026. Confirmar servicios incluidos de museo y Tesoro de Atreo y transporte de regreso antes del autobús a Kalamata.",
           "links": [
             {
               "label": "Micenas",
@@ -1156,7 +1156,7 @@
         },
         {
           "title": "Antigua Mesene · 22 de mayo",
-          "description": "SIN COMPRAR. Recinto y museo, provisión 20 € (≈ $427 MXN); confirmar tarifas oficiales e inclusión. Horario estival de referencia 08:00–20:00.",
+          "description": "SIN COMPRAR. Recinto y museo, importe estimado de 20 € (≈ $427 MXN); confirmar tarifas oficiales e inclusión. Horario estival de referencia 08:00–20:00.",
           "links": [
             {
               "label": "Información arqueológica",
@@ -1174,14 +1174,14 @@
         },
         {
           "title": "Olimpia · 23 de mayo",
-          "description": "SIN COMPRAR. Recinto y museo por la tarde, 3–4 h. Referencia 20 € (≈ $427 MXN) por entrada conjunta; comprobar inclusiones, llegada y última admisión.",
+          "description": "SIN COMPRAR. Recinto y museo por la tarde, 3–4 h. Referencia 20 € (≈ $427 MXN) por entrada conjunta; comprobar servicios incluidos, llegada y última hora de entrada.",
           "links": [
             {
               "label": "Olimpia",
               "url": "https://www.hh.gr/en/destinations/ancient-olympia/"
             },
             {
-              "label": "Museo e inclusiones de Olimpia",
+              "label": "Museo e servicios incluidos de Olimpia",
               "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c1cf/museum-of-the-history-of-the-olympic-games"
             },
             {
@@ -1229,7 +1229,7 @@
       [
         {
           "title": "Palamidi · 19 o 20 de mayo (opcional)",
-          "description": "Decidir según energía y tiempo. Entrada 20 € (≈ $427 MXN) más taxi estimado 25 € (≈ $534 MXN); excluidos del total principal. Acceder por carretera.",
+          "description": "Decidir según el tiempo disponible y el cansancio. Entrada 20 € (≈ $427 MXN) más taxi estimado 25 € (≈ $534 MXN); excluidos del total principal. Tomar un taxi hasta la entrada para evitar la larga escalera de acceso.",
           "links": [
             {
               "label": "Palamidi oficial",
@@ -1239,7 +1239,7 @@
         },
         {
           "title": "Licabeto · sábado 29 de mayo (opcional)",
-          "description": "SIN COMPRAR. Decidir según energía, visibilidad y visitas pendientes. Comprobar operación y tarifa del funicular; conservar el día como respaldo para Atenas y preparar salida nocturna al aeropuerto.",
+          "description": "SIN COMPRAR. Decidir según el cansancio, la visibilidad y las visitas pendientes. Comprobar horario de servicio y tarifa del funicular; conservar el día como respaldo para Atenas y preparar salida nocturna al aeropuerto.",
           "links": []
         }
       ]
@@ -1315,7 +1315,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 30000,
                 "currency": "MXN"
@@ -1324,7 +1324,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado. Todas las horas son locales. En mayo, CDMX UTC−6, París UTC+2 y Atenas UTC+3; duración de ida calculada 18 h 45 min y regreso 19 h 20 min. Verificar horario y conexiones en billete real. Provisión presupuestaria: 30000 MXN; supuesto de planeación, no cotización."
+          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado. Todas las horas son locales. En mayo, CDMX UTC−6, París UTC+2 y Atenas UTC+3; duración de ida calculada 18 h 45 min y regreso 19 h 20 min. Verificar horario y conexiones en billete real. Importe estimado: 30000 MXN; estimación, no cotización confirmada."
         },
         {
           "id": "B",
@@ -1385,7 +1385,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 30000,
                 "currency": "MXN"
@@ -1394,7 +1394,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Alternativa a cotizar con llegada el 15 y regreso el 30; no afirmar disponibilidad. Provisión presupuestaria: 30000 MXN; supuesto de planeación, no cotización."
+          "notes": "Alternativa a cotizar con llegada el 15 y regreso el 30; no afirmar disponibilidad. Importe estimado: 30000 MXN; estimación, no cotización confirmada."
         }
       ],
       "links": [
@@ -1411,7 +1411,7 @@
           "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
         }
       ],
-      "ticketGuide": "Comprar ida y vuelta en una sola reserva con conexiones protegidas. Comprobar terminales, franquicia de cabina (Air France 55×35×25 cm y 12 kg combinados según tarifa), cambios y reembolso. Basic puede excluir maleta."
+      "ticketGuide": "Comprar ida y vuelta en una sola reserva con conexiones cubiertas por la aerolínea en caso de retrasos. Comprobar terminales, franquicia de cabina (Air France 55×35×25 cm y 12 kg combinados según tarifa), cambios y reembolso. Basic puede excluir maleta."
     },
     {
       "id": "airport-arrival",
@@ -1443,7 +1443,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 55,
                 "currency": "EUR"
@@ -1452,7 +1452,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR (≈ $854 MXN) de 05:00 a 24:00 o 55 EUR (≈ $1,175 MXN) de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR (≈ $1,175 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR (≈ $854 MXN) de 05:00 a 24:00 o 55 EUR (≈ $1,175 MXN) de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Importe estimado: 55 EUR (≈ $1,175 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         },
         {
           "id": "B",
@@ -1477,7 +1477,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 5.5,
                 "currency": "EUR"
@@ -1486,7 +1486,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR (≈ $117 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Importe estimado: 5.5 EUR (≈ $117 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         }
       ],
       "links": [
@@ -1556,7 +1556,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 50,
                 "currency": "EUR"
@@ -1565,7 +1565,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito. Provisión presupuestaria: 50 EUR (≈ $1,068 MXN); supuesto de planeación, no cotización."
+          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito. Importe estimado: 50 EUR (≈ $1,068 MXN); estimación, no cotización confirmada."
         }
       ],
       "links": [
@@ -1606,7 +1606,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 19,
                 "currency": "EUR"
@@ -1615,7 +1615,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia comercial 2026; confirmar tarifa oficial, salida matutina y equipaje. Provisión 19 € (≈ $406 MXN), no cotización 2027."
+          "notes": "Referencia comercial 2026; confirmar tarifa oficial, salida matutina y equipaje. Importe estimado: 19 € (≈ $406 MXN), sin cotización para 2027."
         }
       ],
       "links": [
@@ -1680,7 +1680,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 65,
                 "currency": "EUR"
@@ -1689,7 +1689,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar parada y acceso al recinto; si no existe enlace seguro, elegir taxi redondo. Provisión 65 € (≈ $1,388 MXN); no cotización 2027."
+          "notes": "Confirmar parada y acceso al recinto; si no existe enlace seguro, elegir taxi de ida y vuelta. Importe estimado: 65 € (≈ $1,388 MXN); sin cotización para 2027."
         },
         {
           "id": "B",
@@ -1722,7 +1722,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 130,
                 "currency": "EUR"
@@ -1731,7 +1731,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Pactar tiempo para museo y Tesoro de Atreo. Provisión 130 € (≈ $2,777 MXN); no cotización 2027."
+          "notes": "Pactar tiempo para museo y Tesoro de Atreo. Importe estimado: 130 € (≈ $2,777 MXN); sin cotización para 2027."
         }
       ],
       "links": [
@@ -1796,7 +1796,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 60,
                 "currency": "EUR"
@@ -1805,7 +1805,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar parada estacional y taxi de regreso a más tardar 16:00. Provisión 60 € (≈ $1,281 MXN); no cotización 2027."
+          "notes": "Confirmar parada estacional y taxi de regreso a más tardar 16:00. Importe estimado: 60 € (≈ $1,281 MXN); sin cotización para 2027."
         },
         {
           "id": "B",
@@ -1838,7 +1838,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 120,
                 "currency": "EUR"
@@ -1847,7 +1847,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Respaldo con salida temprana. Provisión 120 € (≈ $2,563 MXN); no cotización 2027."
+          "notes": "Respaldo con salida temprana. Importe estimado: 120 € (≈ $2,563 MXN); sin cotización para 2027."
         }
       ],
       "links": [
@@ -1860,7 +1860,7 @@
           "url": "https://www.ktelargolida.gr/en/asklipiio-epidavros-theater/"
         }
       ],
-      "ticketGuide": "Volver a Nauplia con margen amplio para recuperar equipaje.",
+      "ticketGuide": "Volver a Nauplia con margen amplio para recoger el equipaje.",
       "previewType": "transfer",
       "boardingLocations": [
         {
@@ -1904,7 +1904,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 16.7,
                 "currency": "EUR"
@@ -1913,7 +1913,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Tarifa publicada al consultar 2026; trayecto aproximado de dos horas. Confirmar salida nocturna y recepción. Provisión 16.7 € (≈ $357 MXN); no cotización 2027. Horario oficial consultado: viernes 20:00, duración aproximada 2 h; confirmar vigencia 21/05/2027."
+          "notes": "Tarifa publicada al consultar 2026; trayecto aproximado de dos horas. Confirmar salida nocturna y recepción. Importe estimado: 16.7 € (≈ $357 MXN); sin cotización para 2027. Horario oficial consultado: viernes 20:00, duración aproximada 2 h; confirmar vigencia 21/05/2027."
         },
         {
           "id": "B",
@@ -1938,7 +1938,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o provisión de planeación · no comprado",
+              "name": "Precio de referencia o estimado · sin comprar",
               "price": {
                 "amount": 220,
                 "currency": "EUR"
@@ -1947,7 +1947,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Respaldo estimado sin cotización; usar solo si falla servicio colectivo. Provisión 220 € (≈ $4,699 MXN); no cotización 2027."
+          "notes": "Respaldo estimado sin cotización; usar solo si falla servicio colectivo. Importe estimado: 220 € (≈ $4,699 MXN); sin cotización para 2027."
         }
       ],
       "links": [
@@ -2016,7 +2016,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 120,
                 "currency": "EUR"
@@ -2025,7 +2025,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Pactar regreso tras cuatro horas de visita; precio de planeación, incluye margen para espera. Provisión 120 € (≈ $2,563 MXN), no cotización 2027."
+          "notes": "Pactar regreso tras cuatro horas de visita; precio de planeación, incluye margen para espera. Importe estimado: 120 € (≈ $2,563 MXN), sin cotización para 2027."
         }
       ],
       "links": [
@@ -2038,7 +2038,7 @@
           "url": "https://mygreecetours.org/ancient-messene-tour/"
         }
       ],
-      "ticketGuide": "Consultar excursión colectiva para una plaza; no asumir salida ni mínimo.",
+      "ticketGuide": "Consultar excursión colectiva para una plaza; confirmar si hay salida y cuántos participantes se necesitan.",
       "previewType": "transfer",
       "boardingLocations": [
         {
@@ -2090,7 +2090,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 55,
                 "currency": "EUR"
@@ -2099,7 +2099,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Provisión conservadora para autobús y taxi si el enlace dominical no encaja. Confirmar llegada y salida; no es tarifa publicada. Provisión 55 € (≈ $1,175 MXN), no cotización 2027."
+          "notes": "Estimación con margen para autobús y taxi si el enlace dominical no encaja. Confirmar llegada y salida; no es tarifa publicada. Importe estimado: 55 € (≈ $1,175 MXN), sin cotización para 2027."
         },
         {
           "id": "B",
@@ -2124,7 +2124,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 220,
                 "currency": "EUR"
@@ -2133,7 +2133,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Respaldo no cotizado; comparar con presupuesto antes de contratar. Provisión 220 € (≈ $4,699 MXN), no cotización 2027."
+          "notes": "Respaldo no cotizado; comparar con presupuesto antes de contratar. Importe estimado: 220 € (≈ $4,699 MXN), sin cotización para 2027."
         }
       ],
       "links": [
@@ -2210,7 +2210,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 37,
                 "currency": "EUR"
@@ -2219,7 +2219,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 31–43 EUR (≈ $662–$918 MXN) y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal. Provisión presupuestaria: 37 EUR (≈ $790 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Referencia 31–43 EUR (≈ $662–$918 MXN) y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal. Importe estimado: 37 EUR (≈ $790 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         },
         {
           "id": "B",
@@ -2244,7 +2244,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 350,
                 "currency": "EUR"
@@ -2253,7 +2253,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Operador publica 3h37 de conducción; precio individual pendiente. Provisión presupuestaria: 350 EUR (≈ $7,475 MXN); supuesto de planeación, no cotización."
+          "notes": "Operador publica 3h37 de conducción; precio individual pendiente. Importe estimado: 350 EUR (≈ $7,475 MXN); estimación, no cotización confirmada."
         }
       ],
       "links": [
@@ -2329,7 +2329,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 270,
                 "currency": "EUR"
@@ -2338,7 +2338,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR (≈ $5,340 MXN) no cotizada; confirmar precio individual. Provisión presupuestaria: 270 EUR (≈ $5,767 MXN); supuesto de planeación, no cotización. Comparar también la tarifa privada de Visit Meteora desde 260 EUR (≈ $5,553 MXN); confirmar recogida y precio total."
+          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR (≈ $5,340 MXN) no cotizada; confirmar precio individual. Importe estimado: 270 EUR (≈ $5,767 MXN); estimación, no cotización confirmada. Comparar también la tarifa privada de Visit Meteora desde 260 EUR (≈ $5,553 MXN); confirmar recogida y precio total."
         },
         {
           "id": "B",
@@ -2379,7 +2379,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 30.3,
                 "currency": "EUR"
@@ -2388,7 +2388,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Tarifa publicada 30.30 EUR (≈ $647 MXN) Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Provisión presupuestaria: 30.3 EUR (≈ $647 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Tarifa publicada 30.30 EUR (≈ $647 MXN) Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Importe estimado: 30.3 EUR (≈ $647 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         },
         {
           "id": "C",
@@ -2514,7 +2514,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 40,
                 "currency": "EUR"
@@ -2523,7 +2523,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto. Provisión presupuestaria: 40 EUR (≈ $854 MXN); supuesto de planeación, no cotización."
+          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto. Importe estimado: 40 EUR (≈ $854 MXN); estimación, no cotización confirmada."
         },
         {
           "id": "B",
@@ -2561,7 +2561,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 8,
                 "currency": "EUR"
@@ -2570,7 +2570,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "2 EUR (≈ $43 MXN) por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo. Provisión presupuestaria: 8 EUR (≈ $171 MXN); supuesto de planeación, no cotización."
+          "notes": "2 EUR (≈ $43 MXN) por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo. Importe estimado: 8 EUR (≈ $171 MXN); estimación, no cotización confirmada."
         }
       ],
       "links": [
@@ -2627,7 +2627,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 50,
                 "currency": "EUR"
@@ -2636,7 +2636,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Pactar miradores y regreso, no excursión adicional. Provisión 50 € (≈ $1,068 MXN), no cotización 2027."
+          "notes": "Pactar miradores y regreso, no excursión adicional. Importe estimado: 50 € (≈ $1,068 MXN), sin cotización para 2027."
         }
       ],
       "links": [
@@ -2694,7 +2694,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 32.5,
                 "currency": "EUR"
@@ -2703,7 +2703,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 32.50 EUR (≈ $694 MXN) Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Provisión presupuestaria: 32.5 EUR (≈ $694 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Referencia 32.50 EUR (≈ $694 MXN) Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Importe estimado: 32.5 EUR (≈ $694 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         },
         {
           "id": "C",
@@ -2728,7 +2728,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Provisión de planeación · no cotizada",
+              "name": "Precio estimado · sin cotización",
               "price": {
                 "amount": 32.5,
                 "currency": "EUR"
@@ -2737,7 +2737,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde. Provisión presupuestaria: 32.5 EUR (≈ $694 MXN); supuesto de planeación, no cotización."
+          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde. Importe estimado: 32.5 EUR (≈ $694 MXN); estimación, no cotización confirmada."
         }
       ],
       "links": [
@@ -2801,7 +2801,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 55,
                 "currency": "EUR"
@@ -2810,7 +2810,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR (≈ $1,175 MXN) de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR (≈ $1,175 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR (≈ $1,175 MXN) de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Importe estimado: 55 EUR (≈ $1,175 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         },
         {
           "id": "B",
@@ -2835,7 +2835,7 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Referencia o punto medio de tarifas publicadas 2026 · no comprado",
+              "name": "Estimación basada en tarifas de 2026 · sin comprar",
               "price": {
                 "amount": 5.5,
                 "currency": "EUR"
@@ -2844,7 +2844,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR (≈ $117 MXN); referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Importe estimado: 5.5 EUR (≈ $117 MXN); referencia 2026, tarifa sin confirmar para la fecha del viaje."
         }
       ],
       "links": [
@@ -2872,11 +2872,11 @@
       "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     }
   ],
-  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR (≈ $26 MXN); 24 h 4.10 EUR (≈ $88 MXN); aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi si se elige la visita. Kalamata, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
+  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR (≈ $26 MXN); 24 h 4.10 EUR (≈ $88 MXN); aeropuerto aparte). Nauplia: casco antiguo a pie y taxi hasta la entrada de Palamidi si se elige la visita. Kalamata, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
   "ticketNotes": [
     {
       "title": "Vuelos y equipaje",
-      "note": "Billete único, no comprado. Revisar franquicia real de cabina, terminales, cambios y reembolso; no asumir Economy Basic con maleta."
+      "note": "Billete único, no comprado. Revisar equipaje de mano incluido en la tarifa, terminales, cambios y reembolso; no asumir Economy Basic con maleta."
     },
     {
       "title": "OASA · billetes y validación",
@@ -2884,11 +2884,11 @@
     },
     {
       "title": "Autobuses KTEL",
-      "note": "Cada operador tiene su propio billete y condiciones. Confirmar estación, fecha, asiento, equipaje y enlace antes de pagar; no asumir protección entre operadores."
+      "note": "Cada operador tiene su propio billete y condiciones. Confirmar estación, fecha, asiento, equipaje y enlace antes de pagar; si pierdes un autobús por retraso de otro operador, no des por hecho que te cambiarán el boleto."
     },
     {
       "title": "Traslados privados y excursiones",
-      "note": "Cotizar precio total para una persona, recogida, espera, paradas, equipaje, idioma, inclusiones y cancelación. No duplicar transporte ni entradas incluidas."
+      "note": "Cotizar precio total para una persona, recogida, espera, paradas, equipaje, idioma, servicios incluidos y cancelación. No duplicar transporte ni entradas incluidas."
     }
   ],
   "hotels": [
@@ -3071,7 +3071,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión total 200 € (≈ $4,272 MXN) con tasa climática incluida; no cotización."
+      "notes": "Importe estimado: total 200 € (≈ $4,272 MXN) con tasa climática incluida; no cotización."
     },
     {
       "id": "lodging-olympia-kronio",
@@ -3139,7 +3139,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-02",
@@ -3151,7 +3151,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-03",
@@ -3163,7 +3163,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-04",
@@ -3175,7 +3175,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-05",
@@ -3187,7 +3187,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-06",
@@ -3199,7 +3199,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-07",
@@ -3211,7 +3211,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-08",
@@ -3223,7 +3223,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-09",
@@ -3235,7 +3235,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-10",
@@ -3247,7 +3247,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-11",
@@ -3259,7 +3259,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-12",
@@ -3271,7 +3271,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-13",
@@ -3283,7 +3283,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-14",
@@ -3295,7 +3295,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-15",
@@ -3307,7 +3307,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-16",
@@ -3319,7 +3319,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "food-day-17",
@@ -3331,7 +3331,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
+      "notes": "Importe estimado: individual para comidas, agua y colaciones; días de vuelo reducidos, ajustar si incluye desayuno o comida a bordo."
     },
     {
       "id": "ticket-acropolis",
@@ -3379,7 +3379,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Gratuidad estatal vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR (≈ $854 MXN) adicionales."
+      "notes": "Entrada gratuita a monumentos estatales vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR (≈ $854 MXN) adicionales."
     },
     {
       "id": "ticket-mycenae",
@@ -3572,7 +3572,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Provisión no cotizada."
+      "notes": "Importe estimado: no cotizada."
     },
     {
       "id": "mex-airport-in",
@@ -3584,7 +3584,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Provisión no cotizada."
+      "notes": "Importe estimado: no cotizada."
     },
     {
       "id": "insurance",
@@ -3595,18 +3595,18 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Provisión no cotizada; verificar cobertura."
+      "notes": "Importe estimado: no cotizada; verificar cobertura."
     },
     {
       "id": "etias",
       "category": "other",
-      "concept": "Provisión autorización ETIAS si aplica",
+      "concept": "Importe estimado: autorización ETIAS si aplica",
       "cost": {
         "amount": 20,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Tarifa oficial anunciada de 20 EUR (≈ $427 MXN); provisión condicional a entrada en vigor y régimen aplicable, no solicitud ni compra. Retirar si no corresponde."
+      "notes": "Tarifa oficial anunciada de 20 EUR (≈ $427 MXN); importe estimado de condicional a entrada en vigor y régimen aplicable, no solicitud ni compra. Retirar si no corresponde."
     },
     {
       "id": "contingency",
@@ -3629,7 +3629,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión ida y vuelta, no cotizada; excluida del total principal.",
+      "notes": "Importe estimado: ida y vuelta, no cotizada; excluida del total principal.",
       "optional": true
     },
     {
@@ -3642,7 +3642,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión conservadora; confirmar tarifa e inclusión."
+      "notes": "Estimación con margen; confirmar tarifa e inclusión."
     },
     {
       "id": "local-day-8",
@@ -3667,10 +3667,10 @@
       },
       "status": "estimated",
       "optional": true,
-      "notes": "Provisión ida y vuelta; elegir una sola fecha, no duplicar."
+      "notes": "Importe estimado: ida y vuelta; elegir una sola fecha, no duplicar."
     }
   ],
-  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Provisión central 1667.5 € (≈ $35,614 MXN); rango 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN), con tasas estimadas incluidas. Sin reservas.",
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Estimación central 1667.5 € (≈ $35,614 MXN); rango 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN), con tasas estimadas incluidas. Sin reservas.",
   "heroLodgingSummary": "15 noches, 7 alojamientos",
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
@@ -3705,38 +3705,38 @@
   },
   "profile": {
     "pace": "Moderado–activo",
-    "paceWhy": "Jornadas culturales con pausas y varios traslados consecutivos; escaleras y superficies irregulares en Acrópolis, Meteora y Palamidi opcional. Accesos por carretera y taxi reducen el esfuerzo, pero no eliminan los desniveles.",
+    "paceWhy": "Jornadas culturales con pausas y varios traslados consecutivos; escaleras y superficies irregulares en Acrópolis, Meteora y Palamidi opcional. Tomar un taxi o una excursión con transporte permite evitar largas subidas a pie, aunque algunos monumentos tienen escaleras y desniveles.",
     "solo": "Viable con planificación",
     "soloWhy": "Atenas es sencilla sin automóvil; en el Peloponeso y Grecia central algunos enlaces requieren conductor o taxi pactado. Cotizar el costo individual antes de contratar.",
     "weather": "Media",
     "weatherWhy": "Mayo ofrece temperaturas generalmente moderadas y días largos; chubascos, viento costero, calor puntual o niebla pueden modificar visitas exteriores.",
     "why": "Arqueología clásica y monasterios entre paisajes montañosos, sin recorrer las islas."
   },
-  "solo": "Viaje individual sin automóvil de alquiler, con transporte público, excursiones y conductores en los enlaces de menor frecuencia. Confirmar recogidas, custodia de equipaje y tarifa total para una persona; conservar la jornada flexible final en Atenas y evitar subir escaleras innecesarias.",
+  "solo": "Viaje individual sin automóvil de alquiler, con transporte público, excursiones y conductores en los trayectos con pocos autobuses al día. Confirmar recogidas, resguardo del equipaje y tarifa total para una persona; conservar la jornada flexible final en Atenas y evitar subir escaleras innecesarias.",
   "practicalIndicators": [
     {
       "id": "style",
       "title": "Estilo de viaje",
-      "text": "Recorrido cultural independiente de 17 días, 15 noches y 7 alojamientos. Combina autobuses, taxis, excursiones y conductores; no requiere automóvil de alquiler. Kalamata permite dos noches consecutivas y visitar Antigua Mesene. Olimpia y Delfos son las únicas estancias consecutivas de una noche. Priorizar pausas y accesos por carretera.",
+      "text": "Viaje cultural por cuenta propia de 17 días, 15 noches y 7 alojamientos. Combina autobuses, taxis, excursiones y traslados privados, sin necesidad de alquilar un automóvil. Kalamata sirve como punto de partida para visitar Antigua Mesene. Solo se duerme una noche en Olimpia y otra en Delfos. Alternar visitas arqueológicas con paseos tranquilos y tiempos de descanso.",
       "badge": "Moderado–activo",
       "tone": "orange"
     },
     {
       "id": "language",
       "title": "Idioma y moneda",
-      "text": "El inglés suele ser útil en hoteles, museos y zonas turísticas; guardar nombres de estaciones en griego para los enlaces regionales. Pagar con tarjeta cuando sea posible y llevar efectivo en euros para monasterios, taxis y pequeños comercios. Elegir cobro en EUR y rechazar la conversión a MXN del terminal.",
+      "text": "El inglés suele ser útil en hoteles, museos y zonas turísticas; guardar nombres de estaciones en griego para localizar las estaciones de autobuses regionales. Pagar con tarjeta cuando sea posible y llevar efectivo en euros para monasterios, taxis y pequeños comercios. Elegir cobro en euros y rechazar la conversión a pesos mexicanos que ofrece la terminal de pago.",
       "badge": "Griego · EUR",
       "tone": "green"
     },
     {
       "id": "entry",
       "title": "Documentación y consejos prácticos",
-      "text": "*Pasaporte* mexicano expedido dentro de los 10 años anteriores a la entrada y válido al menos hasta el 30 de agosto de 2027 si sales de Schengen el 30 de mayo. Turismo sin *visa* hasta 90 días en cualquier período de 180. *ETIAS*: al 1 de diciembre de 2026 todavía no opera ni recibe solicitudes; la UE anunciará la fecha oficial. Revisar travel-europe.europa.eu/es/etias antes del viaje y tramitarlo si corresponde según el calendario y régimen transitorio. *EES*: operativo desde el 10 de abril de 2026; prever registro biométrico y controles al entrar y salir de Schengen por París en la ruta candidata. Llevar billete de regreso, comprobantes de alojamiento y fondos; seguro médico recomendado. Grecia utiliza enchufes C/F y Francia C/E, distintos de los mexicanos A/B. Llevar *adaptador* de entrada A/B y salida híbrida E/F con tierra si el aparato la requiere. Red de 230 V/50 Hz en ambos países frente a 127 V/60 Hz en México: verificar INPUT 100–240 V, 50/60 Hz; el adaptador no convierte voltaje.",
+      "text": "*Pasaporte* mexicano expedido dentro de los 10 años anteriores a la entrada y válido al menos hasta el 30 de agosto de 2027 si sales de Schengen el 30 de mayo. Turismo sin *visa* hasta 90 días en cualquier período de 180. *ETIAS*: al 1 de diciembre de 2026 todavía no opera ni recibe solicitudes; la UE anunciará la fecha oficial. Revisar travel-europe.europa.eu/es/etias antes del viaje y tramitarlo si corresponde según el calendario y régimen transitorio. *EES*: operativo desde el 10 de abril de 2026; prever registro biométrico y controles al entrar y salir de Schengen por París en la ruta candidata. Llevar billete de regreso, comprobantes de alojamiento y fondos; seguro médico recomendado. Grecia utiliza enchufes C/F y Francia C/E, distintos de los mexicanos A/B. Llevar *adaptador* para conectar clavijas mexicanas a enchufes europeos de tipo E y F, con conexión a tierra si el aparato la necesita. Red de 230 V/50 Hz en ambos países frente a 127 V/60 Hz en México: verificar INPUT 100–240 V, 50/60 Hz; el adaptador no convierte voltaje.",
       "badge": "Verificar antes de viajar",
       "tone": "orange"
     }
   ],
-  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, la referencia ponderada es 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos, Sunión está expuesto al viento y Meteora puede presentar niebla y temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
+  "climate": "Durante la estancia en Grecia, del 15 al 30 de mayo, la promedio estimado para toda la ruta es 24 °C / 14 °C (máxima media diurna / mínima media nocturna), según medias mensuales de 1991–2021, no un pronóstico. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. En Olimpia pueden darse chubascos, Sunión está expuesto al viento y Meteora puede presentar niebla y temperaturas menores en altura. Los recintos arqueológicos ofrecen poca sombra.\n\n*Qué llevar:* ropa ligera por capas, chaqueta fina e impermeable compacto, sombrero, protector solar, agua y calzado estable con suela adherente. Pantalón largo y hombros cubiertos para monasterios; priorizar equipaje de mano y evitar cargarlo durante las visitas.\n\n*Horas de luz:* aproximadamente 14 h 10 min a 14 h 40 min durante el recorrido; en Atenas, el 15 de mayo, amanecer hacia las 06:15 y puesta de sol a las 20:28; en Kalambaka, el 26 de mayo, 06:12 y 20:49. Horas locales de verano (UTC+3), redondeadas; las montañas pueden ocultar el sol antes. Aprovechar mañanas para ruinas y tardes para paseos; los horarios de admisión de monumentos siguen siendo el límite, no la puesta del sol.",
   "exchangeRates": {
     "EUR": 21.358
   },
@@ -3752,7 +3752,7 @@
     100000,
     129000
   ],
-  "budgetNote": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados.",
+  "budgetNote": "Presupuesto estimado $113,127.16 MXN para una persona. Costos mínimo y máximo estimados con las opciones de transporte seleccionadas: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango aproximado $100,000–$129,000 MXN. Incluye $6,500 MXN para imprevistos. Palamidi (entrada y taxi) y Licabeto excluidos. El rango se ajusta si eliges otras opciones de transporte, sin contar dos veces el mismo gasto. Tarifas y horarios 2027 no confirmados.",
   "cover": "acropolis",
   "coverSlides": [
     "acropolis",
