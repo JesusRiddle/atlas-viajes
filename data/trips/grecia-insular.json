@@ -241,7 +241,10 @@
       "date": "2027-09-07",
       "title": "Portara, Kastro y casco histórico",
       "base": "Naxos",
-      "places": [],
+      "places": [
+        "naxos-chora-kastro",
+        "naxos-portara"
+      ],
       "am": "Recorrer el casco antiguo de Chora y el Kastro veneciano, con calles y patios históricos.",
       "pm": "Comer y recorrer talleres y callejones. Si está abierta, visitar la exposición arqueológica temporal del antiguo convento de las Ursulinas en Kastro; confirmar si el museo principal ya reabrió.",
       "night": "Acercarte a Portara con luz de atardecer si hay buen tiempo; cenar en Chora.",
@@ -277,7 +280,9 @@
       "date": "2027-09-08",
       "title": "Excursión a Delos y Míkonos",
       "base": "Naxos",
-      "places": [],
+      "places": [
+        "delos-leones"
+      ],
       "am": "Embarcar en excursión combinada desde Chora; visita arqueológica de Delos: santuario de Apolo, Terraza de los Leones y mosaicos accesibles.",
       "pm": "Continuar a Míkonos: comer, recorrer Pequeña Venecia, molinos y Paraportiani, y regresar al puerto antiguo antes de la hora límite indicada por el operador (salida de referencia 17:00).",
       "night": "Regreso a Naxos según horario del operador, cena ligera y descanso.",
@@ -389,7 +394,10 @@
       "date": "2027-09-12",
       "title": "Oia, Imerovigli y la caldera",
       "base": "Santorini",
-      "places": [],
+      "places": [
+        "oia-insular",
+        "imerovigli-caldera"
+      ],
       "am": "Autobús desde Fira a Oia temprano para contemplar las casas blancas, cúpulas y miradores de la caldera.",
       "pm": "Desde Oia, bajar en Imerovigli únicamente si el servicio permite esa parada; de lo contrario regresar a Fira y tomar un autobús local o caminar un tramo corto según energía. Evitar descenso a Skaros.",
       "night": "Regresar a Fira antes del último autobús, si corresponde; contemplar el atardecer desde un mirador cercano al alojamiento y cenar.",
@@ -3981,7 +3989,12 @@
     "acropolis-museum": "Las cariátides originales y las esculturas del Partenón revelan la riqueza artística de la Acrópolis en un museo de arquitectura contemporánea.",
     "plaka": "Casas neoclásicas, pequeñas plazas y callejones sinuosos conservan el ambiente de uno de los barrios más antiguos de Atenas.",
     "ancient-agora": "El templo de Hefesto y los vestigios de la antigua plaza pública evocan la vida política y comercial de la Atenas clásica.",
-    "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua."
+    "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua.",
+    "oia-insular": "Las casas blancas y los molinos se escalonan sobre la caldera volcánica, formando uno de los paisajes arquitectónicos más reconocibles del Egeo.",
+    "naxos-chora-kastro": "El casco veneciano corona las casas blancas de Chora, mientras el paseo marítimo reúne pequeñas embarcaciones, comercios y terrazas frente al puerto.",
+    "naxos-portara": "El monumental umbral de mármol de un templo inacabado del siglo VI a. C. se alza sobre la pequeña península de Palatia.",
+    "delos-leones": "Las réplicas de los leones de mármol recuerdan la antigua ofrenda de Naxos al santuario de Apolo en la isla sagrada de Delos.",
+    "imerovigli-caldera": "Desde los miradores de Imerovigli se distinguen las islas volcánicas de la caldera, los acantilados de Santorini y el horizonte del mar Egeo."
   },
   "practicalIndicators": [
     {
@@ -4053,5 +4066,14 @@
       3000,
       6000
     ]
+  ],
+  "cover": "oia-insular",
+  "coverSlides": [
+    "oia-insular",
+    "naxos-chora-kastro",
+    "naxos-portara",
+    "delos-leones",
+    "imerovigli-caldera",
+    "acropolis"
   ]
 }
