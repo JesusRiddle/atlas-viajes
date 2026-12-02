@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 03 · Calendario, ruta y esqueleto diario  
-**Siguiente acción autónoma:** Validar calendario de noviembre frente a abril/agosto, festivos, conexiones y cierres; fijar ruta y esqueleto diario.  
+**Etapa actual:** 05 · Experiencias (auditoría A pendiente de pruebas y conexiones)  
+**Siguiente acción autónoma:** Verificar conexiones ferroviarias oficiales y horarios de MIT/Salem, después completar experiencias y gastronomía.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -18,8 +18,8 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **00 · Preparación.** Leer `AGENTS.md`, estándar, guía, contrato y plantilla; crear rama, JSON **visible de inmediato en Inicio**, y bitácora; sin etiquetas de estado ni modificación de viajes heredados.
 - [x] **01 · Alcance y geografía.** Recuperar restricciones ya acordadas: países, ciudades candidatas, prioridades, tipo de viaje, `travelerCount`, duración aproximada, presupuesto objetivo y ventanas sugeridas. **No fijar todavía alojamientos ni horarios inventados.**
 - [x] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
-- [ ] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
-- [ ] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
+- [x] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
+- [x] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
 - [ ] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
 - [ ] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [ ] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
@@ -59,14 +59,14 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | En curso | Rama, registro, alcance y doce meses NOAA/Engine | Validar calendario, conexiones y pruebas |
+| 00–03 (Auditoría A) | En curso | 9 jornadas consecutivas, 8 noches, 7 días laborales validados por JS; NOAA/Engine y horarios MFA/Gardner | Verificar trenes, vuelos y CI |
 | 04–08 (Auditoría B) | Pendiente | — | — |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 03 · Calendario y auditoría A
+**Próxima ejecución autónoma:** 05 · Experiencias; cerrar comprobaciones pendientes de auditoría A
 
 ## Contrato de trabajo con el usuario
 
@@ -80,3 +80,6 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 - Ventana provisional 9–17 noviembre 2027; comparar otras temporadas antes de fijarla. Priorizar buen clima y evitar pico de precios de octubre. Presupuesto objetivo orientativo $45,000–55,000 MXN, sin cotizaciones.
 - Prioridades: Freedom Trail, Beacon Hill, Harvard/MIT, museos, costa, gastronomía; evaluar Fenway, Mapparium, acuario y actividades marítimas según temporada.
 - Inicialización equivalente al script new-trip.cjs mediante API de GitHub; ejecución local del script y pruebas pendientes.
+
+## Hito 03–04 · 2026-12-02
+Calendario provisional 9–17 noviembre; Rockport sábado 13, Cambridge viernes 12, Salem martes 16; MFA y Gardner lunes 15 para evitar cierre habitual del martes. Veterans Day jueves 11; confirmar horarios. Coordenadas de localidades según https://www.listbase.org/en/geography/us-massachusetts-cities/. Mapa agregado; pruebas de navegador pendientes. Comparación hotelera histórica: https://engine.com/data/hotel-prices/boston-ma. Las excursiones no implican cambio de alojamiento. No se ha confirmado disponibilidad futura. Auditoría A no cerrada hasta verificar conexiones y pruebas.
