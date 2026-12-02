@@ -127,7 +127,7 @@
       "base": "En vuelo",
       "places": [],
       "am": "Preparar pasaporte, documentos, equipaje y registro en línea cuando se habilite.",
-      "pm": "Traslado al aeropuerto MEX según hora finalmente contratada; llegar tres horas antes de la salida internacional.",
+      "pm": "Traslado a MEX según la hora real del vuelo, con llegada tres horas antes; si la salida es matutina, adelantar esta actividad.",
       "night": "Vuelo hacia Europa y conexión a Atenas según billete; noche a bordo, sin fijar horas aún.",
       "mobility": "• *Aeropuerto:* consultar terminal en el billete y elegir traslado con margen de tráfico.",
       "spend": null,
@@ -147,10 +147,10 @@
       "title": "Llegada a Atenas",
       "base": "Atenas",
       "places": [
-        "Atenas"
+        "monastiraki"
       ],
       "am": "Continuar el vuelo y la conexión europea; seguir señalización de tránsito y control fronterizo cuando corresponda.",
-      "pm": "Llegada a ATH según vuelo contratado, recogida de equipaje si aplica y metro directo a Monastiraki.",
+      "pm": "Llegada a ATH en el horario que confirme el billete; migración cuando corresponda, equipaje si aplica y metro directo a Monastiraki.",
       "night": "Registrarte en Attalos, cenar cerca de la plaza y descansar. Paseo breve solo si llegas con energía.",
       "mobility": "• *Aeropuerto → hotel:* línea 3 a Monastiraki; X95 a Syntagma si no opera el metro. Taxi autorizado si llegada muy tardía.",
       "spend": null,
@@ -171,30 +171,44 @@
       "title": "Acrópolis, Museo de la Acrópolis y Plaka",
       "base": "Atenas",
       "places": [
-        "Atenas"
+        "acropolis",
+        "acropolis-museum",
+        "plaka"
       ],
       "am": "Visitar Acrópolis temprano: Propileos, Partenón, Erecteion y miradores, con pausas y agua.",
       "pm": "Comer cerca de Makrygianni y recorrer el Museo de la Acrópolis, especialmente cariátides originales y galería del Partenón.",
       "night": "Pasear por Plaka y Anafiotika si queda energía; cenar y preparar equipaje para el ferry.",
-      "mobility": "• *A pie desde el hotel; metro si resulta conveniente. Subida a la Acrópolis por terreno irregular; verificar entrada asignada:*A pie desde el hotel; metro si resulta conveniente. Subida a la Acrópolis por terreno irregular; verificar entrada asignada.",
+      "mobility": "• *Recorrido a pie:* A pie desde el hotel; metro si resulta conveniente. Subida a la Acrópolis por terreno irregular; verificar entrada asignada.",
       "spend": null,
-      "note": "• *Entradas:* Acrópolis y museo se compran por separado; confirmar franja y cierres por calor. Reservar primero la Acrópolis.",
+      "note": "• *Entradas:* Acrópolis y museo se compran por separado; confirmar franja y cierres por calor. Reservar primero la Acrópolis.\n• *Ventanas objetivo:* Acrópolis 09:00–11:30 y museo 13:30–16:00, sujetas a horarios y cupos; evitar repetir la subida.",
       "headerPlaces": [
         "Acrópolis",
         "Museo de la Acrópolis",
         "Plaka"
       ],
       "hotel": "athens-first",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Entradas Acrópolis",
+          "url": "https://www.hh.gr/en/destinations/acropolis-of-athens/"
+        },
+        {
+          "label": "Museo de la Acrópolis",
+          "url": "https://www.theacropolismuseum.gr/en/plan-your-visit"
+        },
+        {
+          "label": "Mapa: Acrópolis",
+          "url": "https://www.google.com/maps/search/?api=1&query=Acropolis%20of%20Athens%20Greece"
+        }
+      ]
     },
     {
       "n": 4,
       "date": "2027-09-06",
       "title": "Traslado a Naxos",
       "base": "Naxos",
-      "places": [
-        "Naxos"
-      ],
+      "places": [],
       "am": "Salir hacia El Pireo con margen y embarcar en el ferry convencional si existe salida diurna adecuada; rápido como respaldo.",
       "pm": "Travesía a Naxos y llegada a Chora según horario definitivo. Contactar al hotel para recogida si está disponible.",
       "night": "Registro en Hotel Grotta, cena cerca del puerto y descanso; ninguna visita de pago.",
@@ -217,13 +231,11 @@
       "date": "2027-09-07",
       "title": "Portara, Kastro y casco histórico",
       "base": "Naxos",
-      "places": [
-        "Naxos"
-      ],
+      "places": [],
       "am": "Recorrer el casco antiguo de Chora y el Kastro veneciano, con calles y patios históricos.",
       "pm": "Comida tranquila, explorar talleres y callejones; museo arqueológico solo si está abierto y accesible.",
       "night": "Acercarte a Portara con luz de atardecer si hay buen tiempo; cenar en Chora.",
-      "mobility": "• *A pie desde Grotta; evitar pendientes repetidas y regresar por calles iluminadas. Portara tiene terreno irregular:*A pie desde Grotta; evitar pendientes repetidas y regresar por calles iluminadas. Portara tiene terreno irregular.",
+      "mobility": "• *Casco histórico:* A pie desde Grotta; evitar pendientes repetidas y regresar por calles iluminadas. Portara tiene terreno irregular.",
       "spend": null,
       "note": "• *Prioridad:* casco histórico y Portara; si hay viento fuerte, elegir miradores resguardados.",
       "headerPlaces": [
@@ -239,16 +251,13 @@
       "date": "2027-09-08",
       "title": "Excursión a Delos y Míkonos",
       "base": "Naxos",
-      "places": [
-        "Delos",
-        "Míkonos"
-      ],
+      "places": [],
       "am": "Embarcar en excursión combinada desde Chora; visita arqueológica de Delos: santuario de Apolo, Terraza de los Leones y mosaicos accesibles.",
       "pm": "Continuar a Míkonos: comer y recorrer Pequeña Venecia, molinos y Paraportiani, dejando margen para el barco.",
       "night": "Regreso a Naxos según horario del operador, cena ligera y descanso.",
-      "mobility": "• *Excursión completa en un billete; confirmar muelle de salida y regreso. No contratar ferris independientes ni pagar otra vez transporte incluido:*Excursión completa en un billete; confirmar muelle de salida y regreso. No contratar ferris independientes ni pagar otra vez transporte incluido.",
+      "mobility": "• *Excursión marítima:* Excursión completa en un billete; confirmar muelle de salida y regreso. No contratar ferris independientes ni pagar otra vez transporte incluido.",
       "spend": null,
-      "note": "• *Viento:* confirmar operación 48–72 h antes. Miércoles único día compatible con patrón de referencia; no garantizar viernes. Llevar agua, sombrero y protección solar; entrada de Delos según inclusión.",
+      "note": "• *Viento:* confirmar operación 48–72 h antes. Miércoles único día compatible con patrón de referencia; no garantizar viernes. Llevar agua, sombrero y protección solar; entrada de Delos según inclusión.\n• *Horario de referencia:* Salida aproximadamente 09:00 y regreso 19:00; verificar servicio, muelle y hora límite de embarque.",
       "transportRefs": [
         "delos-mykonos"
       ],
@@ -263,34 +272,44 @@
       "date": "2027-09-09",
       "title": "Pueblos tradicionales de montaña",
       "base": "Naxos",
-      "places": [
-        "Naxos"
-      ],
+      "places": [],
       "am": "Autobús desde Chora hacia Halki; pasear entre casas neoclásicas y comercios tradicionales.",
       "pm": "Continuar a Apíranthos si los horarios permiten regresar sin prisas; comer y explorar callejones de mármol. Filoti solo como sustituto.",
       "night": "Regresar a Chora antes de la última salida y cenar cerca del alojamiento.",
       "mobility": "• *KTEL Naxos:* comprobar conexiones y regreso antes de comprar; si no encajan, excursión organizada o un solo pueblo.",
       "spend": null,
-      "note": "• *Ritmo:* no intentar tres pueblos con conexiones débiles; priorizar Halki y Apíranthos.",
+      "note": "• *Ritmo:* no intentar tres pueblos con conexiones débiles; priorizar Halki y Apíranthos.\n• *Respaldo:* Si no hay enlace directo entre los pueblos, elegir uno o excursión organizada, sin regresar a Chora para iniciar otro recorrido.",
       "headerPlaces": [
         "Halki",
         "Apíranthos"
       ],
       "hotel": "naxos-grotta",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "KTEL Naxos",
+          "url": "https://naxosbuses.com/"
+        },
+        {
+          "label": "Mapa: Halki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Halki%20Naxos%20Greece"
+        },
+        {
+          "label": "Mapa: Apíranthos",
+          "url": "https://www.google.com/maps/search/?api=1&query=Apeiranthos%20Naxos%20Greece"
+        }
+      ]
     },
     {
       "n": 8,
       "date": "2027-09-10",
       "title": "Jornada flexible o Paros opcional",
       "base": "Naxos",
-      "places": [
-        "Naxos"
-      ],
-      "am": "Plan principal en Chora: paseo por el puerto y rincones del casco antiguo pendientes, o recuperación de una visita afectada por viento.",
-      "pm": "Comer con calma, descansar y preparar el traslado. Paros solo si Delos ya se realizó: Parikia y basílica de Panagia Ekatontapiliani, sin añadir otra localidad por obligación.",
+      "places": [],
+      "am": "Plan principal en Chora: visitar el paseo marítimo y el Museo Arqueológico si está abierto y no se visitó antes. Recuperar actividades canceladas por viento si existe una alternativa confirmada.",
+      "pm": "Comer con calma, descansar y preparar el traslado. Como alternativa de jornada completa, salir temprano a Paros solo si Delos ya se realizó; priorizar Parikia y su basílica de Panagia Ekatontapiliani.",
       "night": "Cena temprana en Naxos y preparar maleta; si elegiste Paros, regresar con margen antes de la última conexión.",
-      "mobility": "• *Plan principal a pie; Paros exige ferry de ida y vuelta confirmado y margen. No depender del último barco disponible:*Plan principal a pie; Paros exige ferry de ida y vuelta confirmado y margen. No depender del último barco disponible.",
+      "mobility": "• *Plan principal y alternativa:* Plan principal a pie; Paros exige ferry de ida y vuelta confirmado y margen. No depender del último barco disponible.",
       "spend": null,
       "note": "• *Prioridad:* proteger el ferry a Santorini; Paros queda fuera del costo principal y se cancela ante incertidumbre marítima.",
       "headerPlaces": [
@@ -305,11 +324,9 @@
       "date": "2027-09-11",
       "title": "Traslado a Santorini y miradores de Fira",
       "base": "Santorini",
-      "places": [
-        "Santorini"
-      ],
+      "places": [],
       "am": "Salir hacia el puerto para el ferry rápido matutino publicado como referencia; comprobar el horario final y embarque.",
-      "pm": "Llegada a Athinios, autobús a Fira o traslado compartido; registro en Antonia y comida tranquila.",
+      "pm": "Si el ferry matutino mantiene su llegada antes del mediodía, tomar KTEL a Fira, dejar equipaje en el hotel si la habitación aún no está disponible y comer antes del registro.",
       "night": "Paseo por miradores de Fira si queda luz y energía; cena cerca del hotel.",
       "mobility": "• *Grotta → puerto:* consultar traslado; Athinios → Fira en KTEL si coincide con llegada. Evitar puerto antiguo y teleférico.",
       "spend": null,
@@ -330,13 +347,11 @@
       "date": "2027-09-12",
       "title": "Oia, Imerovigli y la caldera",
       "base": "Santorini",
-      "places": [
-        "Santorini"
-      ],
+      "places": [],
       "am": "Autobús desde Fira a Oia temprano para contemplar las casas blancas, cúpulas y miradores de la caldera.",
-      "pm": "Regreso hacia Fira; visitar Imerovigli mediante autobús o tramo corto a pie según energía, evitando el descenso a Skaros.",
+      "pm": "Desde Oia, bajar en Imerovigli únicamente si el servicio permite esa parada; de lo contrario regresar a Fira y tomar un autobús local o caminar un tramo corto según energía. Evitar descenso a Skaros.",
       "night": "Atardecer desde un mirador accesible de Fira o Imerovigli y cena.",
-      "mobility": "• *KTEL con nodo en Fira; verificar paradas y horarios. No realizar la caminata integral Fira–Oia ni depender de un último autobús:*KTEL con nodo en Fira; verificar paradas y horarios. No realizar la caminata integral Fira–Oia ni depender de un último autobús.",
+      "mobility": "• *Autobuses de Santorini:* KTEL con nodo en Fira; verificar paradas y horarios. No realizar la caminata integral Fira–Oia ni depender de un último autobús.",
       "spend": null,
       "note": "• *Calor:* recorrer Oia temprano y evitar escaleras innecesarias; si hay saturación, elegir un mirador alternativo.",
       "headerPlaces": [
@@ -345,44 +360,63 @@
         "Fira"
       ],
       "hotel": "santorini-antonia",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Mapa: Oia",
+          "url": "https://www.google.com/maps/search/?api=1&query=Oia%20Santorini%20Greece"
+        },
+        {
+          "label": "Mapa: Imerovigli",
+          "url": "https://www.google.com/maps/search/?api=1&query=Imerovigli%20Santorini%20Greece"
+        }
+      ]
     },
     {
       "n": 11,
       "date": "2027-09-13",
       "title": "Akrotiri y patrimonio de Thera",
       "base": "Santorini",
-      "places": [
-        "Santorini"
-      ],
+      "places": [],
       "am": "Ir a Akrotiri a primera hora y visitar las estructuras de la ciudad prehistórica bajo cubierta.",
-      "pm": "Regresar a Fira antes del cierre del Museo de la Prehistoria de Thera; contemplar frescos y piezas de Akrotiri, comer después si hace falta.",
+      "pm": "Regresar a Fira antes del cierre del Museo de la Prehistoria de Thera; contemplar frescos y piezas de Akrotiri. Prever refrigerio si la comida debe esperar al cierre.",
       "night": "Cena tranquila y preparar equipaje para Creta.",
-      "mobility": "• *KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja:*KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja.",
+      "mobility": "• *Autobús a Akrotiri:* KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja.",
       "spend": null,
-      "note": "• *Lunes:* referencia de cierre 15:30 para ambos recintos. Si no encajan, intercambiar parte del domingo; no confundir el museo prehistórico con el arqueológico.",
+      "note": "• *Lunes:* referencia de cierre 15:30 para ambos recintos. Si no encajan, intercambiar parte del domingo; no confundir el museo prehistórico con el arqueológico.\n• *Ventana objetivo:* Akrotiri 08:30–10:30 y museo 12:00–14:00; son ventanas de visita, no horarios de transporte ni reservas. Confirmar última entrada.",
       "headerPlaces": [
         "Akrotiri",
         "Museo de la Prehistoria de Thera"
       ],
       "hotel": "santorini-antonia",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Akrotiri",
+          "url": "https://www.hh.gr/en/destinations/akrotiri-thera/"
+        },
+        {
+          "label": "Museo de la Prehistoria de Thera",
+          "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/"
+        }
+      ]
     },
     {
       "n": 12,
       "date": "2027-09-14",
       "title": "Ferry a Heraclión y traslado a La Canea",
       "base": "La Canea",
-      "places": [
-        "Heraclión",
-        "La Canea"
-      ],
+      "places": [],
       "am": "Desayunar, dejar habitación y disponer de tiempo cerca del hotel sin excursiones; custodiar equipaje hasta salida.",
       "pm": "Ir a Athinios con margen; ferry a Heraclión, referencia publicada 15:45–17:25, pendiente reconfirmar. Desembarcar y dirigirte a estación A.",
       "night": "Autobús hacia La Canea si hay salida viable desde las 19:00; registro tardío en Arkadi y cena sencilla.",
       "mobility": "• *Fira → Athinios:* KTEL o traslado cotizado. Puerto Heraclión → estación A; autobús separado del ferry, 95 minutos de margen objetivo. Hotel cerca de estación KTEL.",
       "spend": null,
-      "note": "• *Plan B:* traslado compartido o privado cotizado; pernocta excepcional en Heraclión solo si no hay conexión segura. Avisar a Arkadi.",
+      "note": "• *Plan B:* traslado compartido o privado cotizado; pernocta excepcional en Heraclión solo si no hay conexión segura. Avisar a Arkadi.\n• *Equipaje:* Confirmar custodia en Antonia tras dejar la habitación y recepción tardía en Arkadi; llevar agua y una comida ligera para el trayecto.",
       "transportRefs": [
         "fira-athinios",
         "santorini-heraklion",
@@ -400,13 +434,11 @@
       "date": "2027-09-15",
       "title": "Puerto veneciano y casco histórico de La Canea",
       "base": "La Canea",
-      "places": [
-        "La Canea"
-      ],
+      "places": [],
       "am": "Recorrer casco antiguo, barrio de Topanas, puerto veneciano y exterior de la mezquita de los Jenízaros.",
       "pm": "Comer junto al centro; Museo Arqueológico de La Canea en Halepa solo si hay tiempo y energía, con regreso sin prisas.",
       "night": "Paseo por el puerto y cena cretense cerca del hotel.",
-      "mobility": "• *Casco a pie; autobús urbano hacia Halepa si visitas el museo. Evitar caminar todo el rompeolas si hace calor:*Casco a pie; autobús urbano hacia Halepa si visitas el museo. Evitar caminar todo el rompeolas si hace calor.",
+      "mobility": "• *Casco histórico y Halepa:* Casco a pie; autobús urbano hacia Halepa si visitas el museo. Evitar caminar todo el rompeolas si hace calor.",
       "spend": null,
       "note": "• *Prioridad:* centro histórico; museo opcional según apertura y exposición del mosaico de Dioniso y Ariadna.",
       "headerPlaces": [
@@ -415,23 +447,30 @@
         "Museo Arqueológico (opcional)"
       ],
       "hotel": "chania-arkadi",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Museo Arqueológico de La Canea",
+          "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c161/archaeological-museum-of-chania"
+        },
+        {
+          "label": "Mapa: puerto veneciano",
+          "url": "https://www.google.com/maps/search/?api=1&query=Old%20Venetian%20Harbor%20Chania%20Greece"
+        }
+      ]
     },
     {
       "n": 14,
       "date": "2027-09-16",
       "title": "Rétino y traslado a Heraclión",
       "base": "Heraclión",
-      "places": [
-        "Rétino",
-        "Heraclión"
-      ],
+      "places": [],
       "am": "Salir de Arkadi hacia KTEL; detenerte en Rétino solo si custodia de equipaje y siguiente autobús están confirmados.",
       "pm": "Recorrer puerto veneciano y Fortezza si hay margen; continuar a Heraclión y registrarte en Kastro. Si no hay custodia, viajar directo.",
       "night": "Paseo breve por plaza de los Leones si llegas con energía; cenar y descansar.",
-      "mobility": "• *KTEL La Canea–Rétino y Rétino–Heraclión con billetes separados; directo si no se confirma custodia. No presupuestar ambas alternativas:*KTEL La Canea–Rétino y Rétino–Heraclión con billetes separados; directo si no se confirma custodia. No presupuestar ambas alternativas.",
+      "mobility": "• *Autobuses interurbanos:* KTEL La Canea–Rétino y Rétino–Heraclión con billetes separados; directo si no se confirma custodia. No presupuestar ambas alternativas.",
       "spend": null,
-      "note": "• *Equipaje:* llamar a oficina de Rétino; no arrastrar maleta por Fortezza ni dejarla sin supervisión.",
+      "note": "• *Equipaje:* llamar a oficina de Rétino; no arrastrar maleta por Fortezza ni dejarla sin supervisión.\n• *Custodia:* Oficina KTEL Rétino +30 28310 22785; la consigna publicada de La Canea no demuestra disponibilidad en Rétino.",
       "transportRefs": [
         "chania-heraklion"
       ],
@@ -440,41 +479,61 @@
         "Fortezza (condicionada)",
         "Heraclión"
       ],
-      "hotel": "heraklion-kastro"
+      "hotel": "heraklion-kastro",
+      "mobilityLinks": [
+        {
+          "label": "Contacto KTEL Rétino",
+          "url": "https://e-ktel.com/en/news/2-uncategorised/19-contact"
+        },
+        {
+          "label": "Mapa: estación KTEL Rétino",
+          "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20bus%20station%20Rethymno%20Greece"
+        }
+      ]
     },
     {
       "n": 15,
       "date": "2027-09-17",
       "title": "Cnosos y Museo Arqueológico",
       "base": "Heraclión",
-      "places": [
-        "Heraclión"
-      ],
+      "places": [],
       "am": "Autobús a Cnosos temprano; recorrer el palacio, salón del trono y reconstrucciones de Arthur Evans.",
       "pm": "Regresar a Heraclión, comer y visitar el Museo Arqueológico: disco de Festos, frescos y cerámica minoica.",
       "night": "Cena en el centro y preparar equipaje para el vuelo.",
-      "mobility": "• *Autobús urbano hacia Cnosos ida y vuelta; museo y hotel a pie en el centro. Confirmar parada y horario de regreso:*Autobús urbano hacia Cnosos ida y vuelta; museo y hotel a pie en el centro. Confirmar parada y horario de regreso.",
+      "mobility": "• *Autobús a Cnosos:* Autobús urbano hacia Cnosos ida y vuelta; museo y hotel a pie en el centro. Confirmar parada y horario de regreso.",
       "spend": null,
-      "note": "• *Entradas:* verificar franjas de ambos recintos y si existe tarifa combinada vigente; evitar calor y reservar pausa.",
+      "note": "• *Entradas:* verificar franjas de ambos recintos y si existe tarifa combinada vigente; evitar calor y reservar pausa.\n• *Ventanas objetivo:* Cnosos 08:30–11:30 y museo 13:00–16:00, sujetas a apertura y disponibilidad.",
       "headerPlaces": [
         "Cnosos",
         "Museo Arqueológico de Heraclión"
       ],
       "hotel": "heraklion-kastro",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Cnosos",
+          "url": "https://www.hh.gr/en/destinations/knossos/"
+        },
+        {
+          "label": "Museo Arqueológico",
+          "url": "https://www.heraklionmuseum.gr/en/visit-us/"
+        },
+        {
+          "label": "Autobuses urbanos",
+          "url": "https://astiko-irakleiou.gr/en/"
+        }
+      ]
     },
     {
       "n": 16,
       "date": "2027-09-18",
       "title": "Traslado aéreo a Rodas",
       "base": "Rodas",
-      "places": [
-        "Rodas"
-      ],
+      "places": [],
       "am": "Preparar salida del hotel y traslado a HER según horario confirmado; llegar al menos dos horas antes.",
       "pm": "Vuelo directo a Rodas si opera; si no, conexión vía Atenas en un único billete protegido. Mantener toda la jornada libre.",
       "night": "Traslado desde RHO, registro en Angela Downtown y cena cerca del hotel si el horario lo permite.",
-      "mobility": "• *Autobús urbano a HER y RODA desde RHO si encajan; taxi autorizado para horarios extremos. No comprar dos vuelos independientes:*Autobús urbano a HER y RODA desde RHO si encajan; taxi autorizado para horarios extremos. No comprar dos vuelos independientes.",
+      "mobility": "• *Aeropuertos:* Autobús urbano a HER y RODA desde RHO si encajan; taxi autorizado para horarios extremos. No comprar dos vuelos independientes.",
       "spend": null,
       "note": "• *Conexión crítica:* validar antes de comprar internacionales; si no hay directo ni escala viable, revisar ruta. No añadir visitas.",
       "transportRefs": [
@@ -494,37 +553,43 @@
       "date": "2027-09-19",
       "title": "Ciudad medieval y puerto de Mandraki",
       "base": "Rodas",
-      "places": [
-        "Rodas"
-      ],
+      "places": [],
       "am": "Entrar a la ciudad medieval y visitar Palacio del Gran Maestre y Calle de los Caballeros.",
       "pm": "Comer en el casco y recorrer plazas y murallas exteriores; Museo Arqueológico solo si hay tiempo y está abierto.",
       "night": "Pasear por Mandraki y sus molinos, cenar cerca del hotel.",
-      "mobility": "• *Recorrido a pie desde Angela Downtown; regresar por accesos cómodos al casco. Pausas por pavimento irregular:*Recorrido a pie desde Angela Downtown; regresar por accesos cómodos al casco. Pausas por pavimento irregular.",
+      "mobility": "• *Recorrido a pie:* Recorrido a pie desde Angela Downtown; regresar por accesos cómodos al casco. Pausas por pavimento irregular.",
       "spend": null,
-      "note": "• *Patrimonio:* palacio reconstruido en el siglo XX; ubicación exacta del Coloso no demostrada. Confirmar apertura dominical.",
+      "note": "• *Patrimonio:* palacio reconstruido en el siglo XX; ubicación exacta del Coloso no demostrada. Confirmar apertura dominical.\n• *Ventana objetivo:* Palacio 09:00–11:00; si el domingo no abre, evaluar intercambio con Lindos tras confirmar ambos horarios.",
       "headerPlaces": [
         "Palacio del Gran Maestre",
         "Calle de los Caballeros",
         "Mandraki"
       ],
       "hotel": "rhodes-angela",
-      "transportRefs": []
+      "transportRefs": [],
+      "mobilityLinks": [
+        {
+          "label": "Palacio del Gran Maestre",
+          "url": "https://www.hh.gr/en/destinations/palace-of-the-grand-master/"
+        },
+        {
+          "label": "Mapa: Mandraki",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mandraki%20Harbor%20Rhodes%20Greece"
+        }
+      ]
     },
     {
       "n": 18,
       "date": "2027-09-20",
       "title": "Lindos y su acrópolis",
       "base": "Rodas",
-      "places": [
-        "Lindos"
-      ],
+      "places": [],
       "am": "Autobús temprano a Lindos; recorrer el pueblo y subir a la acrópolis solo si temperatura y condición física lo permiten.",
       "pm": "Comer en el pueblo, contemplar miradores y regresar a Rodas con margen antes de última salida.",
       "night": "Cena en Rodas y preparar equipaje para vuelo del día siguiente.",
-      "mobility": "• *KTEL ida y vuelta; verificar parada en Lindos y recorrido a pie desde ella. Evitar taxi o excursión con baño salvo necesidad:*KTEL ida y vuelta; verificar parada en Lindos y recorrido a pie desde ella. Evitar taxi o excursión con baño salvo necesidad.",
+      "mobility": "• *Autobús a Lindos:* KTEL ida y vuelta; verificar parada en Lindos y recorrido a pie desde ella. Evitar taxi o excursión con baño salvo necesidad.",
       "spend": null,
-      "note": "• *Escaleras:* templo de Atenea Lindia es prioridad si subida segura; pueblo y miradores constituyen alternativa completa.",
+      "note": "• *Escaleras:* templo de Atenea Lindia es prioridad si subida segura; pueblo y miradores constituyen alternativa completa.\n• *Ventana objetivo:* Acrópolis 09:30–11:30 si el autobús y la entrada lo permiten.",
       "transportRefs": [
         "rhodes-lindos"
       ],
@@ -532,7 +597,17 @@
         "Lindos",
         "Acrópolis de Lindos"
       ],
-      "hotel": "rhodes-angela"
+      "hotel": "rhodes-angela",
+      "mobilityLinks": [
+        {
+          "label": "Acrópolis de Lindos",
+          "url": "https://www.hh.gr/en/destinations/lindos/"
+        },
+        {
+          "label": "KTEL Rodas",
+          "url": "https://www.ktelrodou.gr/en/"
+        }
+      ]
     },
     {
       "n": 19,
@@ -540,12 +615,12 @@
       "title": "Vuelo a Atenas y descanso",
       "base": "Atenas",
       "places": [
-        "Atenas"
+        "monastiraki"
       ],
       "am": "Salida de Angela Downtown y traslado a RHO según horario contratado.",
       "pm": "Vuelo directo a Atenas, metro línea 3 a Monastiraki y registro en Attalos.",
       "night": "Cena cerca del hotel y descanso; sin entradas con franja.",
-      "mobility": "• *RODA o taxi a RHO; metro directo ATH–Monastiraki. Billete redondo de aeropuerto si también se utiliza metro el 23; contabilizarlo una vez:*RODA o taxi a RHO; metro directo ATH–Monastiraki. Billete redondo de aeropuerto si también se utiliza metro el 23; contabilizarlo una vez.",
+      "mobility": "• *Aeropuertos:* RODA o taxi a RHO; metro directo ATH–Monastiraki. Billete redondo de aeropuerto si también se utiliza metro el 23; contabilizarlo una vez.",
       "spend": null,
       "note": "• *Margen:* conservar dos noches en Atenas, no mover el vuelo insular al día internacional.",
       "transportRefs": [
@@ -566,12 +641,13 @@
       "title": "Margen de seguridad y patrimonio de Atenas",
       "base": "Atenas",
       "places": [
-        "Atenas"
+        "ancient-agora",
+        "national-archaeological-athens"
       ],
       "am": "Si llegaste sin incidencias, recorrer el Ágora Antigua y templo de Hefesto; alternativa Museo Arqueológico Nacional, no ambos por obligación.",
       "pm": "Comer en el centro, compras pequeñas o paseo por Monastiraki y Plaka; preparar maleta.",
       "night": "Cena temprana, registro en línea y confirmar traslado al aeropuerto.",
-      "mobility": "• *A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida:*A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida.",
+      "mobility": "• *Recorrido urbano:* A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida.",
       "spend": null,
       "note": "• *Contingencia:* si hubo cancelación del vuelo de Rodas, usar este día para regresar a Atenas; ninguna reserva rígida.",
       "headerPlaces": [
@@ -580,7 +656,20 @@
         "Museo Arqueológico Nacional (alternativa)"
       ],
       "hotel": "athens-final",
-      "transportRefs": []
+      "transportRefs": [],
+      "optionalPlaces": [
+        "national-archaeological-athens"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Ágora Antigua",
+          "url": "https://www.hh.gr/en/destinations/ancient-agora-athens/"
+        },
+        {
+          "label": "Museo Arqueológico Nacional",
+          "url": "https://www.namuseum.gr/en/episkepsi/"
+        }
+      ]
     },
     {
       "n": 21,
@@ -591,7 +680,7 @@
       "am": "Salida del hotel y traslado a ATH según hora real de vuelo; llegar tres horas antes.",
       "pm": "Vuelo hacia Europa y conexión protegida a MEX según billete, sin horas inventadas.",
       "night": "Llegada a México el mismo día solo si el itinerario contratado lo confirma; traslado a casa.",
-      "mobility": "• *Metro desde Monastiraki si opera; utilizar retorno del billete redondo si procede. X95 o taxi como respaldo:*Metro desde Monastiraki si opera; utilizar retorno del billete redondo si procede. X95 o taxi como respaldo.",
+      "mobility": "• *Hotel → aeropuerto:* Metro desde Monastiraki si opera; utilizar retorno del billete redondo si procede. X95 o taxi como respaldo.",
       "spend": null,
       "note": "• *Documentos:* confirmar terminal, franquicia y cambio de día antes de comprar; no asumir llegada el 23 sin billete.",
       "transportRefs": [
@@ -3076,15 +3165,11 @@
   "heroLodgingSummary": "19 noches, 7 alojamientos",
   "lodgingSummary": "19 noches, 7 alojamientos (6 establecimientos distintos). Supuesto central 2232,5 € (≈ $47,682 MXN); rango 1810–2655 € (≈ $38,658 MXN–$56,705 MXN), con tasa de referencia o provisión fiscal incluida. Sin reservas; transporte y actividades aún por cotizar.",
   "placeDescriptions": {
-    "Atenas": "La Acrópolis, los barrios históricos y los museos reúnen testimonios excepcionales de la Grecia clásica junto a una capital contemporánea.",
-    "Naxos": "La Portara, las callejuelas del Kastro y los pueblos del interior revelan una isla de tradiciones agrícolas y patrimonio veneciano.",
-    "Delos": "Santuario insular de Apolo y antiguo centro comercial, conserva calles, mosaicos y vestigios monumentales de una ciudad de alcance mediterráneo.",
-    "Míkonos": "Molinos blancos, callejones estrechos y balcones sobre el mar definen el casco histórico de esta isla de las Cícladas.",
-    "Santorini": "Pueblos blancos suspendidos sobre la caldera volcánica conviven con los restos de Akrotiri y las extraordinarias vistas del Egeo.",
-    "Heraclión": "El palacio de Cnosos y las colecciones arqueológicas de la ciudad permiten descubrir el esplendor de la civilización minoica.",
-    "La Canea": "El puerto veneciano, las fachadas de colores y los barrios antiguos conservan las huellas de siglos de intercambios mediterráneos.",
-    "Rétino": "Una fortaleza veneciana domina el entramado de calles históricas y el pequeño puerto de esta ciudad de la costa cretense.",
-    "Rodas": "Murallas, palacios y calles medievales preservan el legado de los caballeros hospitalarios junto al puerto histórico de Mandraki.",
-    "Lindos": "Las casas blancas del pueblo ascienden hacia una acrópolis monumental con vistas al mar y al templo de Atenea Lindia."
+    "monastiraki": "La animada plaza de Monastiraki reúne vestigios otomanos, comercios tradicionales y vistas de la Acrópolis entre las calles del centro histórico.",
+    "acropolis": "El Partenón, el Erecteion y los Propileos dominan la colina sagrada, uno de los conjuntos monumentales más extraordinarios de la Antigüedad.",
+    "acropolis-museum": "Las cariátides originales y las esculturas del Partenón revelan la riqueza artística de la Acrópolis en un museo de arquitectura contemporánea.",
+    "plaka": "Casas neoclásicas, pequeñas plazas y callejones sinuosos conservan el ambiente de uno de los barrios más antiguos de Atenas.",
+    "ancient-agora": "El templo de Hefesto y los vestigios de la antigua plaza pública evocan la vida política y comercial de la Atenas clásica.",
+    "national-archaeological-athens": "Esculturas, cerámica y tesoros de distintas épocas ofrecen un recorrido excepcional por la historia de la Grecia antigua."
   }
 }
