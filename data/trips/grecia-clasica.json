@@ -2,7 +2,7 @@
   "id": "grecia-clasica",
   "name": "Grecia clásica — La tierra de los dioses",
   "travelerCount": 1,
-  "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Tras cruzar Corinto, las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Esparta y las iglesias bizantinas de Mistrá preceden a Olimpia, cuna de los Juegos Olímpicos antiguos. En Delfos, el santuario de Apolo recuerda el poder de su oráculo; en Kalambaka y Kastraki, los monasterios de Meteora coronan enormes pilares de roca. El viaje concluye nuevamente en Atenas.",
+  "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Tras cruzar Corinto, las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Las iglesias bizantinas de Mistrá y la ciudad de Esparta preceden a Olimpia, cuna de los Juegos Olímpicos antiguos. En Delfos, el santuario de Apolo recuerda el poder de su oráculo; en Kalambaka y Kastraki, los monasterios de Meteora coronan enormes pilares de roca. El viaje concluye nuevamente en Atenas.",
   "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, las fortalezas de Nauplia y el legado de Micenas, Epidauro y Olimpia. Descubre las iglesias bizantinas de Mistrá y los monasterios levantados sobre los pilares de roca de Meteora.",
   "seasonality": {
     "summary": "Medias locales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 3, Esparta 1, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final del cálculo; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Esparta 23 °C / 12 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C y Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Corinto, Micenas y Epidauro pertenecen al entorno regional de Nauplia; Mistrá y los monasterios elevados pueden ser más frescos; Termópilas pertenece a Grecia central. Olimpia registra más lluvia que Atenas. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre, evitando cierres religiosos y festivos. Horarios del Gran Meteoro según calendario publicado, sujetos a cambios. Contraste separado: Delfos 2016–2025 (NASA POWER/MERRA-2) 23.5 °C / 12.8 °C en mayo; no se mezcla con las series anteriores. En julio de 2025 hubo cierres de la Acrópolis por calor: las medias no reflejan extremos. Fuentes y cálculo reproducible en bitácora.",
@@ -66,8 +66,8 @@
     "Nauplia",
     "Micenas",
     "Epidauro",
-    "Esparta",
     "Mistrá",
+    "Esparta",
     "Olimpia",
     "Delfos",
     "Kalambaka",
@@ -84,8 +84,8 @@
     "Nauplia",
     "Micenas",
     "Epidauro",
-    "Esparta",
     "Mistrá",
+    "Esparta",
     "Olimpia",
     "Delfos",
     "Kalambaka",
@@ -378,7 +378,7 @@
       "night": "Cena tranquila en Nauplia; regreso temprano al Agamemnon.",
       "mobility": "• *Nauplia ↔ Micenas:* Taxi redondo con recogida pactada; alternativa bus a Fichti y taxi previamente coordinado para ambos sentidos.",
       "spend": null,
-      "note": "• *Terreno:* No subir por zonas cerradas ni caminar por carretera desde Fichti. Si antes del jueves se prevé una conexión difícil a Epidauro el viernes, adelantar Palamidi a esta tarde sustituyendo el paseo.",
+      "note": "• *Terreno:* No subir por zonas cerradas ni caminar por carretera desde Fichti. Si antes del jueves se prevé una conexión difícil a Epidauro el viernes, adelantar Palamidi a esta tarde sustituyendo el paseo.\n• *Excursión combinada:* Existe traslado colectivo Micenas–Epidauro de cinco horas; no se selecciona porque el tiempo de visita es menor al previsto. Si se amplía, reorganizar ambas jornadas y sustituir sus dos partidas, no duplicarlas.",
       "transportRefs": [
         "mycenae"
       ],
@@ -448,7 +448,7 @@
     {
       "n": 9,
       "date": "2027-05-22",
-      "title": "Esparta y Mistrá",
+      "title": "Mistrá y Esparta",
       "base": "Esparta",
       "places": [],
       "am": "08:00 salida objetivo de Agamemnon Hotel; unas dos horas de conducción hasta Mistrá. 10:30–13:30 visita selectiva a la ciudad bizantina, iglesias y palacio si abierto.",
@@ -577,11 +577,11 @@
         "delphi-museum"
       ],
       "am": "07:00 desayuno y salida del alojamiento, dejando equipaje bajo custodia; 07:40 objetivo de llegada al acceso. 08:00–10:00 santuario de Apolo y vía sagrada, con pausas. 10:00–10:20 transición y controles; 10:20–12:20 Museo de Delfos, incluido el auriga.",
-      "pm": "12:20–13:45 comida y recuperación de equipaje; objetivo de recogida 14:00 en traslado privado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
+      "pm": "12:20–13:45 comida y recuperación de equipaje; objetivo de recogida 14:00 en traslado privado o compartido con horario confirmado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
       "night": "Registro en Kosta Famissi Hotel, cena y descanso.",
       "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel.\n• *Delfos → Kalambaka:* Consultar primero el traslado compartido de Visit Meteora después del museo; mantener traslado privado Meteora Trip como respaldo presupuestado. Autobús vía Lamía solo con enlace compatible.",
       "spend": null,
-      "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.\n• *Ahorro:* Visit Meteora anuncia traslado compartido desde 65 EUR; confirmar plaza individual, recogida después de las 14:00 y equipaje. No acortar el museo para tomarlo.",
+      "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.\n• *Ahorro:* Visit Meteora anuncia traslado compartido desde 65 EUR (≈ $1,388 MXN); confirmar plaza individual, recogida después de las 14:00 y equipaje. No acortar el museo para tomarlo.\n• *Horario compartido:* Las salidas publicadas de 09:00 y 12:00 no encajan; conservar el traslado privado si no hay recogida posterior a las 14:00 confirmada.",
       "transportRefs": [
         "delphi-kalambaka"
       ],
@@ -711,7 +711,7 @@
       "night": "Cena cerca del hotel y descanso; sin visita imprescindible.",
       "mobility": "• *KTEL:* Confirmar salida, margen mínimo de 30 min en Tríkala y terminal Liosion; taxi o transporte urbano al hotel. Directo vespertino solo si se acepta llegada tardía.",
       "spend": null,
-      "note": "• *Opcional:* Termópilas no es una parada turística del servicio en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.",
+      "note": "• *Opcional:* Termópilas no es una parada turística del servicio en autobús; omitir si exige un gasto desproporcionado o compromete el regreso.\n• *Otra opción para Termópilas:* Preguntar si el traslado Delfos–Kalambaka del día 25 permite una parada con suplemento razonable; si se realiza allí, no repetirla el día 28.",
       "transportRefs": [
         "kalambaka-athens"
       ],
@@ -824,7 +824,7 @@
     "model": "integrated",
     "useBudgetRange": true,
     "marginMXN": 6500,
-    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total. Alternativa compartida Delfos–Kalambaka desde 65 EUR: ahorro ilustrativo de 4,378.39 MXN frente al privado, condicionado a plaza y horario; seleccionar C si se confirma."
+    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Rango base para las opciones seleccionadas: inferior $116,883.50 (vuelo $24,000 y alojamiento €1,355 (≈ $28,940 MXN)), superior $144,559.41 (vuelo $37,000, alojamiento €1,960, €40 (≈ $854 MXN) si pierde gratuidad del 18 de mayo y $900 adicionales); redondeo hacia fuera $116,000–$145,000. No incluye cambios de ruta: el motor desplaza el rango por diferencia de tarifa seleccionada, evitando contar dos veces el ahorro o el sobrecosto. El margen de $6,500 está incluido. Tasas climáticas ya incluidas en alojamiento; Licabeto fuera del total. Traslado compartido Delfos–Kalambaka desde 65 EUR (≈ $1,388 MXN): ahorro ilustrativo $4,378.39 MXN, no garantizado por horarios. Si falla Olimpia–Delfos, el traslado directo eleva el total $6,685.05 MXN. Comparar precios finales, no sumar alternativas."
   },
   "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Termópilas es complementaria. Fuentes y supuestos en bitácora.",
   "mapPoints": [
@@ -895,6 +895,17 @@
       "order": 6
     },
     {
+      "name": "Mistrá",
+      "coords": [
+        37.080561111111116,
+        22.366669444444444
+      ],
+      "kind": "Visita durante el traslado a Esparta",
+      "optional": false,
+      "base": false,
+      "order": 7
+    },
+    {
       "name": "Esparta",
       "coords": [
         37.0744,
@@ -903,17 +914,6 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 7
-    },
-    {
-      "name": "Mistrá",
-      "coords": [
-        37.080561111111116,
-        22.366669444444444
-      ],
-      "kind": "Visita desde Esparta",
-      "optional": false,
-      "base": false,
       "order": 8
     },
     {
@@ -1009,12 +1009,12 @@
       "description": "Descubre el santuario de Asclepio, dedicado a la curación en la Antigüedad, y contempla el teatro de Epidauro, célebre por su acústica y su integración en el paisaje de la Argólida."
     },
     {
-      "city": "Esparta",
-      "description": "Explora la ciudad moderna vinculada a la antigua polis espartana y busca, si el tiempo lo permite, el monumento a Leónidas. Saborea especialidades de Laconia como el syglino (cerdo ahumado), las lalangia (masa frita) y las salchichas con naranja."
-    },
-    {
       "city": "Mistrá",
       "description": "Recorre las iglesias bizantinas y sus frescos entre las laderas fortificadas del monte Taigeto; descubre la arquitectura de la antigua capital del Despotado de Morea y las vistas sobre la llanura espartana."
+    },
+    {
+      "city": "Esparta",
+      "description": "Explora la ciudad moderna vinculada a la antigua polis espartana y busca, si el tiempo lo permite, el monumento a Leónidas. Saborea especialidades de Laconia como el syglino (cerdo ahumado), las lalangia (masa frita) y las salchichas con naranja."
     },
     {
       "city": "Olimpia",
@@ -1157,7 +1157,7 @@
         },
         {
           "title": "Corinto, Micenas, Epidauro y Palamidi · 19–21 de mayo",
-          "description": "SIN COMPRAR. Corinto el 19 durante traslado, 15 € (≈ $320 MXN) por recinto y museo; Micenas el 20 por la mañana, 2–3 h, 20 € (≈ $427 MXN) con museo y Tesoro de Atreo según referencia; Epidauro el 21 por la mañana, 1.5–2 h, 20 € con santuario, teatro y museo; Palamidi por la tarde, 20 €, acceder por carretera. Tarifas ordinarias de referencia 2026. Confirmar inclusiones y franjas antes de pagar. Si hay retrasos, mover Palamidi al 20 o abreviar paseo.",
+          "description": "SIN COMPRAR. Corinto el 19 durante traslado, 15 € (≈ $320 MXN) por recinto y museo; Micenas el 20 por la mañana, 2–3 h, 20 € (≈ $427 MXN) con museo y Tesoro de Atreo según referencia; Epidauro el 21 por la mañana, 1.5–2 h, 20 € (≈ $427 MXN) con santuario, teatro y museo; Palamidi por la tarde, 20 € (≈ $427 MXN), acceder por carretera. Tarifas ordinarias de referencia 2026. Confirmar inclusiones y franjas antes de pagar. Si hay retrasos, mover Palamidi al 20 o abreviar paseo.",
           "links": [
             {
               "label": "Corinto arqueológico",
@@ -1465,7 +1465,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR (≈ $854 MXN) de 05:00 a 24:00 o 55 EUR (≈ $1,175 MXN) de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR (≈ $1,175 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -1499,7 +1499,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR (≈ $117 MXN); referencia 2026, no tarifa confirmada para la fecha."
         }
       ],
       "links": [
@@ -1578,7 +1578,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito. Provisión presupuestaria: 50 EUR; supuesto de planeación, no cotización."
+          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito. Provisión presupuestaria: 50 EUR (≈ $1,068 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1644,7 +1644,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Supuesto de planeación 200–320 EUR, no cotización. Acordar espera y equipaje bajo custodia. Provisión presupuestaria: 260 EUR; supuesto de planeación, no cotización."
+          "notes": "Supuesto de planeación 200–320 EUR (≈ $4,272–$6,835 MXN), no cotización. Acordar espera y equipaje bajo custodia. Provisión presupuestaria: 260 EUR (≈ $5,553 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1702,7 +1702,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico. Provisión presupuestaria: 75 EUR; supuesto de planeación, no cotización."
+          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico. Provisión presupuestaria: 75 EUR (≈ $1,602 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1797,7 +1797,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 130 EUR; supuesto de planeación, no cotización."
+          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo. Referencia publicada por Ippoliti: 40–70 EUR (≈ $854–$1,495 MXN) por sentido, no tarifa redonda; 80–140 EUR (≈ $1,709–$2,990 MXN) si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 130 EUR (≈ $2,777 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1860,7 +1860,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente. Provisión presupuestaria: 65 EUR; supuesto de planeación, no cotización."
+          "notes": "Fichti está a 3.5 km del recinto según KTEL. Tarifa publicada Nauplia–Micenas 3.50 EUR (≈ $75 MXN) por sentido, confirmar parada y vigencia; sumar taxi reservado de ida y vuelta al yacimiento. No contar con encontrar taxi espontáneamente. Provisión presupuestaria: 65 EUR (≈ $1,388 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -1879,9 +1879,13 @@
         {
           "label": "KTEL · Micenas",
           "url": "https://www.ktelargolida.gr/en/mikines/"
+        },
+        {
+          "label": "Nafplio Travel Guide · traslado colectivo combinado",
+          "url": "https://nafpliotravelguide.com/tours/shared-transfer-to-mycenae-epidaurus-from-nafplio/"
         }
       ],
-      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio.",
+      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio. Excursión colectiva conjunta Micenas–Epidauro de 5 h con aproximadamente 90 min por recinto, entradas aparte; solo reconsiderar si permite visitar museo y Tesoro de Atreo sin prisa. Sustituir ambos traslados, no sumar el circuito a los dos.",
       "previewType": "transfer",
       "boardingLocations": [
         {
@@ -1951,7 +1955,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR por sentido, no tarifa redonda; 80–140 EUR si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 120 EUR; supuesto de planeación, no cotización."
+          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi. Referencia publicada por Ippoliti: 40–70 EUR (≈ $854–$1,495 MXN) por sentido, no tarifa redonda; 80–140 EUR (≈ $1,709–$2,990 MXN) si se cobran ambos sentidos, espera por cotizar. Provisión presupuestaria: 120 EUR (≈ $2,563 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -1998,7 +2002,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR por sentido. Provisión presupuestaria: 7 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR (≈ $75 MXN) por sentido. Provisión presupuestaria: 7 EUR (≈ $150 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "C",
@@ -2045,7 +2049,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Autobús 10:30 de referencia (3.50 EUR) y taxi de regreso pactado (40–70 EUR por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir. Provisión presupuestaria: 60 EUR; supuesto de planeación, no cotización."
+          "notes": "Autobús 10:30 de referencia (3.50 EUR (≈ $75 MXN)) y taxi de regreso pactado (40–70 EUR (≈ $854–$1,495 MXN) por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR (≈ $929–$1,570 MXN) sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR (≈ $780–$1,420 MXN) frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir. Provisión presupuestaria: 60 EUR (≈ $1,281 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2131,7 +2135,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Desde 220 EUR por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional. Provisión presupuestaria: 300 EUR; supuesto de planeación, no cotización."
+          "notes": "Desde 220 EUR (≈ $4,699 MXN) por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional. Provisión presupuestaria: 300 EUR (≈ $6,407 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2189,7 +2193,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR; supuesto de planeación, no cotización. Verificado horario oficial 01/12/2026: sábado sin servicio Nauplia ni Argos–Trípoli. Si se cotiza taxi inicial, incluir enlace a Esparta y taxi local a ambas puertas de Mistrá, además de custodia de maleta; los 125 EUR son una provisión sin verificar."
+          "notes": "KTEL Argolidas no publica autobuses Nauplia–Trípoli los sábados en horario consultado 2026. Solo alternativa con taxi a Trípoli y enlace comprobado a Esparta; comparar costo total con conductor directo. Provisión presupuestaria: 125 EUR (≈ $2,670 MXN); supuesto de planeación, no cotización. Verificado horario oficial 01/12/2026: sábado sin servicio Nauplia ni Argos–Trípoli. Si se cotiza taxi inicial, incluir enlace a Esparta y taxi local a ambas puertas de Mistrá, además de custodia de maleta; los 125 EUR (≈ $2,670 MXN) son una provisión sin verificar."
         }
       ],
       "links": [
@@ -2263,7 +2267,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Desde 265 EUR por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto. Provisión presupuestaria: 300 EUR; supuesto de planeación, no cotización."
+          "notes": "Desde 265 EUR (≈ $5,660 MXN) por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto. Provisión presupuestaria: 300 EUR (≈ $6,407 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2338,7 +2342,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal. Provisión presupuestaria: 37 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Referencia 31–43 EUR (≈ $662–$918 MXN) y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B. KTEL Achaia anuncia nueva estación en Othonos Amalias y Norman; comprobar la parada de KTEL Fokidas por separado y reservar margen de 60–90 min si hay cambio de terminal. Provisión presupuestaria: 37 EUR (≈ $790 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -2372,7 +2376,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Operador publica 3h37 de conducción; precio individual pendiente. Provisión presupuestaria: 350 EUR; supuesto de planeación, no cotización."
+          "notes": "Operador publica 3h37 de conducción; precio individual pendiente. Provisión presupuestaria: 350 EUR (≈ $7,475 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2457,7 +2461,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR no cotizada; confirmar precio individual. Provisión presupuestaria: 270 EUR; supuesto de planeación, no cotización."
+          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR (≈ $5,340 MXN) no cotizada; confirmar precio individual. Provisión presupuestaria: 270 EUR (≈ $5,767 MXN); supuesto de planeación, no cotización. Comparar también la tarifa privada de Visit Meteora desde 260 EUR (≈ $5,553 MXN); confirmar recogida y precio total."
         },
         {
           "id": "B",
@@ -2507,7 +2511,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Tarifa publicada 30.30 EUR Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Provisión presupuestaria: 30.3 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Tarifa publicada 30.30 EUR (≈ $647 MXN) Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Provisión presupuestaria: 30.3 EUR (≈ $647 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "C",
@@ -2532,7 +2536,7 @@
           "fares": [
             {
               "id": "reference",
-              "name": "Precio anunciado desde 65 € · no cotizado para 2027",
+              "name": "Precio anunciado desde 65 € (≈ $1,388 MXN) · no cotizado para 2027",
               "price": {
                 "amount": 65,
                 "currency": "EUR"
@@ -2541,7 +2545,7 @@
               "refunds": "El operador anuncia cancelación gratuita hasta 24 h; verificar condiciones de la tarifa."
             }
           ],
-          "notes": "Traslado compartido anunciado desde 65 EUR, unas 3 h, con recogida y entrega acordadas. Solicitar plaza individual el 25 de mayo después de las 14:00, equipaje y confirmación de salida; no asumir disponibilidad ni horario. Mantener A como respaldo hasta confirmación."
+          "notes": "Traslado compartido anunciado desde 65 EUR (≈ $1,388 MXN), unas 3 h, con recogida y entrega acordadas. Solicitar plaza individual el 25 de mayo después de las 14:00, equipaje y confirmación de salida; no asumir disponibilidad ni horario. Mantener A como respaldo hasta confirmación. La página informativa del proveedor menciona salidas 09:00 y 12:00 en días seleccionados, incompatibles con el museo del martes; la ficha actual dice horarios variables. Solo elegir C si confirma por escrito salida después de las 14:00; no tratar el ahorro como seguro."
         }
       ],
       "links": [
@@ -2560,6 +2564,10 @@
         {
           "label": "Visit Meteora · traslado compartido",
           "url": "https://visitmeteora.travel/tour/delphi-to-meteora-shared-transfer/"
+        },
+        {
+          "label": "Visit Meteora · horarios de referencia y condiciones",
+          "url": "https://visitmeteora.travel/delphi-to-meteora-transfers/"
         }
       ],
       "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación.",
@@ -2638,7 +2646,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto. Provisión presupuestaria: 40 EUR; supuesto de planeación, no cotización."
+          "notes": "26 mayo: confirmar dos monasterios concretos, escalones y recogida; excursión y entradas no son necesariamente el mismo producto. Provisión presupuestaria: 40 EUR (≈ $854 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2685,7 +2693,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "2 EUR por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo. Provisión presupuestaria: 8 EUR; supuesto de planeación, no cotización."
+          "notes": "2 EUR (≈ $43 MXN) por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo. Provisión presupuestaria: 8 EUR (≈ $171 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2759,7 +2767,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente. Provisión presupuestaria: 65 EUR; supuesto de planeación, no cotización."
+          "notes": "27 mayo: pactar espera, visita de San Esteban por la mañana y traslado a Kastraki; confirmar regreso. Precio individual pendiente. Provisión presupuestaria: 65 EUR (≈ $1,388 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "B",
@@ -2809,7 +2817,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo. Provisión presupuestaria: 40 EUR; supuesto de planeación, no cotización."
+          "notes": "Combinar taxi para el monasterio con autobús Kastraki–Kalambaka solo si horario y parada coinciden; no contar con servicio espontáneo. Provisión presupuestaria: 40 EUR (≈ $854 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -2876,7 +2884,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Referencia 32.50 EUR Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Provisión presupuestaria: 32.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Referencia 32.50 EUR (≈ $694 MXN) Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente. Provisión presupuestaria: 32.5 EUR (≈ $694 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -2918,7 +2926,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas. Provisión presupuestaria: 450 EUR; supuesto de planeación, no cotización."
+          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas. Provisión presupuestaria: 450 EUR (≈ $9,611 MXN); supuesto de planeación, no cotización."
         },
         {
           "id": "C",
@@ -2952,7 +2960,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde. Provisión presupuestaria: 32.5 EUR; supuesto de planeación, no cotización."
+          "notes": "Horario de referencia diciembre 2026: 17:45 lunes a sábado, sin llegada publicada; confirmar 28 mayo 2027, terminal y tarifa. Preferir conexión diurna vía Tríkala si el directo llega demasiado tarde. Provisión presupuestaria: 32.5 EUR (≈ $694 MXN); supuesto de planeación, no cotización."
         }
       ],
       "links": [
@@ -3025,7 +3033,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR (≈ $1,175 MXN) de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen. La tarifa fija aplica al anillo central y se determina según la hora de llegada al destino; confirmar dirección del hotel. Provisión presupuestaria: 55 EUR (≈ $1,175 MXN); referencia 2026, no tarifa confirmada para la fecha."
         },
         {
           "id": "B",
@@ -3059,7 +3067,7 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR; referencia 2026, no tarifa confirmada para la fecha."
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR (≈ $117 MXN) por trayecto, aproximadamente 60 minutos; añadir acceso al hotel. Provisión presupuestaria: 5.5 EUR (≈ $117 MXN); referencia 2026, no tarifa confirmada para la fecha."
         }
       ],
       "links": [
@@ -3087,7 +3095,7 @@
       "boardingNote": "Puntos de referencia; confirmar parada, terminal y recogida exacta con el operador."
     }
   ],
-  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR; 24 h 4.10 EUR; aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
+  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR (≈ $26 MXN); 24 h 4.10 EUR (≈ $88 MXN); aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
   "ticketNotes": [
     {
       "title": "Vuelos y equipaje",
@@ -3095,7 +3103,7 @@
     },
     {
       "title": "OASA · billetes y validación",
-      "note": "90 minutos 1.20 EUR, 24 horas 4.10 EUR; X95 5.50 EUR y metro aeropuerto 9 EUR son productos distintos. Validar al acceder y usar la misma tarjeta sin contacto en transbordos compatibles; comprobar tarifas 2027."
+      "note": "90 minutos 1.20 EUR (≈ $26 MXN), 24 horas 4.10 EUR (≈ $88 MXN); X95 5.50 EUR (≈ $117 MXN) y metro aeropuerto 9 EUR (≈ $192 MXN) son productos distintos. Validar al acceder y usar la misma tarjeta sin contacto en transbordos compatibles; comprobar tarifas 2027."
     },
     {
       "title": "Autobuses KTEL",
@@ -3115,7 +3123,7 @@
       "checkIn": "2027-05-15",
       "checkOut": "2027-05-19",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 100–145 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Recepción 24 h confirmada por el hotel; avisar llegada después de medianoche sin cambiar la fecha de inicio. Solicitar habitación interior tranquila; confirmar ascensor, baño privado y guarda de equipaje. Alternativas: Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -3134,7 +3142,7 @@
       "checkIn": "2027-05-19",
       "checkOut": "2027-05-22",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 80–120 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 80–120 € (≈ $1,709–$2,563 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Frente al puerto y Bourtzi, recepción 24 h. Confirmar punto de recogida del conductor, ascensor y habitación silenciosa; no pagar suplemento por vista sin comparar. Alternativa Park Hotel (recepción 24 h, borde del casco antiguo). Rex Hotel (Bouboulinas 21, recepción 24 h) ofrece otra opción céntrica; comparar ruido, baño privado y tarifa cancelable.",
       "links": [
@@ -3157,7 +3165,7 @@
       "checkIn": "2027-05-22",
       "checkOut": "2027-05-23",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 65–95 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 65–95 € (≈ $1,388–$2,029 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "En el centro, conveniente para cena y salida temprana hacia Olimpia. Confirmar recepción, desayuno temprano o para llevar, baño privado y acceso del conductor. Alternativa Menelaion Hotel. Lakonia Hotel (Palaiologou 61) es otra alternativa céntrica; comparar precio final y salida temprana.",
       "links": [
@@ -3180,7 +3188,7 @@
       "checkIn": "2027-05-23",
       "checkOut": "2027-05-24",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 65–95 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 65–95 € (≈ $1,388–$2,029 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Ubicación céntrica cerca de antigüedades; categoría oficial de tres estrellas confirmada; verificar baño privado, recepción y guarda de equipaje. Alternativas Hotel Pelops (Varela 2, zona tranquila) y Europa Hotel (en una elevación, menos conveniente sin coche).",
       "links": [
@@ -3199,7 +3207,7 @@
       "checkIn": "2027-05-24",
       "checkOut": "2027-05-25",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 70–105 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 70–105 € (≈ $1,495–$2,243 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "En la localidad moderna; habitaciones con baño privado anunciadas. Confirmar acceso sin escaleras, recepción, guarda de equipaje hasta terminar museo y recogida posterior. Alternativas Parnassos Delphi y Acropole Delphi (Filellinon 13).",
       "links": [
@@ -3218,7 +3226,7 @@
       "checkIn": "2027-05-25",
       "checkOut": "2027-05-28",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 75–115 € por habitación/noche, más tasa climática estimada de 10 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 75–115 € (≈ $1,602–$2,456 MXN) por habitación/noche, más tasa climática estimada de 10 € (≈ $214 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Hotel de cuatro estrellas en avenida de acceso; confirmar habitación tranquila, ascensor, baño privado, recogida de excursiones y distancia a terminal de autobuses. Alternativas Galaxy Hotel (centro) y Alexiou Hotel; comparar tasa de categoría y precio total.",
       "links": [
@@ -3237,7 +3245,7 @@
       "checkIn": "2027-05-28",
       "checkOut": "2027-05-30",
       "status": "Candidato principal · NO reservado",
-      "rate": "Por cotizar. Objetivo de planeación 100–145 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rate": "Por cotizar. Objetivo de planeación 100–145 € (≈ $2,136–$3,097 MXN) por habitación/noche, más tasa climática estimada de 5 € (≈ $107 MXN); no es tarifa del establecimiento ni disponibilidad confirmada.",
       "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
       "notes": "Mismo establecimiento que primera estancia, reserva independiente. Recepción 24 h; confirmar salida alrededor de las 03:00, taxi nocturno y liquidación la víspera. Alternativas Central Athens Hotel y Plaka Hotel.",
       "links": [
@@ -3262,7 +3270,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 122.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 122.50 € (≈ $2,616 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-nafplio-agamemnon",
@@ -3276,7 +3284,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 100.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 100.00 € (≈ $2,136 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-sparta-maniatis",
@@ -3290,7 +3298,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 80.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 80.00 € (≈ $1,709 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-olympia-kronio",
@@ -3304,7 +3312,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 80.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 80.00 € (≈ $1,709 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-delphi-fedriades",
@@ -3318,7 +3326,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 87.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 87.50 € (≈ $1,869 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-kalambaka-kosta",
@@ -3332,7 +3340,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 95.00 €/habitación/noche más 10 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 95.00 € (≈ $2,029 MXN)/habitación/noche más 10 € (≈ $214 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "lodging-athens-attalos-return",
@@ -3346,7 +3354,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto explícito de planeación: 122.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+      "notes": "Supuesto explícito de planeación: 122.50 € (≈ $2,616 MXN)/habitación/noche más 5 € (≈ $107 MXN) de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
     },
     {
       "id": "food-day-01",
@@ -3598,7 +3606,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Gratuidad estatal vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR adicionales."
+      "notes": "Gratuidad estatal vigente el 18 de mayo; reconfirmar 2027; si cambia, prever 40 EUR (≈ $854 MXN) adicionales."
     },
     {
       "id": "ticket-corinth",
@@ -3860,7 +3868,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Supuesto preventivo, sujeto a entrada en vigor y tarifa oficial; retirar si no aplica."
+      "notes": "Tarifa oficial anunciada de 20 EUR (≈ $427 MXN); provisión condicional a entrada en vigor y régimen aplicable, no solicitud ni compra. Retirar si no corresponde."
     },
     {
       "id": "contingency",
@@ -3887,7 +3895,7 @@
       "optional": true
     }
   ],
-  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Los demás gastos se estiman por separado; no representa presupuesto total del viaje.",
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € (≈ $35,401 MXN) y rango de planeación 1355–1960 € (≈ $28,940–$41,862 MXN), incluida tasa climática estimada, sin cotización de fechas exactas. Los demás gastos se estiman por separado; no representa presupuesto total del viaje.",
   "heroLodgingSummary": "15 noches, 7 alojamientos",
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
@@ -3956,8 +3964,8 @@
     }
   },
   "budgetRange": [
-    112000,
-    152000
+    116000,
+    145000
   ],
-  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total. Alternativa compartida Delfos–Kalambaka desde 65 EUR: ahorro ilustrativo de 4,378.39 MXN frente al privado, condicionado a plaza y horario; seleccionar C si se confirma."
+  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Rango base para las opciones seleccionadas: inferior $116,883.50 (vuelo $24,000 y alojamiento €1,355 (≈ $28,940 MXN)), superior $144,559.41 (vuelo $37,000, alojamiento €1,960, €40 (≈ $854 MXN) si pierde gratuidad del 18 de mayo y $900 adicionales); redondeo hacia fuera $116,000–$145,000. No incluye cambios de ruta: el motor desplaza el rango por diferencia de tarifa seleccionada, evitando contar dos veces el ahorro o el sobrecosto. El margen de $6,500 está incluido. Tasas climáticas ya incluidas en alojamiento; Licabeto fuera del total. Traslado compartido Delfos–Kalambaka desde 65 EUR (≈ $1,388 MXN): ahorro ilustrativo $4,378.39 MXN, no garantizado por horarios. Si falla Olimpia–Delfos, el traslado directo eleva el total $6,685.05 MXN. Comparar precios finales, no sumar alternativas."
 }
