@@ -282,7 +282,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "No te pierdas las casas de Akrotiri conservadas bajo depósitos volcánicos y los frescos de Thera en Fira, según exposición. Priorizar ambos sitios antes de otro pueblo."
+      "note": "No te pierdas las casas de Akrotiri conservadas bajo depósitos volcánicos y los frescos de Thera en Fira, según exposición. Priorizar ambos sitios antes de otro pueblo.\nAkrotiri y el Museo de la Prehistoria de Thera tienen cierre temprano el lunes según horario de referencia: iniciar por Akrotiri y llegar al museo antes de la última entrada; no confundirlo con el Museo Arqueológico de Thera, cerrado los lunes."
     },
     {
       "n": 12,
@@ -616,5 +616,265 @@
       "city": "Lindos",
       "description": "Asciende a la acrópolis para descubrir el templo de Atenea Lindia y las fortificaciones medievales; contempla la bahía de San Pablo y las casas blancas del pueblo."
     }
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Todos los servicios están sin contratar. Primero comprobar las conexiones que condicionan el circuito, especialmente Creta–Rodas y Santorini–Heraclión–La Canea; después asegurar vuelos internacionales y alojamientos cancelables, y finalmente transportes insulares y entradas con horario. Las ventanas indicadas son objetivos en hora local, no cupos confirmados. No se ha confirmado apertura de venta para septiembre de 2027. Revisar precio final, equipaje, idioma del guía, identificación, inclusión de entradas y condiciones de cancelación antes de pagar. Las condiciones vigentes de Hellenic Heritage permiten hasta dos cambios de franja gratuitos, sujetos a disponibilidad, hasta dos horas antes; no presumir reembolso. Cada entrada es individual; conservar comprobante y documento de identidad. Los museos independientes y operadores marítimos tienen condiciones propias. Tarifas objetivo pendientes de cotizar."
+  },
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales · 3–4 y 23 de septiembre",
+          "description": "SIN COMPRAR. Confirmar ida y vuelta MEX–ATH en un billete con escala protegida, llegada el 4 y retorno efectivo a México el 23. Comprobar equipaje de mano y condiciones de cambio. Antes de comprar, validar que Creta–Rodas y los ferris permiten mantener el calendario.",
+          "links": [
+            {
+              "label": "Air France México",
+              "url": "https://wwws.airfrance.com.mx/"
+            },
+            {
+              "label": "Lufthansa",
+              "url": "https://www.lufthansa.com/mx/es/homepage"
+            },
+            {
+              "label": "KLM México",
+              "url": "https://www.klm.com.mx/"
+            }
+          ]
+        },
+        {
+          "title": "Conexión Creta–Rodas · sábado 18 de septiembre",
+          "description": "SIN COMPRAR. Comprobar primero vuelo directo HER–RHO; si no opera, buscar conexión vía ATH en un solo billete. Reservar toda la jornada. No usar una conexión comercializada como prueba de vuelo directo. Si ambas opciones resultan inviables, revisar ruta antes de comprar vuelos internacionales.",
+          "links": [
+            {
+              "label": "Aegean",
+              "url": "https://en.aegeanair.com/"
+            },
+            {
+              "label": "SKY express",
+              "url": "https://www.skyexpress.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Ferris y llegada a Creta · 6, 11 y 14 de septiembre",
+          "description": "SIN COMPRAR. Verificar Atenas–Naxos el 6, Naxos–Santorini el 11 y Santorini–Heraclión el 14. Priorizar buques grandes cuando sea viable y comparar horarios, puertos, equipaje y reembolso. El 14 confirmar autobús a La Canea con margen; respaldo traslado privado cotizado o pernocta excepcional. No asumir conexión protegida entre ferry y autobús.",
+          "links": [
+            {
+              "label": "SeaJets",
+              "url": "https://www.seajets.com/"
+            },
+            {
+              "label": "Blue Star Ferries",
+              "url": "https://www.bluestarferries.com/en-gb"
+            },
+            {
+              "label": "KTEL Heraclión–Lasithi",
+              "url": "https://www.ktelherlas.gr/en/"
+            }
+          ]
+        },
+        {
+          "title": "Alojamientos · 4–23 de septiembre",
+          "description": "SIN RESERVAR. Siete estancias, 19 noches: Atenas 2+2, Naxos 5, Santorini 3, La Canea 2, Heraclión 2 y Rodas 3. Habitación privada, cancelación flexible y recepción tardía en La Canea y Atenas. Confirmar fecha límite de cancelación y acceso al transporte público.",
+          "links": []
+        },
+        {
+          "title": "Rodas–Atenas · martes 21 de septiembre",
+          "description": "SIN COMPRAR. Preferir vuelo directo diurno; conservar dos noches en Atenas antes del regreso internacional. Confirmar equipaje y cambios. No trasladar este vuelo al día 23 para ahorrar una noche.",
+          "links": [
+            {
+              "label": "Aegean",
+              "url": "https://en.aegeanair.com/"
+            },
+            {
+              "label": "SKY express",
+              "url": "https://www.skyexpress.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Acrópolis · domingo 5 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:00–11:30, entrada con franja; llegar 30 min antes. Confirmar horario 2027 y disponibilidad. Si cierra por calor o se agota la franja, cambiar por el museo o utilizar el miércoles 22 si se conserva el margen. No confundir con entrada al museo.",
+          "links": [
+            {
+              "label": "Acrópolis oficial",
+              "url": "https://www.hh.gr/en/destinations/acropolis-of-athens/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            },
+            {
+              "label": "Condiciones",
+              "url": "https://www.hh.gr/en/terms/"
+            }
+          ]
+        },
+        {
+          "title": "Delos y Míkonos · miércoles 8 de septiembre",
+          "description": "SIN RESERVAR. Excursión combinada desde Naxos, día completo; horario de referencia de salida 09:00. Confirmar operación, puerto, regreso, guía en español o inglés, si incluye entrada arqueológica y política por viento. El viernes 10 no garantiza salida de Alexander; buscar otro operador o ajustar jornadas según pronóstico. Paros se sacrifica primero. No comprar entrada separada hasta aclarar inclusión.",
+          "links": [
+            {
+              "label": "Alexander Boat",
+              "url": "https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html"
+            },
+            {
+              "label": "Cycladic Cruises",
+              "url": "https://www.cycladicruises.gr/en/routes-delos-mykonos"
+            },
+            {
+              "label": "Recinto y museo de Delos",
+              "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-and-museum-of-delos/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "Museo de la Acrópolis · domingo 5 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 13:30–16:00 después de la Acrópolis y comida. Horario dominical de verano publicado hasta las 20:00; confirmar 2027. Entrada independiente. Si cambia la visita arqueológica, intercambiar el orden o utilizar el 22.",
+          "links": [
+            {
+              "label": "Museo oficial",
+              "url": "https://www.theacropolismuseum.gr/en/plan-your-visit"
+            }
+          ]
+        },
+        {
+          "title": "Akrotiri y Museo de la Prehistoria de Thera · lunes 13 de septiembre",
+          "description": "SIN COMPRAR. Ambos tienen horario de referencia 08:30–15:30 el lunes; el museo cierra los martes. Priorizar Akrotiri 08:30–10:30 y museo en Fira 12:00–14:00, dejando margen de autobús y última entrada. No confundir el museo prehistórico con el Museo Arqueológico de Thera, que cierra los lunes. Si no encajan los dos, intercambiar parte del domingo 12. Confirmar entradas individuales y horarios 2027.",
+          "links": [
+            {
+              "label": "Akrotiri",
+              "url": "https://www.hh.gr/en/destinations/akrotiri-thera/"
+            },
+            {
+              "label": "Museo de la Prehistoria de Thera",
+              "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/"
+            },
+            {
+              "label": "Horarios de las Cícladas",
+              "url": "https://cyclades.culture.gov.gr/en/hours-prices/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Cnosos y Museo Arqueológico de Heraclión · viernes 17 de septiembre",
+          "description": "SIN COMPRAR. Objetivo Cnosos 08:30–11:30 y museo 13:00–16:00. Verificar horarios y franjas, tiempo de autobús, entradas independientes o combinación vigente; no presumir pase conjunto. Si hay cierre parcial, priorizar museo y conservar visita al palacio si reabre.",
+          "links": [
+            {
+              "label": "Cnosos",
+              "url": "https://www.hh.gr/en/destinations/knossos/"
+            },
+            {
+              "label": "Museo oficial",
+              "url": "https://www.heraklionmuseum.gr/en/visit-us/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Palacio del Gran Maestre · domingo 19 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:00–11:00; confirmar horario dominical, entrada y acceso a dependencias o murallas. Si no abre, intercambiar con Lindos el lunes 20, previa verificación de ambos horarios. Museo Arqueológico de Rodas solo si queda tiempo.",
+          "links": [
+            {
+              "label": "Palacio oficial",
+              "url": "https://www.hh.gr/en/destinations/palace-of-the-grand-master/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        },
+        {
+          "title": "Acrópolis de Lindos · lunes 20 de septiembre",
+          "description": "SIN COMPRAR. Objetivo 09:30–11:30, ajustar al autobús desde Rodas. Confirmar horario de segunda mitad de septiembre, franja y última entrada. Hay pendientes y escalones expuestos al sol; si el calor o el cansancio impiden subir, conservar pueblo y miradores. Evitar excursión con baño obligatorio.",
+          "links": [
+            {
+              "label": "Lindos oficial",
+              "url": "https://www.hh.gr/en/destinations/lindos/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Pueblos de Naxos · jueves 9 de septiembre",
+          "description": "SIN RESERVAR. Comparar autobús y excursión organizada que priorice Halki y Apíranthos; Filoti solo si encaja. Confirmar transporte de regreso, idioma y duración. No contratar antes de asegurar Delos.",
+          "links": [
+            {
+              "label": "KTEL Naxos",
+              "url": "https://naxosbuses.com/"
+            }
+          ]
+        },
+        {
+          "title": "Paros · viernes 10 de septiembre (opcional)",
+          "description": "SIN COMPRAR. Decidir únicamente después de visitar Delos y si no se compromete el ferry del día 11. Comprobar ida y regreso, puerto de Parikia y conexiones locales; elegir Naoussa o Lefkes, no ambas por obligación.",
+          "links": [
+            {
+              "label": "Blue Star Ferries",
+              "url": "https://www.bluestarferries.com/en-gb"
+            },
+            {
+              "label": "SeaJets",
+              "url": "https://www.seajets.com/"
+            }
+          ]
+        },
+        {
+          "title": "La Canea y Rétino · 15–16 de septiembre",
+          "description": "SIN COMPRAR. Museo Arqueológico de La Canea el 15 solo si cabe en la jornada, considerando traslado a Halepa. Fortezza el 16 solo si hay custodia confirmada de equipaje y conexión a Heraclión. Si no, mantener paseo exterior o traslado directo.",
+          "links": [
+            {
+              "label": "Museo Arqueológico de La Canea",
+              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c161/archaeological-museum-of-chania"
+            },
+            {
+              "label": "Fortezza",
+              "url": "https://www.visitgreece.gr/en/experiences/culture/fortifications/fortezza"
+            }
+          ]
+        },
+        {
+          "title": "Atenas · miércoles 22 de septiembre",
+          "description": "SIN COMPRAR. Mantener la jornada como contingencia del retorno insular. Si queda libre, elegir Ágora Antigua o Museo Arqueológico Nacional; no reservar una entrada rígida antes de asegurar las prioridades del día 5.",
+          "links": [
+            {
+              "label": "Ágora Antigua",
+              "url": "https://www.hh.gr/en/destinations/ancient-agora-athens/"
+            },
+            {
+              "label": "Museo Arqueológico Nacional",
+              "url": "https://www.namuseum.gr/en/episkepsi/"
+            },
+            {
+              "label": "Entradas estatales",
+              "url": "https://tickets.hh.gr/en"
+            }
+          ]
+        }
+      ]
+    ]
   ]
 }
