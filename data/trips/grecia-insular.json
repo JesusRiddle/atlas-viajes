@@ -2191,5 +2191,281 @@
       "title": "Excursiones y traslados privados",
       "note": "Confirmar idioma, entradas incluidas, puntos de recogida y regreso, equipaje, cancelaciones por viento y precio final individual; no duplicar el costo de transporte incluido en excursión."
     }
-  ]
+  ],
+  "exchangeRates": {
+    "EUR": 21.358
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-01",
+    "baseCurrency": "MXN",
+    "description": "Referencia BCE, pesos por euro; no tasa bancaria ni pronóstico.",
+    "sources": {
+      "EUR": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-mxn.en.html"
+    }
+  },
+  "hotels": [
+    {
+      "id": "athens-first",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "checkIn": "2027-09-04",
+      "checkOut": "2027-09-06",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 100–145 € (≈ $2,136 MXN–$3,097 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "Recepción 24 h; confirmar habitación interior, ascensor y guarda de equipaje. Alternativas: Central Athens Hotel (Plaka) y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.centralhotel.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    },
+    {
+      "id": "naxos-grotta",
+      "city": "Naxos",
+      "name": "Hotel Grotta",
+      "address": "7, Grotta Area, Chora, Naxos, 84300",
+      "checkIn": "2027-09-06",
+      "checkOut": "2027-09-11",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 85–125 € (≈ $1,815 MXN–$2,670 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "Cerca del centro y puerto, en una ladera: confirmar pendiente, escalones y traslado con maleta. Alternativas: Adriani Hotel (Grotta) y Saint George Hotel (zona de Agios Georgios).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.hotelgrotta.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.naxos.gr/adriani-hotel/?lang=en"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Grotta%207%2C%20Grotta%20Area%2C%20Chora%2C%20Naxos%2C%2084300%2C%20Grecia"
+    },
+    {
+      "id": "santorini-antonia",
+      "city": "Santorini",
+      "name": "Antonia Hotel",
+      "address": "Fira Town Center, Santorini, 84700",
+      "checkIn": "2027-09-11",
+      "checkOut": "2027-09-14",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 95–155 € (≈ $2,029 MXN–$3,310 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "A 80 m de plaza principal según hotel; baño privado anunciado. Confirmar habitación sin escalones y transporte desde Athinios. Alternativas: Hotel Leta y Hotel Thira (más elevado).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.hotelantonia.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.letasantorini.gr/hotel-leta?lang=en"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Antonia%20Hotel%20Fira%20Town%20Center%2C%20Santorini%2C%2084700%2C%20Grecia"
+    },
+    {
+      "id": "chania-arkadi",
+      "city": "La Canea",
+      "name": "Arkadi Hotel",
+      "address": "1866 Square, Chania, 73100",
+      "checkIn": "2027-09-14",
+      "checkOut": "2027-09-16",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 85–125 € (≈ $1,815 MXN–$2,670 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "A 250 m de estación KTEL según hotel; recepción 24 h, avisar llegada tardía y solicitar habitación posterior tranquila. Alternativas: Kriti Hotel y Porto Veneziano Hotel (más lejos de estación).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://arkadihotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.kriti-hotel.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arkadi%20Hotel%201866%20Square%2C%20Chania%2C%2073100%2C%20Grecia"
+    },
+    {
+      "id": "heraklion-kastro",
+      "city": "Heraclión",
+      "name": "Kastro Hotel",
+      "address": "Theotokopoulou 22, Heraklion, 71202",
+      "checkIn": "2027-09-16",
+      "checkOut": "2027-09-18",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 65–100 € (≈ $1,388 MXN–$2,136 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "Centro histórico, acceso a museo y puerto. Confirmar ascensor, recepción para salida temprana y baño privado. Alternativas: Atrion Hotel y Marin Hotel (cerca de puerto y estación).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.kastro-hotel.gr/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.atrion.gr/en"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kastro%20Hotel%20Theotokopoulou%2022%2C%20Heraklion%2C%2071202%2C%20Grecia"
+    },
+    {
+      "id": "rhodes-angela",
+      "city": "Rodas",
+      "name": "Angela Downtown Hotel",
+      "address": "28is Oktovriou 7, Academia Square, Rhodes, 85100",
+      "checkIn": "2027-09-18",
+      "checkOut": "2027-09-21",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 80–125 € (≈ $1,709 MXN–$2,670 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "Recepción 24 h, ciudad moderna cerca de casco medieval y Mandraki. Confirmar habitación tranquila, acceso y ruta a estación KTEL. Alternativas: Best Western Plus Plaza Hotel y hotel por seleccionar si ambos superan objetivo.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://angeladowntown.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.rhodesplazahotel.com/hotel/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Angela%20Downtown%20Hotel%2028is%20Oktovriou%207%2C%20Academia%20Square%2C%20Rhodes%2C%2085100%2C%20Grecia"
+    },
+    {
+      "id": "athens-final",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "checkIn": "2027-09-21",
+      "checkOut": "2027-09-23",
+      "status": "Candidato principal · no reservado",
+      "rate": "Por cotizar. Objetivo ilustrativo 100–145 € (≈ $2,136 MXN–$3,097 MXN) por habitación/noche, más provisión fiscal de 10 € (≈ $214 MXN); no es tarifa observada.",
+      "rateConditions": "Una persona, habitación y baño privados. Confirmar total con impuestos, tasa climática según categoría vigente, cancelación flexible, condiciones de pago, desayuno y recepción. No asumir disponibilidad.",
+      "notes": "Repetir hotel facilita orientación y guarda de equipaje si se confirma. Recepción 24 h; verificar salida hacia aeropuerto. Alternativas: Central Athens Hotel y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        },
+        {
+          "label": "Alternativa",
+          "url": "https://www.centralhotel.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "lodging-athens-first",
+      "category": "lodging",
+      "hotelId": "athens-first",
+      "concept": "Attalos Hotel · 2 noches",
+      "date": "2027-09-04",
+      "nights": 2,
+      "cost": {
+        "amount": 265,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 122.5 € (≈ $2,616 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-naxos-grotta",
+      "category": "lodging",
+      "hotelId": "naxos-grotta",
+      "concept": "Hotel Grotta · 5 noches",
+      "date": "2027-09-06",
+      "nights": 5,
+      "cost": {
+        "amount": 575,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 105 € (≈ $2,243 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-santorini-antonia",
+      "category": "lodging",
+      "hotelId": "santorini-antonia",
+      "concept": "Antonia Hotel · 3 noches",
+      "date": "2027-09-11",
+      "nights": 3,
+      "cost": {
+        "amount": 405,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 125 € (≈ $2,670 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-chania-arkadi",
+      "category": "lodging",
+      "hotelId": "chania-arkadi",
+      "concept": "Arkadi Hotel · 2 noches",
+      "date": "2027-09-14",
+      "nights": 2,
+      "cost": {
+        "amount": 230,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 105 € (≈ $2,243 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-heraklion-kastro",
+      "category": "lodging",
+      "hotelId": "heraklion-kastro",
+      "concept": "Kastro Hotel · 2 noches",
+      "date": "2027-09-16",
+      "nights": 2,
+      "cost": {
+        "amount": 185,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 82.5 € (≈ $1,762 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-rhodes-angela",
+      "category": "lodging",
+      "hotelId": "rhodes-angela",
+      "concept": "Angela Downtown Hotel · 3 noches",
+      "date": "2027-09-18",
+      "nights": 3,
+      "cost": {
+        "amount": 337.5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 102.5 € (≈ $2,189 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    },
+    {
+      "id": "lodging-athens-final",
+      "category": "lodging",
+      "hotelId": "athens-final",
+      "concept": "Attalos Hotel · 2 noches",
+      "date": "2027-09-21",
+      "nights": 2,
+      "cost": {
+        "amount": 265,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no cotizado: 122.5 € (≈ $2,616 MXN) por noche más provisión fiscal 10 € (≈ $214 MXN). La tasa real depende de clasificación; evitar duplicarla si incluida."
+    }
+  ],
+  "heroLodgingSummary": "19 noches, 7 alojamientos",
+  "lodgingSummary": "19 noches, 7 alojamientos (6 establecimientos distintos). Supuesto central 2262.5 € (≈ $48,322 MXN); rango 1840–2685 € (≈ $39,299 MXN–$57,346 MXN), con provisión fiscal incluida. Sin reservas; transporte y actividades aún por cotizar."
 }
