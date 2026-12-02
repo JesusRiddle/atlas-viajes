@@ -2579,6 +2579,10 @@ footer.atlas-footer a:hover,footer.atlas-footer a:focus-visible{text-decoration:
 }
 
 /* Los nombres bilingües pueden ocupar varias líneas sin recortar el nombre local. */
-.trip-map-section .trip-map-cities .map-city-list .map-city-select.map-city-bilingual{height:auto;min-height:64px;align-self:stretch}
-.trip-map-section .trip-map-cities .map-city-list .map-city-bilingual .map-city-name{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.trip-map-section .trip-map-cities .map-city-list .map-city-select.map-city-bilingual{height:auto;min-height:64px;align-self:stretch;justify-content:flex-start;overflow:visible}
+.trip-map-section .trip-map-cities .map-city-list .map-city-bilingual .map-city-name{display:block;white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%;flex-shrink:0;overflow:visible;-webkit-line-clamp:unset;line-clamp:none}
+.trip-map-section .trip-map-cities .map-city-list .map-city-bilingual .map-city-stay{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%;flex-shrink:0}
+@media(max-width:760px){
+  .trip-map-section .trip-map-cities .map-city-list:has(.map-city-bilingual){grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr))}
+}
 .trip-map-section .map-city-name .map-city-local{font-weight:400}
