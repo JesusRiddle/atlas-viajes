@@ -7,7 +7,7 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 12 · Cobertura fotográfica ampliada; auditoría final pendiente
+**Etapa actual:** 12 · CI aprobado; inspección fotográfica y optimización pendientes de cierre
 **Siguiente acción autónoma:** Comprobar CI del nuevo lote y revisar carga visual de las galerías y portada; no iniciar 13.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
@@ -309,3 +309,7 @@ CI #1066 (46819358205) aprobado para 7e84c29. Se abrieron las ocho fichas Common
 ## Etapa 12 · Ampliación de cobertura
 
 Añadidas tres fotografías de Wikimedia Commons con miniaturas abiertas y visualizadas en color: Bourtzi (George E. Koronaios, CC0 1.0), teatro de Mesene (Peulle, CC BY-SA 4.0) y estadio de Olimpia (Anna Tziaki, CC BY-SA 4.0). Bourtzi se muestra como vista desde el puerto, no excursión adicional. Reordenadas fotos de Micenas; rotación de portada sustituye la fachada municipal de Nauplia por Bourtzi. 29 referencias únicas, todas con descripción y foto; no se cambia itinerario, presupuesto ni otros viajes. CI #1067 aprobado para lote anterior; nuevo CI pendiente. No se ha efectuado inspección visual completa de las fichas reutilizadas ni navegador real con imágenes externas; pendientes para cierre. No iniciar 13 ni merge.
+
+## Etapa 12 · Inspección de fotografías reutilizadas
+
+CI #1068 (46822208354) aprobado para d599a82015c3a9b935635dfae62d90be2d63f35f, job 143258441699, incluido Chromium Desktop/Mobile. 29 referencias únicas con ficha, crédito, licencia y descripción de 17–24 palabras. Inspeccionadas visualmente 16 de 18 fotografías locales mediante lectura directa de archivos de la rama; todas a color. Detectadas cinco imágenes pequeñas (Nauplia 250 px, Micenas 250 px, Epidauro 330 px, Delfos 330 px, Meteora 330 px) y dos originales grandes no inspeccionados visualmente en esta pasada (Palamidi 3.35 MiB, Gran Meteoro 4.6 MiB). Delfos muestra el tholos de Atenea Pronaia, no el santuario de Apolo; corregir representación sin modificar viajes históricos. No se certifica carga de recursos externos por el CI estructural. Pendiente seleccionar y verificar miniaturas de calidad, cambiar únicamente referencias de Grecia clásica mediante claves nuevas cuando afectaría a otros viajes, y verificar carga/portada antes del cierre de 12. No iniciar 13.
