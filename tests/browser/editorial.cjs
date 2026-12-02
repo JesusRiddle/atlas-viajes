@@ -71,5 +71,17 @@ async function visibleContract(page,t,viewport){
  assert.equal(await pictures.count(),await page.locator('#dias .gallery figure').count(),id+': figuras');
  assert.ok(await pictures.evaluateAll(nodes=>nodes.every(n=>n.alt.trim())),id+': texto alternativo');
  if(t.expenses?.length)assert.ok(await page.locator('#costes .budget-ledger').count()>0,id+': presupuesto');
+ if(t.budgetPreliminary?.model==='integrated'){
+  const ledger=page.locator('#costes .budget-ledger');
+  const expected=await page.evaluate(async id=>{const {trips}=await window.ATLAS_READY;const t=trips.find(x=>x.id===id);const s=window.AtlasBudget.currentSummary(t);return {total:s.knownTotalMXN,entries:s.entries.length,issues:s.issues};},id);
+  assert.equal(expected.issues.length,0,id+': contabilidad integral');
+  assert.equal(await ledger.locator('.totalrow').count(),1,id+': total único');
+  const parse=s=>Number(s.replace(/[^0-9.]/g,''));
+  assert.equal(parse(await ledger.locator('.totalrow .budget-amount').innerText()),expected.total,id+': total visible');
+  const rows=ledger.locator('.budget-item:not(.budget-optional):not(.budget-pending)');
+  assert.equal(await rows.count(),expected.entries,id+': todas las partidas visibles');
+  const amounts=await rows.locator('td:last-child').allInnerTexts();
+  assert.equal(Math.round(amounts.reduce((sum,x)=>sum+parse(x),0)*100)/100,expected.total,id+': suma visible');
+ }
 }
 module.exports={anchors,invalid,visibleContract};

@@ -808,7 +808,12 @@
       ]
     }
   ],
-  "budgetPreliminary": true,
+  "budgetPreliminary": {
+    "model": "integrated",
+    "useBudgetRange": true,
+    "marginMXN": 6500,
+    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total."
+  },
   "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Termópilas es complementaria. Fuentes y supuestos en bitácora.",
   "mapPoints": [
     {
@@ -3487,7 +3492,7 @@
     },
     {
       "id": "ticket-acropolis",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Acrópolis",
       "date": "2027-05-16",
       "cost": {
@@ -3499,7 +3504,7 @@
     },
     {
       "id": "ticket-acropolis-museum",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Museo de la Acrópolis",
       "date": "2027-05-16",
       "cost": {
@@ -3511,7 +3516,7 @@
     },
     {
       "id": "ticket-national-museum",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Museo Arqueológico Nacional",
       "date": "2027-05-17",
       "cost": {
@@ -3523,7 +3528,7 @@
     },
     {
       "id": "ticket-agora-sounion",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Ágora y Sunión · día gratuito",
       "date": "2027-05-18",
       "cost": {
@@ -3535,7 +3540,7 @@
     },
     {
       "id": "ticket-corinth",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Corinto · recinto y museo",
       "date": "2027-05-19",
       "cost": {
@@ -3547,7 +3552,7 @@
     },
     {
       "id": "ticket-mycenae",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Micenas · conjunto",
       "date": "2027-05-20",
       "cost": {
@@ -3559,7 +3564,7 @@
     },
     {
       "id": "ticket-epidaurus",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Epidauro · conjunto",
       "date": "2027-05-21",
       "cost": {
@@ -3571,7 +3576,7 @@
     },
     {
       "id": "ticket-palamidi",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Palamidi",
       "date": "2027-05-21",
       "cost": {
@@ -3583,7 +3588,7 @@
     },
     {
       "id": "ticket-mystras",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Mistrá",
       "date": "2027-05-22",
       "cost": {
@@ -3595,7 +3600,7 @@
     },
     {
       "id": "ticket-olympia",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Olimpia · entrada conjunta",
       "date": "2027-05-23",
       "cost": {
@@ -3607,7 +3612,7 @@
     },
     {
       "id": "ticket-delphi",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Delfos · entrada conjunta",
       "date": "2027-05-25",
       "cost": {
@@ -3619,7 +3624,7 @@
     },
     {
       "id": "ticket-meteora-two",
-      "category": "tickets",
+      "category": "admission",
       "concept": "Gran Meteoro y Varlaam",
       "date": "2027-05-26",
       "cost": {
@@ -3631,7 +3636,7 @@
     },
     {
       "id": "ticket-st-stephen",
-      "category": "tickets",
+      "category": "admission",
       "concept": "San Esteban",
       "date": "2027-05-27",
       "cost": {
@@ -3643,7 +3648,7 @@
     },
     {
       "id": "local-day-3",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 3",
       "date": "2027-05-16",
       "cost": {
@@ -3655,7 +3660,7 @@
     },
     {
       "id": "local-day-4",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 4",
       "date": "2027-05-17",
       "cost": {
@@ -3667,7 +3672,7 @@
     },
     {
       "id": "local-day-6",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 6",
       "date": "2027-05-19",
       "cost": {
@@ -3679,7 +3684,7 @@
     },
     {
       "id": "local-day-8",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 8",
       "date": "2027-05-21",
       "cost": {
@@ -3691,7 +3696,7 @@
     },
     {
       "id": "local-day-9",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 9",
       "date": "2027-05-22",
       "cost": {
@@ -3703,7 +3708,7 @@
     },
     {
       "id": "local-day-10",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 10",
       "date": "2027-05-23",
       "cost": {
@@ -3715,7 +3720,7 @@
     },
     {
       "id": "local-day-12",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 12",
       "date": "2027-05-25",
       "cost": {
@@ -3727,7 +3732,7 @@
     },
     {
       "id": "local-day-15",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 15",
       "date": "2027-05-28",
       "cost": {
@@ -3739,7 +3744,7 @@
     },
     {
       "id": "local-day-16",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 16",
       "date": "2027-05-29",
       "cost": {
@@ -3751,7 +3756,7 @@
     },
     {
       "id": "mex-airport-out",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Traslado al AICM",
       "date": "2027-05-14",
       "cost": {
@@ -3763,7 +3768,7 @@
     },
     {
       "id": "mex-airport-in",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Regreso desde AICM",
       "date": "2027-05-30",
       "cost": {
@@ -3797,7 +3802,7 @@
     },
     {
       "id": "contingency",
-      "category": "other",
+      "category": "contingency",
       "concept": "Reserva para imprevistos",
       "cost": {
         "amount": 6500,
@@ -3820,7 +3825,7 @@
       "optional": true
     }
   ],
-  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Otros transportes y actividades aún sin precio confirmado; no representa presupuesto total del viaje.",
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Los demás gastos se estiman por separado; no representa presupuesto total del viaje.",
   "heroLodgingSummary": "15 noches, 7 alojamientos",
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
@@ -3889,8 +3894,8 @@
     }
   },
   "budgetRange": [
-    114000,
+    112000,
     152000
   ],
-  "budgetNote": "Escenario central aproximado de $129,344 MXN para una persona, con vuelos redondos provisionados en $30,000 MXN y margen de $6,500 MXN. Rango orientativo por variación de vuelo, hoteles, cambio y conductores; no cotización integral. No se suman alternativas de transporte ni Licabeto opcional. Termópilas requiere seleccionar traslado privado en lugar del autobús. Si falla la conexión Olimpia–Delfos, sustituir autobús por traslado privado; recalcular. El alojamiento ya incluye provisión de tasa climática. Tipo de cambio BCE 1 diciembre 2026."
+  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total."
 }
