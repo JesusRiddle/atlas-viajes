@@ -969,7 +969,7 @@
     },
     {
       "id": "airport-arrival",
-      "type": "transfer",
+      "type": "bus",
       "title": "ATH → Atenas centro",
       "day": 2,
       "selectedOption": "A",
@@ -1111,7 +1111,7 @@
     },
     {
       "id": "athens-nafplio",
-      "type": "transfer",
+      "type": "bus",
       "title": "Atenas → Corinto → Nauplia",
       "day": 6,
       "selectedOption": "A",
@@ -1229,7 +1229,7 @@
     },
     {
       "id": "mycenae",
-      "type": "transfer",
+      "type": "bus",
       "title": "Nauplia ↔ Micenas",
       "day": 7,
       "selectedOption": "A",
@@ -1353,7 +1353,7 @@
     },
     {
       "id": "epidaurus",
-      "type": "transfer",
+      "type": "bus",
       "title": "Nauplia ↔ santuario de Epidauro",
       "day": 8,
       "selectedOption": "A",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": "nafplio-sparta",
-      "type": "transfer",
+      "type": "bus",
       "title": "Nauplia → Mistrá → Esparta",
       "day": 9,
       "selectedOption": "A",
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "sparta-olympia",
-      "type": "transfer",
+      "type": "bus",
       "title": "Esparta → Olimpia",
       "day": 10,
       "selectedOption": "A",
@@ -1712,7 +1712,7 @@
     },
     {
       "id": "delphi-kalambaka",
-      "type": "transfer",
+      "type": "bus",
       "title": "Delfos → Kalambaka",
       "day": 12,
       "selectedOption": "A",
@@ -1816,7 +1816,6 @@
       "id": "meteora-local",
       "type": "bus",
       "title": "Kalambaka → monasterios de Meteora",
-      "day": 13,
       "selectedOption": "A",
       "options": [
         {
@@ -2027,7 +2026,7 @@
     },
     {
       "id": "airport-return",
-      "type": "transfer",
+      "type": "bus",
       "title": "Atenas centro → ATH",
       "day": 17,
       "selectedOption": "A",
