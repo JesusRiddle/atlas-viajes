@@ -859,7 +859,8 @@
       "kind": "Alojamiento al inicio y al final",
       "optional": false,
       "base": true,
-      "order": 1
+      "order": 1,
+      "localName": "Αθήνα"
     },
     {
       "name": "Cabo Sunión",
@@ -870,7 +871,8 @@
       "kind": "Excursión desde Atenas al templo de Poseidón",
       "optional": false,
       "base": false,
-      "order": 2
+      "order": 2,
+      "localName": "Σούνιο"
     },
     {
       "name": "Nauplia",
@@ -881,7 +883,8 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 3
+      "order": 3,
+      "localName": "Ναύπλιο"
     },
     {
       "name": "Micenas",
@@ -892,7 +895,8 @@
       "kind": "Excursión desde Nauplia",
       "optional": false,
       "base": false,
-      "order": 4
+      "order": 4,
+      "localName": "Μυκήνες"
     },
     {
       "name": "Epidauro",
@@ -903,7 +907,8 @@
       "kind": "Excursión desde Nauplia",
       "optional": false,
       "base": false,
-      "order": 5
+      "order": 5,
+      "localName": "Επίδαυρος"
     },
     {
       "name": "Kalamata",
@@ -914,7 +919,8 @@
       "kind": "Alojamiento para visitar Antigua Mesene",
       "optional": false,
       "base": true,
-      "order": 6
+      "order": 6,
+      "localName": "Καλαμάτα"
     },
     {
       "name": "Antigua Mesene",
@@ -925,7 +931,8 @@
       "kind": "Excursión arqueológica desde Kalamata",
       "optional": false,
       "base": false,
-      "order": 7
+      "order": 7,
+      "localName": "Αρχαία Μεσσήνη"
     },
     {
       "name": "Olimpia",
@@ -936,7 +943,8 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 8
+      "order": 8,
+      "localName": "Ολυμπία"
     },
     {
       "name": "Delfos",
@@ -947,7 +955,8 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 9
+      "order": 9,
+      "localName": "Δελφοί"
     },
     {
       "name": "Kalambaka",
@@ -958,7 +967,8 @@
       "kind": "Alojamiento",
       "optional": false,
       "base": true,
-      "order": 10
+      "order": 10,
+      "localName": "Καλαμπάκα"
     },
     {
       "name": "Meteora",
@@ -969,7 +979,8 @@
       "kind": "Excursión desde Kalambaka",
       "optional": false,
       "base": false,
-      "order": 11
+      "order": 11,
+      "localName": "Μετέωρα"
     }
   ],
   "experiences": [
