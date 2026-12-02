@@ -136,9 +136,9 @@
       "am": "Preparar pasaporte, documentos y equipaje de mano. Completar el registro en línea cuando se habilite y ajustar los bloques del día a la hora real de salida.",
       "pm": "Traslado a MEX según la hora real del vuelo, con llegada tres horas antes; si la salida es matutina, adelantar esta actividad.",
       "night": "Salida internacional y noche a bordo según el billete; la escala europea puede producirse el día siguiente.",
-      "mobility": "• *Aeropuerto:* consultar terminal en el billete y elegir traslado con margen de tráfico.",
+      "mobility": "• *Aeropuerto:* Consultar terminal en el billete y elegir traslado con margen de tráfico.",
       "spend": null,
-      "note": "• *Billete:* contratar una sola reserva con escala protegida y confirmar llegada el 4 de septiembre.\n• *Equipaje:* Comparar franquicia de cabina de todos los operadores efectivos, no solo la tarifa del primer tramo.",
+      "note": "• *Billete:* Contratar una sola reserva con escala protegida y confirmar llegada el 4 de septiembre.\n• *Equipaje:* Comparar franquicia de cabina de todos los aerolíneas que operan los vuelos, no solo la tarifa del primer tramo.",
       "transportRefs": [
         "flight-international"
       ],
@@ -159,9 +159,9 @@
       "am": "Continuar el vuelo y la conexión europea; seguir señalización de tránsito y control fronterizo cuando corresponda.",
       "pm": "Llegada a ATH en el horario que confirme el billete; migración cuando corresponda, equipaje si aplica y metro directo a Monastiraki.",
       "night": "Registrarte en Attalos, cenar cerca de la plaza y descansar. Paseo breve solo si llegas con energía.",
-      "mobility": "• *Aeropuerto → hotel:* línea 3 a Monastiraki; X95 a Syntagma si no opera el metro. Taxi autorizado si llegada muy tardía.",
+      "mobility": "• *Aeropuerto → hotel:* Línea 3 a Monastiraki; X95 a Syntagma si no opera el metro. Taxi autorizado si llegada muy tardía.",
       "spend": null,
-      "note": "• *Llegada:* no reservar museo ni actividad con hora fija; avisar al hotel si el vuelo llega tarde.\n• *Descanso:* Si llegas muy temprano, confirmar custodia hasta el registro; si llegas tarde, omitir el paseo. No asumir hora de aterrizaje.",
+      "note": "• *Llegada:* No reservar museo ni actividad con hora fija; avisar al hotel si el vuelo llega tarde.\n• *Descanso:* Si llegas muy temprano, confirmar custodia hasta el registro; si llegas tarde, omitir el paseo. No asumir hora de aterrizaje.",
       "transportRefs": [
         "flight-international",
         "ath-arrival"
@@ -188,7 +188,7 @@
       "night": "Pasear por Plaka y Anafiotika si queda energía; cenar y preparar equipaje para el ferry.",
       "mobility": "• *Recorrido a pie:* Desde Monastiraki, subir a la Acrópolis una sola vez y continuar hacia el museo en Makrygianni; regresar por Plaka sin repetir el recorrido cuesta arriba.",
       "spend": null,
-      "note": "• *Entradas:* Acrópolis y museo se compran por separado; confirmar franja y cierres por calor. Reservar primero la Acrópolis.\n• *horarios orientativos:* Acrópolis 09:00–11:30 y museo 13:30–16:00, sujetas a horarios y cupos; evitar repetir la subida.\n• *Plan B:* Si se suspende la entrada a la Acrópolis, visitar el museo si está abierto y consultar una nueva franja para el 22, solo si se conserva el margen del vuelo internacional.",
+      "note": "• *Entradas:* Acrópolis y museo se compran por separado; confirmar franja y cierres por calor. Reservar primero la Acrópolis.\n• *Horarios orientativos:* Acrópolis 09:00–11:30 y museo 13:30–16:00, sujetos a apertura y cupos; evitar repetir la subida.\n• *Plan B:* Si se suspende la entrada a la Acrópolis, visitar el museo si está abierto y consultar una nueva franja para el 22, solo si se conserva el margen del vuelo internacional.",
       "headerPlaces": [
         "Acrópolis",
         "Museo de la Acrópolis",
@@ -222,9 +222,9 @@
       "am": "Salir hacia El Pireo con margen y embarcar en el ferry convencional si existe salida diurna adecuada; rápido como respaldo.",
       "pm": "Travesía a Naxos y llegada a Chora según horario definitivo. Contactar al hotel para recogida si está disponible.",
       "night": "Registro en Hotel Grotta, cena cerca del puerto y descanso; ninguna visita de pago.",
-      "mobility": "• *Hotel → puerto:* metro línea 1 desde Monastiraki; verificar puerta exacta y llegar al menos una hora antes o según operador. En Naxos, traslado hotelero confirmado o taxi.",
+      "mobility": "• *Hotel → puerto:* Metro línea 1 desde Monastiraki; verificar puerta exacta y llegar al menos una hora antes o según operador. En Naxos, traslado hotelero confirmado o taxi.",
       "spend": null,
-      "note": "• *Conexión:* no contratar un horario de llegada ni traslado hotelero sin confirmar el ferry del 6.\n• *Embarque:* comprobar la puerta del Pireo antes de salir del hotel y añadir margen para recorrer el puerto; no confundir hora límite de embarque con salida.",
+      "note": "• *Conexión:* No contratar un horario de llegada ni traslado hotelero sin confirmar el ferry del 6.\n• *Embarque:* Comprobar la puerta del Pireo antes de salir del hotel y añadir margen para recorrer el puerto; no confundir hora límite de embarque con salida.",
       "transportRefs": [
         "ath-port",
         "piraeus-naxos"
@@ -247,7 +247,7 @@
       "night": "Acercarte a Portara con luz de atardecer si hay buen tiempo; cenar en Chora.",
       "mobility": "• *Casco histórico:* A pie desde Grotta; evitar pendientes repetidas y regresar por calles iluminadas. Portara tiene terreno irregular.",
       "spend": null,
-      "note": "• *Prioridad:* casco histórico y Portara; si hay viento fuerte, elegir miradores resguardados.",
+      "note": "• *Prioridad:* Casco histórico y Portara; si hay viento fuerte, elegir miradores resguardados.",
       "headerPlaces": [
         "Kastro",
         "Chora",
@@ -283,7 +283,7 @@
       "night": "Regreso a Naxos según horario del operador, cena ligera y descanso.",
       "mobility": "• *Excursión marítima:* Excursión completa en un billete; confirmar muelle de salida y regreso. No contratar ferris independientes ni pagar otra vez transporte incluido.",
       "spend": null,
-      "note": "• *Viento:* confirmar operación 48–72 h antes. Miércoles único día compatible con patrón de referencia; no garantizar viernes. Llevar agua, sombrero y protección solar; entrada de Delos según inclusión.\n• *Horario de referencia:* Salida aproximadamente 09:00 y regreso 19:00; verificar servicio, muelle y hora límite de embarque.\n• *Cancelación:* Si se suspende por viento, usar el día para Chora o pueblos; consultar una salida alternativa confirmada el 9 o 10 antes de desplazar actividades. No añadir una noche ni comprar enlaces independientes por defecto.",
+      "note": "• *Viento:* Confirma la excursión 48–72 h antes. El miércoles es la única salida compatible con el horario publicado; el viernes no está garantizado.\n• *Horario de referencia:* Salida alrededor de las 09:00 y regreso a las 19:00. Comprueba muelle y hora límite de embarque.\n• *Cancelación:* Si se suspende, visita Chora o sus pueblos y busca otra excursión confirmada para el 9 o 10. Lleva agua y protección solar; verifica si la entrada de Delos está incluida.",
       "transportRefs": [
         "delos-mykonos"
       ],
@@ -312,9 +312,9 @@
       "am": "Autobús desde Chora hacia Halki; pasear entre casas neoclásicas y comercios tradicionales.",
       "pm": "Continuar a Apíranthos si los horarios permiten regresar sin prisas; comer y explorar callejones de mármol. Filoti solo como sustituto.",
       "night": "Regresar a Chora en un servicio confirmado anterior al último autobús y cenar cerca del alojamiento.",
-      "mobility": "• *KTEL Naxos:* comprobar conexiones y regreso antes de comprar; si no encajan, excursión organizada o un solo pueblo.",
+      "mobility": "• *KTEL Naxos:* Comprobar conexiones y regreso antes de comprar; si no encajan, excursión organizada o un solo pueblo.",
       "spend": null,
-      "note": "• *Ritmo:* no intentar tres pueblos con conexiones débiles; priorizar Halki y Apíranthos.\n• *Respaldo:* Si no hay enlace directo entre los pueblos, elegir uno o excursión organizada, sin regresar a Chora para iniciar otro recorrido.",
+      "note": "• *Ritmo:* No intentar tres pueblos con conexiones débiles; priorizar Halki y Apíranthos.\n• *Respaldo:* Si no hay enlace directo entre los pueblos, elegir uno o excursión organizada, sin regresar a Chora para iniciar otro recorrido.",
       "headerPlaces": [
         "Halki",
         "Apíranthos"
@@ -347,7 +347,7 @@
       "night": "Cena en Naxos y preparación de equipaje; regresar de Paros antes de la última conexión disponible, sin pernoctar fuera.",
       "mobility": "• *Plan principal y alternativa:* Plan principal a pie; Paros exige ferry de ida y vuelta confirmado y margen. No depender del último barco disponible.",
       "spend": null,
-      "note": "• *Prioridad:* proteger el ferry a Santorini; Paros queda fuera del costo principal y se cancela ante incertidumbre marítima.\n• *Decisión:* Elegir el plan antes de salir del hotel; no añadir Paros a una mañana completa en Naxos.",
+      "note": "• *Prioridad:* Proteger el ferry a Santorini; Paros queda fuera del costo principal y se cancela ante incertidumbre marítima.\n• *Decisión:* Elegir el plan antes de salir del hotel; no añadir Paros a una mañana completa en Naxos.",
       "headerPlaces": [
         "Chora",
         "Paros (opcional)"
@@ -370,9 +370,9 @@
       "am": "Salir hacia el puerto para el ferry rápido matutino de referencia 10:35–11:55 vía Ios; confirmar salida y embarcar con margen. Alternativa publicada 14:00–15:05, sujeta a confirmación.",
       "pm": "Al llegar a Athinios, tomar KTEL a Fira o traslado compartido. Si llegas antes de la entrada al hotel, confirmar custodia de equipaje y comer antes del registro; si utilizas el ferry de la tarde, ajustar el programa.",
       "night": "Paseo por miradores de Fira si queda luz y energía; cena cerca del hotel.",
-      "mobility": "• *Grotta → puerto:* consultar traslado; Athinios → Fira en KTEL si coincide con llegada. Evitar puerto antiguo y teleférico.",
+      "mobility": "• *Grotta → puerto:* Consultar traslado; Athinios → Fira en KTEL si coincide con llegada. Evitar puerto antiguo y teleférico.",
       "spend": null,
-      "note": "• *Ferry:* preferir convencional solo si se publica una salida diurna adecuada; no reservar actividades rígidas.\n• *Retraso:* Si el ferry se cancela, consultar reubicación con el operador y avisar a Antonia; no pagar otro transporte hasta confirmar su viabilidad.",
+      "note": "• *Ferry:* Preferir convencional solo si se publica una salida diurna adecuada; no reservar actividades rígidas.\n• *Retraso:* Si el ferry se cancela, consultar reubicación con el operador y avisar a Antonia; no pagar otro transporte hasta confirmar su viabilidad.",
       "transportRefs": [
         "naxos-santorini",
         "athinios-fira"
@@ -395,7 +395,7 @@
       "night": "Regresar a Fira antes del último autobús, si corresponde; contemplar el atardecer desde un mirador cercano al alojamiento y cenar.",
       "mobility": "• *Autobuses de Santorini:* KTEL con nodo en Fira; verificar paradas y horarios. No realizar la caminata integral Fira–Oia ni depender de un último autobús.",
       "spend": null,
-      "note": "• *Calor:* recorrer Oia temprano y evitar escaleras innecesarias; si hay saturación, elegir un mirador alternativo.",
+      "note": "• *Calor:* Recorrer Oia temprano y evitar escaleras innecesarias; si hay saturación, elegir un mirador alternativo.",
       "headerPlaces": [
         "Oia",
         "Imerovigli",
@@ -429,7 +429,7 @@
       "night": "Cena tranquila y preparar equipaje para Creta.",
       "mobility": "• *Autobús a Akrotiri:* KTEL Fira–Akrotiri ida y vuelta; confirmar regreso para llegar al museo antes de última entrada; taxi solo si no encaja.",
       "spend": null,
-      "note": "• *Lunes:* referencia de cierre 15:30 para ambos recintos. Si no encajan, anticipar el museo al domingo 12 y dejar Akrotiri para el lunes, si ambos horarios lo permiten; no confundir el museo prehistórico con el arqueológico.\n• *horario orientativo:* Akrotiri 08:30–10:30 y museo 12:00–14:00; son ventanas de visita, no horarios de transporte ni reservas. Confirmar última entrada.",
+      "note": "• *Lunes:* Referencia de cierre 15:30 para ambos recintos. Si no encajan, anticipar el museo al domingo 12 y dejar Akrotiri para el lunes, si ambos horarios lo permiten; no confundir el museo prehistórico con el arqueológico.\n• *Horario orientativo:* Akrotiri 08:30–10:30 y museo 12:00–14:00; son ventanas de visita, no horarios de transporte ni reservas. Confirmar última entrada.",
       "headerPlaces": [
         "Akrotiri",
         "Museo de la Prehistoria de Thera"
@@ -457,9 +457,9 @@
       "am": "Desayunar, dejar habitación y disponer de tiempo cerca del hotel sin excursiones; custodiar equipaje hasta salida.",
       "pm": "Ir a Athinios con margen; ferry a Heraclión, referencia publicada 15:45–17:25, pendiente reconfirmar. Desembarcar y dirigirte a estación A.",
       "night": "Autobús hacia La Canea si hay salida viable desde las 19:00; registro tardío en Arkadi y cena sencilla.",
-      "mobility": "• *Fira → Athinios:* KTEL o traslado cotizado. Puerto Heraclión → estación A; autobús separado del ferry, 95 minutos de margen objetivo. Hotel cerca de estación KTEL.\n• *Conexión en Creta:* verificar la última salida antes de embarcar en Santorini. Si el ferry se retrasa, recalcular el margen real en lugar de depender del autobús de las 19:00.",
+      "mobility": "• *Fira → Athinios:* KTEL o traslado cotizado. Puerto Heraclión → estación A; autobús separado del ferry, 95 minutos de margen previsto. Hotel cerca de estación KTEL.\n• *Conexión en Creta:* Verificar la última salida antes de embarcar en Santorini. Si el ferry se retrasa, recalcular el margen real en lugar de dar por segura una salida a las 19:00.",
       "spend": null,
-      "note": "• *Plan B:* traslado compartido o privado cotizado; pernocta excepcional en Heraclión solo si no hay conexión segura. Avisar a Arkadi.\n• *Equipaje:* Confirmar custodia en Antonia tras dejar la habitación y recepción tardía en Arkadi; llevar agua y una comida ligera para el trayecto.\n• *Respaldo marítimo:* Rétino solo sustituye a Heraclión si el ferry del 14 y su conexión completa a La Canea están confirmados antes de comprar; no sumar ambos itinerarios.",
+      "note": "• *Plan B:* Traslado compartido o privado cotizado; pernocta excepcional en Heraclión solo si no hay conexión segura. Avisar a Arkadi.\n• *Equipaje:* Confirmar custodia en Antonia tras dejar la habitación y recepción tardía en Arkadi; llevar agua y una comida ligera para el trayecto.\n• *Respaldo marítimo:* Rétino solo sustituye a Heraclión si el ferry del 14 y su conexión completa a La Canea están confirmados antes de comprar; no sumar ambos itinerarios.",
       "transportRefs": [
         "fira-athinios",
         "santorini-heraklion",
@@ -483,7 +483,7 @@
       "night": "Paseo por el puerto y cena cretense cerca del hotel.",
       "mobility": "• *Casco histórico y Halepa:* Casco a pie; autobús urbano hacia Halepa si visitas el museo. Evitar caminar todo el rompeolas si hace calor.",
       "spend": null,
-      "note": "• *Prioridad:* centro histórico; museo opcional según apertura y exposición del mosaico de Dioniso y Ariadna.",
+      "note": "• *Prioridad:* Centro histórico; museo opcional según apertura y exposición del mosaico de Dioniso y Ariadna.",
       "headerPlaces": [
         "Puerto veneciano",
         "Casco antiguo de La Canea",
@@ -515,7 +515,7 @@
       "night": "Cenar cerca de la plaza de los Leones y descansar; evitar añadir otra visita de pago.",
       "mobility": "• *Autobuses interurbanos:* KTEL La Canea–Rétino y Rétino–Heraclión con billetes separados; directo si no se confirma custodia. No presupuestar ambas alternativas.",
       "spend": null,
-      "note": "• *Equipaje:* llamar a oficina de Rétino; no arrastrar maleta por Fortezza ni dejarla sin supervisión.\n• *Custodia:* Oficina KTEL Rétino +30 28310 22785; la consigna publicada de La Canea no demuestra disponibilidad en Rétino.\n• *Margen:* Confirmar una salida posterior de respaldo hacia Heraclión y avisar al hotel si el horario cambia.",
+      "note": "• *Equipaje:* Confirma custodia en la oficina KTEL de Rétino (+30 28310 22785); la consigna publicada corresponde a La Canea. Si no hay custodia, viaja directo.\n• *Margen:* Confirma un autobús posterior de respaldo hacia Heraclión y avisa al hotel si cambia la llegada.",
       "transportRefs": [
         "chania-heraklion"
       ],
@@ -547,7 +547,7 @@
       "night": "Cena en el centro y preparar equipaje para el vuelo.",
       "mobility": "• *Autobús a Cnosos:* Autobús urbano hacia Cnosos ida y vuelta; museo y hotel a pie en el centro. Confirmar parada y horario de regreso.",
       "spend": null,
-      "note": "• *Entradas:* verificar franjas de ambos recintos y si existe tarifa combinada vigente; evitar calor y reservar pausa.\n• *horarios orientativos:* Cnosos 08:30–11:30 y museo 13:00–16:00, sujetas a apertura y disponibilidad.",
+      "note": "• *Entradas:* Verificar franjas de ambos recintos y si existe tarifa combinada vigente; evitar calor y reservar pausa.\n• *Horarios orientativos:* Cnosos 08:30–11:30 y museo 13:00–16:00, sujetos a apertura y disponibilidad.",
       "headerPlaces": [
         "Cnosos",
         "Museo Arqueológico de Heraclión"
@@ -582,7 +582,7 @@
       "night": "Traslado desde RHO, registro en Angela Downtown y cena cerca del hotel si el horario lo permite.",
       "mobility": "• *Aeropuertos:* Autobús urbano a HER y RODA desde RHO si encajan; taxi autorizado para horarios extremos. No comprar dos vuelos independientes.",
       "spend": null,
-      "note": "• *Conexión crítica:* validar antes de comprar internacionales; si no hay directo ni escala viable, revisar ruta. No añadir visitas.\n• *Vuelo con escala:* Comprobar conexión protegida en una sola reserva, equipaje incluido y llegada a Rodas el mismo día; avisar a Angela si hay retraso.",
+      "note": "• *Conexión crítica:* Validar antes de comprar internacionales; si no hay directo ni escala viable, revisar ruta. No añadir visitas.\n• *Vuelo con escala:* Comprobar conexión protegida en una sola reserva, equipaje incluido y llegada a Rodas el mismo día; avisar a Angela si hay retraso.",
       "transportRefs": [
         "her-center-airport",
         "heraklion-rhodes",
@@ -606,7 +606,7 @@
       "night": "Pasear por Mandraki y sus molinos, cenar cerca del hotel.",
       "mobility": "• *Recorrido a pie:* Recorrido a pie desde Angela Downtown; regresar por accesos cómodos al casco. Pausas por pavimento irregular.",
       "spend": null,
-      "note": "• *Patrimonio:* palacio reconstruido en el siglo XX; ubicación exacta del Coloso no demostrada. Confirmar apertura dominical.\n• *horario orientativo:* Palacio 09:00–11:00; si el domingo no abre, intercambiar la jornada completa con Lindos solo tras confirmar ambas aperturas y cambiar transporte y entradas conjuntamente.",
+      "note": "• *Patrimonio:* Palacio reconstruido en el siglo XX; ubicación exacta del Coloso no demostrada. Confirmar apertura dominical.\n• *Horario orientativo:* Palacio 09:00–11:00; si el domingo no abre, intercambiar la jornada completa con Lindos solo tras confirmar ambas aperturas y cambiar transporte y entradas conjuntamente.",
       "headerPlaces": [
         "Palacio del Gran Maestre",
         "Calle de los Caballeros",
@@ -638,7 +638,7 @@
       "night": "Cena en Rodas y preparar equipaje para vuelo del día siguiente.",
       "mobility": "• *Autobús a Lindos:* KTEL ida y vuelta; verificar parada en Lindos y recorrido a pie desde ella. Evitar taxi o excursión con baño salvo necesidad.",
       "spend": null,
-      "note": "• *Escaleras:* templo de Atenea Lindia es prioridad si subida segura; pueblo y miradores constituyen alternativa completa.\n• *horario orientativo:* Acrópolis 09:30–11:30 si el autobús y la entrada lo permiten.",
+      "note": "• *Escaleras:* Templo de Atenea Lindia es prioridad si subida segura; pueblo y miradores constituyen alternativa completa.\n• *Horario orientativo:* Acrópolis 09:30–11:30 si el autobús y la entrada lo permiten.",
       "transportRefs": [
         "rhodes-lindos"
       ],
@@ -673,7 +673,7 @@
       "night": "Cena cerca del hotel y descanso; sin entradas con franja.",
       "mobility": "• *Aeropuertos:* RODA o taxi a RHO; metro directo ATH–Monastiraki. Billete redondo de aeropuerto si también se utiliza metro el 23; contabilizarlo una vez.",
       "spend": null,
-      "note": "• *Margen:* conservar dos noches en Atenas, no mover el vuelo insular al día internacional.\n• *Cancelación:* Solicitar reubicación para el 21 o 22 y avisar a Attalos. Si se pierde el margen, priorizar el retorno a Atenas por encima de cualquier visita.",
+      "note": "• *Margen:* Conservar dos noches en Atenas, no mover el vuelo insular al día internacional.\n• *Cancelación:* Solicitar reubicación para el 21 o 22 y avisar a Attalos. Si se pierde el margen, priorizar el retorno a Atenas por encima de cualquier visita.",
       "transportRefs": [
         "rho-center-airport",
         "rhodes-athens",
@@ -700,7 +700,7 @@
       "night": "Cena temprana, registro en línea y confirmar traslado al aeropuerto.",
       "mobility": "• *Recorrido urbano:* A pie hacia Ágora; metro o autobús si eliges Museo Nacional. Confirmar primer tren o X95 para la salida.",
       "spend": null,
-      "note": "• *Contingencia:* si hubo cancelación del vuelo de Rodas, usar este día para regresar a Atenas; ninguna reserva rígida.\n• *Prioridades:* No comprar entradas no reembolsables hasta asegurar llegada desde Rodas; si el regreso insular se retrasa, toda la jornada queda disponible para recuperarlo.",
+      "note": "• *Contingencia:* Si se retrasa el vuelo desde Rodas, dedica el día a regresar a Atenas. No compres entradas no reembolsables antes de asegurar la llegada.",
       "headerPlaces": [
         "Ágora Antigua",
         "Monastiraki",
@@ -734,7 +734,7 @@
       "night": "Llegada a México el mismo día solo si el itinerario contratado lo confirma; traslado a casa.",
       "mobility": "• *Hotel → aeropuerto:* Metro desde Monastiraki si opera; utilizar retorno del billete redondo si procede. X95 o taxi como respaldo.",
       "spend": null,
-      "note": "• *Documentos:* confirmar terminal, franquicia y cambio de día antes de comprar; no dar por hecho llegada el 23 sin billete.\n• *Billete:* Elegir una combinación que confirme llegada a México el 23; si solo hay llegada el 24, revisar calendario antes de contratar.",
+      "note": "• *Billete:* Confirma terminal, equipaje y llegada a México el 23. Si el vuelo solo permite llegar el 24, revisa el calendario antes de comprar.",
       "transportRefs": [
         "ath-departure",
         "flight-international"
@@ -756,7 +756,7 @@
         37.9756,
         23.7348
       ],
-      "kind": "Alojamiento: dos noches al inicio y dos al final",
+      "kind": "Dos noches al inicio y dos al final",
       "optional": false,
       "base": true,
       "order": 1
@@ -804,7 +804,7 @@
         37.08531,
         25.15037
       ],
-      "kind": "Excursión opcional desde Naxos; punto de referencia Parikia",
+      "kind": "Excursión opcional a Parikia desde Naxos",
       "optional": true,
       "base": false,
       "order": 5
@@ -840,7 +840,7 @@
         35.36555,
         24.48232
       ],
-      "kind": "Visita de paso entre La Canea y Heraclión",
+      "kind": "Parada condicionada a custodia del equipaje",
       "optional": false,
       "base": false,
       "order": 8
@@ -988,7 +988,7 @@
         },
         {
           "title": "Alojamientos · 4–23 de septiembre",
-          "description": "SIN RESERVAR. Siete estancias, 19 noches: Atenas 2+2, Naxos 5, Santorini 3, La Canea 2, Heraclión 2 y Rodas 3. Habitación privada, cancelación flexible y recepción tardía en La Canea y Atenas. Confirmar plazo de cancelación y acceso al transporte público.",
+          "description": "SIN RESERVAR. Siete alojamientos, 19 noches: Atenas 2+2, Naxos 5, Santorini 3, La Canea 2, Heraclión 2 y Rodas 3. Habitación privada, cancelación flexible y recepción tardía en La Canea y Atenas. Confirmar plazo de cancelación y acceso al transporte público.",
           "links": []
         },
         {
@@ -1025,7 +1025,7 @@
         },
         {
           "title": "Delos y Míkonos · miércoles 8 de septiembre",
-          "description": "SIN RESERVAR. Excursión combinada desde Naxos, día completo; horario de referencia de salida 09:00. Confirmar operación, puerto, regreso, guía en español o inglés, si incluye entrada arqueológica y política por viento. El viernes 10 no garantiza salida de Alexander; buscar otro operador o ajustar jornadas según pronóstico. Paros se sacrifica primero. No comprar entrada separada hasta aclarar inclusión. El miércoles es el único día compatible con el patrón publicado; revisar pronóstico y operador alternativo antes de pagar.",
+          "description": "SIN RESERVAR. Excursión de día completo desde Naxos, salida de referencia 09:00. Confirma muelle, regreso, idioma, entrada arqueológica y cancelación por viento. El miércoles 8 es la única salida compatible con el patrón publicado; el viernes 10 no está garantizado. Si se cancela, busca otra excursión confirmada y renuncia primero a Paros. No compres la entrada de Delos por separado hasta verificar si está incluida.",
           "links": [
             {
               "label": "Alexander Boat",
@@ -1141,7 +1141,7 @@
         },
         {
           "title": "Paros · viernes 10 de septiembre (opcional)",
-          "description": "SIN COMPRAR. Decidir únicamente después de visitar Delos y si no se compromete el ferry del día 11. Comprobar ida y regreso, puerto de Parikia y conexiones locales; elegir Naoussa o Lefkes, no ambas por obligación. Excluida del escenario económico principal; no reservar por anticipado.",
+          "description": "SIN COMPRAR. Alternativa de día completo si Delos ya se visitó y el mar permite regresar con margen. Prioriza Parikia y su basílica; Naoussa o Lefkes solo si sobra tiempo. No depende del último ferry ni forma parte del presupuesto principal.",
           "links": [
             {
               "label": "Blue Star Ferries",
@@ -1260,7 +1260,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Objetivo ilustrativo $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Estimación $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
         },
         {
           "id": "B",
@@ -1327,7 +1327,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Objetivo ilustrativo $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Estimación $25,000–$35,000 MXN ida y vuelta con maleta de mano; sin cotización."
         }
       ],
       "links": [
@@ -1382,7 +1382,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5.5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
+          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5,5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
         },
         {
           "id": "B",
@@ -1413,7 +1413,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Preferir metro línea 3 directo a Monastiraki, cerca de Attalos, si opera a la llegada. Billete de aeropuerto sencillo 9 € (≈ $192 MXN), referencia OASA consultada 2 diciembre 2026. X95 a Syntagma es alternativa económica o nocturno; no añadir taxi por defecto."
+          "notes": "Preferir metro línea 3 directo a Monastiraki, cerca de Attalos, si opera a la llegada. Billete de aeropuerto sencillo 9 € (≈ $192 MXN), referencia OASA consultada 2 diciembre 2026. X95 a Syntagma es alternativa económica o nocturna; no añadir taxi por defecto."
         }
       ],
       "links": [
@@ -1487,7 +1487,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso. Billete urbano 90 minutos 1.2 € (≈ $26 MXN) (OASA, referencia 2026)."
+          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso. Billete urbano 90 minutos 1,2 € (≈ $26 MXN) (OASA, referencia 2026)."
         }
       ],
       "links": [
@@ -1553,7 +1553,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no dar por hecho que horario hasta el 5 aplica al 6. Tarifa publicada desde 52.5 € (≈ $1,121 MXN) el 1 diciembre 2026, no cotización del 6 septiembre. Si no se publica una salida diurna compatible, comparar ferry rápido antes de pagar alojamiento no reembolsable."
+          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no dar por hecho que horario hasta el 5 aplica al 6. Tarifa publicada desde 52,5 € (≈ $1,121 MXN) el 1 diciembre 2026, no cotización del 6 septiembre. Si no se publica una salida diurna compatible, comparar ferry rápido antes de pagar alojamiento no reembolsable."
         },
         {
           "id": "B",
@@ -1584,7 +1584,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable. Desde 77.7 € (≈ $1,660 MXN) en la misma referencia; comparar ahorro de tiempo."
+          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable. Desde 77,7 € (≈ $1,660 MXN) en la misma referencia; comparar ahorro de tiempo."
         }
       ],
       "links": [
@@ -1696,7 +1696,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia comercial Naxos Island Tours consultada 2 diciembre 2026: lunes, miércoles y domingo, salida 08:45–09:00, escala breve en Naoussa, Delos unas 3 h, Míkonos unas 3.5 h, regreso 18:50–19:00. Adulto 75 € (≈ $1,602 MXN) por excursión, sin entradas, guía ni comidas. Miércoles 8 septiembre encaja en patrón, no confirmación de 2027. La escala en Paros no es una visita turística."
+          "notes": "Referencia comercial Naxos Island Tours consultada 2 diciembre 2026: lunes, miércoles y domingo, salida 08:45–09:00, escala breve en Naoussa, Delos unas 3 h, Míkonos unas 3,5 h, regreso 18:50–19:00. Adulto 75 € (≈ $1,602 MXN) por excursión, sin entradas, guía ni comidas. Miércoles 8 septiembre encaja en patrón, no confirmación de 2027. La escala en Paros no es una visita turística."
         }
       ],
       "links": [
@@ -1717,7 +1717,7 @@
           "url": "https://naxosislandtours.com/en/tours/boat-tours/delos-mykonos-boat-excursion-from-naxos"
         }
       ],
-      "ticketGuide": "Contratar excursión completa, no tres billetes independientes. Confirmar cancelación meteorológica, puerto y regreso; viernes 10 no garantiza repetición. El operador confirma salida desde el puerto de Naxos (Chora); verificar muelle exacto y no dar por hecho Agia Anna. Presentarse según instrucciones del billete. Revisar pronóstico 48–72 h antes; el miércoles es la única salida del patrón publicado dentro de las cinco noches, ya que el lunes se llega de Atenas y el domingo se estará en Santorini. No contar el viernes como respaldo; buscar operador alternativo confirmado o excursión a Míkonos con enlace a Delos en un mismo plan viable. Si no hay servicio seguro, cancelar sin añadir otra noche.",
+      "ticketGuide": "Contrata la excursión completa desde el puerto de Chora y confirma muelle, regreso y cancelación por viento. El miércoles 8 es la única salida compatible con el patrón publicado; el viernes 10 no está garantizado. Revisa el pronóstico 48–72 h antes. Si se cancela, busca otra excursión confirmada o prescinde de ella; no añadas una noche ni ferris independientes.",
       "boardingLocations": [
         {
           "name": "Naxos Port",
@@ -1770,7 +1770,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "GTP, calendario consultado 2 diciembre 2026: el sábado 11 septiembre 2027 coincide con Olympic Champion Jet 10:35–11:55 vía Ios y Champions League Jet 2 directo 14:00–15:05. Preferir la salida matutina para disponer de margen ante incidencias; confirmar horario y plazas. Tarifa de referencia desde 68,7 € (≈ $1,467 MXN), no cotización objetivo."
+          "notes": "GTP, calendario consultado 2 diciembre 2026: el sábado 11 septiembre 2027 coincide con Olympic Champion Jet 10:35–11:55 vía Ios y Champions League Jet 2 directo 14:00–15:05. Preferir la salida matutina para disponer de margen ante incidencias; confirmar horario y plazas. Tarifa de referencia desde 68,7 € (≈ $1,467 MXN), sin cotización para el viaje."
         },
         {
           "id": "B",
@@ -1879,7 +1879,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Horarios sujetos a llegadas de ferris; no dar por hecho plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2.7 € (≈ $58 MXN) por trayecto."
+          "notes": "Horarios sujetos a llegadas de ferris; no dar por hecho plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2,7 € (≈ $58 MXN) por trayecto."
         }
       ],
       "links": [
@@ -1934,7 +1934,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2.7 € (≈ $58 MXN) por trayecto."
+          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2,7 € (≈ $58 MXN) por trayecto."
         }
       ],
       "links": [
@@ -1989,7 +1989,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Horario publicado por Greek Travel Pages, consultado 2 diciembre 2026: Champions League Jet 1, días pares del 14 septiembre al 20 octubre 2027, salida 15:45 y llegada 17:25 (1 h 40 min). El martes 14 septiembre encaja expresamente en ese calendario. Horario publicado, no billete cotizado ni disponibilidad confirmada; puede cambiar. Objetivo de planificación 100 € (≈ $2,136 MXN)–130 € (≈ $2,777 MXN), sin tarifa confirmada."
+          "notes": "Horario publicado por Greek Travel Pages, consultado 2 diciembre 2026: Champions League Jet 1, días pares del 14 septiembre al 20 octubre 2027, salida 15:45 y llegada 17:25 (1 h 40 min). El martes 14 septiembre encaja expresamente en ese calendario. Horario publicado, no billete cotizado ni disponibilidad confirmada; puede cambiar. Estimación 100 € (≈ $2,136 MXN)–130 € (≈ $2,777 MXN), sin tarifa confirmada."
         },
         {
           "id": "B",
@@ -2020,7 +2020,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa solo si opera el día objetivo; no dar por hecho servicio diario ni llegada conveniente."
+          "notes": "Alternativa solo si opera el día del viaje; no dar por hecho servicio diario ni llegada conveniente."
         }
       ],
       "links": [
@@ -2053,7 +2053,7 @@
           "url": "https://greekferrytravel.com/santorini-to-rethymnon-ferry"
         }
       ],
-      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere registro. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo. Para conexión separada con KTEL buscar al menos 90 minutos desde llegada programada del ferry hasta salida del autobús; ampliar si hay viento. No garantizar el enlace. Con llegada prevista 17:25, buscar KTEL a partir de 18:55; comprobar última salida antes de comprar. Alternativa de optimización: Santorini–Rétino, referencia 17:00–19:20 y desde 109,70 € (≈ $2,343 MXN), con calendarios 2027 contradictorios entre fuentes. No sustituir Heraclión hasta confirmar salida del 14, autobús a La Canea tras desembarque o traslado cotizado y ahorro total. No sumar ambas rutas.",
+      "ticketGuide": "Antes de comprar, confirma el autobús a La Canea. Si el ferry llega a las 17:25, busca una salida desde las 19:00 (95 min de margen previsto) y comprueba el último servicio. Son billetes separados, sin conexión garantizada. Llega al puerto al menos una hora antes y lleva identificación y pase de embarque. Alternativa vía Rétino: referencia 17:00–19:20, desde 109,70 € (≈ $2,343 MXN); calendarios 2027 contradictorios. Elige esa ruta solo si se confirma el ferry del 14, el traslado a La Canea y el ahorro total. No sumes ambas rutas.",
       "boardingLocations": [
         {
           "name": "Athinios Port",
@@ -2102,7 +2102,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida. Referencia secundaria 2026 para ruta La Canea–Heraclión 17.6 € (≈ $376 MXN); confirmar sentido, tarifa y última salida."
+          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida. Referencia secundaria 2026 para ruta La Canea–Heraclión 17,6 € (≈ $376 MXN); confirmar sentido, tarifa y última salida."
         }
       ],
       "links": [
@@ -2181,7 +2181,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma. Referencia secundaria consultada 2 diciembre 2026: La Canea–Rétino 6.2 € (≈ $132 MXN)–7.8 € (≈ $167 MXN), Rétino–Heraclión alrededor de 9 € (≈ $192 MXN); total 15.2 € (≈ $325 MXN)–16.8 € (≈ $359 MXN)."
+          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma. Referencia secundaria consultada 2 diciembre 2026: La Canea–Rétino 6,2 € (≈ $132 MXN)–7,8 € (≈ $167 MXN), Rétino–Heraclión alrededor de 9 € (≈ $192 MXN); total 15,2 € (≈ $325 MXN)–16,8 € (≈ $359 MXN)."
         },
         {
           "id": "B",
@@ -2212,7 +2212,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio. Referencia secundaria del directo 17.6 € (≈ $376 MXN), no precio del día."
+          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio. Referencia secundaria del directo 17,6 € (≈ $376 MXN), no precio del día."
         }
       ],
       "links": [
@@ -2290,7 +2290,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo. estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
         }
       ],
       "links": [
@@ -2337,7 +2337,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027. Aegean publica oferta desde 54 € (≈ $1,153 MXN) en su página del ruta y una referencia de 108 € (≈ $2,307 MXN) para 16 mayo 2027 (consulta 2 diciembre 2026, no fecha del viaje). No confundir frecuencias de primavera o invierno con el sábado 18 de septiembre; priorizar vuelo directo con maleta de cabina incluida, no tarifa básica sin equipaje."
+          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027. Aegean publica oferta desde 54 € (≈ $1,153 MXN) en su página de la ruta y una referencia de 108 € (≈ $2,307 MXN) para 16 mayo 2027 (consulta 2 diciembre 2026, no fecha del viaje). No confundir frecuencias de primavera o invierno con el sábado 18 de septiembre; priorizar vuelo directo con maleta de cabina incluida, no tarifa básica sin equipaje."
         },
         {
           "id": "B",
@@ -2376,7 +2376,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado. estimación de 150 € (≈ $3,204 MXN)–230 € (≈ $4,912 MXN) por reserva con escala, equipaje incluido según tarifa; no cotización."
+          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado. Estimación de 150 € (≈ $3,204 MXN)–230 € (≈ $4,912 MXN) por reserva con escala, equipaje incluido según tarifa; no cotización."
         },
         {
           "id": "C",
@@ -2415,7 +2415,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad. Mismo objetivo de estimación que opción B, comparar billete único."
+          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad. Misma estimación que opción B, comparar billete único."
         }
       ],
       "links": [
@@ -2478,7 +2478,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo. estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
         }
       ],
       "links": [
@@ -2538,7 +2538,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido. estimación 12 € (≈ $256 MXN)–16 € (≈ $342 MXN) por ambos sentidos, confirmar importe vigente."
+          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido. Estimación 12 € (≈ $256 MXN)–16 € (≈ $342 MXN) por ambos sentidos, confirmar importe vigente."
         }
       ],
       "links": [
@@ -2596,7 +2596,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana. estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
+          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana. Estimación 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, sin tarifa confirmada."
         }
       ],
       "links": [
@@ -2643,7 +2643,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia vuelo directo alrededor de 1 h; preferir durante el día 21 septiembre. Objetivo de planificación 70 € (≈ $1,495 MXN)–130 € (≈ $2,777 MXN) con equipaje, sin tarifa confirmada."
+          "notes": "Referencia vuelo directo alrededor de 1 h; preferir durante el día 21 septiembre. Estimación 70 € (≈ $1,495 MXN)–130 € (≈ $2,777 MXN) con equipaje, sin tarifa confirmada."
         },
         {
           "id": "B",
@@ -2815,7 +2815,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Servicio de referencia 24 h; añadir margen de tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5.5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
+          "notes": "Servicio de referencia 24 h; añadir margen de tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5,5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
         },
         {
           "id": "B",
