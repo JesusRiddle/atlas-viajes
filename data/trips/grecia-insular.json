@@ -992,7 +992,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas."
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Objetivo ilustrativo $25,000–$35,000 MXN ida y vuelta con maleta de mano; no cotización observada."
         },
         {
           "id": "B",
@@ -1059,7 +1059,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas."
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas. Objetivo ilustrativo $25,000–$35,000 MXN ida y vuelta con maleta de mano; no cotización observada."
         }
       ],
       "links": [
@@ -1114,7 +1114,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico."
+          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5.5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
         },
         {
           "id": "B",
@@ -1145,7 +1145,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa durante horario operativo, confirmar última salida. El tipo de tarjeta agrupa traslados de aeropuerto; esta opción es metro, no autobús."
+          "notes": "Alternativa durante horario operativo, confirmar última salida. El tipo de tarjeta agrupa traslados de aeropuerto; esta opción es metro, no autobús. Metro aeropuerto 9 € (≈ $192 MXN) por viaje (referencia OASA 2026)."
         }
       ],
       "links": [
@@ -1156,6 +1156,10 @@
         {
           "label": "Aeropuerto de Atenas",
           "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
         }
       ],
       "ticketGuide": "Billete específico de aeropuerto, validar según modalidad. Taxi autorizado como respaldo si llegada tardía o cansancio; cotizar según zona.",
@@ -1207,7 +1211,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso."
+          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso. Billete urbano 90 minutos 1.2 € (≈ $26 MXN) (OASA, referencia 2026)."
         }
       ],
       "links": [
@@ -1218,6 +1222,10 @@
         {
           "label": "Puerto del Pireo",
           "url": "https://www.olp.gr/en/"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
         }
       ],
       "ticketGuide": "Llegar al puerto con margen recomendado de 60 min antes del ferry o el exigido por operador; comprobar puerta, no solo estación.",
@@ -1269,7 +1277,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no asumir que horario hasta el 5 aplica al 6."
+          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no asumir que horario hasta el 5 aplica al 6. Tarifa publicada desde 52.5 € (≈ $1,121 MXN) el 1 diciembre 2026, no cotización del 6 septiembre."
         },
         {
           "id": "B",
@@ -1300,7 +1308,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable."
+          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable. Desde 77.7 € (≈ $1,660 MXN) en la misma referencia; comparar ahorro de tiempo."
         }
       ],
       "links": [
@@ -1323,6 +1331,10 @@
         {
           "label": "Condiciones Blue Star",
           "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Comparativa de tarifas",
+          "url": "https://greekferrytravel.com/piraeus-to-naxos-ferry"
         }
       ],
       "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
@@ -1356,6 +1368,14 @@
               "segments": [
                 {
                   "from": "Naxos",
+                  "to": "Naoussa (Paros)",
+                  "operator": "Alexander Boat",
+                  "service": "Escala de recogida",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Naoussa (Paros)",
                   "to": "Delos",
                   "operator": "Alexander Boat",
                   "service": "Excursión",
@@ -1400,7 +1420,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Día completo, patrón estacional de miércoles, unas 3 h en Delos; no confirmar salida 8 septiembre 2027. Comprobar idioma y si incluye entrada."
+          "notes": "Referencia comercial Naxos Island Tours consultada 2 diciembre 2026: lunes, miércoles y domingo, salida 08:45–09:00, escala breve en Naoussa, Delos unas 3 h, Míkonos unas 3.5 h, regreso 18:50–19:00. Adulto 75 € (≈ $1,602 MXN) por excursión, sin entradas, guía ni comidas. Miércoles 8 septiembre encaja en patrón, no confirmación de 2027. La escala en Paros no es una visita turística."
         }
       ],
       "links": [
@@ -1415,6 +1435,10 @@
         {
           "label": "Operador en español",
           "url": "https://alexander-boat.gr/es/"
+        },
+        {
+          "label": "Excursión y tarifa de referencia",
+          "url": "https://naxosislandtours.com/en/tours/boat-tours/delos-mykonos-boat-excursion-from-naxos"
         }
       ],
       "ticketGuide": "Contratar excursión completa, no tres billetes independientes. Confirmar cancelación meteorológica, puerto y regreso; viernes 10 no garantiza repetición. El operador confirma salida desde el puerto de Naxos (Chora); verificar muelle exacto y no asumir Agia Anna. Presentarse según instrucciones del billete.",
@@ -1439,7 +1463,7 @@
       "type": "ferry",
       "title": "Naxos → Santorini",
       "day": 9,
-      "selectedOption": "A",
+      "selectedOption": "B",
       "options": [
         {
           "id": "A",
@@ -1470,7 +1494,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia estacional publicada 2027; aproximadamente 1–2 h según servicio."
+          "notes": "Referencia estacional publicada 2027; aproximadamente 1–2 h según servicio. Desde 68.7 € (≈ $1,467 MXN) en referencia publicada el 2 diciembre 2026."
         },
         {
           "id": "B",
@@ -1501,7 +1525,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa sujeta a calendario; aproximadamente 2–3 h o más según escalas."
+          "notes": "Alternativa sujeta a calendario; aproximadamente 2–3 h o más según escalas. Desde 31.5 € (≈ $673 MXN) en la misma referencia; preferir convencional si el horario permite llegada diurna."
         }
       ],
       "links": [
@@ -1524,6 +1548,10 @@
         {
           "label": "Condiciones Blue Star",
           "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Comparativa de tarifas",
+          "url": "https://greekferrytravel.com/naxos-to-santorini-ferry"
         }
       ],
       "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
@@ -1575,7 +1603,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Horarios sujetos a llegadas de ferris; no asumir plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente."
+          "notes": "Horarios sujetos a llegadas de ferris; no asumir plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2.7 € (≈ $58 MXN) por trayecto."
         }
       ],
       "links": [
@@ -1586,6 +1614,10 @@
         {
           "label": "Tarifas y rutas KTEL",
           "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
+        },
+        {
+          "label": "Tarifa oficial",
+          "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
       "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
@@ -1626,7 +1658,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente."
+          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente. Tarifa publicada KTEL 11 marzo 2026: 2.7 € (≈ $58 MXN) por trayecto."
         }
       ],
       "links": [
@@ -1637,6 +1669,10 @@
         {
           "label": "Tarifas y rutas KTEL",
           "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
+        },
+        {
+          "label": "Tarifa oficial",
+          "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
       "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
@@ -1677,7 +1713,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia de temporada 2027: 15:45–17:25 en determinadas fechas; no confirmado para 14 septiembre. Buscar llegada que permita autobús posterior."
+          "notes": "Horario publicado por Greek Travel Pages, consultado 2 diciembre 2026: Champions League Jet 1, días pares del 14 septiembre al 20 octubre 2027, salida 15:45 y llegada 17:25 (1 h 40 min). El martes 14 septiembre encaja expresamente en ese calendario. Horario publicado, no billete cotizado ni disponibilidad confirmada; puede cambiar. Objetivo de planificación 100 € (≈ $2,136 MXN)–130 € (≈ $2,777 MXN), no tarifa observada."
         },
         {
           "id": "B",
@@ -1731,9 +1767,13 @@
         {
           "label": "Condiciones Blue Star",
           "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
+        },
+        {
+          "label": "Calendario publicado 2027",
+          "url": "https://www.gtp.gr/ferries/santoriniport/heraklioport"
         }
       ],
-      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo. Para conexión separada con KTEL buscar al menos 90 minutos desde llegada programada del ferry hasta salida del autobús; ampliar si hay viento. No garantizar el enlace.",
+      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo. Para conexión separada con KTEL buscar al menos 90 minutos desde llegada programada del ferry hasta salida del autobús; ampliar si hay viento. No garantizar el enlace. Con llegada prevista 17:25, buscar KTEL a partir de 18:55; comprobar última salida antes de comprar.",
       "boardingLocations": [
         {
           "name": "Athinios Port",
@@ -1782,7 +1822,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida."
+          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida. Referencia secundaria 2026 para corredor La Canea–Heraclión 17.6 € (≈ $376 MXN); confirmar sentido, tarifa y última salida."
         }
       ],
       "links": [
@@ -1793,6 +1833,10 @@
         {
           "label": "KTEL La Canea–Rétino",
           "url": "https://www.e-ktel.com/en/"
+        },
+        {
+          "label": "Referencia de corredor",
+          "url": "https://creteislandguide.com/getting-around/"
         }
       ],
       "ticketGuide": "Billete separado del ferry; reservar margen de desembarque y acceso a estación. Si se pierde última salida: traslado privado previamente cotizado o noche excepcional en Heraclión.",
@@ -1857,7 +1901,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma."
+          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma. Referencia secundaria consultada 2 diciembre 2026: La Canea–Rétino 6.2 € (≈ $132 MXN)–7.8 € (≈ $167 MXN), Rétino–Heraclión alrededor de 9 € (≈ $192 MXN); total 15.2 € (≈ $325 MXN)–16.8 € (≈ $359 MXN)."
         },
         {
           "id": "B",
@@ -1888,7 +1932,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio."
+          "notes": "Alternativa sin visita a Rétino, si no hay consigna o margen. Aproximadamente 2–3 h según servicio. Referencia secundaria del directo 17.6 € (≈ $376 MXN), no precio del día."
         }
       ],
       "links": [
@@ -1907,6 +1951,10 @@
         {
           "label": "Contacto oficina Rétino",
           "url": "https://e-ktel.com/en/news/2-uncategorised/19-contact"
+        },
+        {
+          "label": "Referencias de tarifas",
+          "url": "https://www.creteimmersion.com/bus/chania-rethymno-heraklion"
         }
       ],
       "ticketGuide": "Seleccionar una alternativa: el precio de A deberá incluir ambos billetes, el de B solo el directo. No sumar las dos opciones. Confirmar equipaje, horarios y custodia en Rétino; no asumir que existe.",
@@ -1962,7 +2010,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo."
+          "notes": "Verificar parada y salida temprana; taxi si no permite llegar al menos 2 h antes del vuelo. Provisión ilustrativa 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, no tarifa observada."
         }
       ],
       "links": [
@@ -2009,7 +2057,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027."
+          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027. Aegean publica oferta desde 54 € (≈ $1,153 MXN) en su página del corredor y una referencia de 108 € (≈ $2,307 MXN) para 16 mayo 2027 (consulta 2 diciembre 2026, no fecha objetivo)."
         },
         {
           "id": "B",
@@ -2048,7 +2096,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado."
+          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado. Provisión ilustrativa de 150 € (≈ $3,204 MXN)–230 € (≈ $4,912 MXN) por reserva con escala, equipaje incluido según tarifa; no cotización."
         },
         {
           "id": "C",
@@ -2087,7 +2135,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad."
+          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad. Mismo objetivo de provisión que opción B, comparar billete único."
         }
       ],
       "links": [
@@ -2102,6 +2150,10 @@
         {
           "label": "Referencia ruta directa",
           "url": "https://www.flightsfrom.com/HER-RHO"
+        },
+        {
+          "label": "Tarifas de referencia Aegean",
+          "url": "https://flights.aegeanair.com/en/flights-from-heraklion-to-rhodes"
         }
       ],
       "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
@@ -2142,7 +2194,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo."
+          "notes": "Confirmar horario, última salida y parada cercana al hotel; taxi como respaldo. Provisión ilustrativa 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, no tarifa observada."
         }
       ],
       "links": [
@@ -2202,7 +2254,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido."
+          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido. Provisión ilustrativa 12 € (≈ $256 MXN)–16 € (≈ $342 MXN) por ambos sentidos, confirmar importe vigente."
         }
       ],
       "links": [
@@ -2260,7 +2312,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana."
+          "notes": "Prever tráfico y llegada al menos 2 h antes del vuelo; taxi si salida temprana. Provisión ilustrativa 3 € (≈ $64 MXN)–5 € (≈ $107 MXN) por autobús, no tarifa observada."
         }
       ],
       "links": [
@@ -2307,7 +2359,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Referencia vuelo directo alrededor de 1 h; preferir diurno 21 septiembre."
+          "notes": "Referencia vuelo directo alrededor de 1 h; preferir diurno 21 septiembre. Objetivo de planificación 70 € (≈ $1,495 MXN)–130 € (≈ $2,777 MXN) con equipaje, no tarifa observada."
         },
         {
           "id": "B",
@@ -2338,7 +2390,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Alternativa directa sujeta a operación."
+          "notes": "Alternativa directa sujeta a operación. Mismo objetivo de planificación que A."
         }
       ],
       "links": [
@@ -2389,7 +2441,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Servicio 24 h de referencia; metro línea 3 como alternativa durante servicio."
+          "notes": "Servicio 24 h de referencia; metro línea 3 como alternativa durante servicio. Tarifa pública OASA consultada 2 diciembre 2026: 5.5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
         }
       ],
       "links": [
@@ -2400,9 +2452,13 @@
         {
           "label": "Aeropuerto de Atenas",
           "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
         }
       ],
-      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro."
+      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia."
     },
     {
       "id": "ath-departure",
@@ -2440,7 +2496,7 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Servicio de referencia 24 h; añadir margen de tráfico."
+          "notes": "Servicio de referencia 24 h; añadir margen de tráfico. Tarifa pública OASA consultada 2 diciembre 2026: 5.5 € (≈ $117 MXN) por viaje X95; no cotización 2027."
         },
         {
           "id": "B",
@@ -2471,13 +2527,17 @@
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Solo si horario del vuelo permite usar metro. Esta opción es metro, no autobús."
+          "notes": "Solo si horario del vuelo permite usar metro. Esta opción es metro, no autobús. Metro aeropuerto 9 € (≈ $192 MXN) por viaje (referencia OASA 2026)."
         }
       ],
       "links": [
         {
           "label": "OASA",
           "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Tarifas OASA",
+          "url": "https://www.oasa.gr/en/visit-athens/"
         }
       ],
       "ticketGuide": "Confirmar hora del vuelo; llegar al aeropuerto al menos 3 h antes de salida internacional. Taxi autorizado si el horario no permite transporte público.",
@@ -2511,6 +2571,10 @@
     {
       "title": "Excursiones y traslados privados",
       "note": "Confirmar idioma, entradas incluidas, puntos de recogida y regreso, equipaje, cancelaciones por viento y precio final individual; no duplicar el costo de transporte incluido en excursión."
+    },
+    {
+      "title": "Previsión de movilidad y fuentes",
+      "note": "Los importes de referencia en las tarjetas se consultaron el 2 diciembre 2026; los supuestos de planeación no son precios de venta. Las tarifas estructuradas siguen pendientes hasta obtener una cotización fechada. Para presupuesto preliminar: vuelos internacionales $30,000 MXN, vuelos internos 270 € (≈ $5,767 MXN), ferris y excursión 274 € (≈ $5,852 MXN), autobuses, metro, movilidad local y contingencias 160 € (≈ $3,417 MXN). Total ilustrativo ≈ $45,036 MXN, sin Paros ni entradas; no sumar otra vez al presupuesto de etapa 11. Paros opcional: reservar 30–60 € (≈ $641–$1,281 MXN) para transporte, solo si Delos ya se visitó."
     }
   ],
   "exchangeRates": {
