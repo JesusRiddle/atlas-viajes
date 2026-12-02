@@ -746,7 +746,11 @@
       ]
     }
   ],
-  "budgetPreliminary": true,
+  "budgetPreliminary": {
+    "model": "integrated",
+    "useBudgetRange": true,
+    "marginMXN": 20437.100000000006
+  },
   "sourceNote": "Viaje propuesto del 3 al 23 de septiembre de 2027: 21 días, 19 noches y 14 días laborales estimados, descontando el 16 de septiembre. Depende de vuelos que lleguen a Atenas el 4 y a México el 23, y de las conexiones insulares. Paros es opcional. No hay reservas ni tarifas confirmadas.",
   "mapPoints": [
     {
@@ -1344,7 +1348,8 @@
           "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
         }
       ],
-      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador del vuelo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta."
+      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador del vuelo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta.",
+      "budgetIncludedIn": "estimate-flight-international"
     },
     {
       "id": "ath-arrival",
@@ -1449,7 +1454,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-ath-arrival"
     },
     {
       "id": "ath-port",
@@ -1515,7 +1521,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-ath-port"
     },
     {
       "id": "piraeus-naxos",
@@ -1624,7 +1631,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-piraeus-naxos"
     },
     {
       "id": "delos-mykonos",
@@ -1732,7 +1740,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mykonos%20Old%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-delos-mykonos"
     },
     {
       "id": "naxos-santorini",
@@ -1841,7 +1850,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-naxos-santorini"
     },
     {
       "id": "athinios-fira",
@@ -1896,7 +1906,8 @@
           "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
-      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
+      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios.",
+      "budgetIncludedIn": "estimate-athinios-fira"
     },
     {
       "id": "fira-athinios",
@@ -1951,7 +1962,8 @@
           "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
-      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
+      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo.",
+      "budgetIncludedIn": "estimate-fira-athinios"
     },
     {
       "id": "santorini-heraklion",
@@ -2064,7 +2076,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-santorini-heraklion"
     },
     {
       "id": "heraklion-chania",
@@ -2130,7 +2143,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-heraklion-chania"
     },
     {
       "id": "chania-heraklion",
@@ -2252,7 +2266,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
         }
       ],
-      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL."
+      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL.",
+      "budgetIncludedIn": "estimate-chania-heraklion"
     },
     {
       "id": "her-center-airport",
@@ -2299,7 +2314,8 @@
           "url": "https://astiko-irakleiou.gr/en/"
         }
       ],
-      "ticketGuide": "Validar billete y confirmar terminal."
+      "ticketGuide": "Validar billete y confirmar terminal.",
+      "budgetIncludedIn": "estimate-her-center-airport"
     },
     {
       "id": "heraklion-rhodes",
@@ -2440,7 +2456,8 @@
           "url": "https://zbordirect.com/en/tools/schedule/HER/RHO"
         }
       ],
-      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
+      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave.",
+      "budgetIncludedIn": "estimate-heraklion-rhodes"
     },
     {
       "id": "rho-airport-center",
@@ -2487,7 +2504,8 @@
           "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
-      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje."
+      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje.",
+      "budgetIncludedIn": "estimate-rho-airport-center"
     },
     {
       "id": "rhodes-lindos",
@@ -2558,7 +2576,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lindos%20bus%20stop%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-rhodes-lindos"
     },
     {
       "id": "rho-center-airport",
@@ -2605,7 +2624,8 @@
           "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
-      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto."
+      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto.",
+      "budgetIncludedIn": "estimate-rho-center-airport"
     },
     {
       "id": "rhodes-athens",
@@ -2687,7 +2707,8 @@
           "url": "https://www.skyexpress.gr/en"
         }
       ],
-      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios."
+      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios.",
+      "budgetIncludedIn": "estimate-rhodes-athens"
     },
     {
       "id": "ath-return-center",
@@ -2777,7 +2798,8 @@
           "url": "https://www.oasa.gr/en/tickets/prices-of-products/"
         }
       ],
-      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia."
+      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia.",
+      "budgetIncludedIn": "estimate-ath-return-center"
     },
     {
       "id": "ath-departure",
@@ -2878,7 +2900,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
+      "budgetIncludedIn": "estimate-ath-return-center"
     }
   ],
   "local": "Atenas: metro y autobús; Monastiraki conecta directamente con el aeropuerto y El Pireo. Naxos: autobuses KTEL desde Chora a Halki y Apíranthos. Delos y Míkonos: excursión combinada y paseos a pie. Paros opcional: ferry a Parikia. Santorini: autobuses desde Fira hacia Oia, Imerovigli, Akrotiri y Athinios. La Canea: casco a pie y autobús a Halepa. Rétino: parada condicionada a custodia del equipaje. Heraclión: autobús urbano a Cnosos. Rodas: RODA al aeropuerto y KTEL a Lindos. Verifica últimas salidas y recurre a taxi cuando el horario o el cansancio lo justifiquen. Los enlaces a aeropuertos y puertos ya tienen tarjetas propias; no sumarlos otra vez. Si usas metro al aeropuerto el 21 y el 23, contabiliza el billete redondo una sola vez.",
@@ -2901,7 +2924,7 @@
     },
     {
       "title": "Previsión de movilidad y fuentes",
-      "note": "Estimación de movilidad, no cotización: vuelos internacionales $30,000 MXN; vuelos internos 270 € (≈ $5,767 MXN); ferris y excursión 312 € (≈ $6,664 MXN); transporte local y contingencias 160 € (≈ $3,417 MXN). Total aproximado: $45,848 MXN, sin Paros ni entradas. El ferry rápido del 11 podría sustituirse por uno convencional, con ahorro potencial de 37,2 € (≈ $795 MXN). Si el vuelo directo Creta–Rodas no opera, recalcular la escala protegida. Paros opcional: 30–60 € (≈ $641–$1,281 MXN) adicionales. Referencias del 2 de diciembre de 2026."
+      "note": "Movilidad estimada: $47,592 MXN, incluidos vuelos internacionales y nacionales, ferris, excursión Delos–Míkonos, autobuses, metro, traslados en México y margen para taxis. Cada servicio se contabiliza una sola vez en Presupuesto. Paros opcional queda fuera. Los importes son referencias del 2 de diciembre de 2026, no cotizaciones de 2027."
     }
   ],
   "exchangeRates": {
@@ -3212,10 +3235,738 @@
       },
       "status": "estimated",
       "notes": "Supuesto de planeación, no cotizado: 122,5 € (≈ $2,616 MXN) por noche más 5 € (≈ $107 MXN) de tasa climática de referencia para hotel de tres estrellas. Confirmar tasa 2027 y evitar duplicarla si incluida."
+    },
+    {
+      "id": "estimate-flight-international",
+      "category": "transport",
+      "concept": "Vuelos internacionales · México ↔ Atenas",
+      "cost": {
+        "amount": 30000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Vuelos redondos con maleta de mano; estimación de $25,000–$35,000 MXN, sin cotización."
+    },
+    {
+      "id": "estimate-ath-arrival",
+      "category": "transport",
+      "concept": "Aeropuerto de Atenas → centro",
+      "date": "2027-09-04",
+      "cost": {
+        "amount": 9,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Metro a Monastiraki; referencia OASA 2026."
+    },
+    {
+      "id": "estimate-ath-port",
+      "category": "transport",
+      "concept": "Atenas centro → puerto del Pireo",
+      "date": "2027-09-06",
+      "cost": {
+        "amount": 1.2,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Metro urbano; referencia OASA 2026."
+    },
+    {
+      "id": "estimate-piraeus-naxos",
+      "category": "transport",
+      "concept": "Pireo → Naxos",
+      "date": "2027-09-06",
+      "cost": {
+        "amount": 60,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Convencional desde 52,5 €; margen sobre referencia."
+    },
+    {
+      "id": "estimate-delos-mykonos",
+      "category": "transport",
+      "concept": "Naxos → Delos → Míkonos → Naxos",
+      "date": "2027-09-08",
+      "cost": {
+        "amount": 75,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Excursión combinada; no incluye entrada arqueológica."
+    },
+    {
+      "id": "estimate-naxos-santorini",
+      "category": "transport",
+      "concept": "Naxos → Santorini",
+      "date": "2027-09-11",
+      "cost": {
+        "amount": 75,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Ferry rápido; referencia desde 68,7 €."
+    },
+    {
+      "id": "estimate-athinios-fira",
+      "category": "transport",
+      "concept": "Puerto de Athinios → Fira",
+      "date": "2027-09-11",
+      "cost": {
+        "amount": 2.7,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús KTEL; tarifa de referencia 2026."
+    },
+    {
+      "id": "estimate-fira-athinios",
+      "category": "transport",
+      "concept": "Fira → puerto de Athinios",
+      "date": "2027-09-14",
+      "cost": {
+        "amount": 2.7,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús KTEL; tarifa de referencia 2026."
+    },
+    {
+      "id": "estimate-santorini-heraklion",
+      "category": "transport",
+      "concept": "Santorini → Heraclión",
+      "date": "2027-09-14",
+      "cost": {
+        "amount": 115,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de 100–130 €; sin cotización."
+    },
+    {
+      "id": "estimate-heraklion-chania",
+      "category": "transport",
+      "concept": "Heraclión → La Canea",
+      "date": "2027-09-14",
+      "cost": {
+        "amount": 18,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús interurbano; referencia aproximada 17,6 €."
+    },
+    {
+      "id": "estimate-chania-heraklion",
+      "category": "transport",
+      "concept": "La Canea → Heraclión · vía Rétino",
+      "date": "2027-09-16",
+      "cost": {
+        "amount": 17,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Dos autobuses vía Rétino o directo si no hay custodia; no ambos."
+    },
+    {
+      "id": "estimate-her-center-airport",
+      "category": "transport",
+      "concept": "Heraclión centro → aeropuerto HER",
+      "date": "2027-09-18",
+      "cost": {
+        "amount": 4,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús urbano; estimación."
+    },
+    {
+      "id": "estimate-heraklion-rhodes",
+      "category": "transport",
+      "concept": "Heraclión → Rodas",
+      "date": "2027-09-18",
+      "cost": {
+        "amount": 160,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación prudente con equipaje; contempla posible escala protegida."
+    },
+    {
+      "id": "estimate-rho-airport-center",
+      "category": "transport",
+      "concept": "Aeropuerto RHO → ciudad de Rodas",
+      "date": "2027-09-18",
+      "cost": {
+        "amount": 4,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús; estimación."
+    },
+    {
+      "id": "estimate-rhodes-lindos",
+      "category": "transport",
+      "concept": "Rodas ↔ Lindos",
+      "date": "2027-09-20",
+      "cost": {
+        "amount": 14,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús ida y vuelta; estimación."
+    },
+    {
+      "id": "estimate-rho-center-airport",
+      "category": "transport",
+      "concept": "Rodas centro → aeropuerto RHO",
+      "date": "2027-09-21",
+      "cost": {
+        "amount": 4,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Autobús; estimación."
+    },
+    {
+      "id": "estimate-rhodes-athens",
+      "category": "transport",
+      "concept": "Rodas → Atenas",
+      "date": "2027-09-21",
+      "cost": {
+        "amount": 110,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Vuelo directo con equipaje; estimación."
+    },
+    {
+      "id": "estimate-ath-return-center",
+      "category": "transport",
+      "concept": "Aeropuerto ATH → Atenas centro",
+      "date": "2027-09-21",
+      "cost": {
+        "amount": 16,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Metro redondo 21–23, 30 días de vigencia; contabilizado una vez."
+    },
+    {
+      "id": "food-1",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "date": "2027-09-03",
+      "cost": {
+        "amount": 250,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Comida antes de salir y agua; comidas a bordo no duplicadas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-2",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "date": "2027-09-04",
+      "cost": {
+        "amount": 25,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Llegada: comida ligera y cena según horario. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-3",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-4",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "date": "2027-09-06",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, refrigerio en ferry y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-5",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "date": "2027-09-07",
+      "cost": {
+        "amount": 28,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena; desayuno de Grotta sujeto a confirmación. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-6",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "date": "2027-09-08",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida en Míkonos, agua y cena en Naxos; desayuno previsto en hotel. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-7",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "date": "2027-09-09",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida en pueblos y cena; desayuno previsto en hotel. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-8",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "date": "2027-09-10",
+      "cost": {
+        "amount": 28,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena en Chora; Paros excluida. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-9",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "date": "2027-09-11",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno previsto en Grotta, comida y cena en Fira. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-10",
+      "category": "food",
+      "concept": "Alimentación · día 10",
+      "date": "2027-09-12",
+      "cost": {
+        "amount": 45,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida y cena en Santorini; evitar restaurantes con prima de vista. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-11",
+      "category": "food",
+      "concept": "Alimentación · día 11",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 40,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, refrigerio, comida y cena en Fira. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-12",
+      "category": "food",
+      "concept": "Alimentación · día 12",
+      "date": "2027-09-14",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida ligera y cena de llegada. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-13",
+      "category": "food",
+      "concept": "Alimentación · día 13",
+      "date": "2027-09-15",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena en La Canea. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-14",
+      "category": "food",
+      "concept": "Alimentación · día 14",
+      "date": "2027-09-16",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida en ruta y cena en Heraclión. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-15",
+      "category": "food",
+      "concept": "Alimentación · día 15",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comida y cena; desayuno de Kastro sujeto a confirmación. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-16",
+      "category": "food",
+      "concept": "Alimentación · día 16",
+      "date": "2027-09-18",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comidas según vuelo, evitando duplicar las incluidas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-17",
+      "category": "food",
+      "concept": "Alimentación · día 17",
+      "date": "2027-09-19",
+      "cost": {
+        "amount": 36,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida y cena en Rodas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-18",
+      "category": "food",
+      "concept": "Alimentación · día 18",
+      "date": "2027-09-20",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida en Lindos, agua y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-19",
+      "category": "food",
+      "concept": "Alimentación · día 19",
+      "date": "2027-09-21",
+      "cost": {
+        "amount": 32,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Comidas según vuelo y cena en Atenas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-20",
+      "category": "food",
+      "concept": "Alimentación · día 20",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, comida informal y cena. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "food-21",
+      "category": "food",
+      "concept": "Alimentación · día 21",
+      "date": "2027-09-23",
+      "cost": {
+        "amount": 18,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Desayuno o refrigerio de aeropuerto; comidas a bordo no duplicadas. Estimación; agua incluida y preferir opciones sin lácteos."
+    },
+    {
+      "id": "entry-acropolis",
+      "category": "activities",
+      "concept": "Acrópolis de Atenas",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 30,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa pública Hellenic Heritage 2026. Sin compra."
+    },
+    {
+      "id": "entry-acropolis-museum",
+      "category": "activities",
+      "concept": "Museo de la Acrópolis",
+      "date": "2027-09-05",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia 2026; entrada independiente. Sin compra."
+    },
+    {
+      "id": "entry-delos",
+      "category": "activities",
+      "concept": "Recinto arqueológico de Delos",
+      "date": "2027-09-08",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de entrada independiente; eliminar si excursión la incluye. Sin compra."
+    },
+    {
+      "id": "entry-akrotiri",
+      "category": "activities",
+      "concept": "Akrotiri",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa publicada por la autoridad de las Cícladas. Sin compra."
+    },
+    {
+      "id": "entry-thera-museum",
+      "category": "activities",
+      "concept": "Museo de la Prehistoria de Thera",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 10,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-knossos",
+      "category": "activities",
+      "concept": "Cnosos",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Referencia publicada 2026. Sin compra."
+    },
+    {
+      "id": "entry-heraklion-museum",
+      "category": "activities",
+      "concept": "Museo Arqueológico de Heraclión",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-rhodes-palace",
+      "category": "activities",
+      "concept": "Palacio del Gran Maestre",
+      "date": "2027-09-19",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de entrada; reconfirmar tarifa. Sin compra."
+    },
+    {
+      "id": "entry-lindos",
+      "category": "activities",
+      "concept": "Acrópolis de Lindos",
+      "date": "2027-09-20",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial de referencia. Sin compra."
+    },
+    {
+      "id": "entry-athens-final-visit",
+      "category": "activities",
+      "concept": "Ágora Antigua o Museo Arqueológico Nacional",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 20,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Una sola visita, si se conserva el margen; referencia oficial. Sin compra."
+    },
+    {
+      "id": "local-7",
+      "category": "localTransport",
+      "concept": "Autobuses a pueblos de Naxos",
+      "date": "2027-09-09",
+      "cost": {
+        "amount": 12,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-10",
+      "category": "localTransport",
+      "concept": "Autobuses Oia e Imerovigli",
+      "date": "2027-09-12",
+      "cost": {
+        "amount": 12,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-11",
+      "category": "localTransport",
+      "concept": "Autobús Akrotiri ida y vuelta",
+      "date": "2027-09-13",
+      "cost": {
+        "amount": 6,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-13",
+      "category": "localTransport",
+      "concept": "Autobús urbano Halepa si se visita",
+      "date": "2027-09-15",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-15",
+      "category": "localTransport",
+      "concept": "Autobús Cnosos ida y vuelta",
+      "date": "2027-09-17",
+      "cost": {
+        "amount": 5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-20",
+      "category": "localTransport",
+      "concept": "Movilidad urbana de Atenas",
+      "date": "2027-09-22",
+      "cost": {
+        "amount": 3,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación, sin duplicar tarjetas de transporte principal."
+    },
+    {
+      "id": "local-mex",
+      "category": "localTransport",
+      "concept": "Traslados al aeropuerto en Ciudad de México",
+      "cost": {
+        "amount": 600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Estimación ida y regreso; ajustar según transporte elegido."
+    },
+    {
+      "id": "transport-buffer",
+      "category": "transport",
+      "concept": "Margen para taxis y conexiones",
+      "cost": {
+        "amount": 65,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Reserva de movilidad para traslados que no encajen en autobús; no incluye imprevistos generales."
+    },
+    {
+      "id": "insurance",
+      "category": "other",
+      "concept": "Seguro de viaje · 21 días",
+      "cost": {
+        "amount": 2500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Referencia IATI para 21 días 2.435,99 MXN; estimación, revisar cobertura y exclusiones."
+    },
+    {
+      "id": "contingency",
+      "category": "other",
+      "concept": "Imprevistos generales",
+      "cost": {
+        "amount": 4000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Margen para gastos no previstos distintos de taxis y conexiones; no es gasto contratado."
+    },
+    {
+      "id": "paros-optional",
+      "category": "transport",
+      "concept": "Paros · excursión opcional",
+      "date": "2027-09-10",
+      "cost": {
+        "amount": 50,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Estimación de ferris y transporte local; fuera del escenario principal.",
+      "optional": true
+    },
+    {
+      "id": "optional-museums",
+      "category": "activities",
+      "concept": "Museos y Fortezza opcionales",
+      "cost": {
+        "amount": 35,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Bolsa adicional para visitas secundarias en Naxos, La Canea, Rétino o Rodas; no incluida.",
+      "optional": true
     }
   ],
   "heroLodgingSummary": "19 noches, 7 alojamientos",
-  "lodgingSummary": "19 noches, 7 alojamientos (6 establecimientos distintos). Supuesto central 2232,5 € (≈ $47,682 MXN); rango 1810–2655 € (≈ $38,658 MXN–$56,705 MXN), con tasa de referencia o provisión fiscal incluida. Sin reservas; transporte y actividades aún por cotizar.",
+  "lodgingSummary": "19 noches, 7 alojamientos (6 establecimientos distintos). Supuesto central 2232,5 € (≈ $47,682 MXN); rango 1810–2655 € (≈ $38,658 MXN–$56,705 MXN), con tasa de referencia o provisión fiscal incluida. Sin reservas; importes integrados en el presupuesto general.",
   "placeDescriptions": {
     "monastiraki": "La animada plaza de Monastiraki reúne vestigios otomanos, comercios tradicionales y vistas de la Acrópolis entre las calles del centro histórico.",
     "acropolis": "El Partenón, el Erecteion y los Propileos dominan la colina sagrada, uno de los conjuntos monumentales más extraordinarios de la Antigüedad.",
@@ -3248,5 +3999,9 @@
     }
   ],
   "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna). Atenas 28 °C / 20 °C, Cícladas 25 °C / 20 °C (Naxos), Creta 27 °C / 20 °C (Heraclión) y Rodas 28 °C / 21 °C, según normales HNMS 1955–2010. Puede haber calor, especialmente en Atenas y Rodas, y viento meltemi que altere los ferris en las Cícladas. Son medias históricas mensuales, no pronósticos.\n\n*Qué llevar:* Ropa transpirable, capa ligera cortaviento para ferris, impermeable plegable, gorra, protección solar, botella de agua y calzado estable para adoquines y recintos arqueológicos. Elegir prendas combinables para el equipaje de mano.\n\n*Horas de luz:* Amanecer entre 06:50 y 07:10 y puesta de sol entre 19:05 y 19:50 (hora local, UTC+3). En Naxos y Fira, el sol se pone alrededor de las 19:30–19:40; en Creta, 19:25–19:35; en Rodas, 19:05–19:10. En Atenas, hacia las 19:50 al inicio y 19:20–19:25 al regreso. Aprovecha las mañanas para recintos expuestos y las tardes para miradores. Cálculos astronómicos aproximados, redondeados a cinco minutos.",
-  "budgetNote": "Subtotal estimado exclusivamente de alojamiento: 2232,5 € (≈ $47,682 MXN) para una persona y 19 noches. No es el costo del viaje: faltan integrar vuelos, movilidad, comidas, entradas, seguro e imprevistos. El presupuesto integral se calculará con partidas conciliadas, sin duplicar transportes."
+  "budgetNote": "Estimación para una persona, sin compras: escenario económico $105,000 MXN, central $120,563 MXN y holgado $141,000 MXN. Incluye vuelos, 19 noches, movilidad, comidas, entradas principales, seguro e imprevistos. Paros y museos secundarios son opcionales. Tarifas de referencia consultadas el 2 de diciembre de 2026; no son cotizaciones para septiembre de 2027. Los rangos contemplan variaciones de vuelos, hoteles y consumo; no se suman al total. Cada transporte sin cotización se representa por una sola partida estimada; al obtener precio real, sustituirla y conservar el vínculo. El vuelo internacional se contabiliza una vez.",
+  "budgetRange": [
+    105000,
+    141000
+  ]
 }
