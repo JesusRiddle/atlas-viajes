@@ -56,7 +56,7 @@ Antes de crear un viaje, leer `docs/trip-master-standard.md` y `data/trips/_temp
 1. **Panorama:** introducción turística, indicadores prácticos, alojamientos y noches, inversión aproximada, divisas y tipo de cambio con fecha, clima y luz; sin tarjetas heredadas duplicadas.
 2. **Mapa:** localidades reales, pines válidos, correspondencia con el recorrido y comportamiento interactivo.
 3. **Temporadas:** doce meses, estados, temperaturas y recomendaciones consistentes con fechas.
-4. **Experiencias:** distribución editorial maestra, lugares y gastronomía local pertinentes, sin relleno.
+4. **Experiencias:** distribución editorial maestra, lugares y gastronomía local pertinentes, sin relleno. Verificar que cada especialidad recomendada incluya nombre original y explicación breve en español de ingredientes o preparación; aplicar también a Día por día y otros bloques gastronómicos.
 5. **Reservaciones:** título **«Reservaciones importantes»**, grupos de prioridad, enlaces oficiales, fechas y estados no confundidos con compras.
 6. **Traslados:** vuelos/trenes/autobuses y alternativas, ambos sentidos, estaciones/paradas con Google Maps, horarios, políticas de billetes y tarifas sin duplicación.
 7. **Dónde dormir:** hoteles, fechas, noches, información de tarifas con estado correcto; **URL de reserva oficial** y `mapsUrl` de **Google Maps** para cada alojamiento, sin reutilizar precios de otras fechas como cotización actual.
