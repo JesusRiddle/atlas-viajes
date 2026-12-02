@@ -845,7 +845,8 @@
                   "operator": "Air France",
                   "service": "AF179 · candidato",
                   "departure": null,
-                  "arrival": null
+                  "arrival": null,
+                  "flightNumber": "AF179"
                 },
                 {
                   "from": "CDG",
@@ -853,7 +854,8 @@
                   "operator": "Air France",
                   "service": "AF1032 · candidato",
                   "departure": null,
-                  "arrival": null
+                  "arrival": null,
+                  "flightNumber": "AF1032"
                 }
               ]
             },
@@ -866,7 +868,8 @@
                   "operator": "Air France",
                   "service": "AF1033 · candidato",
                   "departure": null,
-                  "arrival": null
+                  "arrival": null,
+                  "flightNumber": "AF1033"
                 },
                 {
                   "from": "CDG",
@@ -874,7 +877,8 @@
                   "operator": "Air France",
                   "service": "AF178 · candidato",
                   "departure": null,
-                  "arrival": null
+                  "arrival": null,
+                  "flightNumber": "AF178"
                 }
               ]
             }
@@ -1047,7 +1051,8 @@
           "url": "https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/"
         }
       ],
-      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible."
+      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible.",
+      "previewType": "transfer"
     },
     {
       "id": "sounion",
@@ -1225,7 +1230,8 @@
           "url": "https://landlifetravel.com/"
         }
       ],
-      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo."
+      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo.",
+      "previewType": "transfer"
     },
     {
       "id": "mycenae",
@@ -1349,7 +1355,8 @@
           "url": "https://www.ktelargolida.gr/en/ticket-prices/"
         }
       ],
-      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio."
+      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio.",
+      "previewType": "transfer"
     },
     {
       "id": "epidaurus",
@@ -1457,7 +1464,8 @@
           "url": "https://www.ktelargolida.gr/en/archaea-epidavros/"
         }
       ],
-      "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto."
+      "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto.",
+      "previewType": "transfer"
     },
     {
       "id": "nafplio-sparta",
@@ -1563,7 +1571,8 @@
           "url": "https://www.ktelargolida.gr/en/"
         }
       ],
-      "ticketGuide": "Confirmar tarifa total, recogida, espera durante visita, acceso superior/inferior y equipaje."
+      "ticketGuide": "Confirmar tarifa total, recogida, espera durante visita, acceso superior/inferior y equipaje.",
+      "previewType": "transfer"
     },
     {
       "id": "sparta-olympia",
@@ -1610,7 +1619,8 @@
           "url": "https://landlifetravel.com/tour-type/transfers/"
         }
       ],
-      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados."
+      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados.",
+      "previewType": "transfer"
     },
     {
       "id": "olympia-delphi",
@@ -1810,7 +1820,8 @@
           "url": "https://ktel-trikala.gr/en/summer-itineraries/from-to-delphi-therina/"
         }
       ],
-      "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación."
+      "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación.",
+      "previewType": "transfer"
     },
     {
       "id": "meteora-local",
@@ -1847,6 +1858,35 @@
                   "from": "Varlaam",
                   "to": "Kalambaka",
                   "operator": "Operador local",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "San Esteban",
+                  "operator": "Taxi autorizado",
+                  "service": "27 mayo · ida",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "San Esteban",
+                  "to": "Kastraki",
+                  "operator": "Taxi autorizado",
+                  "service": "Traslado por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Kastraki",
+                  "to": "Kalambaka",
+                  "operator": "Taxi / autobús local",
                   "service": "Regreso",
                   "departure": null,
                   "arrival": null
@@ -2104,7 +2144,8 @@
           "url": "https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/"
         }
       ],
-      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible."
+      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible.",
+      "previewType": "transfer"
     }
   ],
   "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR; 24 h 4.10 EUR; aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
