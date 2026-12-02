@@ -2,7 +2,7 @@
   "id": "grecia-insular",
   "name": "Grecia insular — Joyas del mar Egeo",
   "travelerCount": 1,
-  "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Paros es una posible excursión entre pueblos y pequeñas bahías. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
+  "intro": "Desde el patrimonio de Atenas, el mar Egeo abre paso a las Cícladas, con sus pueblos blancos, callejones y puertos. Naxos combina la monumental Portara con tradiciones de montaña; Delos conserva santuarios de la Antigüedad y Míkonos ofrece sus molinos frente al mar. Paros queda como excursión opcional, supeditada al margen marítimo. En Santorini, las casas de Oia y Fira se asoman a la caldera volcánica y Akrotiri revela la historia de una civilización antigua. Creta aporta el palacio de Cnosos y los puertos venecianos de Rétino y La Canea; Rodas y Lindos reúnen arquitectura medieval, fortificaciones y paisajes costeros.",
   "introShort": "De Atenas a los pueblos blancos de Naxos y Míkonos, los santuarios de Delos y la caldera de Santorini. Creta y Rodas completan el viaje con palacios minoicos, puertos venecianos y ciudades medievales.",
   "seasonality": {
     "summary": "Referencia provisional Naxos; máximas y mínimas medias diarias redondeadas, normales HNMS 1955–2010 reproducidas en https://mygreece.online/weather (consulta 2026-12-02). Contraste regional mensual documentado en bitácora. Atenas presenta mayor calor estival; Creta y Rodas conservan temperaturas suaves en otoño. Finales de mayo/principios de junio y septiembre son ventanas prioritarias; octubre condicionado por reducción de servicios. Meltemi máximo habitual en julio–agosto, posible también en septiembre; reservar márgenes marítimos. Horas de luz aproximadas a mediados de mes, no horas de sol. Recalcular medias por noches al cerrar ruta. Horarios y tarifas objetivo aún no confirmados. La Canea registra inviernos más lluviosos que Heraclión (HNMS 1958–2010); Atenas presenta verano seco (ERA5 1991–2020, serie complementaria de precipitación, no utilizada para ponderar temperaturas). Mayo tardío y junio temprano ofrecen más luz y menor calor que septiembre; septiembre conserva buena operación estacional. No confundir medias con pronósticos.",
@@ -64,10 +64,12 @@
     "Naxos",
     "Delos",
     "Míkonos",
-    "Paros",
     "Santorini",
-    "Creta",
-    "Rodas"
+    "La Canea",
+    "Rétino",
+    "Heraclión",
+    "Rodas",
+    "Lindos"
   ],
   "introHighlights": [
     "Atenas",
@@ -83,5 +85,356 @@
     "La Canea",
     "Rodas",
     "Lindos"
-  ]
+  ],
+  "start": "2027-09-03",
+  "end": "2027-09-23",
+  "work": 14,
+  "bases": [
+    [
+      "Atenas",
+      2
+    ],
+    [
+      "Naxos",
+      5
+    ],
+    [
+      "Santorini",
+      3
+    ],
+    [
+      "La Canea",
+      3
+    ],
+    [
+      "Heraclión",
+      2
+    ],
+    [
+      "Rodas",
+      3
+    ],
+    [
+      "Atenas",
+      1
+    ]
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-09-03",
+      "title": "Salida de Ciudad de México",
+      "base": "En vuelo",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 2,
+      "date": "2027-09-04",
+      "title": "Llegada a Atenas",
+      "base": "Atenas",
+      "places": [
+        "Atenas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 3,
+      "date": "2027-09-05",
+      "title": "Acrópolis y barrios históricos",
+      "base": "Atenas",
+      "places": [
+        "Atenas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 4,
+      "date": "2027-09-06",
+      "title": "Traslado a Naxos",
+      "base": "Naxos",
+      "places": [
+        "Naxos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 5,
+      "date": "2027-09-07",
+      "title": "Portara y casco histórico",
+      "base": "Naxos",
+      "places": [
+        "Naxos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 6,
+      "date": "2027-09-08",
+      "title": "Delos y Míkonos",
+      "base": "Naxos",
+      "places": [
+        "Delos",
+        "Míkonos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 7,
+      "date": "2027-09-09",
+      "title": "Pueblos tradicionales de Naxos",
+      "base": "Naxos",
+      "places": [
+        "Naxos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 8,
+      "date": "2027-09-10",
+      "title": "Margen marítimo o excursión opcional a Paros",
+      "base": "Naxos",
+      "places": [
+        "Naxos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 9,
+      "date": "2027-09-11",
+      "title": "Traslado a Santorini",
+      "base": "Santorini",
+      "places": [
+        "Santorini"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 10,
+      "date": "2027-09-12",
+      "title": "Oia y Fira",
+      "base": "Santorini",
+      "places": [
+        "Santorini"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 11,
+      "date": "2027-09-13",
+      "title": "Akrotiri y pueblos tradicionales",
+      "base": "Santorini",
+      "places": [
+        "Santorini"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 12,
+      "date": "2027-09-14",
+      "title": "Ferry a Heraclión y traslado a La Canea",
+      "base": "La Canea",
+      "places": [
+        "Heraclión",
+        "La Canea"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 13,
+      "date": "2027-09-15",
+      "title": "Puerto veneciano y casco histórico",
+      "base": "La Canea",
+      "places": [
+        "La Canea"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 14,
+      "date": "2027-09-16",
+      "title": "Museos y barrios de La Canea",
+      "base": "La Canea",
+      "places": [
+        "La Canea"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 15,
+      "date": "2027-09-17",
+      "title": "Rétino y traslado a Heraclión",
+      "base": "Heraclión",
+      "places": [
+        "Rétino",
+        "Heraclión"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 16,
+      "date": "2027-09-18",
+      "title": "Cnosos y Museo Arqueológico",
+      "base": "Heraclión",
+      "places": [
+        "Heraclión"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 17,
+      "date": "2027-09-19",
+      "title": "Traslado aéreo a Rodas",
+      "base": "Rodas",
+      "places": [
+        "Rodas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 18,
+      "date": "2027-09-20",
+      "title": "Ciudad medieval de Rodas",
+      "base": "Rodas",
+      "places": [
+        "Rodas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 19,
+      "date": "2027-09-21",
+      "title": "Lindos y su acrópolis",
+      "base": "Rodas",
+      "places": [
+        "Lindos"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 20,
+      "date": "2027-09-22",
+      "title": "Regreso a Atenas y margen de seguridad",
+      "base": "Atenas",
+      "places": [
+        "Atenas"
+      ],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    },
+    {
+      "n": 21,
+      "date": "2027-09-23",
+      "title": "Regreso a Ciudad de México",
+      "base": "En vuelo",
+      "places": [],
+      "am": null,
+      "pm": null,
+      "night": null,
+      "mobility": null,
+      "spend": null,
+      "note": null
+    }
+  ],
+  "budgetPreliminary": true,
+  "sourceNote": "Calendario candidato, no contratado, 3–23 septiembre 2027. Tramos marítimos y vuelo Creta–Rodas sujetos a validación por fecha; no se afirma disponibilidad. 14 días laborables estimados descontando el 16 de septiembre, sujeto a calendario laboral. Paros opcional y subordinado al margen para Delos. Última noche en Atenas; preferir regreso internacional por la tarde si existe conexión conveniente."
 }
