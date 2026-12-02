@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 00–11 · Revisión transversal y corrección de CI; recertificación pendiente
-**Siguiente acción autónoma:** Confirmar CI de correcciones y cerrar A/B/C. Incorporar cinco fichas fotográficas únicamente en 12.
+**Etapa actual:** 00–11 · Revalidación cerrada para planeación; auditorías A/B/C conformes
+**Siguiente acción autónoma:** Etapa 12 · Fotografías y portada, cuando se autorice.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -46,9 +46,9 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Control | Tras etapas | Evidencia imprescindible | Resultado |
 | --- | --- | --- | --- |
-| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Conforme para planeación; CI 46771386595 aprobado |
-| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Conforme para planeación; CI 46781400088 aprobado |
-| C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Verificado |
+| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Conforme para planeación; CI 46818344413 aprobado |
+| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Conforme para planeación; CI 46818344413 aprobado |
+| C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Conforme para planeación; CI 46818344413 aprobado |
 | D · Visual y regresiones | 12–13 | Nueve secciones en orden visual, fotos, Inicio, sumas, links y CI Desktop/Mobile | Pendiente |
 
 **Dependencias y retrocesos:** las etapas se pueden investigar en paralelo cuando son independientes, pero una etapa no se marca como **verificada** hasta que sus requisitos existan. Si un dato tardío cambia la ruta, volver a 03 y revalidar las etapas afectadas. Las tarifas históricas identificadas con fuente/fecha y los supuestos explícitos bastan para **planeación general**, nunca para afirmar reservas disponibles; bloquear solo decisiones realmente irresolubles.
@@ -59,15 +59,15 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | Verificado | CI 46771386595 y revisión transversal | Cotizaciones y horarios definitivos en etapas posteriores |
-| 04–08 (Auditoría B) | Verificado | CI 46781400088 y conciliación transversal | Disponibilidad, precios y condiciones de servicios 2027 pendientes de confirmación |
-| 09–10 | Verificado | CI 46785645197 y 46786039602 | Horarios, disponibilidad y requisitos de entrada a reconfirmar antes de viajar; fotografías nuevas en 12 |
-| 11 (Auditoría C) | Verificado | CI 46808047040 | 29 opciones conciliadas; precios y horarios futuros por confirmar |
+| 00–03 (Auditoría A) | Verificado | CI 46818344413 y revisión transversal | Cotizaciones y horarios definitivos en etapas posteriores |
+| 04–08 (Auditoría B) | Verificado | CI 46818344413 y conciliación transversal | Disponibilidad, precios y condiciones de servicios 2027 pendientes de confirmación |
+| 09–10 | Verificado | CI 46818344413 | Horarios, disponibilidad y requisitos de entrada a reconfirmar antes de viajar; fotografías nuevas en 12 |
+| 11 (Auditoría C) | Verificado | CI 46818344413 | 27 opciones conciliadas; precios y horarios futuros por confirmar |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** C · 09–11, CI 46808047040 aprobado.
+**Última auditoría:** A/B/C · ruta definitiva 00–11, CI 46818344413 aprobado.
 **Pendientes externos no bloqueantes:** Cotizaciones y disponibilidad de vuelos, traslados, entradas y hoteles para fechas exactas; condiciones de cancelación por tarifa, Place IDs y revisión visual humana; contraste climático homogéneo de década reciente no disponible.
-**Próxima ejecución autónoma:** Confirmar CI de auditoría transversal y continuar a 12 con autorización.
+**Próxima ejecución autónoma:** Etapa 12 con autorización.
 
 ## Contrato de trabajo con el usuario
 
@@ -77,7 +77,7 @@ Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pen
 
 ## Alcance acordado · 2026-12-01
 
-Viaje individual cultural, sin automóvil de alquiler como preferencia. Duración tentativa 16–18 días; mayo es candidato, no fecha confirmada. Atenas, cabo Sunión, Delfos, Meteora, Termópilas (parada complementaria), Corinto, Nauplia, Micenas, Epidauro, Olimpia, Esparta y Mistrá. Comparar circuito organizado de 4–6 días con excursiones desde Atenas/Nauplia; evitar regreso redundante a Nauplia y verificar acceso a Mistrá para una persona. Sin reservas ni presupuesto confirmado. Grecia insular queda fuera del alcance. No fijar año, noches o secuencia hasta etapas 02–03. Preferencia de equipaje de mano y reducir cambios de alojamiento cuando resulte viable.
+Ruta definitiva tras encuestas: viaje individual cultural sin automóvil de alquiler, 14–30 mayo 2027, 17 días y 15 noches. Atenas, Sunión, Nauplia, Micenas, Epidauro, Kalamata como alojamiento logístico, Antigua Mesene, Olimpia, Delfos, Kalambaka y Meteora. Mistrá y Termópilas eliminadas definitivamente; Esparta, Corinto arqueológico, canal y Kastraki fuera del programa; Palamidi y Licabeto opcionales. Servicios sin contratar; presupuesto central 113127.16 MXN. Los hitos históricos posteriores describen versiones anteriores y no prevalecen sobre esta decisión.
 
 ## Temporadas · evaluación preliminar 2026-12-01
 
@@ -293,3 +293,7 @@ Añadidas cinco fichas con photo:null (Sunión, Antigua Mesene y su museo, Olimp
 ## Revisión completa 00–11 y corrección de regresión
 
 CI #1063 (46817931148), job 143244137557, falló en pruebas 15 y 57 porque days.places es una colección de referencias fotográficas y las cinco fichas nuevas tenían photo:null. Se retiran solo las cinco referencias y fichas vacías introducidas en 167b302; se conservan descripciones, cabeceras, mapa, experiencias, itinerario y gastos. En etapa 12 añadir fotos reales antes de vincular. No se relajan tests. Se corrige hora Acrópolis a 10:30, cena y margen de llegada a terminal Nauplia, repetición del paseo, notas de opcionales y sensibilidad de hospedaje derivada de las siete estancias (no del itinerario anterior). Central 113127.16 MXN, hospedaje 1667.5 EUR; extremos 1360–1975 EUR. Extremos de inversión 100559.58–128449.07 MXN; rango 100000–129000. Motor real y tabla: 27 opciones, cero errores, 64 partidas centrales y 15 noches únicas, referencias fotográficas existentes. Fechas y destinos conservados. CI nuevo pendiente; no iniciar etapa 12 ni merge.
+
+## Cierre de revalidación 00–11
+
+CI #1064, https://github.com/JesusRiddle/atlas-viajes/actions/runs/46818344413, aprobado para 62406c5bd426f21cd286c3a4075cd40a72067c32. Job 143245501675: sintaxis JS, JSON, alcance PR, editorial V2, funcional V2 y navegador Chromium Desktop/Mobile (smoke y auditoría editorial), todos aprobados. A/B/C conformes para planeación según revisión transversal anterior; no implica verificación de disponibilidad ni cotizaciones de 2027. Etapa 12 pendiente de cinco nuevas fichas fotográficas, opcionales y portada; etapa 13 pendiente de auditoría D. No merge.
