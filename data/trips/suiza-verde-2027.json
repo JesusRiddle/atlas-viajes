@@ -2558,7 +2558,8 @@
       "kind": "Alojamiento",
       "base": true,
       "optional": false,
-      "order": 1
+      "order": 1,
+      "localName": "Zürich"
     },
     {
       "name": "Lindt Home of Chocolate",
@@ -2602,7 +2603,8 @@
       "kind": "Alojamiento",
       "base": true,
       "optional": false,
-      "order": 5
+      "order": 5,
+      "localName": "Luzern"
     },
     {
       "name": "Titlis",
@@ -2823,7 +2825,8 @@
       "base": true,
       "optional": false,
       "order": 25,
-      "stayName": "Ginebra o entorno del aeropuerto"
+      "stayName": "Ginebra o entorno del aeropuerto",
+      "localName": "Genève"
     }
   ],
   "planningDetails": {
