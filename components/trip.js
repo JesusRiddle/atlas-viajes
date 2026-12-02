@@ -156,7 +156,7 @@ window.AtlasTrip = function (ctx) {
             visible.map(([key,label]) => '<a href="#viaje/' + esc(id) + '/' + key + '">' + label + '</a>').join('') +
             (legacyAdviceTripIds.has(t.id) && t.sources?.length ? '<a href="#viaje/' + esc(id) + '/fuentes">Fuentes</a>' : '') +
             '</div><select aria-label="Cambiar destino" id="dest-select">' +
-            trips.map(x => '<option value="' + esc(x.id) + '"' + (x.id === id ? ' selected' : '') + '>' +
+            (ctx.orderedTrips || trips).map(x => '<option value="' + esc(x.id) + '"' + (x.id === id ? ' selected' : '') + '>' +
                 esc((x.flag ? x.flag + ' ' : '') + x.name) + '</option>').join('') +
             '</select></nav>';
     }
