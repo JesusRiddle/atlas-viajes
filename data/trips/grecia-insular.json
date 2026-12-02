@@ -543,7 +543,8 @@
       "title": "Rétino (condicionado) y traslado a Heraclión",
       "base": "Heraclión",
       "places": [
-        "rethymno-puerto-veneciano"
+        "rethymno-puerto-veneciano",
+        "rethymno-fortezza-insular"
       ],
       "am": "Salir de Arkadi hacia KTEL; detenerte en Rétino solo si custodia de equipaje y siguiente autobús están confirmados.",
       "pm": "Si hay custodia confirmada, recorrer el puerto veneciano y visitar Fortezza solo si queda margen; recuperar equipaje y tomar el autobús a Heraclión. Si viajas directo, registrarte en Kastro o dejar equipaje y pasear por el centro.",
@@ -571,7 +572,8 @@
         }
       ],
       "optionalPlaces": [
-        "rethymno-puerto-veneciano"
+        "rethymno-puerto-veneciano",
+        "rethymno-fortezza-insular"
       ]
     },
     {
@@ -678,7 +680,8 @@
       "title": "Lindos y su acrópolis",
       "base": "Rodas",
       "places": [
-        "lindos-insular"
+        "lindos-insular",
+        "lindos-templo-insular"
       ],
       "am": "Autobús temprano a Lindos; si la subida es segura, visitar primero la acrópolis antes de las horas de mayor calor. Después, recorrer el pueblo.",
       "pm": "Comer en el pueblo, contemplar miradores y regresar a Rodas en un autobús confirmado anterior al último servicio.",
@@ -4050,7 +4053,9 @@
     "agora-insular": "El templo de Hefesto sobresale entre los árboles del recinto donde se desarrollaba buena parte de la vida pública de la Atenas clásica.",
     "mykonos-pequena-venecia": "Las casas de antiguos comerciantes se asoman directamente al mar, con balcones de colores que contrastan con las fachadas blancas de Míkonos.",
     "paros-basilica-insular": "La histórica basílica bizantina de Parikia conserva fachadas de piedra y arcos que enmarcan el acceso a este importante santuario ortodoxo.",
-    "fira-insular": "Las casas blancas de Fira coronan los acantilados volcánicos sobre el antiguo puerto, una perspectiva que permite apreciar la magnitud de la caldera."
+    "fira-insular": "Las casas blancas de Fira coronan los acantilados volcánicos sobre el antiguo puerto, una perspectiva que permite apreciar la magnitud de la caldera.",
+    "rethymno-fortezza-insular": "La fortaleza veneciana domina la península de Rétino; sus murallas y bastiones protegían la ciudad y ofrecen una amplia perspectiva del litoral.",
+    "lindos-templo-insular": "Los restos restaurados del pórtico dórico del santuario de Atenea Lindia se recortan contra el cielo y el mar desde la acrópolis."
   },
   "practicalIndicators": [
     {
