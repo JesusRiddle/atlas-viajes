@@ -32,7 +32,8 @@ async function visibleContract(page,t,viewport){
   const cards=page.locator('#mapa .map-city-local');
   assert.deepEqual((await cards.allInnerTexts()).map(s=>s.trim()),localPoints.map(p=>'('+p.localName.trim()+')'),id+': nombres locales');
   assert.ok(await cards.evaluateAll(nodes=>nodes.every(n=>Number(getComputedStyle(n).fontWeight)<=400&&!n.closest('strong'))),id+': nombre local sin negritas');
-  assert.ok(await page.locator('#mapa .map-city-bilingual').evaluateAll(nodes=>nodes.every(n=>n.scrollWidth<=n.clientWidth+1&&n.scrollHeight<=n.clientHeight+1)),id+': nombres locales sin desbordar');
+  const overflow=await page.locator('#mapa .map-city-bilingual').evaluateAll(nodes=>nodes.flatMap(n=>[n,...n.querySelectorAll('.map-city-name,.map-city-stay')].filter(el=>el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1).map(el=>({text:el.textContent, width:el.clientWidth,scrollWidth:el.scrollWidth,height:el.clientHeight,scrollHeight:el.scrollHeight}))));
+  assert.deepEqual(overflow,[],id+': nombres locales sin desbordar '+viewport.width);
  }
  assert.ok(await page.locator('#alojamientos .hotel-card h4').evaluateAll(nodes=>nodes.every(n=>n.scrollWidth<=n.clientWidth+3)),id+': título hotel');
  if(t.seasonality?.months){
