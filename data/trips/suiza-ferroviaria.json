@@ -513,7 +513,8 @@
       "kind": "Alojamiento",
       "base": true,
       "optional": false,
-      "order": 1
+      "order": 1,
+      "localName": "Zürich"
     },
     {
       "name": "Zermatt",
@@ -612,7 +613,8 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 10
+      "order": 10,
+      "localName": "Silvaplanersee"
     },
     {
       "name": "Lago Sils",
@@ -623,7 +625,8 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 11
+      "order": 11,
+      "localName": "Silsersee"
     },
     {
       "name": "Corvatsch",
@@ -656,7 +659,8 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 14
+      "order": 14,
+      "localName": "Landwasserviadukt"
     },
     {
       "name": "Tirano",
@@ -678,7 +682,8 @@
       "kind": "Alojamiento",
       "base": true,
       "optional": false,
-      "order": 16
+      "order": 16,
+      "localName": "Milano"
     }
   ],
   "hotels": [
