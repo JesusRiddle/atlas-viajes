@@ -1438,7 +1438,7 @@
       "type": "bus",
       "title": "Nauplia ↔ santuario de Epidauro",
       "day": 8,
-      "selectedOption": "A",
+      "selectedOption": "C",
       "options": [
         {
           "id": "A",
@@ -1526,7 +1526,51 @@
               "refunds": "Consultar política del operador."
             }
           ],
-          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027."
+          "notes": "Horario oficial consultado 2026: lunes a viernes salida de Nauplia 10:30 y regreso desde teatro 12:30; no son dos horas efectivas de visita, pues el viaje de ida consume parte del margen. Preferir taxi para regresar después de una visita completa o usar taxi ida/vuelta. No confirmado para 21 mayo 2027. Tarifa publicada 3.50 EUR por sentido."
+        },
+        {
+          "id": "C",
+          "provider": "KTEL + taxi de regreso",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Santuario de Asclepio",
+                  "operator": "KTEL Argolidas",
+                  "service": "Servicio directo si disponible",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Santuario de Asclepio",
+                  "to": "Nauplia",
+                  "operator": "Taxi autorizado",
+                  "service": "Recogida pactada después de visita",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Autobús 10:30 de referencia (3.50 EUR) y taxi de regreso pactado (40–70 EUR por sentido según Ippoliti). Total ilustrativo 43.50–73.50 EUR sin espera extra; permite visita completa y ahorra 36.50–66.50 EUR frente a dos taxis al mismo precio unitario. Confirmar horario y regreso antes de elegir."
         }
       ],
       "links": [
@@ -1545,6 +1589,10 @@
         {
           "label": "Horario oficial al teatro de Epidauro",
           "url": "https://www.ktelargolida.gr/en/asklipiio-epidavros-theater/"
+        },
+        {
+          "label": "KTEL · tarifa al santuario",
+          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
         }
       ],
       "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto.",
