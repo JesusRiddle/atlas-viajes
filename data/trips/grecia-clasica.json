@@ -2536,5 +2536,242 @@
       "title": "Traslados privados y excursiones",
       "note": "Cotizar precio total para una persona, recogida, espera, paradas, equipaje, idioma, inclusiones y cancelación. No duplicar transporte ni entradas incluidas."
     }
-  ]
+  ],
+  "hotels": [
+    {
+      "id": "athens-attalos-first",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "checkIn": "2027-05-15",
+      "checkOut": "2027-05-19",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 100–145 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "Recepción 24 h confirmada por el hotel; avisar llegada después de medianoche sin cambiar la fecha de inicio. Solicitar habitación interior tranquila; confirmar ascensor, baño privado y guarda de equipaje. Alternativas: Central Athens Hotel y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    },
+    {
+      "id": "nafplio-agamemnon",
+      "city": "Nauplia",
+      "name": "Agamemnon Hotel",
+      "address": "Akti Miaouli 3, 21100, Nauplia",
+      "checkIn": "2027-05-19",
+      "checkOut": "2027-05-22",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 80–120 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "Frente al puerto y Bourtzi, recepción 24 h. Confirmar punto de recogida del conductor, ascensor y habitación silenciosa; no pagar suplemento por vista sin comparar. Alternativa Park Hotel (recepción 24 h, borde del casco antiguo).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://agamemnonhotel.reserve-online.net/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agamemnon%20Hotel%20Akti%20Miaouli%203%2C%2021100%2C%20Nauplia%2C%20Grecia"
+    },
+    {
+      "id": "sparta-maniatis",
+      "city": "Esparta",
+      "name": "Maniatis Hotel",
+      "address": "Konstantinou Palaiologou 72–76, 23100, Esparta",
+      "checkIn": "2027-05-22",
+      "checkOut": "2027-05-23",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 65–95 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "En el centro, conveniente para cena y salida temprana hacia Olimpia. Confirmar recepción, desayuno temprano o para llevar, baño privado y acceso del conductor. Alternativa Menelaion Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://maniatishotel.adorehotels.com/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maniatis%20Hotel%20Konstantinou%20Palaiologou%2072%E2%80%9376%2C%2023100%2C%20Esparta%2C%20Grecia"
+    },
+    {
+      "id": "olympia-kronio",
+      "city": "Olimpia",
+      "name": "Hotel Kronio",
+      "address": "Tsoureka 1, 27065, Antigua Olimpia",
+      "checkIn": "2027-05-23",
+      "checkOut": "2027-05-24",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 65–95 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "Ubicación céntrica cerca de antigüedades; confirmar categoría oficial, baño privado, recepción y guarda de equipaje. Alternativas Hotel Pelops (Varela 2, zona tranquila) y Europa Hotel (en una elevación, menos conveniente sin coche).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://hotelsolympia.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Kronio%20Tsoureka%201%2C%2027065%2C%20Antigua%20Olimpia%2C%20Grecia"
+    },
+    {
+      "id": "delphi-fedriades",
+      "city": "Delfos",
+      "name": "Fedriades Delphi Hotel",
+      "address": "Vasileos Pavlou & Friderikis 46, 33054, Delfos",
+      "checkIn": "2027-05-24",
+      "checkOut": "2027-05-25",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 70–105 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "En la localidad moderna; habitaciones con baño privado anunciadas. Confirmar acceso sin escaleras, recepción, guarda de equipaje hasta terminar museo y recogida posterior. Alternativas Parnassos Delphi y Acropole Delphi (Filellinon 13).",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://www.fedriades.gr/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fedriades%20Delphi%20Hotel%20Vasileos%20Pavlou%20%26%20Friderikis%2046%2C%2033054%2C%20Delfos%2C%20Grecia"
+    },
+    {
+      "id": "kalambaka-kosta",
+      "city": "Kalambaka",
+      "name": "Kosta Famissi Hotel",
+      "address": "Trikalon 144, 42200, Kalambaka",
+      "checkIn": "2027-05-25",
+      "checkOut": "2027-05-28",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 75–115 € por habitación/noche, más tasa climática estimada de 10 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "Hotel de cuatro estrellas en avenida de acceso; confirmar habitación tranquila, ascensor, baño privado, recogida de excursiones y distancia a terminal de autobuses. Alternativas Galaxy Hotel (centro) y Alexiou Hotel; comparar tasa de categoría y precio total.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://kostafamissihotel.com/en/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosta%20Famissi%20Hotel%20Trikalon%20144%2C%2042200%2C%20Kalambaka%2C%20Grecia"
+    },
+    {
+      "id": "athens-attalos-return",
+      "city": "Atenas",
+      "name": "Attalos Hotel",
+      "address": "Athinas 29, Monastiraki, 10554, Atenas",
+      "checkIn": "2027-05-28",
+      "checkOut": "2027-05-30",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Objetivo de planeación 100–145 € por habitación/noche, más tasa climática estimada de 5 €; no es tarifa del establecimiento ni disponibilidad confirmada.",
+      "rateConditions": "Una persona, habitación y baño privados; cotizar precio total con impuestos, desayuno opcional, cancelación flexible y condiciones de pago. Confirmar categoría y tasa vigente en mayo de 2027.",
+      "notes": "Mismo establecimiento que primera estancia, reserva independiente. Recepción 24 h; confirmar salida alrededor de las 03:00, taxi nocturno y liquidación la víspera. Alternativas Central Athens Hotel y Plaka Hotel.",
+      "links": [
+        {
+          "label": "Sitio oficial y reservaciones",
+          "url": "https://attaloshotel.reserve-online.net/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Attalos%20Hotel%20Athinas%2029%2C%20Monastiraki%2C%2010554%2C%20Atenas%2C%20Grecia"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "lodging-athens-attalos-first",
+      "category": "lodging",
+      "hotelId": "athens-attalos-first",
+      "concept": "Attalos Hotel · 4 noches",
+      "date": "2027-05-15",
+      "nights": 4,
+      "cost": {
+        "amount": 510,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 122.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-nafplio-agamemnon",
+      "category": "lodging",
+      "hotelId": "nafplio-agamemnon",
+      "concept": "Agamemnon Hotel · 3 noches",
+      "date": "2027-05-19",
+      "nights": 3,
+      "cost": {
+        "amount": 315,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 100.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-sparta-maniatis",
+      "category": "lodging",
+      "hotelId": "sparta-maniatis",
+      "concept": "Maniatis Hotel · 1 noche",
+      "date": "2027-05-22",
+      "nights": 1,
+      "cost": {
+        "amount": 85,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 80.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-olympia-kronio",
+      "category": "lodging",
+      "hotelId": "olympia-kronio",
+      "concept": "Hotel Kronio · 1 noche",
+      "date": "2027-05-23",
+      "nights": 1,
+      "cost": {
+        "amount": 85,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 80.00 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-delphi-fedriades",
+      "category": "lodging",
+      "hotelId": "delphi-fedriades",
+      "concept": "Fedriades Delphi Hotel · 1 noche",
+      "date": "2027-05-24",
+      "nights": 1,
+      "cost": {
+        "amount": 92.5,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 87.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-kalambaka-kosta",
+      "category": "lodging",
+      "hotelId": "kalambaka-kosta",
+      "concept": "Kosta Famissi Hotel · 3 noches",
+      "date": "2027-05-25",
+      "nights": 3,
+      "cost": {
+        "amount": 315,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 95.00 €/habitación/noche más 10 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    },
+    {
+      "id": "lodging-athens-attalos-return",
+      "category": "lodging",
+      "hotelId": "athens-attalos-return",
+      "concept": "Attalos Hotel · 2 noches",
+      "date": "2027-05-28",
+      "nights": 2,
+      "cost": {
+        "amount": 255,
+        "currency": "EUR"
+      },
+      "status": "estimated",
+      "notes": "Supuesto explícito de planeación: 122.50 €/habitación/noche más 5 € de tasa climática estimada. No cotizado ni reservado; confirmar impuestos y evitar duplicar tasa."
+    }
+  ],
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Candidatos sin reservar; provisión central 1657.5 € y rango de planeación 1355–1960 €, incluida tasa climática estimada, sin cotización de fechas exactas. Otros transportes y actividades aún sin precio confirmado; no representa presupuesto total del viaje.",
+  "heroLodgingSummary": "15 noches, 7 alojamientos"
 }
