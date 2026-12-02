@@ -8,7 +8,7 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
 **Etapa actual:** 13 · Auditoría integral y entrega
-**Siguiente acción autónoma:** Verificar CI del refinamiento editorial y selector, ejecutar motor presupuestario real y revisar enlaces y nueve secciones; propietario revisa fotografías manualmente.
+**Siguiente acción autónoma:** Verificar último CI y contrato visual, revisar enlaces externos y certificar D; propietario revisa fotografías manualmente.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -330,3 +330,7 @@ CI #1075 (46921578315), job 143604169190, aprobado en sintaxis, JSON, alcance, e
 ## Etapa 13 · Revisión editorial y conciliación independiente · 2026-12-02
 
 Commits aded9c4 y e807970: revisión del lenguaje y segunda corrección gramatical. Comparación de todos los valores numéricos, booleanos y nulos con 62406c5: sin diferencias. Recálculo independiente de 64 partidas y 27 opciones individuales: 113127.16 MXN central, 108748.77 con traslado compartido Delfos–Kalambaka condicionado a horario; 1281.48 MXN opcionales excluidos. Fechas consecutivas, 15 noches en siete estancias, IDs económicos y de transporte únicos, referencias de transporte y hotel válidas. Selector de destinos comparte orden de Inicio (f0ddb8d, 8e1f8d5), regresión añadida en 0db4cc1. No se ha ejecutado el motor real en esta pasada ni verificado carga externa de fotos; revisión manual a cargo del propietario. Pendiente CI del refinamiento, auditoría de enlaces, nueve secciones y cierre D. No merge.
+
+## Etapa 13 · Motores reales y control de enlaces · 2026-12-02
+
+Ejecutados los componentes reales AtlasBudget, AtlasTransportModel, AtlasSelections y AtlasBudgetTable desde la rama: 27 opciones individuales, cero errores de validación, ninguna partida pendiente ni migración pendiente; total de cada escenario presente en el HTML de presupuesto. Central 113127.16 MXN, 74400 diarios y 38727.16 globales, 64 partidas. 183 URLs estructuradas revisadas sintácticamente, 183 inválidas; esta comprobación no acredita respuesta HTTP ni vigencia de proveedores. Pendiente CI de los últimos cambios, contrato visual y auditoría D. No merge.
