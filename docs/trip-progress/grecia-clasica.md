@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 10 · Panorama y Día por día certificados
-**Siguiente acción autónoma:** Etapa 11 · Presupuesto integral, previa autorización del usuario.
+**Etapa actual:** 11 · Presupuesto integral implementado; auditoría C pendiente
+**Siguiente acción autónoma:** Auditar presupuesto, escenarios y conciliación diaria con el motor real; verificar CI y auditoría C antes de 12.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -253,3 +253,7 @@ CI 46784060689 (#1042), job 143129357490, aprobado en sintaxis, JSON, alcance, e
 ## Certificación etapas 09 y 10 · 2026-12-01
 
 CI #1044 (https://github.com/JesusRiddle/atlas-viajes/actions/runs/46785645197; job 143134759600) y #1046 (https://github.com/JesusRiddle/atlas-viajes/actions/runs/46786039602; job 143136107463) completados con éxito para los refinamientos finales. Confirmadas sintaxis JavaScript, JSON, alcance, editorial V2, funcional V2 y Chromium. Revisado código de tests/browser/smoke.cjs y tests/browser/editorial.cjs: catalog recorre all y llama visibleContract por viaje en cada viewport; para practicalIndicators de longitud 3 verifica IDs, títulos, única tarjeta de clima en overview-side, ninguna en overview-intro, geometría de columnas y orden bajo budget-teaser. Logs de #1046 confirman catálogo y fixture a 1440 y 390 px aprobados. Las imágenes externas de pruebas se simulan y la inspección visual humana no se realizó. Etapa 09 conforme para planeación: 17 jornadas, 15 noches, 63 enlaces de movilidad, ventanas y contingencias auditadas; gastos null hasta 11 y nuevas fotos en 12. Etapa 10 conforme para planeación: narrativa, perfil, indicadores prácticos, clima y luz, documentación contrastada y contrato DOM aprobado. No se garantiza disponibilidad futura ni vigencia de requisitos en fecha de viaje. 11/14 etapas certificadas (78.6%); auditoría C aún pendiente de etapa 11. No se modifica JSON en este cierre, no se inicia presupuesto ni se hace merge.
+
+## Etapa 11 · Implementación presupuestaria · 2026-12-01
+
+Commit 2563571e145000c69daf8a9a6f01cc0d6927b5c7: 52 expenses, 14 transportes con tarifas de referencia o supuestos explícitos (status planning), 17 partidas de alimentación y 7 alojamientos conservados. EUR 21.358 MXN, BCE 1 diciembre 2026, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.es.html. Vuelo redondo provisionado 30000 MXN, no cotizado: referencias generales https://wwws.airfrance.com.mx/es-mx/vuelos-desde-ciudad-de-m%C3%A9xico-a-atenas y https://flycheapclub.com/en/from-mexico-city/destinations/athens/ (otros días de mayo; no itinerario exacto). Total central calculado por suma redondeada de partidas seleccionadas 129344.29 MXN; rango preliminar 114000–152000 MXN, pendiente descomposición reproducible de extremos y prueba de escenarios. Contingencia 6500 MXN, ETIAS 20 EUR condicional, Licabeto excluido, Termópilas mediante sustitución de opción; tasas de alojamiento ya incluidas. Se mantienen spend null para evitar doble registro. Los traslados privados sin precio exacto son supuestos, no cotizaciones. Pendiente ejecutar motor real y revisar UI, optimizar alternativas, reconciliar rangos y auditoría C; no iniciar 12 ni merge. 11/14 etapas certificadas.
