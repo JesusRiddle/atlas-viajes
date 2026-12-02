@@ -564,7 +564,7 @@
   ],
   "planningDetails": {
     "reservationTitle": "Reservaciones importantes",
-    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las ventanas indicadas son objetivos locales, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten cambios de hora sujetos a disponibilidad hasta dos horas antes; normalmente no hay reembolso. El museo de la Acrópolis y los monasterios tienen condiciones propias."
+    "reservationNote": "Todos los servicios siguen sin contratar. Primero cotizar y asegurar el vuelo en un solo billete y los alojamientos con cancelación; confirmar después los traslados que hacen viable la ruta, y solo entonces comprar entradas con horario. Las ventanas indicadas son objetivos locales, no cupos confirmados. No se ha verificado apertura de venta para mayo de 2027. Tarifas orientativas consultadas el 1 de diciembre de 2026; comprobar precio, idioma de guía si se contrata, identificación exigida y condiciones de cambio antes de pagar. Para entradas estatales con franja, las condiciones actuales permiten hasta dos cambios gratuitos de franja, sujetos a disponibilidad, como máximo dos horas antes; normalmente no hay reembolso. En días gratuitos las entradas estatales se emiten exclusivamente en taquilla. Cada entrada es individual; comprobar los datos requeridos, llevar identificación y guardar el PDF recibido por correo. El museo de la Acrópolis y los monasterios tienen condiciones propias. Los equivalentes en MXN usan 21.36 MXN/EUR como supuesto de planeación, no cotización bancaria."
   },
   "reservations": [
     [
@@ -586,7 +586,7 @@
         },
         {
           "title": "Alojamientos · 15–30 de mayo",
-          "description": "SIN COMPRAR. SIN RESERVAR. Siete estancias, 15 noches: Atenas 4+2, Nauplia 3, Esparta, Olimpia y Delfos una cada una, Kalambaka 3. Priorizar habitación privada, cancelación flexible, recepción nocturna el 15 y salida de madrugada el 30. No pagar opciones no reembolsables antes de comprobar conexiones.",
+          "description": "SIN RESERVAR. Siete estancias, 15 noches: Atenas 4+2, Nauplia 3, Esparta, Olimpia y Delfos una cada una, Kalambaka 3. Priorizar habitación privada, cancelación flexible, recepción nocturna el 15 y salida de madrugada el 30. No pagar opciones no reembolsables antes de comprobar conexiones.",
           "links": []
         },
         {
@@ -642,7 +642,7 @@
         },
         {
           "title": "Museo Arqueológico Nacional · lunes 17 de mayo",
-          "description": "SIN COMPRAR. Objetivo 09:30–13:00; referencia 20 € (≈ $427 MXN). Revisar horario estival 2027 y modalidad de entrada. Si no encaja, utilizar el 29; evitar el martes temprano por apertura tardía habitual.",
+          "description": "SIN COMPRAR. Objetivo 09:30–13:00. Horario oficial de verano 2027 publicado: lunes 08:00–20:00, última entrada 19:30; martes desde 13:00. Referencia 20 € (≈ $427 MXN). Si no encaja, utilizar el 29.",
           "links": [
             {
               "label": "Museo oficial",
@@ -656,7 +656,7 @@
         },
         {
           "title": "Ágora Antigua y Sunión · martes 18 de mayo",
-          "description": "SIN COMPRAR. Ágora 08:30–11:00; Sunión por la tarde, regreso acordado. El 18 de mayo suele ser gratuito en recintos estatales; comprobar si se exige entrada gratuita con franja. No pagar doble entrada si el tour ya la incluye. Si el atardecer no es viable, priorizar templo durante el día.",
+          "description": "SIN COMPRAR. Ágora 08:30–11:00; Sunión por la tarde con regreso acordado. El 18 de mayo ambos recintos estatales tienen entrada gratuita según normativa vigente; recoger entradas exclusivamente en taquilla y prever filas. Tarifas ordinarias 20 € cada uno (≈ $427 MXN); no comprar por anticipado para ese día. Confirmar reglas 2027 y si el tour excluye entradas. Si no cabe el atardecer, priorizar el templo durante el día.",
           "links": [
             {
               "label": "Ágora oficial",
@@ -665,16 +665,36 @@
             {
               "label": "Taquilla estatal oficial",
               "url": "https://tickets.hh.gr/en"
+            },
+            {
+              "label": "Templo de Poseidón · Sunión",
+              "url": "https://www.hh.gr/en/destinations/sounion/"
+            },
+            {
+              "label": "Condiciones de entradas gratuitas",
+              "url": "https://www.hh.gr/en/terms/"
             }
           ]
         },
         {
           "title": "Corinto, Micenas, Epidauro y Palamidi · 19–21 de mayo",
-          "description": "SIN COMPRAR. Corinto el 19 durante traslado; Micenas el 20 por la mañana (2–3 h); Epidauro el 21 por la mañana (1.5–2 h) y Palamidi por la tarde. Revisar entradas de cada recinto y si incluyen museo o tumbas; elegir taxi hasta entrada alta de Palamidi. Si hay retrasos, mover Palamidi al 20 o abreviar paseo, no sacrificar sitios prioritarios.",
+          "description": "SIN COMPRAR. Corinto el 19 durante traslado, 15 € (≈ $320 MXN) por recinto y museo; Micenas el 20 por la mañana, 2–3 h, 20 € (≈ $427 MXN) con museo y Tesoro de Atreo según referencia; Epidauro el 21 por la mañana, 1.5–2 h, 20 € con santuario, teatro y museo; Palamidi por la tarde, 20 €, acceder por carretera. Tarifas ordinarias de referencia 2026. Confirmar inclusiones y franjas antes de pagar. Si hay retrasos, mover Palamidi al 20 o abreviar paseo.",
           "links": [
             {
-              "label": "Hellenic Heritage",
-              "url": "https://www.hh.gr/en/"
+              "label": "Corinto arqueológico",
+              "url": "https://www.hh.gr/en/destinations/ancient-corinth/"
+            },
+            {
+              "label": "Micenas",
+              "url": "https://www.hh.gr/en/destinations/mycenae/"
+            },
+            {
+              "label": "Epidauro",
+              "url": "https://www.hh.gr/en/destinations/epidaurus-asclepius-sanctuary/"
+            },
+            {
+              "label": "Palamidi",
+              "url": "https://www.hh.gr/en/destinations/palamidi-castle/"
             },
             {
               "label": "Taquilla estatal oficial",
@@ -684,15 +704,19 @@
         },
         {
           "title": "Mistrá y Olimpia · 22–23 de mayo",
-          "description": "SIN COMPRAR. Mistrá el sábado tras traslado, reservar 3 h; Olimpia domingo por la tarde, 3–4 h para recinto y museo. Confirmar entradas y última admisión antes de fijar conductor; comprobar si billete incluye museo. Si falla conexión, revisar ruta y no comprar entradas rígidas; reducir paradas urbanas antes de eliminar patrimonio.",
+          "description": "SIN COMPRAR. Mistrá el 22 tras traslado, 3 h; Olimpia el 23 por la tarde, 3–4 h. Referencia 2026: 20 € cada recinto (≈ $427 MXN), Mistrá incluye museo y Olimpia incluye sitio y museos; no duplicar entradas. Confirmar última admisión, acceso por ambas puertas de Mistrá y recogida con conductor antes de pagar. Si falla conexión, revisar ruta antes de comprar entradas rígidas.",
           "links": [
             {
-              "label": "Olimpia oficial",
+              "label": "Mistrá",
+              "url": "https://www.hh.gr/en/destinations/mystras/"
+            },
+            {
+              "label": "Olimpia",
               "url": "https://www.hh.gr/en/destinations/ancient-olympia/"
             },
             {
-              "label": "Hellenic Heritage",
-              "url": "https://www.hh.gr/en/"
+              "label": "Museo e inclusiones de Olimpia",
+              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c1cf/museum-of-the-history-of-the-olympic-games"
             },
             {
               "label": "Taquilla estatal oficial",
@@ -702,11 +726,15 @@
         },
         {
           "title": "Delfos · martes 25 de mayo",
-          "description": "SIN COMPRAR. Santuario a primera hora y museo desde las 10:00 según horario de referencia; reservar 3–4 h en total y recogida posterior. Confirmar entrada conjunta y franjas, y no contratar salida que impida el museo. Si el traslado del 24 llega temprano, adelantar una visita solo si el billete lo permite.",
+          "description": "SIN COMPRAR. Santuario desde las 08:00 y museo desde las 10:00 según horario de referencia de martes; reservar 3–4 h en total y recogida después de comer. Referencia oficial 20 € (≈ $427 MXN) por entrada conjunta al sitio y museo; no duplicarla. Confirmar franjas y validez antes de pagar. Si el traslado del 24 llega temprano, adelantar una visita solo si el billete lo permite.",
           "links": [
             {
-              "label": "Hellenic Heritage",
-              "url": "https://www.hh.gr/en/"
+              "label": "Santuario de Delfos",
+              "url": "https://www.hh.gr/en/destinations/delphi/"
+            },
+            {
+              "label": "Museo y entrada conjunta",
+              "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c17a/archaeological-museum-of-delphi"
             },
             {
               "label": "Taquilla estatal oficial",
@@ -716,7 +744,7 @@
         },
         {
           "title": "Meteora · 26–27 de mayo",
-          "description": "SIN COMPRAR. Gran Meteoro y Varlaam miércoles 26; San Esteban jueves 27. Confirmar horarios de cada monasterio y que una excursión en grupo incluya los recintos deseados, no solo miradores; elegir guía en español si existe o inglés si resulta aceptable. Entradas individuales habitualmente en efectivo, referencia 5 € por monasterio (≈ $107 MXN), confirmar. Vestimenta modesta; escaleras en Gran Meteoro y Varlaam. Si un cierre impide la visita, intercambiar días o sustituir por otro monasterio abierto.",
+          "description": "SIN COMPRAR. Gran Meteoro miércoles 26 desde 09:30 (cierre 15:00 según horario estival oficial) y Varlaam después; San Esteban jueves 27, preferir mañana por pausa de mediodía. Verificar horarios 2027, idioma y recintos incluidos en tour. Entradas separadas en efectivo, referencia local 2026 de 5 € por monasterio (≈ $107 MXN), no confundir con precio del tour. Pantalón largo y hombros cubiertos; escaleras en los dos primeros. Si hay cierre, intercambiar días o elegir otro monasterio abierto.",
           "links": [
             {
               "label": "Gran Meteoro oficial",
