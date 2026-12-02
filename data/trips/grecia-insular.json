@@ -1315,6 +1315,14 @@
         {
           "label": "Horarios de referencia",
           "url": "https://www.gtp.gr/ferries/piraeusport/naxosport"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
         }
       ],
       "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
@@ -1508,6 +1516,14 @@
         {
           "label": "Horarios de referencia",
           "url": "https://www.gtp.gr/ferries/naxosport/santoriniport"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
         }
       ],
       "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo.",
@@ -1522,53 +1538,6 @@
         }
       ],
       "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
-    },
-    {
-      "id": "fira-athinios",
-      "type": "bus",
-      "title": "Fira → puerto de Athinios",
-      "day": 12,
-      "selectedOption": "A",
-      "options": [
-        {
-          "id": "A",
-          "provider": "KTEL Santorini",
-          "status": "planning",
-          "selectedFare": "pending",
-          "journeys": [
-            {
-              "direction": "oneway",
-              "segments": [
-                {
-                  "from": "Fira",
-                  "to": "Athinios",
-                  "operator": "KTEL Santorini",
-                  "service": "Autobús de puerto",
-                  "departure": null,
-                  "arrival": null
-                }
-              ]
-            }
-          ],
-          "fares": [
-            {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
-              "changes": "Confirmar condiciones antes de comprar.",
-              "refunds": "Confirmar política del operador."
-            }
-          ],
-          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja."
-        }
-      ],
-      "links": [
-        {
-          "label": "KTEL Santorini",
-          "url": "https://www.ktel-santorini.gr/"
-        }
-      ],
-      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
     },
     {
       "id": "athinios-fira",
@@ -1606,16 +1575,71 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Horarios sujetos a llegadas de ferris; no asumir plaza. Taxi o traslado compartido como respaldo."
+          "notes": "Horarios sujetos a llegadas de ferris; no asumir plaza. Taxi o traslado compartido como respaldo. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente."
         }
       ],
       "links": [
         {
           "label": "KTEL Santorini",
           "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Tarifas y rutas KTEL",
+          "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
       "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
+    },
+    {
+      "id": "fira-athinios",
+      "type": "bus",
+      "title": "Fira → puerto de Athinios",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Santorini",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Fira",
+                  "to": "Athinios",
+                  "operator": "KTEL Santorini",
+                  "service": "Autobús de puerto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Confirmar política del operador."
+            }
+          ],
+          "notes": "Seleccionar salida que permita llegar al embarque con al menos 60 minutos de margen; taxi si no encaja. KTEL publica la ruta y tarifa de referencia; el horario de puerto para la fecha sigue pendiente."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Santorini",
+          "url": "https://www.ktel-santorini.gr/"
+        },
+        {
+          "label": "Tarifas y rutas KTEL",
+          "url": "https://ktel-santorini.gr/index.php/en/pricelist-eng"
+        }
+      ],
+      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
     },
     {
       "id": "santorini-heraklion",
@@ -1699,6 +1723,14 @@
         {
           "label": "Corredor de referencia",
           "url": "https://www.ferries.gr/en/ferry-companies/seajets/route/heraklion-cyclades/"
+        },
+        {
+          "label": "Condiciones SeaJets",
+          "url": "https://www.seajets.com/es/stay-informed/general-terms"
+        },
+        {
+          "label": "Condiciones Blue Star",
+          "url": "https://www.bluestarferries.com/en-gb/terms-conditions/general-conditions-cyclades-dodecanese-n-aegean-saronic-islands-crete"
         }
       ],
       "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario. Billete nominativo y documento de identidad; confirmar si el correo es pase de embarque o requiere check-in. Llegar al menos una hora antes o antes si lo exige el operador. Llevar documentos y objetos de valor consigo. Para conexión separada con KTEL buscar al menos 90 minutos desde llegada programada del ferry hasta salida del autobús; ampliar si hay viento. No garantizar el enlace.",
@@ -1825,7 +1857,7 @@
               "refunds": "Confirmar política del operador."
             }
           ],
-          "notes": "Dos billetes separados; parada cultural de unas horas. KTEL confirma servicio de consigna en Rétino; verificar horario y capacidad con la oficina +30 28310 22659."
+          "notes": "Dos billetes separados; parada cultural de unas horas. La consigna oficial publicada corresponde a La Canea, no confirma custodia en Rétino. Consultar oficina de Rétino +30 28310 22785; elegir directo si no se confirma."
         },
         {
           "id": "B",
@@ -1869,11 +1901,15 @@
           "url": "https://www.ktelherlas.gr/en/"
         },
         {
-          "label": "Consigna oficial",
+          "label": "Consigna de La Canea (no confirma Rétino)",
           "url": "https://www.e-ktel.com/en/storehouse-services/"
+        },
+        {
+          "label": "Contacto oficina Rétino",
+          "url": "https://e-ktel.com/en/news/2-uncategorised/19-contact"
         }
       ],
-      "ticketGuide": "Seleccionar una alternativa: el precio de A deberá incluir ambos billetes, el de B solo el directo. No sumar las dos opciones. Confirmar equipaje, horarios y consigna.",
+      "ticketGuide": "Seleccionar una alternativa: el precio de A deberá incluir ambos billetes, el de B solo el directo. No sumar las dos opciones. Confirmar equipaje, horarios y custodia en Rétino; no asumir que existe.",
       "boardingLocations": [
         {
           "name": "Chania KTEL Bus Station",
@@ -2112,7 +2148,7 @@
       "links": [
         {
           "label": "Aeropuerto de Rodas · autobuses",
-          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-529/nd_id-1052"
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
       "ticketGuide": "Comprar según instrucciones del operador; prever equipaje."
@@ -2230,7 +2266,7 @@
       "links": [
         {
           "label": "Aeropuerto de Rodas · autobuses",
-          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-529/nd_id-1052"
+          "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
       "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto."
@@ -2470,7 +2506,7 @@
     },
     {
       "title": "Autobuses KTEL y OASA",
-      "note": "Operadores independientes por región. Comprobar terminal, billete, validación, asiento, equipaje y última salida. Metro y autobús de aeropuerto tienen tarifa específica; no confundir con billete urbano. Las conexiones separadas no están protegidas. Rétino: KTEL publica consigna; confirmar horario con +30 28310 22659 antes de comprar los dos billetes."
+      "note": "Operadores independientes por región. Comprobar terminal, billete, validación, asiento, equipaje y última salida. Metro y autobús de aeropuerto tienen tarifa específica; no confundir con billete urbano. Las conexiones separadas no están protegidas. Rétino: custodia sin confirmar; contactar oficina +30 28310 22785. La consigna publicada corresponde a La Canea."
     },
     {
       "title": "Excursiones y traslados privados",
