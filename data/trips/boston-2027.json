@@ -5,5 +5,84 @@
   "intro": null,
   "introShort": null,
   "flag": "🇺🇸",
-  "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA"
+  "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
+  "seasonality": {
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026.",
+    "referenceLinks": [
+      {
+        "label": "NOAA · normales mensuales Boston Logan 1991–2020",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00014739"
+      },
+      {
+        "label": "Engine · estacionalidad hotelera histórica",
+        "url": "https://engine.com/data/hotel-prices/boston-ma"
+      },
+      {
+        "label": "Boston Tourism Guide · temporadas",
+        "url": "https://www.bostontourism.org/best-time-to-visit-boston/"
+      }
+    ],
+    "months": {
+      "10": {
+        "status": "conditional",
+        "description": "17 °C / 9 °C. Colores otoñales y Halloween en Salem; pico histórico de tarifas y multitudes.",
+        "icon": "partlyCloudy"
+      },
+      "11": {
+        "status": "recommended",
+        "description": "11 °C / 3 °C. Primera mitad: menor presión hotelera que octubre, clima fresco y días cortos; follaje tardío no garantizado y servicios marítimos sujetos a temporada.",
+        "icon": "cloudy"
+      },
+      "12": {
+        "status": "conditional",
+        "description": "6 °C / −2 °C. Ambiente festivo y hoteles habitualmente más baratos; frío, poca luz y posibles nevadas.",
+        "icon": "snow"
+      },
+      "01": {
+        "status": "avoid",
+        "description": "3 °C / −5 °C. Frío, nieve y hielo; poca luz, aunque el alojamiento suele ser más económico.",
+        "icon": "snow"
+      },
+      "02": {
+        "status": "avoid",
+        "description": "4 °C / −4 °C. Frío persistente y riesgo de nieve; conviene priorizar museos.",
+        "icon": "snow"
+      },
+      "03": {
+        "status": "conditional",
+        "description": "8 °C / 0 °C. Transición invernal, días más largos y tarifas generalmente inferiores a primavera; posibles heladas.",
+        "icon": "cloudy"
+      },
+      "04": {
+        "status": "recommended",
+        "description": "14 °C / 5 °C. Primavera fresca y floración progresiva; evitar la semana del maratón y verificar reapertura de servicios costeros.",
+        "icon": "partlyCloudy"
+      },
+      "05": {
+        "status": "conditional",
+        "description": "19 °C / 10 °C. Clima agradable y jardines verdes; graduaciones universitarias y demanda hotelera elevada.",
+        "icon": "partlyCloudy"
+      },
+      "06": {
+        "status": "conditional",
+        "description": "25 °C / 15 °C. Días largos y buena temporada marítima, con demanda hotelera alta.",
+        "icon": "sun"
+      },
+      "07": {
+        "status": "conditional",
+        "description": "28 °C / 19 °C. Calor húmedo, excursiones costeras y temporada de béisbol; posibles tormentas.",
+        "icon": "hot"
+      },
+      "08": {
+        "status": "recommended",
+        "description": "27 °C / 18 °C. Verano cálido y buena oferta de excursiones; comparar tarifas y evitar jornadas exteriores al mediodía.",
+        "icon": "hot"
+      },
+      "09": {
+        "status": "conditional",
+        "description": "23 °C / 15 °C. Clima excelente, pero fuerte demanda de congresos y alojamiento.",
+        "icon": "sun"
+      }
+    }
+  }
 }
