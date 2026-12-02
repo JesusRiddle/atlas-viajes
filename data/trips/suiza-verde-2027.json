@@ -387,12 +387,13 @@
       "am": "1. Desayuno y caminata o autobús hasta la estación inferior de Firstbahn.\n2. Ascenso en telecabina a First y recorrido de la pasarela panorámica Cliff Walk con buena visibilidad.",
       "pm": "1. Si el sendero está oficialmente abierto y libre de nieve peligrosa, caminata de ida y vuelta a Bachalpsee, unas dos horas de marcha como referencia.\n2. Regresar a First, descender antes del último teleférico y disfrutar una tarde tranquila en Grindelwald.",
       "night": "1. Cena y noche en Grindelwald; reservar margen para ajustar Jungfraujoch al mejor día de visibilidad.",
-      "mobility": "• *Pueblo → Firstbahn:* Estación inferior en Grindelwald; comprobar enlace desde el hotel.\n• *First ↔ Grindelwald:* Billete de telecabina con descuentos por pase por verificar; no se necesita un paquete de deportes de aventura.",
+      "mobility": "• *Pueblo → Firstbahn:* Estación inferior en Grindelwald; comprobar enlace desde el hotel.\n• *First ↔ Grindelwald:* Billete de telecabina con descuentos por pase por verificar; no se necesita un paquete de deportes de aventura.\n• *Alternativa Männlichen:* Tren o autobús local hasta Grindelwald Terminal y telecabina ida y vuelta a Männlichen. Ascensos anunciados 08:30–16:30, último descenso 17:00; verificar el día de visita. Sustituye la excursión prevista, no se suma.",
       "note": "• *Nieve residual:* Bachalpsee puede no ser accesible a mediados de junio; no recorrer sendero cerrado.\n• *Plan B:* Solo First y Cliff Walk, o día de valle si la montaña está cubierta.\n• *Alternativa Männlichen:* Sustituir First si el remonte o la visibilidad no permiten disfrutarlo y Männlichen sí está operativo. Subir desde Grindelwald Terminal; Royal Walk solo con sendero abierto. Billete separado, no incluido como actividad adicional.",
       "spend": null,
       "places": [
         "first-cliff-walk",
-        "swissgreen-bachalpsee"
+        "swissgreen-bachalpsee",
+        "swissgreen-maennlichen"
       ],
       "transportRefs": [
         "grindelwald-first"
@@ -414,7 +415,8 @@
         }
       ],
       "optionalPlaces": [
-        "swissgreen-bachalpsee"
+        "swissgreen-bachalpsee",
+        "swissgreen-maennlichen"
       ]
     },
     {
@@ -425,13 +427,14 @@
       "am": "1. Viajar desde Grindelwald a Interlaken Ost y consultar la salida del barco BLS hacia Giessbach See.\n2. Navegar por el lago Brienz si opera una conexión útil para el domingo 20 de junio.",
       "pm": "1. Desembarcar en Giessbach See, utilizar el funicular histórico si opera y recorrer miradores de cascadas habilitados.\n2. Regresar con la conexión de barco o tren previamente comprobada; una alternativa es continuar hacia Brienz y volver en tren si el horario BLS lo permite.",
       "night": "1. Cena y noche en Grindelwald; revisar visibilidad para la jornada de Jungfraujoch.",
-      "mobility": "• *Grindelwald → Interlaken Ost:* Tren regional.\n• *Barco BLS:* Comprobar embarcadero Giessbach See, dirección, horario de ida y sobre todo regreso antes de embarcar.\n• *Giessbach → hotel:* Funicular separado del billete BLS; regreso terrestre alternativo sujeto a conexiones.",
+      "mobility": "• *Grindelwald → Interlaken Ost:* Tren regional.\n• *Barco BLS:* Comprobar embarcadero Giessbach See, dirección, horario de ida y sobre todo regreso antes de embarcar.\n• *Giessbach → hotel:* Funicular separado del billete BLS; regreso terrestre alternativo sujeto a conexiones.\n• *Alternativa Männlichen:* Tren o autobús local hasta Grindelwald Terminal y telecabina ida y vuelta a Männlichen. Ascensos anunciados 08:30–16:30, último descenso 17:00; verificar el día de visita. Sustituye la excursión prevista, no se suma.",
       "note": "• *Barco:* El horario BLS 2026 muestra escalas Giessbach See, pero el itinerario del domingo 20 de junio de 2027 aún no está publicado: confirmar ida y vuelta antes de comprar.\n• *Funicular:* Consultar billete, temporada y enlace real con el barco.\n• *Plan B:* Si no hay navegación útil, priorizar Brienz y un recorrido terrestre sin contar el crucero como realizado.\n• *Flexibilidad:* Si First o Jungfraujoch requieren otra ventana de cielo despejado, intercambiar jornadas cuando las reservas lo permitan; si se cancela el barco, un paseo por Interlaken es una alternativa corta.\n• *Alternativa cultural alpina:* El 20 de junio de 2027 está anunciado el festival de primavera de Männlichen. Si se prefiere, sustituir Brienz y Giessbach por Männlichen; no acumular ambas excursiones. Confirmar evento, operación y tarifa.",
       "spend": null,
       "places": [
         "swissgreen-brienz",
         "swissgreen-giessbach",
-        "interlaken"
+        "interlaken",
+        "swissgreen-maennlichen"
       ],
       "transportRefs": [
         "brienz-giessbach"
@@ -452,12 +455,13 @@
           "url": "https://www.giessbach.ch/en/kontakt-anreise/"
         },
         {
-          "label": "Männlichen · festival de primavera",
-          "url": "https://www.maennlichen.ch/en/summer/experiences/mountain-spring-festival.html"
+          "label": "Festival de primavera · Suiza Turismo",
+          "url": "https://www.myswitzerland.com/en-us/experiences/events/maennlichen-mountain-spring-festival/"
         }
       ],
       "optionalPlaces": [
-        "interlaken"
+        "interlaken",
+        "swissgreen-maennlichen"
       ]
     },
     {
@@ -899,6 +903,20 @@
             {
               "label": "Ginebra",
               "url": "https://www.myswitzerland.com/en-us/destinations/geneva/"
+            }
+          ]
+        },
+        {
+          "title": "Männlichen · alternativa 19 o 20 junio",
+          "description": "OPCIONAL, SIN COMPRAR. Sustituye First o Brienz/Giessbach; no realizar ambas excursiones el mismo día. Telecabina de Grindelwald Terminal, ascensos 08:30–16:30, último descenso 17:00 según calendario 2027. Festival anunciado el 20 junio. Verificar senderos, meteorología y precio.",
+          "links": [
+            {
+              "label": "Horarios oficiales",
+              "url": "https://www.maennlichen.ch/en/summer/information/timetable.html"
+            },
+            {
+              "label": "Festival · Suiza Turismo",
+              "url": "https://www.myswitzerland.com/en-us/experiences/events/maennlichen-mountain-spring-festival/"
             }
           ]
         }
@@ -1374,6 +1392,19 @@
       },
       "status": "estimated",
       "notes": "EXCLUIDO del total principal. Tarifa de referencia general adulto entre semana, vigente en noviembre 2026: CHF 8 antes de las 16:00 o CHF 6 después. Para junio 2027 confirmar precio, horario, descuentos y posibles costos de autobús según pase; no sumar el transporte dos veces si queda cubierto en la bolsa ferroviaria."
+    },
+    {
+      "id": "activity-maennlichen-optional",
+      "category": "activities",
+      "concept": "Männlichen · alternativa a First o Brienz",
+      "date": null,
+      "optional": true,
+      "cost": {
+        "amount": null,
+        "currency": "CHF"
+      },
+      "status": "estimated",
+      "notes": "EXCLUIDO del total principal. Cotizar telecabina y conexión local según pase; si sustituye First o Brienz/Giessbach, recalcular solo partidas evitadas y diferencia real."
     }
   ],
   "majorTransport": [
@@ -2814,6 +2845,17 @@
       "order": 14
     },
     {
+      "name": "Männlichen",
+      "coords": [
+        46.618182,
+        7.938074
+      ],
+      "kind": "Excursión alternativa",
+      "base": false,
+      "optional": true,
+      "order": 15
+    },
+    {
       "name": "Brienz",
       "coords": [
         46.7545,
@@ -2822,7 +2864,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 15
+      "order": 16
     },
     {
       "name": "Giessbach",
@@ -2833,7 +2875,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 16
+      "order": 17
     },
     {
       "name": "Jungfraujoch",
@@ -2844,7 +2886,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 17
+      "order": 18
     },
     {
       "name": "Wengen",
@@ -2855,7 +2897,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": true,
-      "order": 18
+      "order": 19
     },
     {
       "name": "Kandersteg",
@@ -2866,7 +2908,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 19
+      "order": 20
     },
     {
       "name": "Oeschinensee",
@@ -2877,7 +2919,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 20
+      "order": 21
     },
     {
       "name": "Blausee",
@@ -2888,7 +2930,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": true,
-      "order": 21
+      "order": 22
     },
     {
       "name": "Zermatt",
@@ -2899,7 +2941,7 @@
       "kind": "Alojamiento",
       "base": true,
       "optional": false,
-      "order": 22
+      "order": 23
     },
     {
       "name": "Gornergrat",
@@ -2910,7 +2952,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": false,
-      "order": 23
+      "order": 24
     },
     {
       "name": "Riffelsee",
@@ -2921,7 +2963,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": true,
-      "order": 24
+      "order": 25
     },
     {
       "name": "Sunnegga",
@@ -2932,7 +2974,7 @@
       "kind": "Excursión",
       "base": false,
       "optional": true,
-      "order": 25
+      "order": 26
     },
     {
       "name": "Ginebra",
@@ -2943,7 +2985,7 @@
       "kind": "Casco antiguo y lago; alojamiento cerca del aeropuerto",
       "base": true,
       "optional": false,
-      "order": 26,
+      "order": 27,
       "stayName": "Ginebra o entorno del aeropuerto",
       "localName": "Genève"
     }
@@ -3259,14 +3301,15 @@
     "https://www.sbb.ch/en/offers/buy-swiss-travel-pass",
     "https://www.sbb.ch/en/travel-information/stations/find-station/station.9411.sargans.html",
     "https://www.maennlichen.ch/en/summer/information/timetable.html",
-    "https://www.maennlichen.ch/en/summer/experiences/mountain-spring-festival.html"
+    "https://www.myswitzerland.com/en-us/experiences/events/maennlichen-mountain-spring-festival/",
+    "https://commons.wikimedia.org/wiki/File:M%C3%A4nnlichen-SO-Pano.jpg"
   ],
   "sourceNote": "Clima: referencias de MeteoSwiss y clima suizo por altitud, no pronóstico de junio de 2027. Luz: cálculo astronómico local de Zúrich en junio (CEST, UTC+2). Entrada: SEM Suiza, normativa UE de pasaportes, EES (operativo desde 10 abril 2026) y ETIAS (a noviembre 2026 aún no operativo); verificar de nuevo antes de viajar. Electricidad: Switzerland Tourism, tomas J 230 V/50 Hz. Berna y Ginebra: turismo oficial, SBB y aeropuerto de Ginebra consultados el 2 diciembre 2026; horarios y billetes de junio 2027 pendientes.",
   "budgetRange": [
     118000,
     157000
   ],
-  "budgetNote": "Rango global estimado $118,000–$157,000 MXN para 16 días, 14 noches, una persona; centro calculado ≈ $138,050 MXN. Solo el vuelo $23,300.14 MXN fue cotizado en noviembre 2026; hoteles, pase, billetes, entradas y comidas son provisiones no reservadas. Tipo de cambio CHF 1 = $22.08 MXN, 16 noviembre 2026. El tren regular y barco se presupuestan una sola vez en fondo CHF 710 (≈ $15,677 MXN) y los remontes/entradas en CHF 352 (≈ $7,772 MXN). Confirmar precios y pases reales; fondos susceptibles de insuficiencia, especialmente Jungfraujoch. Sunnegga opcional excluido. Las entradas y remontes CHF 352 (≈ $7,772 MXN) se distribuyen como provisiones por cada jornada; la bolsa global de trenes CHF 710 (≈ $15,677 MXN) no se asigna arbitrariamente a una sola fecha. Sunnegga/Leisee figura como actividad opcional con costo pendiente, excluida del total y separada del billete de Gornergrat. Blausee (22 junio) es opcional y está EXCLUIDO de los $118,000–$157,000 MXN: entrada referencial CHF 8 (≈ $177 MXN al cambio de planeación) o CHF 6 (≈ $132 MXN) después de las 16:00, más eventual diferencia de transporte según pase y ruta; no sumarla automáticamente al fondo CHF 352 (≈ $7,772 MXN) de actividades. Las visitas opcionales no están incluidas en el presupuesto principal; si sustituyen una actividad prevista, ajustar únicamente la diferencia real y comprobar la cobertura del pase. Berna y Ginebra incorporadas sin noches adicionales; Titlis pasa a alternativa excluida. El incremento neto estimado es CHF 2 (≈ $44 MXN), no una cotización; margen de planeación 118,000–157,000 MXN se conserva por su amplitud.",
+  "budgetNote": "Rango global estimado $118,000–$157,000 MXN para 16 días, 14 noches, una persona; centro calculado ≈ $138,050 MXN. Solo el vuelo $23,300.14 MXN fue cotizado en noviembre 2026; hoteles, pase, billetes, entradas y comidas son provisiones no reservadas. Tipo de cambio CHF 1 = $22.08 MXN, 16 noviembre 2026. El tren regular y barco se presupuestan una sola vez en fondo CHF 710 (≈ $15,677 MXN) y los remontes/entradas en CHF 352 (≈ $7,772 MXN). Confirmar precios y pases reales; fondos susceptibles de insuficiencia, especialmente Jungfraujoch. Sunnegga opcional excluido. Las entradas y remontes CHF 352 (≈ $7,772 MXN) se distribuyen como provisiones por cada jornada; la bolsa global de trenes CHF 710 (≈ $15,677 MXN) no se asigna arbitrariamente a una sola fecha. Sunnegga/Leisee figura como actividad opcional con costo pendiente, excluida del total y separada del billete de Gornergrat. Blausee (22 junio) es opcional y está EXCLUIDO de los $118,000–$157,000 MXN: entrada referencial CHF 8 (≈ $177 MXN al cambio de planeación) o CHF 6 (≈ $132 MXN) después de las 16:00, más eventual diferencia de transporte según pase y ruta; no sumarla automáticamente al fondo CHF 352 (≈ $7,772 MXN) de actividades. Las visitas opcionales no están incluidas en el presupuesto principal; si sustituyen una actividad prevista, ajustar únicamente la diferencia real y comprobar la cobertura del pase. Berna y Ginebra incorporadas sin noches adicionales; Titlis pasa a alternativa excluida. El incremento neto estimado es CHF 2 (≈ $44 MXN), no una cotización; margen de planeación 118,000–157,000 MXN se conserva por su amplitud. Männlichen es alternativa excluida del escenario principal: recalcular únicamente el costo neto de sustituir First o Brienz/Giessbach.",
   "placeDescriptions": {
     "zurich": "A orillas del Limmat, las fachadas históricas y las torres del Grossmünster dibujan uno de los paseos urbanos más agradables de Zúrich.",
     "swiss27-lindt": "Una enorme fuente de chocolate recibe a los visitantes en el museo Lindt, dedicado a la historia, las técnicas y los sabores del cacao.",
@@ -3303,7 +3346,8 @@
     "matterhorn-museum": "Museo del Cervino, dedicado a la historia de Zermatt y la montaña.",
     "swissgreen-winteregg": "El sendero junto al ferrocarril de montaña conecta Mürren y Winteregg por encima del valle de Lauterbrunnen, con vistas hacia el macizo de Jungfrau.",
     "swissgreen-bern": "Desde el Jardín de las Rosas se observa el casco medieval de Berna, sus tejados y el entorno arbolado del río Aar.",
-    "swissgreen-geneva": "El Jet d’Eau se eleva sobre el lago Lemán, frente a los edificios de la ribera de Ginebra y las montañas del horizonte."
+    "swissgreen-geneva": "El Jet d’Eau se eleva sobre el lago Lemán, frente a los edificios de la ribera de Ginebra y las montañas del horizonte.",
+    "swissgreen-maennlichen": "Desde Männlichen, las praderas alpinas y los miradores permiten contemplar el Eiger, el Mönch y la Jungfrau si la visibilidad acompaña."
   },
   "optionalSection": null,
   "family": null,
@@ -3364,7 +3408,7 @@
     ],
     [
       "Regla de no duplicación",
-      "Los 13 traslados terrestres de majorTransport se cubren provisionalmente con las provisiones de expenses, sin sumar como viajes independientes las alternativas A/B de Kandersteg y Blausee. El vuelo se suma solo una vez. Titlis, Sunnegga y Blausee son opcionales, con costos separados y excluidos del total principal. Berna sustituye Titlis en el plan principal; el paseo de Ginebra se cubre con la provisión de movilidad."
+      "Los 13 traslados terrestres de majorTransport se cubren provisionalmente con las provisiones de expenses, sin sumar como viajes independientes las alternativas A/B de Kandersteg y Blausee. El vuelo se suma solo una vez. Titlis, Sunnegga y Blausee son opcionales, con costos separados y excluidos del total principal. Berna sustituye Titlis en el plan principal; el paseo de Ginebra se cubre con la provisión de movilidad. Männlichen también es alternativa excluida y no se suma al itinerario principal."
     ],
     [
       "Reserva Jungfraujoch",
