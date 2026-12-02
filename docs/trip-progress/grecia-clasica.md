@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 10 · Panorama auditado; CI de refinamientos 09 y 10 pendientes de cierre
-**Siguiente acción autónoma:** Comprobar CI de 09 y 10 y cerrar ambas etapas según evidencia; no iniciar 11.
+**Etapa actual:** 10 · Panorama y Día por día certificados
+**Siguiente acción autónoma:** Etapa 11 · Presupuesto integral, previa autorización del usuario.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -24,8 +24,8 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
 - [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
-- [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
-- [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
+- [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
+- [x] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
 - [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
 - [ ] **13 · Auditoría integral y entrega.** **Auditoría D:** nueve secciones en **orden visual**, datos, enlaces oficiales, mapa, fotografías, presupuesto, escenarios, rutas, noches, viaje aislado, comparación y portada; Node/JSON/JS y navegador Desktop/Mobile cuando disponible; reparar fallas, documentar pendientes y abrir PR. **Jamás hacer merge, compras o borrados sin aprobación.**
@@ -61,12 +61,13 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | --- | --- | --- | --- |
 | 00–03 (Auditoría A) | Verificado | CI 46771386595 y revisión transversal | Cotizaciones y horarios definitivos en etapas posteriores |
 | 04–08 (Auditoría B) | Verificado | CI 46781400088 y conciliación transversal | Disponibilidad, precios y condiciones de servicios 2027 pendientes de confirmación |
-| 09–11 (Auditoría C) | Pendiente | — | — |
+| 09–10 | Verificado | CI 46785645197 y 46786039602 | Horarios, disponibilidad y requisitos de entrada a reconfirmar antes de viajar; fotografías nuevas en 12 |
+| 11 (Auditoría C) | Pendiente | — | Presupuesto integral y conciliación transversal |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** B · Etapas 04–08; CI 46781400088 aprobado.
+**Última auditoría:** Certificación individual 09–10; CI 46785645197 y 46786039602 aprobados. Auditoría C pendiente de 11.
 **Pendientes externos no bloqueantes:** Cotizaciones y disponibilidad de vuelos, traslados, entradas y hoteles para fechas exactas; condiciones de cancelación por tarifa, Place IDs y revisión visual humana; contraste climático homogéneo de década reciente no disponible.
-**Próxima ejecución autónoma:** Etapa 09, con autorización.
+**Próxima ejecución autónoma:** Etapa 11, con autorización.
 
 ## Contrato de trabajo con el usuario
 
@@ -248,3 +249,7 @@ CI 46783544114 (#1040) aprobado; job 143127609571 confirma sintaxis, JSON, alcan
 ## Etapa 10 · Auditoría editorial y fuentes · 2026-12-01
 
 CI 46784060689 (#1042), job 143129357490, aprobado en sintaxis, JSON, alcance, editorial, funcional y navegador Desktop/Mobile para Panorama inicial. Commit 8e0f0b3159a94dc58c25cd880acde31b9f3ffe6d modifica exclusivamente introShort, solo, practicalIndicators y climate: elimina anuncio temporal desactualizable de ETIAS y distingue estado operativo, precisa EES, vigencia de pasaporte al entrar y salir, enchufes C/F y C/E, adaptador híbrido y comparación eléctrica con México; armoniza descripción del ritmo y jornada flexible. Efemérides fechadas: https://whatsonthisdate.com/app/sun/athens/may-2027 (15 mayo 06:15/20:28); https://web-calendar.org/en/world/europe/greece/kalampaka?menu=sun&month=5&year=2027 (26 mayo 06:12/20:49). Rango de luz redondeado orientativo; relieve local puede ocultar el sol. Fuentes reconfirmadas: https://travel-europe.europa.eu/en/etias/not-operational, https://travel-europe.europa.eu/en/ees/faq, https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng, https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm, https://www.worldstandards.eu/electricity/plug-voltage-by-country/. Comprobación estructural sin errores: tres indicadores exactos, tres párrafos climáticos, temperaturas de mayo consistentes, resaltados existentes y alcance limitado. Pendiente CI del refinamiento, comprobación DOM específica y certificación documental; no iniciar 11. No merge ni cambios en days o presupuesto.
+
+## Certificación etapas 09 y 10 · 2026-12-01
+
+CI #1044 (https://github.com/JesusRiddle/atlas-viajes/actions/runs/46785645197; job 143134759600) y #1046 (https://github.com/JesusRiddle/atlas-viajes/actions/runs/46786039602; job 143136107463) completados con éxito para los refinamientos finales. Confirmadas sintaxis JavaScript, JSON, alcance, editorial V2, funcional V2 y Chromium. Revisado código de tests/browser/smoke.cjs y tests/browser/editorial.cjs: catalog recorre all y llama visibleContract por viaje en cada viewport; para practicalIndicators de longitud 3 verifica IDs, títulos, única tarjeta de clima en overview-side, ninguna en overview-intro, geometría de columnas y orden bajo budget-teaser. Logs de #1046 confirman catálogo y fixture a 1440 y 390 px aprobados. Las imágenes externas de pruebas se simulan y la inspección visual humana no se realizó. Etapa 09 conforme para planeación: 17 jornadas, 15 noches, 63 enlaces de movilidad, ventanas y contingencias auditadas; gastos null hasta 11 y nuevas fotos en 12. Etapa 10 conforme para planeación: narrativa, perfil, indicadores prácticos, clima y luz, documentación contrastada y contrato DOM aprobado. No se garantiza disponibilidad futura ni vigencia de requisitos en fecha de viaje. 11/14 etapas certificadas (78.6%); auditoría C aún pendiente de etapa 11. No se modifica JSON en este cierre, no se inicia presupuesto ni se hace merge.
