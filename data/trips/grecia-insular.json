@@ -161,7 +161,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas las cariátides originales conservadas en el Museo de la Acrópolis y la galería del Partenón; distingue originales y reproducciones. Priorizar Acrópolis y museo antes de Plaka."
     },
     {
       "n": 4,
@@ -191,7 +191,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas la Portara, acceso monumental del templo inacabado atribuido a Apolo, y el Kastro veneciano."
     },
     {
       "n": 6,
@@ -207,7 +207,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Excursión combinada sujeta a calendario y viento. Si se prevé mal tiempo, reordenar visitas o buscar otro operador; el viernes 10 no garantiza salida."
+      "note": "Excursión combinada sujeta a calendario y viento. Si se prevé mal tiempo, reordenar visitas o buscar otro operador; el viernes 10 no garantiza salida.\nNo te pierdas en Delos la Terraza de los Leones (réplicas al aire libre), el santuario de Apolo y los mosaicos accesibles. En Míkonos prioriza molinos, Pequeña Venecia y Paraportiani. Museo de Delos solo si tiempo y acceso lo permiten."
     },
     {
       "n": 7,
@@ -222,7 +222,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Priorizar Halki y Apíranthos; Filoti solo si encaja en el transporte. Evitar convertir los pueblos en una carrera de paradas."
     },
     {
       "n": 8,
@@ -237,7 +237,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Paros opcional únicamente si Delos ya se visitó y el transporte es viable; conservar margen ante cancelaciones."
+      "note": "Paros opcional únicamente si Delos ya se visitó y el transporte es viable; conservar margen ante cancelaciones.\nSi Delos ya se realizó y el mar es favorable, Parikia y su basílica bizantina son prioridad; elegir solo Naoussa o Lefkes según transporte. No comprometer el ferry del día siguiente."
     },
     {
       "n": 9,
@@ -267,7 +267,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Usar autobuses y miradores accesibles; no exigir la caminata completa Fira–Oia ni el descenso a Skaros."
     },
     {
       "n": 11,
@@ -282,7 +282,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas las casas de Akrotiri conservadas bajo depósitos volcánicos y los frescos de Thera en Fira, según exposición. Priorizar ambos sitios antes de otro pueblo."
     },
     {
       "n": 12,
@@ -313,7 +313,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "Priorizar casco antiguo y puerto. Si se elige Museo Arqueológico de La Canea, prever traslado a Halepa y confirmar acceso al mosaico de Dioniso y Ariadna; no sumar otro museo por defecto."
     },
     {
       "n": 14,
@@ -329,7 +329,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo."
+      "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo.\nNo te pierdas las murallas de la Fortezza y el puerto veneciano; interior de la fortaleza sujeto a custodia, tiempo y horario."
     },
     {
       "n": 15,
@@ -344,7 +344,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas en Cnosos el salón del trono y distingue las reconstrucciones modernas de Arthur Evans. En el museo, disco de Festos (escritura no descifrada), diosas de las serpientes y fresco del salto del toro."
     },
     {
       "n": 16,
@@ -374,7 +374,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas la Calle de los Caballeros, el Palacio del Gran Maestre (reconstrucción del siglo XX) y Mandraki; no presentar la ubicación exacta del Coloso como demostrada. Museo Arqueológico solo si sobra tiempo."
     },
     {
       "n": 18,
@@ -389,7 +389,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": "No te pierdas el templo de Atenea Lindia; la subida tiene escalones, pendientes y poca sombra. Evitar horas de calor; si resulta excesiva, limitarse al pueblo y miradores."
     },
     {
       "n": 19,
@@ -419,7 +419,7 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Jornada de contingencia; visitas solo si el retorno desde Rodas se realizó sin incidencias."
+      "note": "Jornada de contingencia; visitas solo si el retorno desde Rodas se realizó sin incidencias.\nSi se conserva el margen, priorizar el templo de Hefesto en el Ágora Antigua o el Museo Arqueológico Nacional, no ambos por obligación."
     },
     {
       "n": 21,
@@ -569,6 +569,52 @@
       "optional": false,
       "base": false,
       "order": 11
+    }
+  ],
+  "experiences": [
+    {
+      "city": "Atenas",
+      "description": "Contempla el Partenón y las cariátides del Museo de la Acrópolis; recorre Plaka y, si queda libre la jornada final, el Ágora Antigua. Prueba koulouri de sésamo y loukoumades con miel."
+    },
+    {
+      "city": "Naxos",
+      "description": "Cruza el Kastro veneciano y contempla la Portara; descubre las calles de mármol de Apíranthos y el pueblo de Halki. Prueba el rosto de cerdo y las patatas de Naxos."
+    },
+    {
+      "city": "Delos",
+      "description": "Recorre el santuario de Apolo, la Terraza de los Leones y las casas helenísticas con mosaicos; descubre cómo el centro religioso se convirtió en un puerto comercial cosmopolita."
+    },
+    {
+      "city": "Míkonos",
+      "description": "Pasea entre los molinos de Kato Mili, las fachadas de Pequeña Venecia y la iglesia de Paraportiani. Prueba la louza, lomo curado tradicional, o el queso picante kopanisti."
+    },
+    {
+      "city": "Paros",
+      "description": "Si el margen marítimo lo permite, visita la basílica bizantina de Panagia Ekatontapiliani en Parikia y elige Naoussa o Lefkes según el transporte. Prueba revithada, garbanzos cocidos lentamente."
+    },
+    {
+      "city": "Santorini",
+      "description": "Contempla la caldera desde Fira, Oia e Imerovigli; relaciona las casas de Akrotiri con los frescos del Museo de la Prehistoria de Thera. Prueba fava y tomatokeftedes, buñuelos de tomate."
+    },
+    {
+      "city": "La Canea",
+      "description": "Recorre el puerto veneciano, la mezquita de los Jenízaros y las callejuelas del casco antiguo. Si el tiempo permite, visita un museo. Prueba boureki de calabacín y patata o kalitsounia."
+    },
+    {
+      "city": "Rétino",
+      "description": "Explora la Fortezza veneciana y las calles del antiguo puerto durante la parada entre alojamientos, si se confirma la custodia del equipaje. Prueba apaki, cerdo ahumado, o tsigaristo, cordero cocinado lentamente."
+    },
+    {
+      "city": "Heraclión",
+      "description": "Explora Cnosos y descubre en el Museo Arqueológico el disco de Festos, las diosas de las serpientes y el fresco del salto del toro. Prueba dakos y chochlii, caracoles cretenses."
+    },
+    {
+      "city": "Rodas",
+      "description": "Recorre las fortificaciones medievales, la Calle de los Caballeros y el Palacio del Gran Maestre; continúa hasta Mandraki. Prueba pitaroudia de garbanzo y melekouni, dulce de sésamo y miel."
+    },
+    {
+      "city": "Lindos",
+      "description": "Asciende a la acrópolis para descubrir el templo de Atenea Lindia y las fortificaciones medievales; contempla la bahía de San Pablo y las casas blancas del pueblo."
     }
   ]
 }
