@@ -8,7 +8,7 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
 **Etapa actual:** 13 · Auditoría integral y entrega
-**Siguiente acción autónoma:** Auditoría D, conciliación final y revisión del PR; propietario revisa fotografías manualmente.
+**Siguiente acción autónoma:** Verificar CI del refinamiento editorial y selector, ejecutar motor presupuestario real y revisar enlaces y nueve secciones; propietario revisa fotografías manualmente.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -326,3 +326,7 @@ CI #1072 y #1073 aprobados para fff1014. Commits a593f57 y 115c396: seis miniatu
 ## Cierre de etapa 12 · 2026-12-02
 
 CI #1075 (46921578315), job 143604169190, aprobado en sintaxis, JSON, alcance, editorial, funcional y Chromium escritorio/móvil. 29 referencias con foto y descripción, seis diapositivas, portada y módulo existentes. El propietario asume la inspección manual y los cambios de preferencias fotográficas. La carga real externa no queda certificada por las pruebas con imágenes simuladas; pendiente explícito de revisión manual, no bloquea avanzar a 13 por instrucción del propietario. 13/14 etapas implementadas. No merge.
+
+## Etapa 13 · Revisión editorial y conciliación independiente · 2026-12-02
+
+Commits aded9c4 y e807970: revisión del lenguaje y segunda corrección gramatical. Comparación de todos los valores numéricos, booleanos y nulos con 62406c5: sin diferencias. Recálculo independiente de 64 partidas y 27 opciones individuales: 113127.16 MXN central, 108748.77 con traslado compartido Delfos–Kalambaka condicionado a horario; 1281.48 MXN opcionales excluidos. Fechas consecutivas, 15 noches en siete estancias, IDs económicos y de transporte únicos, referencias de transporte y hotel válidas. Selector de destinos comparte orden de Inicio (f0ddb8d, 8e1f8d5), regresión añadida en 0db4cc1. No se ha ejecutado el motor real en esta pasada ni verificado carga externa de fotos; revisión manual a cargo del propietario. Pendiente CI del refinamiento, auditoría de enlaces, nueve secciones y cierre D. No merge.
