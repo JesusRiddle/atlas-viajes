@@ -20,7 +20,7 @@ window.AtlasDayTransport = (() => {
                 const journeys = (option.journeys || []).filter(j => {
                     const segments = j.segments || [];
                     const dated = segments.some(seg => seg.departure || seg.arrival);
-                    if (!dated) return item.day == null || item.day === d.n;
+                    if (!dated) return Array.isArray(j.days) ? j.days.includes(d.n) : item.day == null || item.day === d.n;
                     return segments.some(seg =>
                         seg.departure?.startsWith(d.date) || seg.arrival?.startsWith(d.date));
                 });
@@ -95,7 +95,7 @@ window.AtlasDayTransport = (() => {
                     }, option.provider || '')
                     : (option.provider || '');
                 const icons = { flight: '✈', train: '🚆', bus: '🚌', ferry: '⛴' };
-                return '<div class="day-transport-item"><div class="day-transport-head"><strong><span class="day-transport-kind" aria-hidden="true">' + (icons[item.type] || '➜') + '</span>' + esc(item.title) +
+                return '<div class="day-transport-item"><div class="day-transport-head"><strong><span class="day-transport-kind" aria-hidden="true">' + (icons[item.previewType || item.type] || '➜') + '</span>' + esc(item.title) +
                     '</strong><span>' + esc(amount) + (mxn != null && price.currency !== 'MXN' ? ' · ≈ $' +
                     mxn.toLocaleString('es-MX', { maximumFractionDigits: 2 }) + ' MXN' : '') +
                     '</span></div>' + (item.type === 'flight' ? '<small class="flight-fare">' + (option.provider ? esc(option.provider) + ' · ' : '') + esc(fare.name || fare.id) + ' · Precio ida y vuelta</small>' : '') + (routes || '<div class="day-transport-route">Horario pendiente de confirmar</div>') +
