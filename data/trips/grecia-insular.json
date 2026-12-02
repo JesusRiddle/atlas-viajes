@@ -433,6 +433,7 @@
       "title": "Akrotiri y patrimonio de Thera",
       "base": "Santorini",
       "places": [
+        "akrotiri-insular",
         "thera-museo-fresco"
       ],
       "am": "Tomar el autobús a Akrotiri con margen para la horario orientativo; visitar las estructuras de la ciudad prehistórica bajo cubierta.",
@@ -559,7 +560,10 @@
       "date": "2027-09-17",
       "title": "Cnosos y Museo Arqueológico",
       "base": "Heraclión",
-      "places": [],
+      "places": [
+        "knossos-insular",
+        "heraklion-disco-festos"
+      ],
       "am": "Autobús a Cnosos temprano; recorrer el palacio, salón del trono y reconstrucciones de Arthur Evans.",
       "pm": "Regresar a Heraclión, comer y visitar el Museo Arqueológico: disco de Festos, figurillas de las diosas de las serpientes y fresco del salto del toro, según exposición.",
       "night": "Cena en el centro y preparar equipaje para el vuelo.",
@@ -4008,7 +4012,10 @@
     "mykonos-molinos": "Los molinos de Kato Mili recuerdan la tradición cerealista de la isla y dominan el litoral junto al barrio de Pequeña Venecia.",
     "thera-museo-fresco": "El fresco de las recolectoras de azafrán, procedente de Akrotiri, conserva detalles de la vestimenta y las prácticas de la Edad del Bronce.",
     "chania-puerto-veneciano": "Los antiguos astilleros, las fachadas del puerto y el faro evocan la historia marítima de La Canea durante los periodos veneciano y otomano.",
-    "rethymno-puerto-veneciano": "El pequeño puerto histórico conserva fachadas tradicionales alrededor de una dársena protegida, con vistas hacia el faro y las antiguas construcciones marítimas."
+    "rethymno-puerto-veneciano": "El pequeño puerto histórico conserva fachadas tradicionales alrededor de una dársena protegida, con vistas hacia el faro y las antiguas construcciones marítimas.",
+    "knossos-insular": "Las columnas rojas y la reproducción del relieve del toro ilustran la reconstrucción del palacio minoico impulsada por el arqueólogo Arthur Evans.",
+    "heraklion-disco-festos": "El disco de Festos conserva signos estampados en espiral cuyo significado sigue sin descifrarse, entre las piezas más singulares del patrimonio minoico.",
+    "akrotiri-insular": "Las pasarelas bajo la cubierta protegen y permiten observar calles y edificios de la ciudad prehistórica sepultada por una erupción volcánica."
   },
   "practicalIndicators": [
     {
@@ -4089,6 +4096,7 @@
     "delos-leones",
     "imerovigli-caldera",
     "chania-puerto-veneciano",
-    "acropolis"
+    "acropolis",
+    "knossos-insular"
   ]
 }
