@@ -89,3 +89,24 @@ Alcance de publicación inicial solicitado: ficha visible, nombre, bandera, dest
 ## Reanudación independiente · 2026-12-02
 
 PR #30 confirmado integrado. Rama exclusiva creada desde main. Se conserva el alta existente; no se altera Grecia clásica. Etapa 02 sigue en curso: contrastar normales mensuales de Atenas, Naxos, Heraclión y Rodas, luz, precipitación y operación marítima. Antes de cerrar 03 comparar ambas direcciones del circuito, excursión combinada Delos/Míkonos, Paros opcional y contingencia Creta–Rodas vía Atenas. Sin reservas. Año 2027/2028 por comparar. No se certifican auditorías ni pruebas todavía.
+
+## Etapa 02 · contraste regional, 2026-12-02
+
+Fuente de temperaturas: https://mygreece.online/weather (HNMS 1955–2010, valores redondeados, consulta 2026-12-02); fuente primaria https://www.emy.gr/en/climatic-data. Orden de columnas: Atenas, Naxos, Heraclión, Rodas; pares máxima/mínima °C.
+
+| Mes | Atenas | Naxos | Heraclión | Rodas |
+|---|---|---|---|---|
+|Ene|14/7|14/10|15/9|15/9|
+|Feb|14/7|15/9|16/9|15/9|
+|Mar|16/9|16/10|17/10|17/11|
+|Abr|20/12|19/13|20/12|20/13|
+|May|24/16|22/16|24/15|24/16|
+|Jun|29/20|26/20|27/19|28/20|
+|Jul|32/23|27/22|29/22|30/23|
+|Ago|32/23|27/22|29/22|31/23|
+|Sep|28/20|25/20|27/20|28/21|
+|Oct|23/16|22/17|24/17|25/17|
+|Nov|19/12|19/14|20/14|20/14|
+|Dic|15/9|16/11|17/11|17/11|
+
+Operación: https://cyclades.culture.gov.gr/en/hours-prices/ distingue horarios estacionales de los sitios; https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html publica excursión combinada 09:00–18:50 como referencia sin fecha objetivo confirmada. https://www.gtp.gr/ferries/naxosport/heraklioport muestra operación 2027 desde abril. https://www.directflights.com/HER-RHO y https://zbordirect.com/en/tools/schedule/HER/RHO muestran vuelos directos de aproximadamente una hora; https://greekferrytravel.com/heraklio-to-rhodes-ferry muestra travesías de 11–12 h como alternativa, horarios futuros parciales. Meltemi: https://www.lanselle-sailing.com/when-to-sail-cyclades/ y https://mygreece.online/weather; mayor riesgo julio–agosto. Mayo tardío y junio temprano podrían superar septiembre para arqueología sin playa. Precipitación: patrón mediterráneo, invierno húmedo y verano seco; pendiente cotejo cuantitativo regional, especialmente Rodas; no cerrar etapa 02 aún. Siguiente: verificar precipitación y servicios por ventana, comparar fechas 2027/2028, completar lectura de guías y ejecutar pruebas de cierre de temporadas. No se fijan aún noches ni reservas.
