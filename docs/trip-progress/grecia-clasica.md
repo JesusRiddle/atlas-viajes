@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 00–11 · Revalidación estructural completa; CI del catálogo pendiente
-**Siguiente acción autónoma:** Confirmar CI, revisar enlaces y certificar A/B/C; reservar fotos para 12.
+**Etapa actual:** 00–11 · Revisión transversal y corrección de CI; recertificación pendiente
+**Siguiente acción autónoma:** Confirmar CI de correcciones y cerrar A/B/C. Incorporar cinco fichas fotográficas únicamente en 12.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -289,3 +289,7 @@ CI #1060 (46816773310) aprobado para decisiones finales anteriores. Commit e7d16
 ## Cierre de referencias de catálogo
 
 Añadidas cinco fichas con photo:null (Sunión, Antigua Mesene y su museo, Olimpia y su museo), sin fotografías ni modificación de fichas existentes; referencias y descripciones en días 5, 9 y 10. Reservas ordenadas por fecha (Mesene antes de Olimpia). AtlasBudget, AtlasBudgetTable y AtlasTransportModel: 27 opciones, cero errores, 64 partidas, 15 noches únicas, 17 jornadas, todas las referencias de lugares válidas y mapa cubre ruta. Central 113127.16 MXN. CI anterior: [{"id":46817293959,"name":"Atlas checks","status":"completed","conclusion":"success","run_number":1061,"jobs_url":"https://api.github.com/repos/JesusRiddle/atlas-viajes/actions/runs/46817293959/jobs","logs_url":"https://api.github.com/repos/JesusRiddle/atlas-viajes/actions/runs/46817293959/logs","workflow_id":392517843}]; CI del nuevo commit pendiente. No certificar definitivamente hasta comprobar regresiones; no iniciar fotos ni merge.
+
+## Revisión completa 00–11 y corrección de regresión
+
+CI #1063 (46817931148), job 143244137557, falló en pruebas 15 y 57 porque days.places es una colección de referencias fotográficas y las cinco fichas nuevas tenían photo:null. Se retiran solo las cinco referencias y fichas vacías introducidas en 167b302; se conservan descripciones, cabeceras, mapa, experiencias, itinerario y gastos. En etapa 12 añadir fotos reales antes de vincular. No se relajan tests. Se corrige hora Acrópolis a 10:30, cena y margen de llegada a terminal Nauplia, repetición del paseo, notas de opcionales y sensibilidad de hospedaje derivada de las siete estancias (no del itinerario anterior). Central 113127.16 MXN, hospedaje 1667.5 EUR; extremos 1360–1975 EUR. Extremos de inversión 100559.58–128449.07 MXN; rango 100000–129000. Motor real y tabla: 27 opciones, cero errores, 64 partidas centrales y 15 noches únicas, referencias fotográficas existentes. Fechas y destinos conservados. CI nuevo pendiente; no iniciar etapa 12 ni merge.

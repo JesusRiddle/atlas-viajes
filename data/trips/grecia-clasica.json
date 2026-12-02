@@ -273,8 +273,7 @@
       "base": "Atenas",
       "places": [
         "ancient-agora",
-        "monastiraki",
-        "sounion"
+        "monastiraki"
       ],
       "am": "08:30–11:00 Ágora Antigua, templo de Hefesto y estoa de Átalo; continuar brevemente por Monastiraki.",
       "pm": "11:30–14:00 comida y descanso; reservar la tarde para excursión colectiva al cabo Sunión, con 4–5 h de margen según recogida confirmada. Templo de Poseidón y vistas del Egeo.",
@@ -315,7 +314,7 @@
         "nafplio"
       ],
       "am": "Desayuno y salida hacia Kifissos; autobús directo matutino a Nauplia, horario por confirmar. Dejar equipaje en Agamemnon Hotel.",
-      "pm": "Comida y paseo por el casco antiguo y el puerto; Palamidi opcional por carretera si hay tiempo y energía.",
+      "pm": "Comida y paseo por el casco antiguo; Palamidi opcional por carretera si hay tiempo y energía.",
       "night": "Paseo por el puerto y cena.",
       "mobility": "• *Atenas → Nauplia:* Autobús directo; traslado urbano a la terminal. Taxi a Palamidi solo si se elige la visita.",
       "spend": null,
@@ -403,8 +402,8 @@
         "epidaurus"
       ],
       "am": "Dejar equipaje bajo custodia en Agamemnon. Autobús de referencia 10:30 o taxi temprano; dedicar 1.5–2 h al teatro, santuario y museo.",
-      "pm": "Regreso pactado antes de 16:00, comida, recuperar equipaje y llegar a terminal con margen. Autobús directo a Kalamata el viernes a las 20:00 según horario de referencia; confirmar salida antes de contratar.",
-      "night": "Llegada orientativa hacia las 22:00 si se mantiene el servicio; confirmar recepción nocturna en Rex Hotel. Cenar antes de salir de Nauplia.",
+      "pm": "Regreso pactado antes de las 16:00, comida, recuperación de equipaje y cena temprana. Llegar a la terminal antes de las 19:30 para el autobús directo de referencia del viernes a las 20:00; confirmar la salida antes de contratar.",
+      "night": "Llegada orientativa hacia las 22:00 si se mantiene el servicio; confirmar recepción nocturna en Rex Hotel.",
       "mobility": "• *Epidauro:* Autobús y taxi de vuelta pactado.\n• *Nauplia → Kalamata:* KTEL directo; taxi de estación a hotel si necesario.",
       "spend": null,
       "note": "• *Conexión crítica:* Confirmar servicio del viernes y recepción nocturna. Si cambia a una salida anterior, anticipar Epidauro con taxi o elegir respaldo directo sin perder la visita.",
@@ -461,10 +460,7 @@
       "date": "2027-05-22",
       "title": "Antigua Mesene",
       "base": "Kalamata",
-      "places": [
-        "ancient-messene",
-        "ancient-messene-museum"
-      ],
+      "places": [],
       "am": "Taxi objetivo 08:30; visitar estadio, teatro, ágora y santuario con pausas.",
       "pm": "Museo, comida y regreso pactado a Kalamata; centro histórico si hay energía.",
       "night": "Cena y descanso.",
@@ -503,10 +499,7 @@
       "date": "2027-05-23",
       "title": "Olimpia y su museo",
       "base": "Olimpia",
-      "places": [
-        "olympia",
-        "olympia-museum"
-      ],
+      "places": [],
       "am": "Salida de referencia 08:30 Kalamata–Pyrgos; confirmar horario dominical y enlace a Olimpia. Taxi desde Pyrgos si hace falta.",
       "pm": "Dejar equipaje, comer y visitar recinto y museo; objetivo 13:00–17:30, ajustar según llegada.",
       "night": "Registro en Kronio, cena y descanso.",
@@ -769,7 +762,7 @@
       "night": "Cena temprana, preparar documentos y equipaje, confirmar taxi nocturno y dormir lo antes posible.",
       "mobility": "• *Centro:* A pie o metro; Licabeto en taxi hasta estación inferior del funicular y regreso, evitando subida a pie. No programar excursiones lejanas.",
       "spend": null,
-      "note": "• *Salida:* Pedir recepción y taxi para madrugada; comprobar ruta al aeropuerto, horario de vuelo y condiciones de equipaje. Si se usa el día para recuperar museos, omitir Licabeto.\n• *Recuperación:* Si faltan Acrópolis y Museo de la Acrópolis, concentrarlos en esta jornada y suprimir Licabeto; si falta solo el Museo Arqueológico Nacional, dedicarle la mañana. No acumular tres museos y mirador.",
+      "note": "• *Salida:* Pedir recepción y taxi para madrugada; comprobar ruta al aeropuerto, horario de vuelo y condiciones de equipaje. Si se usa el día para recuperar museos, omitir Licabeto.\n• *Recuperación:* Si faltan Acrópolis y Museo de la Acrópolis, concentrarlos en esta jornada y suprimir Licabeto; si falta solo el Museo Arqueológico Nacional, dedicarle la mañana. No acumular tres museos y mirador.\n• *Gastos opcionales:* El funicular no está incluido en el total; confirmar ida y vuelta antes de pagar.",
       "headerPlaces": [
         "Plaka",
         "Monastiraki",
@@ -836,9 +829,9 @@
     "model": "integrated",
     "useBudgetRange": true,
     "marginMXN": 6500,
-    "notes": "Escenario central $113,127.16 MXN para una persona. Rango para transportes seleccionados $100,000–$129,000 MXN: vuelo entre $24,000 y $37,000 frente a $30,000 central; sensibilidad de hospedaje ±302.5 € (≈ $6,461 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales. Contingencia $6,500 MXN incluida. Palamidi y Licabeto excluidos del total. Cambios de transporte desplazan rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
+    "notes": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
   },
-  "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Los autobuses de fin de semana requieren confirmación. Fuentes y supuestos en bitácora.",
+  "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; los autobuses de fin de semana requieren confirmación. Fuentes y supuestos en bitácora.",
   "mapPoints": [
     {
       "name": "Atenas",
@@ -1059,7 +1052,7 @@
         },
         {
           "title": "Acrópolis de Atenas · domingo 16 de mayo",
-          "description": "SIN COMPRAR. Objetivo 10:00–11:00, visita de 2–3 h. Entrada por franja horaria; llegar 30 min antes. Referencia 30 € (≈ $641 MXN) en diciembre 2026. Comprar solo tras asegurar vuelo; si se agota o cierra por calor, intentar el 17 o el 29 y ajustar museos. No comprar un supuesto acceso combinado con el museo.",
+          "description": "SIN COMPRAR. Objetivo 10:30, visita de 2–3 h. Entrada por franja horaria; llegar 30 min antes. Referencia 30 € (≈ $641 MXN) en diciembre 2026. Comprar solo tras asegurar vuelo; si se agota o cierra por calor, intentar el 17 o el 29 y ajustar museos. No comprar un supuesto acceso combinado con el museo.",
           "links": [
             {
               "label": "Acrópolis oficial",
@@ -2932,7 +2925,7 @@
       "checkIn": "2027-05-21",
       "checkOut": "2027-05-23",
       "status": "Candidato principal · NO reservado",
-      "rate": "Provisión 100 € (≈ $2,136 MXN) por noche con tasa climática incluida; no cotización.",
+      "rate": "Objetivo de planeación 80 € (≈ $1,709 MXN)–120 € (≈ $2,563 MXN) por noche con tasa climática incluida; central 100 € (≈ $2,136 MXN). No cotizado ni reservado.",
       "rateConditions": "Habitación y baño privados, confirmar categoría, tasa, cancelación y recepción.",
       "notes": "Candidato céntrico; confirmar recepción y acceso a estación de autobuses.",
       "links": [
@@ -3405,7 +3398,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Referencia 2026 de reservaciones importantes; no comprado; reconfirmar 2027.",
+      "notes": "Referencia 2026; opcional, excluir del total central. Visitar el 19 o 20, una sola vez.",
       "optional": true
     },
     {
@@ -3619,7 +3612,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Provisión no cotizada; excluida del total principal.",
+      "notes": "Provisión ida y vuelta, no cotizada; excluida del total principal.",
       "optional": true
     },
     {
@@ -3660,7 +3653,7 @@
       "notes": "Provisión ida y vuelta; elegir una sola fecha, no duplicar."
     }
   ],
-  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Provisión central 1667.5 € (≈ $35,614 MXN) con tasas estimadas incluidas; candidatos sin reservar.",
+  "lodgingSummary": "15 noches, 7 alojamientos (6 establecimientos distintos). Provisión central 1667.5 € (≈ $35,614 MXN); rango 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN), con tasas estimadas incluidas. Sin reservas.",
   "heroLodgingSummary": "15 noches, 7 alojamientos",
   "placeDescriptions": {
     "acropolis": "La ciudadela sagrada domina Atenas con el Partenón, el Erecteion y monumentos que evocan la arquitectura clásica griega.",
@@ -3736,5 +3729,5 @@
     100000,
     129000
   ],
-  "budgetNote": "Escenario central $113,127.16 MXN para una persona. Rango para transportes seleccionados $100,000–$129,000 MXN: vuelo entre $24,000 y $37,000 frente a $30,000 central; sensibilidad de hospedaje ±302.5 € (≈ $6,461 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales. Contingencia $6,500 MXN incluida. Palamidi y Licabeto excluidos del total. Cambios de transporte desplazan rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
+  "budgetNote": "Escenario central $113,127.16 MXN para una persona. Extremos con transportes seleccionados: $100,559.58–$128,449.07 MXN (vuelo $24,000–$37,000 frente a $30,000; alojamiento 1360 € (≈ $29,047 MXN)–1975 € (≈ $42,182 MXN) frente a 1667.5 € (≈ $35,614 MXN); escenario alto añade 40 € (≈ $854 MXN) si cambia gratuidad y $900 MXN adicionales). Rango redondeado hacia fuera $100,000–$129,000 MXN. Contingencia $6,500 incluida. Palamidi (entrada y taxi) y Licabeto excluidos. Cambios de transporte desplazan el rango sin duplicar partidas. Tarifas y horarios 2027 no confirmados."
 }
