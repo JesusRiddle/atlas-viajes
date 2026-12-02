@@ -436,5 +436,139 @@
     }
   ],
   "budgetPreliminary": true,
-  "sourceNote": "Calendario propuesto, no contratado, 3–23 septiembre 2027 (21 días y 19 noches), condicionado a vuelos internacionales con llegada a Atenas el 4 y a México el 23. 14 días laborales estimados descontando el 16 de septiembre, sujeto a calendario laboral. Paros opcional. Ferry Santorini–Heraclión y autobús a La Canea con margen; vuelo Creta–Rodas directo sujeto a operación, alternativa vía Atenas en un billete. Dos noches finales en Atenas. Horarios y tarifas de fechas objetivo pendientes; no se afirma disponibilidad."
+  "sourceNote": "Calendario propuesto, no contratado, 3–23 septiembre 2027 (21 días y 19 noches), condicionado a vuelos internacionales con llegada a Atenas el 4 y a México el 23. 14 días laborales estimados descontando el 16 de septiembre, sujeto a calendario laboral. Paros opcional. Ferry Santorini–Heraclión y autobús a La Canea con margen; vuelo Creta–Rodas directo sujeto a operación, alternativa vía Atenas en un billete. Dos noches finales en Atenas. Horarios y tarifas de fechas objetivo pendientes; no se afirma disponibilidad.",
+  "mapPoints": [
+    {
+      "name": "Atenas",
+      "localName": "Αθήνα",
+      "coords": [
+        37.9756,
+        23.7348
+      ],
+      "kind": "Alojamiento: dos noches al inicio y dos al final",
+      "optional": false,
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Naxos",
+      "localName": "Νάξος",
+      "coords": [
+        37.1021,
+        25.37611
+      ],
+      "kind": "Alojamiento en Chora; pueblos de montaña y excursiones marítimas",
+      "optional": false,
+      "base": true,
+      "order": 2
+    },
+    {
+      "name": "Delos",
+      "localName": "Δήλος",
+      "coords": [
+        37.39909,
+        25.26694
+      ],
+      "kind": "Excursión arqueológica desde Naxos",
+      "optional": false,
+      "base": false,
+      "order": 3
+    },
+    {
+      "name": "Míkonos",
+      "localName": "Μύκονος",
+      "coords": [
+        37.44529,
+        25.32872
+      ],
+      "kind": "Excursión combinada con Delos desde Naxos",
+      "optional": false,
+      "base": false,
+      "order": 4
+    },
+    {
+      "name": "Paros",
+      "localName": "Πάρος",
+      "coords": [
+        37.08531,
+        25.15037
+      ],
+      "kind": "Excursión opcional desde Naxos; punto de referencia Parikia",
+      "optional": true,
+      "base": false,
+      "order": 5
+    },
+    {
+      "name": "Santorini",
+      "localName": "Σαντορίνη",
+      "coords": [
+        36.42107,
+        25.43087
+      ],
+      "kind": "Alojamiento en la zona de Fira; caldera y Akrotiri",
+      "optional": false,
+      "base": true,
+      "order": 6
+    },
+    {
+      "name": "La Canea",
+      "localName": "Χανιά",
+      "coords": [
+        35.511236,
+        24.02921
+      ],
+      "kind": "Alojamiento en el oeste de Creta",
+      "optional": false,
+      "base": true,
+      "order": 7
+    },
+    {
+      "name": "Rétino",
+      "localName": "Ρέθυμνο",
+      "coords": [
+        35.36555,
+        24.48232
+      ],
+      "kind": "Visita de paso entre La Canea y Heraclión",
+      "optional": false,
+      "base": false,
+      "order": 8
+    },
+    {
+      "name": "Heraclión",
+      "localName": "Ηράκλειο",
+      "coords": [
+        35.32787,
+        25.14341
+      ],
+      "kind": "Alojamiento para Cnosos y el Museo Arqueológico",
+      "optional": false,
+      "base": true,
+      "order": 9
+    },
+    {
+      "name": "Rodas",
+      "localName": "Ρόδος",
+      "coords": [
+        36.435564,
+        28.221985
+      ],
+      "kind": "Alojamiento en la ciudad de Rodas",
+      "optional": false,
+      "base": true,
+      "order": 10
+    },
+    {
+      "name": "Lindos",
+      "localName": "Λίνδος",
+      "coords": [
+        36.09102,
+        28.08571
+      ],
+      "kind": "Excursión desde Rodas a la acrópolis",
+      "optional": false,
+      "base": false,
+      "order": 11
+    }
+  ]
 }
