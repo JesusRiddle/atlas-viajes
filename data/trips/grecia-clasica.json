@@ -135,7 +135,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "flight-international"
+      ]
     },
     {
       "n": 2,
@@ -148,7 +151,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Llegada:* El vuelo candidato llega a las 23:00; reservar el alojamiento desde el 15 de mayo y confirmar recepción nocturna. No programar visitas."
+      "note": "• *Llegada:* El vuelo candidato llega a las 23:00; reservar el alojamiento desde el 15 de mayo y confirmar recepción nocturna. No programar visitas.",
+      "transportRefs": [
+        "flight-international",
+        "airport-arrival"
+      ]
     },
     {
       "n": 3,
@@ -187,7 +194,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Organización de visitas:* Visitar el Ágora temprano y reservar la tarde para Sunión; verificar recogida y tiempo disponible. El 18 de mayo suele haber acceso gratuito a recintos estatales, sujeto a confirmación."
+      "note": "• *Organización de visitas:* Visitar el Ágora temprano y reservar la tarde para Sunión; verificar recogida y tiempo disponible. El 18 de mayo suele haber acceso gratuito a recintos estatales, sujeto a confirmación.",
+      "transportRefs": [
+        "sounion"
+      ]
     },
     {
       "n": 6,
@@ -200,7 +210,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Conexión:* Priorizar un traslado con parada en el canal y Corinto arqueológico, espera y custodia de equipaje pactadas; existe servicio Atenas–Nauplia con paradas personalizables. Autobús y taxi local como alternativa, solo con custodia confirmada."
+      "note": "• *Conexión:* Priorizar un traslado con parada en el canal y Corinto arqueológico, espera y custodia de equipaje pactadas; existe servicio Atenas–Nauplia con paradas personalizables. Autobús y taxi local como alternativa, solo con custodia confirmada.",
+      "transportRefs": [
+        "athens-nafplio"
+      ]
     },
     {
       "n": 7,
@@ -213,7 +226,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "mycenae"
+      ]
     },
     {
       "n": 8,
@@ -226,7 +242,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "epidaurus"
+      ]
     },
     {
       "n": 9,
@@ -239,7 +258,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Traslado:* Priorizar vehículo con conductor de Nauplia a Mistrá (Landlife Travel ofrece el trayecto), con espera y continuación a Esparta acordadas por separado; usar accesos superior e inferior para reducir desniveles. Autobús vía Trípoli solo si los horarios permiten la visita."
+      "note": "• *Traslado:* Priorizar vehículo con conductor de Nauplia a Mistrá (Landlife Travel ofrece el trayecto), con espera y continuación a Esparta acordadas por separado; usar accesos superior e inferior para reducir desniveles. Autobús vía Trípoli solo si los horarios permiten la visita.",
+      "transportRefs": [
+        "nafplio-sparta"
+      ]
     },
     {
       "n": 10,
@@ -252,7 +274,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Traslado:* Salir temprano de Esparta mediante traslado contratado para proteger la visita al yacimiento y museo de Olimpia."
+      "note": "• *Traslado:* Salir temprano de Esparta mediante traslado contratado para proteger la visita al yacimiento y museo de Olimpia.",
+      "transportRefs": [
+        "sparta-olympia"
+      ]
     },
     {
       "n": 11,
@@ -265,7 +290,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Conexión:* Confirmar enlace de Pyrgos a Patras y servicio de KTEL Fokidas hacia Delfos. Daytrip ofrece traslado privado Olimpia–Delfos como respaldo, sin tarifa confirmada para la fecha."
+      "note": "• *Conexión:* Confirmar enlace de Pyrgos a Patras y servicio de KTEL Fokidas hacia Delfos. Daytrip ofrece traslado privado Olimpia–Delfos como respaldo, sin tarifa confirmada para la fecha.",
+      "transportRefs": [
+        "olympia-delphi"
+      ]
     },
     {
       "n": 12,
@@ -278,7 +306,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Horario del museo:* El museo abre a las 10:00 los martes según horario de referencia. Visitar santuario temprano y museo después; priorizar traslado privado por la tarde (Meteora Trip ofrece el trayecto). Autobús vía Lamía únicamente si preserva ambas visitas."
+      "note": "• *Horario del museo:* El museo abre a las 10:00 los martes según horario de referencia. Visitar santuario temprano y museo después; priorizar traslado privado por la tarde (Meteora Trip ofrece el trayecto). Autobús vía Lamía únicamente si preserva ambas visitas.",
+      "transportRefs": [
+        "delphi-kalambaka"
+      ]
     },
     {
       "n": 13,
@@ -291,7 +322,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "meteora-local"
+      ]
     },
     {
       "n": 14,
@@ -304,7 +338,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "meteora-local"
+      ]
     },
     {
       "n": 15,
@@ -317,7 +354,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Parada opcional:* Regresar a Atenas en autobús KTEL vía Tríkala; Termópilas solo si se contrata un traslado que permita detenerse, con precio y duración confirmados. No sacrificar el regreso ni la última noche."
+      "note": "• *Parada opcional:* Regresar a Atenas en autobús KTEL vía Tríkala; Termópilas solo si se contrata un traslado que permita detenerse, con precio y duración confirmados. No sacrificar el regreso ni la última noche.",
+      "transportRefs": [
+        "kalambaka-athens"
+      ]
     },
     {
       "n": 16,
@@ -343,7 +383,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "• *Regreso:* Conexión candidata por París, salida de Atenas 06:35 y llegada a México 16:55 del mismo día; confirmar billete único, tarifa con maleta de cabina y traslado nocturno al aeropuerto."
+      "note": "• *Regreso:* Conexión candidata por París, salida de Atenas 06:35 y llegada a México 16:55 del mismo día; confirmar billete único, tarifa con maleta de cabina y traslado nocturno al aeropuerto.",
+      "transportRefs": [
+        "airport-return",
+        "flight-international"
+      ]
     }
   ],
   "budgetPreliminary": true,
@@ -778,5 +822,1309 @@
         }
       ]
     ]
+  ],
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos internacionales · México ↔ Atenas",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Air France",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "CDG",
+                  "operator": "Air France",
+                  "service": "AF179 · candidato",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "ATH",
+                  "operator": "Air France",
+                  "service": "AF1032 · candidato",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "CDG",
+                  "operator": "Air France",
+                  "service": "AF1033 · candidato",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "MEX",
+                  "operator": "Air France",
+                  "service": "AF178 · candidato",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Economy con maleta de cabina pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Horarios estacionales publicados, no cotización fechada de los cuatro tramos: 14 mayo MEX 19:15 → CDG 15 mayo 14:10; CDG 18:45 → ATH 23:00; 30 mayo ATH 06:35 → CDG 09:15; CDG 13:10 → MEX 16:55. Escalas orientativas 4h35 y 3h55. No hay billete único confirmado."
+        },
+        {
+          "id": "B",
+          "provider": "Lufthansa / socios",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "FRA",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "ATH",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "FRA",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "MEX",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Alternativa a cotizar con llegada el 15 y regreso el 30; no afirmar disponibilidad."
+        }
+      ],
+      "links": [
+        {
+          "label": "Air France México",
+          "url": "https://wwws.airfrance.com.mx/"
+        },
+        {
+          "label": "Lufthansa México",
+          "url": "https://www.lufthansa.com/mx/es/homepage"
+        },
+        {
+          "label": "Equipaje Air France",
+          "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
+        }
+      ],
+      "ticketGuide": "Comprar ida y vuelta en una sola reserva con conexiones protegidas. Comprobar terminales, franquicia de cabina (Air France 55×35×25 cm y 12 kg combinados según tarifa), cambios y reembolso. Basic puede excluir maleta."
+    },
+    {
+      "id": "airport-arrival",
+      "type": "transfer",
+      "title": "ATH → Atenas centro",
+      "day": 2,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi oficial",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Atenas centro",
+                  "operator": "Taxi autorizado",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Llegada candidata 23:00; taxi oficial 40 EUR de 05:00 a 24:00 o 55 EUR de 00:00 a 05:00, referencia 2026. Prever tarifa nocturna y recepción abierta."
+        },
+        {
+          "id": "B",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Atenas centro",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto · taxis",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport/private-transportation"
+        },
+        {
+          "label": "OASA · X95",
+          "url": "https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/"
+        }
+      ],
+      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible."
+    },
+    {
+      "id": "sounion",
+      "type": "bus",
+      "title": "Atenas ↔ cabo Sunión",
+      "day": 5,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Excursión colectiva",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Atenas",
+                  "to": "Templo de Poseidón",
+                  "operator": "Operador de excursión",
+                  "service": "Recogida por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Templo de Poseidón",
+                  "to": "Atenas",
+                  "operator": "Operador de excursión",
+                  "service": "Regreso incluido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Media jornada 4–5 h; Tag Athens publica horario estacional 2026. Confirmar salida 18 mayo 2027, idioma y entrada excluida en día gratuito."
+        }
+      ],
+      "links": [
+        {
+          "label": "Tag Athens · excursión",
+          "url": "https://tagathens.com/tours/cape-sounion-sunset-tour/"
+        }
+      ],
+      "ticketGuide": "Reservar ida y vuelta con recogida concreta; comprobar cancelación, idioma y si incluye entrada."
+    },
+    {
+      "id": "athens-nafplio",
+      "type": "transfer",
+      "title": "Atenas → Corinto → Nauplia",
+      "day": 6,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Vehículo con conductor",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas",
+                  "to": "Canal de Corinto",
+                  "operator": "Conductor contratado",
+                  "service": "Parada",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Canal de Corinto",
+                  "to": "Corinto arqueológico",
+                  "operator": "Conductor contratado",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Corinto arqueológico",
+                  "to": "Nauplia",
+                  "operator": "Conductor contratado",
+                  "service": "Continuación",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Supuesto de planeación 200–320 EUR, no cotización. Acordar espera y equipaje bajo custodia."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL Argolidas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas Kifissos",
+                  "to": "Istmo de Corinto",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Istmo de Corinto",
+                  "to": "Corinto arqueológico",
+                  "operator": "Taxi local",
+                  "service": "Ida y vuelta al istmo",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Corinto arqueológico",
+                  "to": "Nauplia",
+                  "operator": "Taxi / KTEL",
+                  "service": "Enlace a confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Solo si se asegura consigna y enlace; no confundir parada Isthmos con recinto arqueológico."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Argolidas · rutas",
+          "url": "https://www.ktelargolida.gr/en/routes/"
+        },
+        {
+          "label": "KTEL Argolidas · tarifas",
+          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+        },
+        {
+          "label": "Landlife Travel",
+          "url": "https://landlifetravel.com/"
+        }
+      ],
+      "ticketGuide": "Cotizar recorrido completo con ambas paradas, espera, equipaje y cancelación. Autobuses: billetes separados según tramo."
+    },
+    {
+      "id": "mycenae",
+      "type": "transfer",
+      "title": "Nauplia ↔ Micenas",
+      "day": 7,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi local",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Micenas",
+                  "operator": "Taxi autorizado",
+                  "service": "Ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Micenas",
+                  "to": "Nauplia",
+                  "operator": "Taxi autorizado",
+                  "service": "Regreso pactado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Confirmar tarifa redonda y espera; visitar recinto y Tesoro de Atreo."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL Argolidas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Fichti",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Fichti",
+                  "to": "Micenas",
+                  "operator": "Taxi local",
+                  "service": "Último tramo",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Micenas",
+                  "to": "Fichti",
+                  "operator": "Taxi local",
+                  "service": "Último tramo",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Fichti",
+                  "to": "Nauplia",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Fichti es cruce, no yacimiento; no depender de taxi espontáneo."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL · corredor Fichti",
+          "url": "https://www.ktelargolida.gr/en/athina-isthmos-fichti-mikines-argos-nafplio/"
+        },
+        {
+          "label": "KTEL Argolidas · tarifas",
+          "url": "https://www.ktelargolida.gr/en/ticket-prices/"
+        }
+      ],
+      "ticketGuide": "Pactar regreso antes de entrar; confirmar paradas y precio."
+    },
+    {
+      "id": "epidaurus",
+      "type": "transfer",
+      "title": "Nauplia ↔ santuario de Epidauro",
+      "day": 8,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi local",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Santuario de Asclepio",
+                  "operator": "Taxi autorizado",
+                  "service": "Ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Santuario de Asclepio",
+                  "to": "Nauplia",
+                  "operator": "Taxi autorizado",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "No confundir pueblo Archaea Epidavros con teatro/santuario. Regreso antes de Palamidi."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL Argolidas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Santuario de Asclepio",
+                  "operator": "KTEL Argolidas",
+                  "service": "Servicio directo si disponible",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Santuario de Asclepio",
+                  "to": "Nauplia",
+                  "operator": "KTEL Argolidas",
+                  "service": "Regreso por verificar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Confirmar parada exacta y servicio del viernes; no asumir que los autobuses del festival operen en mayo."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Argolidas · rutas",
+          "url": "https://www.ktelargolida.gr/en/routes/"
+        },
+        {
+          "label": "KTEL · Epidauro",
+          "url": "https://www.ktelargolida.gr/en/archaea-epidavros/"
+        }
+      ],
+      "ticketGuide": "Solicitar destino arqueológico exacto y reservar regreso; no comprar billete al pueblo como sustituto."
+    },
+    {
+      "id": "nafplio-sparta",
+      "type": "transfer",
+      "title": "Nauplia → Mistrá → Esparta",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Landlife Travel",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Mistrá",
+                  "operator": "Landlife Travel",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Mistrá",
+                  "to": "Esparta",
+                  "operator": "Landlife Travel",
+                  "service": "Continuación a pactar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Desde 220 EUR por vehículo Nauplia–Mistrá, referencia publicada 2026; 2 h de conducción sin visita. Espera, ambas puertas y Esparta requieren cotización adicional."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL regional",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Nauplia",
+                  "to": "Trípoli",
+                  "operator": "KTEL Argolidas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Trípoli",
+                  "to": "Esparta",
+                  "operator": "KTEL Lakonias",
+                  "service": "Enlace",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Esparta",
+                  "to": "Mistrá",
+                  "operator": "Taxi local",
+                  "service": "Visita y regreso a Esparta",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Solo si hay conexiones del sábado y margen para visita."
+        }
+      ],
+      "links": [
+        {
+          "label": "Landlife Travel · traslados",
+          "url": "https://landlifetravel.com/tour-type/transfers/"
+        },
+        {
+          "label": "KTEL Argolidas",
+          "url": "https://www.ktelargolida.gr/en/"
+        }
+      ],
+      "ticketGuide": "Confirmar tarifa total, recogida, espera durante visita, acceso superior/inferior y equipaje."
+    },
+    {
+      "id": "sparta-olympia",
+      "type": "transfer",
+      "title": "Esparta → Olimpia",
+      "day": 10,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Landlife Travel",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Esparta",
+                  "to": "Olimpia",
+                  "operator": "Landlife Travel",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Desde 265 EUR por vehículo, referencia publicada 2026, unas 3 h. Salir temprano para conservar museo y recinto."
+        }
+      ],
+      "links": [
+        {
+          "label": "Landlife Travel · traslados",
+          "url": "https://landlifetravel.com/tour-type/transfers/"
+        }
+      ],
+      "ticketGuide": "Cotizar puerta a puerta y cancelación; no depender de enlaces dominicales no comprobados."
+    },
+    {
+      "id": "olympia-delphi",
+      "type": "bus",
+      "title": "Olimpia → Delfos",
+      "day": 11,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL regional",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Olimpia",
+                  "to": "Pyrgos",
+                  "operator": "KTEL Ileias",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Pyrgos",
+                  "to": "Patras",
+                  "operator": "KTEL regional",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Patras",
+                  "to": "Delfos",
+                  "operator": "KTEL Fokidas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Referencia 31–43 EUR y 6 h o más; servicio Patras–Delfos limitado. Confirmar lunes, estaciones y margen de transbordo; si no coincide, elegir B."
+        },
+        {
+          "id": "B",
+          "provider": "Daytrip",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Olimpia",
+                  "to": "Delfos",
+                  "operator": "Daytrip",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Operador publica 3h37 de conducción; precio individual pendiente."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Fokidas",
+          "url": "https://www.ktel-fokidas.gr/"
+        },
+        {
+          "label": "Daytrip · traslado",
+          "url": "https://daytrip.com/en/transfers/olympia-gr/delphi-gr"
+        }
+      ],
+      "ticketGuide": "Comprar por operador solo después de verificar todos los enlaces; confirmar equipaje y cambios."
+    },
+    {
+      "id": "delphi-kalambaka",
+      "type": "transfer",
+      "title": "Delfos → Kalambaka",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Meteora Trip",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Delfos",
+                  "to": "Kalambaka",
+                  "operator": "Meteora Trip",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Recogida después de santuario, museo y comida. Referencia previa 250 EUR no cotizada; confirmar precio individual."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL Trikalon",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Delfos",
+                  "to": "Lamía",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Lamía",
+                  "to": "Tríkala",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Tríkala",
+                  "to": "Kalambaka",
+                  "operator": "KTEL Trikalon",
+                  "service": "Enlace",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Tarifa publicada 30.30 EUR Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes."
+        }
+      ],
+      "links": [
+        {
+          "label": "Meteora Trip · traslado",
+          "url": "https://meteoratrip.com/delphi-to-meteora-private-transfer/"
+        },
+        {
+          "label": "KTEL Trikalon · tarifas",
+          "url": "https://ktel-trikala.gr/en/informations/ticket-prices/"
+        },
+        {
+          "label": "KTEL · Delfos estival",
+          "url": "https://ktel-trikala.gr/en/summer-itineraries/from-to-delphi-therina/"
+        }
+      ],
+      "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación."
+    },
+    {
+      "id": "meteora-local",
+      "type": "bus",
+      "title": "Kalambaka → monasterios de Meteora",
+      "day": 13,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Excursión colectiva local",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "Gran Meteoro",
+                  "operator": "Operador local",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Gran Meteoro",
+                  "to": "Varlaam",
+                  "operator": "Operador local",
+                  "service": "Visita",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Varlaam",
+                  "to": "Kalambaka",
+                  "operator": "Operador local",
+                  "service": "Regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "26 mayo; confirmar monasterios incluidos, escalones y recogida. San Esteban el 27 en taxi o autobús según servicio."
+        },
+        {
+          "id": "B",
+          "provider": "KTEL Trikalon",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "Meteora",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús local",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Meteora",
+                  "to": "Kalambaka",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús local",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "2 EUR por trayecto de referencia; comprobar frecuencia y última salida; taxi de respaldo."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Trikalon · tarifas",
+          "url": "https://ktel-trikala.gr/en/informations/ticket-prices/"
+        },
+        {
+          "label": "KTEL · horarios de verano",
+          "url": "https://ktel-trikala.gr/en/summer-itineraries/"
+        },
+        {
+          "label": "Meteora Trip",
+          "url": "https://meteoratrip.com/"
+        }
+      ],
+      "ticketGuide": "Confirmar si excursión incluye transporte entre monasterios; entradas se pagan aparte salvo inclusión expresa."
+    },
+    {
+      "id": "kalambaka-athens",
+      "type": "bus",
+      "title": "Kalambaka → Atenas",
+      "day": 15,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Trikalon",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "Tríkala",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús local",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Tríkala",
+                  "to": "Atenas Liosion",
+                  "operator": "KTEL Trikalon",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Referencia 32.50 EUR Kalambaka–Atenas, 5–6 h estimadas; mínimo 30 min en Tríkala. Confirmar terminal vigente."
+        },
+        {
+          "id": "B",
+          "provider": "Vehículo con conductor",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Kalambaka",
+                  "to": "Termópilas",
+                  "operator": "Conductor contratado",
+                  "service": "Parada opcional",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Termópilas",
+                  "to": "Atenas",
+                  "operator": "Conductor contratado",
+                  "service": "Continuación",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Cotizar sentido y parada; no pagar suplemento desproporcionado por Termópilas."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Trikalon · tarifas",
+          "url": "https://ktel-trikala.gr/en/informations/ticket-prices/"
+        },
+        {
+          "label": "KTEL Trikalon",
+          "url": "https://ktel-trikala.gr/en/"
+        }
+      ],
+      "ticketGuide": "Comprar trayecto completo si disponible; confirmar transbordo, equipaje y terminal de llegada."
+    },
+    {
+      "id": "airport-return",
+      "type": "transfer",
+      "title": "Atenas centro → ATH",
+      "day": 17,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Taxi oficial",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas centro",
+                  "to": "ATH",
+                  "operator": "Taxi autorizado",
+                  "service": "Traslado privado",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Salida aérea candidata 06:35; taxi nocturno 55 EUR de referencia; objetivo aeropuerto 03:35, salida hotel con margen de tráfico. X95 solo si la frecuencia permite llegar con margen."
+        },
+        {
+          "id": "B",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas centro",
+                  "to": "ATH",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa pendiente",
+              "price": null,
+              "changes": "Confirmar condiciones antes de comprar.",
+              "refunds": "Consultar política del operador."
+            }
+          ],
+          "notes": "Servicio 24 horas; referencia 2026: 5.50 EUR por trayecto, aproximadamente 60 minutos; añadir acceso al hotel."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeropuerto · taxis",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport/private-transportation"
+        },
+        {
+          "label": "OASA · X95",
+          "url": "https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/"
+        }
+      ],
+      "ticketGuide": "Taxi: confirmar tarifa regulada y zona de destino, pedir recibo. X95: billete específico de aeropuerto; validar al subir o pagar con tarjeta compatible."
+    }
+  ],
+  "local": "Atenas: caminar entre Plaka, Monastiraki y Acrópolis; metro y autobús OASA para distancias mayores (90 min 1.20 EUR; 24 h 4.10 EUR; aeropuerto aparte). Nauplia: casco antiguo a pie y taxi por carretera a Palamidi. Esparta, Olimpia y Delfos: recorridos centrales a pie, taxi para desniveles o equipaje. Kalambaka/Kastraki: autobús local o taxi; para monasterios priorizar recorridos con transporte y evitar caminatas largas cuesta arriba. Tarifas de referencia 2026; confirmar servicios 2027.",
+  "ticketNotes": [
+    {
+      "title": "Vuelos y equipaje",
+      "note": "Billete único, no comprado. Revisar franquicia real de cabina, terminales, cambios y reembolso; no asumir Economy Basic con maleta."
+    },
+    {
+      "title": "OASA · billetes y validación",
+      "note": "90 minutos 1.20 EUR, 24 horas 4.10 EUR; X95 5.50 EUR y metro aeropuerto 9 EUR son productos distintos. Validar al acceder y usar la misma tarjeta sin contacto en transbordos compatibles; comprobar tarifas 2027."
+    },
+    {
+      "title": "Autobuses KTEL",
+      "note": "Cada operador tiene su propio billete y condiciones. Confirmar estación, fecha, asiento, equipaje y enlace antes de pagar; no asumir protección entre operadores."
+    },
+    {
+      "title": "Traslados privados y excursiones",
+      "note": "Cotizar precio total para una persona, recogida, espera, paradas, equipaje, idioma, inclusiones y cancelación. No duplicar transporte ni entradas incluidas."
+    }
   ]
 }
