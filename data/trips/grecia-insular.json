@@ -807,8 +807,8 @@
   "budgetPreliminary": {
     "model": "integrated",
     "useBudgetRange": true,
-    "marginMXN": 26379.1,
-    "notes": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,563 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,838 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027."
+    "marginMXN": 26336.39,
+    "notes": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,606 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027. Los dos traslados finales al aeropuerto se estiman como billetes sencillos; comprar el redondo si ambos se realizan en metro reduce 2 € (≈ $43 MXN). Los precios de las alternativas son estimados y el total cambia con la selección."
   },
   "sourceNote": "Viaje propuesto del 3 al 23 de septiembre de 2027: 21 días, 19 noches y 14 días laborales estimados, descontando el 16 de septiembre. Depende de vuelos que lleguen a Atenas el 4 y a México el 23, y de las conexiones insulares. Paros es opcional. No hay reservas ni tarifas confirmadas.",
   "mapPoints": [
@@ -1317,8 +1317,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1384,8 +1387,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 30000,
+                "currency": "MXN"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1407,8 +1413,7 @@
           "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
         }
       ],
-      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador del vuelo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta.",
-      "budgetIncludedIn": "estimate-flight-international"
+      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador del vuelo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta."
     },
     {
       "id": "ath-arrival",
@@ -1440,8 +1445,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1471,8 +1479,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1513,8 +1524,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-ath-arrival"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "ath-port",
@@ -1546,8 +1556,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 1.2,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1580,8 +1593,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-ath-port"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "piraeus-naxos",
@@ -1613,8 +1625,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 60,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1644,8 +1659,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 80,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1690,8 +1708,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-piraeus-naxos"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "delos-mykonos",
@@ -1757,8 +1774,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 75,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1799,8 +1819,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mykonos%20Old%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-delos-mykonos"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "naxos-santorini",
@@ -1832,8 +1851,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 75,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1863,8 +1885,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 35,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -1909,8 +1934,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-naxos-santorini"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "athinios-fira",
@@ -1942,8 +1966,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 2.7,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -1965,8 +1992,7 @@
           "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
-      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios.",
-      "budgetIncludedIn": "estimate-athinios-fira"
+      "ticketGuide": "Confirmar parada y disponibilidad con operador; no confundir puerto viejo con Athinios."
     },
     {
       "id": "fira-athinios",
@@ -1998,8 +2024,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 2.7,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2021,8 +2050,7 @@
           "url": "https://www.ktel-santorini.gr/index.php/en/pricelist-eng"
         }
       ],
-      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo.",
-      "budgetIncludedIn": "estimate-fira-athinios"
+      "ticketGuide": "Confirmar horario el día previo, no tomar teleférico al puerto viejo."
     },
     {
       "id": "santorini-heraklion",
@@ -2054,8 +2082,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 115,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2085,8 +2116,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 115,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2135,8 +2169,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20Port%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-santorini-heraklion"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "heraklion-chania",
@@ -2168,8 +2201,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 18,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2202,8 +2238,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-heraklion-chania"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "chania-heraklion",
@@ -2248,8 +2283,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 17,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2279,8 +2317,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 18,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2325,8 +2366,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
         }
       ],
-      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL.",
-      "budgetIncludedIn": "estimate-chania-heraklion"
+      "boardingNote": "Confirmar estaciones y punto de custodia con KTEL."
     },
     {
       "id": "her-center-airport",
@@ -2358,8 +2398,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2373,8 +2416,7 @@
           "url": "https://astiko-irakleiou.gr/en/"
         }
       ],
-      "ticketGuide": "Validar billete y confirmar terminal.",
-      "budgetIncludedIn": "estimate-her-center-airport"
+      "ticketGuide": "Validar billete y confirmar terminal."
     },
     {
       "id": "heraklion-rhodes",
@@ -2406,8 +2448,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 160,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2445,8 +2490,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 190,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2484,8 +2532,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 190,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2515,8 +2566,7 @@
           "url": "https://zbordirect.com/en/tools/schedule/HER/RHO"
         }
       ],
-      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave.",
-      "budgetIncludedIn": "estimate-heraklion-rhodes"
+      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
     },
     {
       "id": "rho-airport-center",
@@ -2548,8 +2598,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2563,8 +2616,7 @@
           "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
-      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje.",
-      "budgetIncludedIn": "estimate-rho-airport-center"
+      "ticketGuide": "Comprar según instrucciones del operador; prever equipaje."
     },
     {
       "id": "rhodes-lindos",
@@ -2609,8 +2661,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 14,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2635,8 +2690,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lindos%20bus%20stop%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-rhodes-lindos"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     },
     {
       "id": "rho-center-airport",
@@ -2668,8 +2722,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 4,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2683,8 +2740,7 @@
           "url": "https://www.rho-airport.gr/en/category-detailed/ctg_id-265/nd_id-973"
         }
       ],
-      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto.",
-      "budgetIncludedIn": "estimate-rho-center-airport"
+      "ticketGuide": "Confirmar parada y horario de regreso al aeropuerto."
     },
     {
       "id": "rhodes-athens",
@@ -2716,8 +2772,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 110,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2747,8 +2806,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 110,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2766,8 +2828,7 @@
           "url": "https://www.skyexpress.gr/en"
         }
       ],
-      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios.",
-      "budgetIncludedIn": "estimate-rhodes-athens"
+      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios."
     },
     {
       "id": "ath-return-center",
@@ -2799,8 +2860,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones antes de comprar.",
               "refunds": "Confirmar política del operador."
             }
@@ -2830,13 +2894,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Preferir metro directo a Monastiraki. Si ambos traslados del 21 y 23 se hacen en metro, comprar billete redondo de 16 € (≈ $342 MXN), válido 30 días; contabilizarlo una sola vez. Sencillo 9 € (≈ $192 MXN). Si el vuelo internacional obliga a salir antes del servicio, comprar sencillo y usar X95 o taxi de respaldo. Referencia OASA 2026."
+          "notes": "Preferir metro directo a Monastiraki. Si ambos traslados del 21 y 23 se hacen en metro, comprar billete redondo de 16 € (≈ $342 MXN), válido 30 días; contabilizarlo una sola vez. Sencillo 9 € (≈ $192 MXN). Si el vuelo internacional obliga a salir antes del servicio, comprar sencillo y usar X95 o taxi de respaldo. Referencia OASA 2026. Para el presupuesto se utiliza el billete sencillo de 9 € (≈ $192 MXN) por sentido; si ambos traslados se hacen en metro, el redondo permite ahorrar 2 € (≈ $43 MXN)."
         }
       ],
       "links": [
@@ -2857,8 +2924,7 @@
           "url": "https://www.oasa.gr/en/tickets/prices-of-products/"
         }
       ],
-      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia.",
-      "budgetIncludedIn": "estimate-ath-return-center"
+      "ticketGuide": "Billete específico de aeropuerto; comprobar última salida del metro. Metro aeropuerto 9 € (≈ $192 MXN) de referencia."
     },
     {
       "id": "ath-departure",
@@ -2890,8 +2956,11 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 5.5,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
@@ -2921,13 +2990,16 @@
           "fares": [
             {
               "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null,
+              "name": "Precio estimado · sin cotización",
+              "price": {
+                "amount": 9,
+                "currency": "EUR"
+              },
               "changes": "Confirmar condiciones de cambio.",
               "refunds": "Confirmar política de reembolso."
             }
           ],
-          "notes": "Usar retorno del billete redondo comprado el 21 si corresponde; no añadir otro cargo. Sencillo de referencia 9 € (≈ $192 MXN). Confirmar primer tren y llegar 3 h antes del vuelo; X95 o taxi si no encaja."
+          "notes": "Usar retorno del billete redondo comprado el 21 si corresponde; no añadir otro cargo. Sencillo de referencia 9 € (≈ $192 MXN). Confirmar primer tren y llegar 3 h antes del vuelo; X95 o taxi si no encaja. Para el presupuesto se utiliza el billete sencillo de 9 € (≈ $192 MXN) por sentido; si ambos traslados se hacen en metro, el redondo permite ahorrar 2 € (≈ $43 MXN)."
         }
       ],
       "links": [
@@ -2959,8 +3031,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Metro%20Station%2C%20Athens%2C%20Greece"
         }
       ],
-      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador.",
-      "budgetIncludedIn": "estimate-ath-return-center"
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
     }
   ],
   "local": "Atenas: metro y autobús; Monastiraki conecta directamente con el aeropuerto y El Pireo. Naxos: autobuses KTEL desde Chora a Halki y Apíranthos. Delos y Míkonos: excursión combinada y paseos a pie. Paros opcional: ferry a Parikia. Santorini: autobuses desde Fira hacia Oia, Imerovigli, Akrotiri y Athinios. La Canea: casco a pie y autobús a Halepa. Rétino: parada condicionada a custodia del equipaje. Heraclión: autobús urbano a Cnosos. Rodas: RODA al aeropuerto y KTEL a Lindos. Verifica últimas salidas y recurre a taxi cuando el horario o el cansancio lo justifiquen. Los enlaces a aeropuertos y puertos ya tienen tarjetas propias; no sumarlos otra vez. Si usas metro al aeropuerto el 21 y el 23, contabiliza el billete redondo una sola vez.",
@@ -2983,7 +3054,7 @@
     },
     {
       "title": "Previsión de movilidad y fuentes",
-      "note": "Movilidad estimada: $47,592 MXN, incluidos vuelos internacionales y nacionales, ferris, excursión Delos–Míkonos, autobuses, metro, traslados en México y margen para taxis. Cada servicio se contabiliza una sola vez en Presupuesto. Paros opcional queda fuera. Los importes son referencias del 2 de diciembre de 2026, no cotizaciones de 2027."
+      "note": "Movilidad estimada: $47,635 MXN, incluidos vuelos internacionales y nacionales, ferris, excursión Delos–Míkonos, autobuses, metro, traslados en México y margen para taxis. Cada servicio se contabiliza una sola vez en Presupuesto. Paros opcional queda fuera. Los importes son referencias del 2 de diciembre de 2026, no cotizaciones de 2027."
     }
   ],
   "exchangeRates": {
@@ -3294,224 +3365,6 @@
       },
       "status": "estimated",
       "notes": "Supuesto de planeación, no cotizado: 122,5 € (≈ $2,616 MXN) por noche más 5 € (≈ $107 MXN) de tasa climática de referencia para hotel de tres estrellas. Confirmar tasa 2027 y evitar duplicarla si incluida."
-    },
-    {
-      "id": "estimate-flight-international",
-      "category": "flight",
-      "concept": "Vuelos internacionales · México ↔ Atenas",
-      "cost": {
-        "amount": 30000,
-        "currency": "MXN"
-      },
-      "status": "estimated",
-      "notes": "Vuelos redondos con maleta de mano; estimación de $25,000–$35,000 MXN, sin cotización."
-    },
-    {
-      "id": "estimate-ath-arrival",
-      "category": "local_transport",
-      "concept": "Aeropuerto de Atenas → centro",
-      "date": "2027-09-04",
-      "cost": {
-        "amount": 9,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Metro a Monastiraki; referencia OASA 2026."
-    },
-    {
-      "id": "estimate-ath-port",
-      "category": "local_transport",
-      "concept": "Atenas centro → puerto del Pireo",
-      "date": "2027-09-06",
-      "cost": {
-        "amount": 1.2,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Metro urbano; referencia OASA 2026."
-    },
-    {
-      "id": "estimate-piraeus-naxos",
-      "category": "intercity_transport",
-      "concept": "Pireo → Naxos",
-      "date": "2027-09-06",
-      "cost": {
-        "amount": 60,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Convencional desde 52,5 €; margen sobre referencia."
-    },
-    {
-      "id": "estimate-delos-mykonos",
-      "category": "intercity_transport",
-      "concept": "Naxos → Delos → Míkonos → Naxos",
-      "date": "2027-09-08",
-      "cost": {
-        "amount": 75,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Excursión combinada; no incluye entrada arqueológica."
-    },
-    {
-      "id": "estimate-naxos-santorini",
-      "category": "intercity_transport",
-      "concept": "Naxos → Santorini",
-      "date": "2027-09-11",
-      "cost": {
-        "amount": 75,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Ferry rápido; referencia desde 68,7 €."
-    },
-    {
-      "id": "estimate-athinios-fira",
-      "category": "local_transport",
-      "concept": "Puerto de Athinios → Fira",
-      "date": "2027-09-11",
-      "cost": {
-        "amount": 2.7,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús KTEL; tarifa de referencia 2026."
-    },
-    {
-      "id": "estimate-fira-athinios",
-      "category": "local_transport",
-      "concept": "Fira → puerto de Athinios",
-      "date": "2027-09-14",
-      "cost": {
-        "amount": 2.7,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús KTEL; tarifa de referencia 2026."
-    },
-    {
-      "id": "estimate-santorini-heraklion",
-      "category": "intercity_transport",
-      "concept": "Santorini → Heraclión",
-      "date": "2027-09-14",
-      "cost": {
-        "amount": 115,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Estimación de 100–130 €; sin cotización."
-    },
-    {
-      "id": "estimate-heraklion-chania",
-      "category": "intercity_transport",
-      "concept": "Heraclión → La Canea",
-      "date": "2027-09-14",
-      "cost": {
-        "amount": 18,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús interurbano; referencia aproximada 17,6 €."
-    },
-    {
-      "id": "estimate-chania-heraklion",
-      "category": "intercity_transport",
-      "concept": "La Canea → Heraclión · vía Rétino",
-      "date": "2027-09-16",
-      "cost": {
-        "amount": 17,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Dos autobuses vía Rétino o directo si no hay custodia; no ambos."
-    },
-    {
-      "id": "estimate-her-center-airport",
-      "category": "local_transport",
-      "concept": "Heraclión centro → aeropuerto HER",
-      "date": "2027-09-18",
-      "cost": {
-        "amount": 4,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús urbano; estimación."
-    },
-    {
-      "id": "estimate-heraklion-rhodes",
-      "category": "flight",
-      "concept": "Heraclión → Rodas",
-      "date": "2027-09-18",
-      "cost": {
-        "amount": 160,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Estimación prudente con equipaje; contempla posible escala protegida."
-    },
-    {
-      "id": "estimate-rho-airport-center",
-      "category": "local_transport",
-      "concept": "Aeropuerto RHO → ciudad de Rodas",
-      "date": "2027-09-18",
-      "cost": {
-        "amount": 4,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús; estimación."
-    },
-    {
-      "id": "estimate-rhodes-lindos",
-      "category": "intercity_transport",
-      "concept": "Rodas ↔ Lindos",
-      "date": "2027-09-20",
-      "cost": {
-        "amount": 14,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús ida y vuelta; estimación."
-    },
-    {
-      "id": "estimate-rho-center-airport",
-      "category": "local_transport",
-      "concept": "Rodas centro → aeropuerto RHO",
-      "date": "2027-09-21",
-      "cost": {
-        "amount": 4,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Autobús; estimación."
-    },
-    {
-      "id": "estimate-rhodes-athens",
-      "category": "flight",
-      "concept": "Rodas → Atenas",
-      "date": "2027-09-21",
-      "cost": {
-        "amount": 110,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Vuelo directo con equipaje; estimación."
-    },
-    {
-      "id": "estimate-ath-return-center",
-      "category": "local_transport",
-      "concept": "Metro de aeropuerto de Atenas · ida y vuelta (21 y 23 septiembre)",
-      "cost": {
-        "amount": 16,
-        "currency": "EUR"
-      },
-      "status": "estimated",
-      "notes": "Metro redondo 21–23, 30 días de vigencia; contabilizado una vez.",
-      "dates": [
-        "2027-09-21",
-        "2027-09-23"
-      ]
     },
     {
       "id": "food-1",
@@ -4091,7 +3944,7 @@
     }
   ],
   "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna). Atenas 28 °C / 20 °C, Cícladas 25 °C / 20 °C (Naxos), Creta 27 °C / 20 °C (Heraclión) y Rodas 28 °C / 21 °C, según normales HNMS 1955–2010. Puede haber calor, especialmente en Atenas y Rodas, y viento meltemi que altere los ferris en las Cícladas. Son medias históricas mensuales, no pronósticos.\n\n*Qué llevar:* Ropa transpirable, capa ligera cortaviento para ferris, impermeable plegable, gorra, protección solar, botella de agua y calzado estable para adoquines y recintos arqueológicos. Elegir prendas combinables para el equipaje de mano.\n\n*Horas de luz:* Amanecer entre 06:50 y 07:10 y puesta de sol entre 19:05 y 19:50 (hora local, UTC+3). En Naxos y Fira, el sol se pone alrededor de las 19:30–19:40; en Creta, 19:25–19:35; en Rodas, 19:05–19:10. En Atenas, hacia las 19:50 al inicio y 19:20–19:25 al regreso. Aprovecha las mañanas para recintos expuestos y las tardes para miradores. Cálculos astronómicos aproximados, redondeados a cinco minutos.",
-  "budgetNote": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,563 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,838 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027.",
+  "budgetNote": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,606 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,881 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027. Los dos traslados finales al aeropuerto se estiman como billetes sencillos; comprar el redondo si ambos se realizan en metro reduce 2 € (≈ $43 MXN). Los precios de las alternativas son estimados y el total cambia con la selección.",
   "budgetRange": [
     99655,
     146942
