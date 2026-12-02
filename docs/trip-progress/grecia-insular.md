@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Rama / PR:** feat/grecia-insular-desarrollo / [#32](https://github.com/JesusRiddle/atlas-viajes/pull/32)  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 09 · Día por día auditado y corregido editorialmente; pruebas técnicas pendientes.
-**Siguiente acción autónoma:** Etapa 10 · Panorama, manteniendo pendientes CI y navegador.
+**Etapa actual:** 10 · Panorama implementado y revisado editorialmente; certificación visual pendiente.
+**Siguiente acción autónoma:** Etapa 11 · Presupuesto integral; comprobar CI y navegador antes de certificación final.
 **Decisión que sí requiere al usuario (si existe):** Ninguna. Calendario candidato, sin compras ni reservas.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Etapa 10 · Panorama.
+**Próxima ejecución autónoma:** Etapa 11 · Presupuesto integral.
 
 ## Contrato de trabajo con el usuario
 
@@ -194,3 +194,7 @@ Se corrigen encabezados de movilidad duplicados por ausencia de delimitador en l
 ## Segunda auditoría etapa 09 · 2026-12-02
 
 Refinadas las 21 jornadas: exposición temporal de Naxos en Ursulinas (https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-naxos/), revisión de Akrotiri y museo prehistórico (https://www.hh.gr/en/destinations/akrotiri-thera/ y https://cyclades.culture.gov.gr/en/hours-prices/), horario Alexander (https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html). Alternativas independientes para Paros, contingencias marítimas, márgenes reales, protección vuelo internacional, separación de enlaces de visitas y movilidad. Validaciones aprobadas en memoria: alcance solo days, fechas, 21 jornadas completas, formato, claves y fuentes de fotos existentes, transporte, 19 noches con hotel correspondiente, enlaces HTTPS, gastos pendientes. Commit 82ba81443db943b530b6283125673d8951504e62. No se ha ejecutado navegador ni suite CI; consulta del SHA anterior sin ejecuciones recuperadas. No se inicia etapa 10.
+
+## Etapa 10 · Panorama · 2026-12-02
+
+Narrativa de 109 palabras y portada de 33 palabras; tres indicadores exactos style/language/entry, sin weather; clima en tres párrafos y estado septiembre recommended. Se consultaron fuentes migratorias oficiales https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/ ; https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng ; https://travel-europe.europa.eu/en/ees/faq ; https://travel-europe.europa.eu/en/etias/not-operational ; enchufes https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/greece/ y https://www.worldstandards.eu/electricity/plug-voltage-by-country/mexico/ . EES operativo 10 abril 2026; ETIAS no operativo según portal consultado, revisar transición para septiembre 2027. Temperatura de Temporadas ponderada 27/20, luz aproximada regional (https://www.timeanddate.com/astronomy/greece y https://www.timeanddate.com/time/change/greece?year=2027); tablas exactas por fecha no accesibles, no se afirma verificación minuto a minuto. Se inspeccionó components/trip.js: indicadores en overview-intro, clima en overview-side, resaltado Pasaporte/ETIAS/EES/visa/adaptador, presupuesto parcial automático, fuente BCE. No se altera presupuesto estructurado, calendario, alojamiento ni itinerario; subtotal solo hospedaje, conciliación en 11. Validación de JSON releído: {"introWords":109,"shortWords":33,"highlights":true,"indicators":true,"climateParagraphs":3,"monthStatus":"recommended","temperature":true,"entryHighlights":true,"budgetPartial":true,"nights":19,"hotels":7}. Commits ddcb2c938e2ab298c649beb0c600738650c2c534 y f06d7f6fc86084946bf5cd91c7586ddd710e218e. No se ejecutó DOM Desktop/Mobile ni CI; no afirmar certificación visual. No se inicia etapa 11.
