@@ -61,6 +61,9 @@ window.AtlasMajorTransport = (() => {
     }
         const airportNames = {
         MEX: 'Ciudad de México',
+        ATH: 'Atenas',
+        CDG: 'París Charles de Gaulle',
+        FRA: 'Frankfurt',
         MAD: 'Madrid-Barajas',
         MXP: 'Milano Malpensa',
         BLQ: 'Bologna Marconi',
@@ -219,6 +222,9 @@ window.AtlasMajorTransport = (() => {
             '</span><span><strong>Reembolsos:</strong> ' + esc(fare.refunds || 'Por confirmar') +
             '</span></div>' +
             (option.notes ? '<p class="mt-note">' + esc(option.notes) + '</p>' : '') +
+            (transport.ticketGuide ? '<p class="mt-note"><strong>Compra y validación:</strong> ' + esc(transport.ticketGuide) + '</p>' : '') +
+            (transport.boardingNote ? '<p class="mt-note">' + esc(transport.boardingNote) + '</p>' : '') +
+            (transport.boardingLocations?.length ? '<div class="entity-links">' + transport.boardingLocations.filter(location => location.name && location.mapUrl).map(location => '<a href="' + esc(location.mapUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(location.name) + '</a>').join('') + '</div>' : '') +
             (option.links?.length ? '<div class="entity-links">' + option.links.map(link => '<a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>').join('') + '</div>' : '') +
             (transport.links?.length ? '<div class="entity-links">' + transport.links.map(link => '<a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>').join('') + '</div>' : '') +
             '</div></details>';
@@ -247,7 +253,7 @@ window.AtlasMajorTransport = (() => {
         const current = selections.get(trip.id);
         return '<section class="major-transport" id="traslados" aria-label="Traslados principales">' +
             '<div class="mt-heading"><span class="mt-kicker mt-kicker-icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 14h2m4 0h2M8 21l2-3m6 3-2-3"/></svg> Movilidad y conexiones</span>' +
-            '<h2>Traslados principales.</h2><p>' + (trip.groundConnections?.length ? 'Vuelos, transporte al hotel, shuttles y acceso a los parques; separa servicios gratuitos y costos estimados.' : 'Compara las alternativas, tarifas y condiciones de tus vuelos y trenes.') + '</p></div>' +
+            '<h2>Traslados principales.</h2><p>' + (trip.groundConnections?.length ? 'Vuelos, transporte al hotel, shuttles y acceso a los parques; separa servicios gratuitos y costos estimados.' : 'Compara las alternativas, tarifas y condiciones de tus traslados.') + '</p></div>' +
             '<div class="mt-list">' + trip.majorTransport.map(item => card(trip, item, current)).join('') + '</div>' +
             groundConnections(trip) +
             '<p class="mt-footnote">Los importes de referencia no son reservas. Las tarifas futuras pendientes se muestran sin inventar precios.</p>' +
