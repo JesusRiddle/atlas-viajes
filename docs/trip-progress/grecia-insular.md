@@ -4,9 +4,9 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 
 **Viaje:** Grecia insular — Joyas del mar Egeo  
 **JSON:** `data/trips/grecia-insular.json`  
-**Rama / PR:** feat/grecia-clasica (alta conjunta de ambos viajes)  
-**Modalidad:** [ ] Planeación general  [ ] Itinerario detallado  
-**Última actualización:** 2026-12-01  
+**Rama / PR:** feat/grecia-insular-desarrollo  
+**Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
+**Última actualización:** 2026-12-02  
 **Etapa actual:** 02 · Temporadas (evaluación preliminar registrada)  
 **Siguiente acción autónoma:** Refinar por separado: cerrar contraste regional de temporadas y después fijar calendario, conexiones y noches.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para investigar temporadas. Año y fechas abiertos.
@@ -85,3 +85,7 @@ Doce tarjetas registradas con formato máximo / mínimo, normales HNMS 1955–20
 ## Hito de alta básica · 2026-12-01
 
 Alcance de publicación inicial solicitado: ficha visible, nombre, bandera, destinos candidatos, introducciones preliminares y doce tarjetas de temporada. El orden de routeCities es enumeración provisional, no secuencia logística certificada. Fechas, año, noches, mapa, fotografías, reservas, transportes, presupuesto y jornadas se dejan sin definir hasta el refinamiento independiente. No se declara cerrada ninguna etapa posterior a 01. La evaluación regional de etapa 02 y QA final del itinerario siguen pendientes. No hacer merge sin aprobación del propietario.
+
+## Reanudación independiente · 2026-12-02
+
+PR #30 confirmado integrado. Rama exclusiva creada desde main. Se conserva el alta existente; no se altera Grecia clásica. Etapa 02 sigue en curso: contrastar normales mensuales de Atenas, Naxos, Heraclión y Rodas, luz, precipitación y operación marítima. Antes de cerrar 03 comparar ambas direcciones del circuito, excursión combinada Delos/Míkonos, Paros opcional y contingencia Creta–Rodas vía Atenas. Sin reservas. Año 2027/2028 por comparar. No se certifican auditorías ni pruebas todavía.
