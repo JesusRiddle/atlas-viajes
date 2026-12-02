@@ -281,7 +281,8 @@
       "title": "Excursión a Delos y Míkonos",
       "base": "Naxos",
       "places": [
-        "delos-leones"
+        "delos-leones",
+        "mykonos-molinos"
       ],
       "am": "Embarcar en excursión combinada desde Chora; visita arqueológica de Delos: santuario de Apolo, Terraza de los Leones y mosaicos accesibles.",
       "pm": "Continuar a Míkonos: comer, recorrer Pequeña Venecia, molinos y Paraportiani, y regresar al puerto antiguo antes de la hora límite indicada por el operador (salida de referencia 17:00).",
@@ -431,7 +432,9 @@
       "date": "2027-09-13",
       "title": "Akrotiri y patrimonio de Thera",
       "base": "Santorini",
-      "places": [],
+      "places": [
+        "thera-museo-fresco"
+      ],
       "am": "Tomar el autobús a Akrotiri con margen para la horario orientativo; visitar las estructuras de la ciudad prehistórica bajo cubierta.",
       "pm": "Regresar a Fira antes del cierre del Museo de la Prehistoria de Thera; contemplar frescos y piezas de Akrotiri. Prever refrigerio si la comida debe esperar al cierre.",
       "night": "Cena tranquila y preparar equipaje para Creta.",
@@ -485,7 +488,9 @@
       "date": "2027-09-15",
       "title": "Puerto veneciano y casco histórico de La Canea",
       "base": "La Canea",
-      "places": [],
+      "places": [
+        "chania-puerto-veneciano"
+      ],
       "am": "Recorrer casco antiguo, barrio de Topanas, puerto veneciano y exterior de la mezquita de los Jenízaros.",
       "pm": "Comer en el centro. Si el museo está abierto y hay energía, visitar el Museo Arqueológico de La Canea en Halepa y regresar; de lo contrario, continuar por Splantzia y el mercado o plazas accesibles.",
       "night": "Paseo por el puerto y cena cretense cerca del hotel.",
@@ -517,7 +522,9 @@
       "date": "2027-09-16",
       "title": "Rétino (condicionado) y traslado a Heraclión",
       "base": "Heraclión",
-      "places": [],
+      "places": [
+        "rethymno-puerto-veneciano"
+      ],
       "am": "Salir de Arkadi hacia KTEL; detenerte en Rétino solo si custodia de equipaje y siguiente autobús están confirmados.",
       "pm": "Si hay custodia confirmada, recorrer el puerto veneciano y visitar Fortezza solo si queda margen; recuperar equipaje y tomar el autobús a Heraclión. Si viajas directo, registrarte en Kastro o dejar equipaje y pasear por el centro.",
       "night": "Cenar cerca de la plaza de los Leones y descansar; evitar añadir otra visita de pago.",
@@ -542,6 +549,9 @@
           "label": "Mapa: estación KTEL Rétino",
           "url": "https://www.google.com/maps/search/?api=1&query=KTEL%20bus%20station%20Rethymno%20Greece"
         }
+      ],
+      "optionalPlaces": [
+        "rethymno-puerto-veneciano"
       ]
     },
     {
@@ -3994,7 +4004,11 @@
     "naxos-chora-kastro": "El casco veneciano corona las casas blancas de Chora, mientras el paseo marítimo reúne pequeñas embarcaciones, comercios y terrazas frente al puerto.",
     "naxos-portara": "El monumental umbral de mármol de un templo inacabado del siglo VI a. C. se alza sobre la pequeña península de Palatia.",
     "delos-leones": "Las réplicas de los leones de mármol recuerdan la antigua ofrenda de Naxos al santuario de Apolo en la isla sagrada de Delos.",
-    "imerovigli-caldera": "Desde los miradores de Imerovigli se distinguen las islas volcánicas de la caldera, los acantilados de Santorini y el horizonte del mar Egeo."
+    "imerovigli-caldera": "Desde los miradores de Imerovigli se distinguen las islas volcánicas de la caldera, los acantilados de Santorini y el horizonte del mar Egeo.",
+    "mykonos-molinos": "Los molinos de Kato Mili recuerdan la tradición cerealista de la isla y dominan el litoral junto al barrio de Pequeña Venecia.",
+    "thera-museo-fresco": "El fresco de las recolectoras de azafrán, procedente de Akrotiri, conserva detalles de la vestimenta y las prácticas de la Edad del Bronce.",
+    "chania-puerto-veneciano": "Los antiguos astilleros, las fachadas del puerto y el faro evocan la historia marítima de La Canea durante los periodos veneciano y otomano.",
+    "rethymno-puerto-veneciano": "El pequeño puerto histórico conserva fachadas tradicionales alrededor de una dársena protegida, con vistas hacia el faro y las antiguas construcciones marítimas."
   },
   "practicalIndicators": [
     {
@@ -4071,9 +4085,10 @@
   "coverSlides": [
     "oia-insular",
     "naxos-chora-kastro",
-    "naxos-portara",
+    "mykonos-molinos",
     "delos-leones",
     "imerovigli-caldera",
+    "chania-puerto-veneciano",
     "acropolis"
   ]
 }
