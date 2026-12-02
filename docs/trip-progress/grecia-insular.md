@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 **Rama / PR:** feat/grecia-insular-desarrollo / [#32](https://github.com/JesusRiddle/atlas-viajes/pull/32)  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 07 · Movilidad y conexiones cerrada editorialmente; 08 implementada previamente
-**Siguiente acción autónoma:** Cerrar auditoría B de diseño y avanzar a 09 · Día por día; CI y pruebas visuales en auditoría prevista.
+**Etapa actual:** 08 · Dónde dormirás refinada editorialmente; auditoría B técnica pendiente.
+**Siguiente acción autónoma:** Verificar CI y navegador de auditoría B; no iniciar 09 hasta autorización del usuario.
 **Decisión que sí requiere al usuario (si existe):** Ninguna. Calendario candidato, sin compras ni reservas.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** Alta inicial; pruebas de CI y navegador pendientes.  
 **Pendientes externos no bloqueantes:** Año, fechas, conexiones insulares, excursiones, tarifas y horarios por verificar.  
-**Próxima ejecución autónoma:** Retomar este viaje individualmente desde etapa 02.
+**Próxima ejecución autónoma:** Verificar auditoría B técnica; etapa 09 no iniciada.
 
 ## Contrato de trabajo con el usuario
 
@@ -174,3 +174,7 @@ Se ejecutaron los componentes originales del repositorio en entorno JavaScript c
 ## Cierre editorial 07 · 2026-12-02
 
 Sincronización con main mediante PR #34 integrada. Se consultaron tarifas OASA, KTEL Santorini, Greek Ferry Travel, Greek Travel Pages, Naxos Island Tours, Aegean, Crete Immersion y Crete Island Guide, enlaces exactos incorporados en tarjetas. Hallazgo crítico: GTP publica salida directa SeaJets 15:45–17:25 para días pares 14 septiembre–20 octubre 2027, por tanto coincide con fecha objetivo; no confirma disponibilidad ni billete. Delos excursión 75 EUR publicada, miércoles compatible, entradas excluidas y escala breve Naoussa. Preferir ferry convencional Naxos–Santorini por diferencia de referencia 31.50 frente a 68.70 EUR. Provisión ilustrativa movilidad 30000 MXN + 704 EUR, sin Paros ni entradas, no cotización, no duplicar en etapa 11. Horarios y precios estructurados null salvo futura cotización verificable. Modelo real cero errores, 19 tarjetas y 29 alternativas renderizadas, componente corregido distingue trayecto simple. Datos de hoteles, gastos, noches, días y temporada intactos. Commit 531663b9df048e2734eaf20c1745a016490b9c83. Cierre de planificación editorial; cotizaciones exactas, enlaces restantes, navegador y CI se mantienen como verificaciones de auditoría, no bloquean la elaboración turística. No compras ni merge a main.
+
+## Refinamiento etapa 08 · 2026-12-02
+
+Se conservan seis establecimientos y siete estancias por conectividad sin automóvil. Comparación cualitativa de alternativas, no cotizaciones: Plaka Hotel y Central Athens; Adriani y Saint George; Leta y Thira; Kriti y Porto Veneziano; Atrion y Marin; Oktober Downtown y Best Western Plaza. Se incorporan enlaces verificados de Plaka, Oktober, Marin, Leta, transporte Attalos, traslado Grotta, ubicación Antonia y Arkadi. Fuentes: https://www.attaloshotel.com/transportation/ ; https://www.attaloshotel.com/ ; https://www.plakahotel.gr/plaka-hotel-athens-transportation/ ; https://grotta.gr/naxos-hotels.php ; https://www.naxos.gr/adriani-hotel/?lang=en ; https://www.hotelantonia.gr/location-fira-santorini ; https://www.leta-santorini.gr/hotel-leta?lang=en ; https://www.arkadi-hotel.gr/arkadi-hotel-location/ ; https://www.arkadi-hotel.gr/ ; https://www.kastro-hotel.gr/contact-us/ ; https://marinhotel.gr/marin/ ; https://www.angeladowntown.gr/ ; https://www.oktoberhotel.gr/ . Tasa climática de referencia de tres estrellas 5 EUR por noche para Attalos y Kastro; resto conserva provisión de 10 EUR hasta confirmar categoría y norma 2027; https://tax2.taxheaven.gr/circulars/49201/a-1202-2024 . Subtotal supuesto 2232.5 EUR, rango 1810–2655 EUR, sin duplicar partidas, ahorro de provisión 30 EUR. No disponibilidad ni tarifa objetivo comprobadas. Validación de datos releídos: {"nights":true,"hotels":true,"unique":true,"dates":true,"expenses":true,"sum":true,"links":true,"map":true}. Commit JSON fcec8b23cbc8b992d58be891ca0c0a4c766c15e7. No se ejecutó navegador ni CI en esta revisión; no certificar auditoría B definitiva. Etapa 09 intacta.
