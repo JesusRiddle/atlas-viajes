@@ -567,9 +567,9 @@
       "am": "07:00 desayuno y salida del alojamiento, dejando equipaje bajo custodia; 07:40 objetivo de llegada al acceso. 08:00–10:00 santuario de Apolo y vía sagrada, con pausas. 10:00–10:20 transición y controles; 10:20–12:20 Museo de Delfos, incluido el auriga.",
       "pm": "12:20–13:45 comida y recuperación de equipaje; objetivo de recogida 14:00 en traslado privado. Llegada a Kalambaka al final de la tarde o primera hora de la noche, según conducción y pausas.",
       "night": "Registro en Kosta Famissi Hotel, cena y descanso.",
-      "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel.\n• *Delfos → Kalambaka:* Meteora Trip con recogida después del museo; autobús vía Lamía solo con enlace compatible.",
+      "mobility": "• *Delfos:* Taxi corto o paseo según pendiente; equipaje en hotel.\n• *Delfos → Kalambaka:* Consultar primero el traslado compartido de Visit Meteora después del museo; mantener traslado privado Meteora Trip como respaldo presupuestado. Autobús vía Lamía solo con enlace compatible.",
       "spend": null,
-      "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.",
+      "note": "• *Martes:* Museo desde las 10:00 según referencia; verificar horario y entrada conjunta. Si hay lluvia, ajustar recorrido a zonas seguras; no sacrificar museo por autobús temprano.\n• *Ahorro:* Visit Meteora anuncia traslado compartido desde 65 EUR; confirmar plaza individual, recogida después de las 14:00 y equipaje. No acortar el museo para tomarlo.",
       "transportRefs": [
         "delphi-kalambaka"
       ],
@@ -812,7 +812,7 @@
     "model": "integrated",
     "useBudgetRange": true,
     "marginMXN": 6500,
-    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total."
+    "notes": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total. Alternativa compartida Delfos–Kalambaka desde 65 EUR: ahorro ilustrativo de 4,378.39 MXN frente al privado, condicionado a plaza y horario; seleccionar C si se confirma."
   },
   "sourceNote": "Calendario propuesto 14–30 mayo 2027. Horarios estacionales de referencia Air France: AF179 MEX–CDG 19:15–14:10 (+1), AF1032 CDG–ATH 18:45–23:00; AF1033 ATH–CDG 06:35–09:15 y AF178 CDG–MEX 13:10–16:55. No se ha cotizado la combinación en un billete ni reservado servicios. Los traslados privados de respaldo requieren cotización; Termópilas es complementaria. Fuentes y supuestos en bitácora.",
   "mapPoints": [
@@ -2484,6 +2484,40 @@
             }
           ],
           "notes": "Tarifa publicada 30.30 EUR Delfos–Kalambaka vía Lamía; servicio estacional, no asumir salida compatible el martes. Provisión presupuestaria: 30.3 EUR; referencia 2026, no tarifa confirmada para la fecha."
+        },
+        {
+          "id": "C",
+          "provider": "Visit Meteora",
+          "status": "planning",
+          "selectedFare": "reference",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Delfos",
+                  "to": "Kalambaka",
+                  "operator": "Visit Meteora",
+                  "service": "Traslado compartido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "reference",
+              "name": "Precio anunciado desde 65 € · no cotizado para 2027",
+              "price": {
+                "amount": 65,
+                "currency": "EUR"
+              },
+              "changes": "Confirmar horario y mínimo de participantes.",
+              "refunds": "El operador anuncia cancelación gratuita hasta 24 h; verificar condiciones de la tarifa."
+            }
+          ],
+          "notes": "Traslado compartido anunciado desde 65 EUR, unas 3 h, con recogida y entrega acordadas. Solicitar plaza individual el 25 de mayo después de las 14:00, equipaje y confirmación de salida; no asumir disponibilidad ni horario. Mantener A como respaldo hasta confirmación."
         }
       ],
       "links": [
@@ -2498,6 +2532,10 @@
         {
           "label": "KTEL · Delfos estival",
           "url": "https://ktel-trikala.gr/en/summer-itineraries/from-to-delphi-therina/"
+        },
+        {
+          "label": "Visit Meteora · traslado compartido",
+          "url": "https://visitmeteora.travel/tour/delphi-to-meteora-shared-transfer/"
         }
       ],
       "ticketGuide": "No contratar salida que impida museo; comprobar espera, equipaje y política de cancelación.",
@@ -3897,5 +3935,5 @@
     112000,
     152000
   ],
-  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total."
+  "budgetNote": "Escenario central $129,344.29 MXN para una persona, sin reservas. Vuelo provisionado $30,000. Escenario inferior $112,932.27: vuelo $24,000, alojamiento €1,355 y alternativa Atenas–Nauplia €75 solo con conexiones y equipaje garantizados. Escenario superior $151,244.46: vuelo $37,000, alojamiento €1,960, traslado directo Olimpia–Delfos €350, €40 si pierde gratuidad del 18 de mayo y $900 adicionales. Rango redondeado hacia fuera $112,000–$152,000. El rango se desplaza al elegir otra tarifa de transporte; no implica disponibilidad. El margen de $6,500 ya está incluido; no sumarlo otra vez. Las tasas climáticas ya están en los hoteles. Licabeto queda fuera del total. Alternativa compartida Delfos–Kalambaka desde 65 EUR: ahorro ilustrativo de 4,378.39 MXN frente al privado, condicionado a plaza y horario; seleccionar C si se confirma."
 }
