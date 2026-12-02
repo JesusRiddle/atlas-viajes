@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/grecia-clasica.md` al comenzar una *
 **Rama / PR:** feat/grecia-clasica-desarrollo  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-01  
-**Etapa actual:** 09 · Día por día auditado; CI de ajustes finales pendiente
-**Siguiente acción autónoma:** Comprobar CI del ajuste 76a7971 y certificar etapa 09 si aprueba; no iniciar 10.
+**Etapa actual:** 10 · Panorama desarrollado por autorización expresa; cierre documental de 09 pendiente
+**Siguiente acción autónoma:** Volver a certificar 09, luego auditar Panorama y su CI; no iniciar 11.
 **Decisión que sí requiere al usuario (si existe):** Ninguna para la auditoría; fechas candidatas, servicios sin contratar.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -236,3 +236,7 @@ Commit 5ef501cb581c37e304953326d47cb40f02508e17: 17 jornadas con mañana, tarde,
 ## Etapa 09 · Auditoría de ajustes finales · 2026-12-01
 
 CI 46783096527 (#1038) aprobado para 8de9b1125ca77eeb0c3037f5916bfb182f06bf46: sintaxis, JSON, alcance, editorial, funcional y Chromium Desktop/Mobile. Commit 76a79718e750e4f61f19df4cb56eea63a6b68092 añade 63 enlaces de búsqueda Maps en 17 jornadas, reutilizando ubicaciones de embarque y complementando accesos turísticos; confirmar paradas exactas y Place IDs con operador, no se afirma verificación física. Corrige redacción de servicios aún no contratados, separación de viñetas, transición de 15 min entre santuario y museo en Delfos y descripción de Termópilas. Comprobación estructural independiente: 17 fechas consecutivas, formato de tarjetas, enlaces HTTPS de Maps, gastos pendientes y hoteles conciliados, cero errores. Fotografías no existentes en catálogo se mantienen como pendiente de etapa 12; no se crean IDs huérfanos. La auditoría editorial de las jornadas está realizada para planeación; cierre certificado condicionado a CI del ajuste final. Sin compras, sin etapa 10 ni merge.
+
+## Etapa 10 · Panorama · 2026-12-01
+
+Usuario autoriza adelantar 10 mientras termina CI de 09, con regreso posterior a su certificación. CI 46783544114 (#1040) ya figura completado con éxito; no se marca aún 09 como cerrada por solicitud de revisión posterior. Commit f80f6cee68b2e7548b24b15dc6d9da93338b890c modifica exclusivamente intro, introShort, introHighlights, profile, solo, practicalIndicators y climate. Narrativa de 104 palabras y resumen de 38; todos los resaltados presentes, tres indicadores en orden style/language/entry y tres párrafos de clima. No se alteran itinerario, gastos, ruta, alojamientos ni reservas. Fuentes consultadas 2026-12-01: https://travel-europe.europa.eu/es/etias/about-etias/who-should-apply (solicitudes aún no disponibles), https://travel-europe.europa.eu/es/pub/ltr (calendario), https://travel-europe.europa.eu/en/ees/faq (EES plenamente operativo desde 10 abril 2026), https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/ (pasaporte y condiciones), https://www.eeas.europa.eu/mexico/viajar-y-estudiar_es (México), https://www.visitgreece.gr/en/before-you-travel/travel-tips (electricidad y moneda), https://www.timeanddate.com/sun/@261601?month=5 (referencia solar de mayo 2026). Las páginas de efemérides exactas de mayo 2027 no abrieron, por lo que las franjas solares son aproximaciones estacionales; contrastar extremos por destino en auditoría final de 10. Verificar compatibilidad eléctrica de la escala francesa y vigencia ETIAS antes de viajar. Falta revisar DOM específico del Panorama y CI del nuevo contenido. Presupuesto se mantiene parcial hasta 11; no iniciar 11 ni merge.
