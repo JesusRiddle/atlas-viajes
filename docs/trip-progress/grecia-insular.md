@@ -4,12 +4,12 @@ Copiar esta plantilla a `docs/trip-progress/grecia-insular.md` al comenzar una *
 
 **Viaje:** Grecia insular — Joyas del mar Egeo  
 **JSON:** `data/trips/grecia-insular.json`  
-**Rama / PR:** feat/grecia-insular-desarrollo  
+**Rama / PR:** feat/grecia-insular-desarrollo / [#32](https://github.com/JesusRiddle/atlas-viajes/pull/32)  
 **Modalidad:** [ ] Planeación general  [x] Itinerario detallado  
 **Última actualización:** 2026-12-02  
 **Etapa actual:** 03 · Arquitectura candidata; auditoría A pendiente  
-**Siguiente acción autónoma:** Verificar conexiones por fecha, ponderar normales por noches y cerrar auditoría A; después mapa y experiencias.
-**Decisión que sí requiere al usuario (si existe):** Ninguna para investigar temporadas. Año y fechas abiertos.
+**Siguiente acción autónoma:** Etapa 03: validar conexiones críticas y calendario comparativo, recalcular ponderación si cambia la ruta y ejecutar auditoría A.
+**Decisión que sí requiere al usuario (si existe):** Ninguna. Calendario candidato, sin compras ni reservas.
 
 ## Checklist numerado de ejecución · orden de dependencias
 
@@ -134,3 +134,7 @@ Calendario candidato 3–23 septiembre 2027 (21 días, 19 noches, 14 laborables 
 ## Cierre editorial de Temporadas · 2026-12-02
 
 Cotejo directo de tabla HNMS reproducida en https://mygreece.online/weather (filas enero–diciembre, normales 1955–2010) y estacionalidad https://discovercyclades.gr/en/best-time-to-visit. Ponderación por 19 noches: (3 Atenas + 8 Naxos como proxy Cícladas + 5 Heraclión como proxy Creta + 3 Rodas)/19, separada para máximas y mínimas; redondeo al entero final. Pares enero–diciembre: 14/9, 15/9, 16/10, 20/13, 23/16, 27/20, 29/22, 29/22, 26/20, 23/17, 19/14, 16/11. Proxies regionales explícitos; recalcular si cambia calendario. Validación ejecutada en memoria: parseo JSON, doce claves, estados válidos, formato máximo/mínimo y suma de noches correctos. Etapa 02 editorial verificada; suite Atlas V2 y CI aún pendientes, no confundir con certificación técnica ni auditoría A. Próxima acción: 03, validar conexiones y fechas; ejecutar QA de cierre de temporadas cuando runner disponible.
+
+## Auditoría retrospectiva 00–02 · 2026-12-02
+
+Alcance real comparado contra main: exclusivamente JSON y bitácora de grecia-insular; PR #32 declara Atlas scope: grecia-insular, registro existente en modules.js. No se modifican otros viajes, pruebas ni componentes. Cotejo directo de las 48 parejas regionales con https://mygreece.online/weather (tabla y período), ponderación por noches vigente. Mejoras: julio y agosto ambos desaconsejados por calor/meltemi/afluencia; precios relativos y cierres estatales explícitos, coma decimal española, narrativa de Paros sin instrucción logística. Fuentes adicionales consultadas: https://cyclades.culture.gov.gr/en/hours-prices/ (cierres 1 enero, 25 marzo, Pascua ortodoxa, 1 mayo, 25–26 diciembre), https://www.lonelyplanet.com/articles/tips-greece-island-hopping (demanda/precios), https://www.timeanddate.com/astronomy/greece (luz regional aproximada). Validación ejecutada en memoria: 12 claves, formato térmico, resaltados literales, 21 fechas consecutivas, 19 noches distribuidas por jornadas, 14 laborables descontando 16 septiembre, alcance y viajero individual: conformes. Commit de datos d45c9bc81f913e10fb693e7e5f14bd11807f2171. CI del SHA previo sin runs recuperados; no se certifica suite V2 ni revisión visual. Lectura íntegra de guías largas aún no acreditada. Auditoría editorial retrospectiva distinta de auditoría A, que requiere cerrar 03. No avanzar a 04 en este hito.
