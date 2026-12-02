@@ -220,6 +220,13 @@ async function fixture(page,viewport){
   return [...root.querySelectorAll('.map-city-select')].map(node=>({label:node.querySelector('.map-city-stay').textContent.trim(),bed:!!node.querySelector('.map-city-bed')}));
  });
  assert.deepEqual(mapLabels,[{label:'6 noches',bed:true},{label:'1 noche',bed:true},{label:'Excursión · opcional',bed:false}],'Mapa: acumular noches y no mostrar cama en excursiones');
+ // Undated flights must not mix outbound and return on the same day.
+ const pendingRoutes=await page.evaluate(()=>{
+  const trip={id:'pending-flight-regression',days:[],majorTransport:[{id:'flight-international',type:'flight',title:'Vuelos de prueba',selectedOption:'A',options:[{id:'A',provider:'Operador',selectedFare:'pending',fares:[{id:'pending',name:'Pendiente',price:null}],journeys:[{direction:'outbound',days:[1,2],segments:[{from:'AAA',to:'BBB',departure:null,arrival:null}]},{direction:'return',days:[5],segments:[{from:'BBB',to:'AAA',departure:null,arrival:null}]}]}]}]};
+  return [1,2,5].map(n=>{const root=document.createElement('div');root.innerHTML=window.AtlasDayTransport.render(trip,{n,date:'2027-05-0'+n,transportRefs:['flight-international']});return [...root.querySelectorAll('.flight-leg')].map(x=>x.getAttribute('aria-label'));});
+ });
+ assert.deepEqual(pendingRoutes,[['AAA → BBB'],['AAA → BBB'],['BBB → AAA']],'Vuelos pendientes: cada jornada muestra su sentido');
+
 
  await page.locator('.subnav a[href="#viaje/'+full.id+'/temporadas"]').click();
  await page.waitForURL('**#viaje/'+full.id+'/temporadas');
