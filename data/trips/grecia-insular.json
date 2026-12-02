@@ -749,7 +749,8 @@
   "budgetPreliminary": {
     "model": "integrated",
     "useBudgetRange": true,
-    "marginMXN": 20437.100000000006
+    "marginMXN": 26379.1,
+    "notes": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,563 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,838 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027."
   },
   "sourceNote": "Viaje propuesto del 3 al 23 de septiembre de 2027: 21 días, 19 noches y 14 días laborales estimados, descontando el 16 de septiembre. Depende de vuelos que lleguen a Atenas el 4 y a México el 23, y de las conexiones insulares. Paros es opcional. No hay reservas ni tarifas confirmadas.",
   "mapPoints": [
@@ -3238,7 +3239,7 @@
     },
     {
       "id": "estimate-flight-international",
-      "category": "transport",
+      "category": "flight",
       "concept": "Vuelos internacionales · México ↔ Atenas",
       "cost": {
         "amount": 30000,
@@ -3249,7 +3250,7 @@
     },
     {
       "id": "estimate-ath-arrival",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Aeropuerto de Atenas → centro",
       "date": "2027-09-04",
       "cost": {
@@ -3261,7 +3262,7 @@
     },
     {
       "id": "estimate-ath-port",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Atenas centro → puerto del Pireo",
       "date": "2027-09-06",
       "cost": {
@@ -3273,7 +3274,7 @@
     },
     {
       "id": "estimate-piraeus-naxos",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Pireo → Naxos",
       "date": "2027-09-06",
       "cost": {
@@ -3285,7 +3286,7 @@
     },
     {
       "id": "estimate-delos-mykonos",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Naxos → Delos → Míkonos → Naxos",
       "date": "2027-09-08",
       "cost": {
@@ -3297,7 +3298,7 @@
     },
     {
       "id": "estimate-naxos-santorini",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Naxos → Santorini",
       "date": "2027-09-11",
       "cost": {
@@ -3309,7 +3310,7 @@
     },
     {
       "id": "estimate-athinios-fira",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Puerto de Athinios → Fira",
       "date": "2027-09-11",
       "cost": {
@@ -3321,7 +3322,7 @@
     },
     {
       "id": "estimate-fira-athinios",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Fira → puerto de Athinios",
       "date": "2027-09-14",
       "cost": {
@@ -3333,7 +3334,7 @@
     },
     {
       "id": "estimate-santorini-heraklion",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Santorini → Heraclión",
       "date": "2027-09-14",
       "cost": {
@@ -3345,7 +3346,7 @@
     },
     {
       "id": "estimate-heraklion-chania",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Heraclión → La Canea",
       "date": "2027-09-14",
       "cost": {
@@ -3357,7 +3358,7 @@
     },
     {
       "id": "estimate-chania-heraklion",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "La Canea → Heraclión · vía Rétino",
       "date": "2027-09-16",
       "cost": {
@@ -3369,7 +3370,7 @@
     },
     {
       "id": "estimate-her-center-airport",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Heraclión centro → aeropuerto HER",
       "date": "2027-09-18",
       "cost": {
@@ -3381,7 +3382,7 @@
     },
     {
       "id": "estimate-heraklion-rhodes",
-      "category": "transport",
+      "category": "flight",
       "concept": "Heraclión → Rodas",
       "date": "2027-09-18",
       "cost": {
@@ -3393,7 +3394,7 @@
     },
     {
       "id": "estimate-rho-airport-center",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Aeropuerto RHO → ciudad de Rodas",
       "date": "2027-09-18",
       "cost": {
@@ -3405,7 +3406,7 @@
     },
     {
       "id": "estimate-rhodes-lindos",
-      "category": "transport",
+      "category": "intercity_transport",
       "concept": "Rodas ↔ Lindos",
       "date": "2027-09-20",
       "cost": {
@@ -3417,7 +3418,7 @@
     },
     {
       "id": "estimate-rho-center-airport",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Rodas centro → aeropuerto RHO",
       "date": "2027-09-21",
       "cost": {
@@ -3429,7 +3430,7 @@
     },
     {
       "id": "estimate-rhodes-athens",
-      "category": "transport",
+      "category": "flight",
       "concept": "Rodas → Atenas",
       "date": "2027-09-21",
       "cost": {
@@ -3441,15 +3442,18 @@
     },
     {
       "id": "estimate-ath-return-center",
-      "category": "transport",
-      "concept": "Aeropuerto ATH → Atenas centro",
-      "date": "2027-09-21",
+      "category": "local_transport",
+      "concept": "Metro de aeropuerto de Atenas · ida y vuelta (21 y 23 septiembre)",
       "cost": {
         "amount": 16,
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Metro redondo 21–23, 30 días de vigencia; contabilizado una vez."
+      "notes": "Metro redondo 21–23, 30 días de vigencia; contabilizado una vez.",
+      "dates": [
+        "2027-09-21",
+        "2027-09-23"
+      ]
     },
     {
       "id": "food-1",
@@ -3705,7 +3709,7 @@
     },
     {
       "id": "entry-acropolis",
-      "category": "activities",
+      "category": "admission",
       "concept": "Acrópolis de Atenas",
       "date": "2027-09-05",
       "cost": {
@@ -3717,7 +3721,7 @@
     },
     {
       "id": "entry-acropolis-museum",
-      "category": "activities",
+      "category": "admission",
       "concept": "Museo de la Acrópolis",
       "date": "2027-09-05",
       "cost": {
@@ -3729,7 +3733,7 @@
     },
     {
       "id": "entry-delos",
-      "category": "activities",
+      "category": "admission",
       "concept": "Recinto arqueológico de Delos",
       "date": "2027-09-08",
       "cost": {
@@ -3741,7 +3745,7 @@
     },
     {
       "id": "entry-akrotiri",
-      "category": "activities",
+      "category": "admission",
       "concept": "Akrotiri",
       "date": "2027-09-13",
       "cost": {
@@ -3753,7 +3757,7 @@
     },
     {
       "id": "entry-thera-museum",
-      "category": "activities",
+      "category": "admission",
       "concept": "Museo de la Prehistoria de Thera",
       "date": "2027-09-13",
       "cost": {
@@ -3765,7 +3769,7 @@
     },
     {
       "id": "entry-knossos",
-      "category": "activities",
+      "category": "admission",
       "concept": "Cnosos",
       "date": "2027-09-17",
       "cost": {
@@ -3777,7 +3781,7 @@
     },
     {
       "id": "entry-heraklion-museum",
-      "category": "activities",
+      "category": "admission",
       "concept": "Museo Arqueológico de Heraclión",
       "date": "2027-09-17",
       "cost": {
@@ -3789,7 +3793,7 @@
     },
     {
       "id": "entry-rhodes-palace",
-      "category": "activities",
+      "category": "admission",
       "concept": "Palacio del Gran Maestre",
       "date": "2027-09-19",
       "cost": {
@@ -3801,7 +3805,7 @@
     },
     {
       "id": "entry-lindos",
-      "category": "activities",
+      "category": "admission",
       "concept": "Acrópolis de Lindos",
       "date": "2027-09-20",
       "cost": {
@@ -3813,7 +3817,7 @@
     },
     {
       "id": "entry-athens-final-visit",
-      "category": "activities",
+      "category": "admission",
       "concept": "Ágora Antigua o Museo Arqueológico Nacional",
       "date": "2027-09-22",
       "cost": {
@@ -3825,7 +3829,7 @@
     },
     {
       "id": "local-7",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Autobuses a pueblos de Naxos",
       "date": "2027-09-09",
       "cost": {
@@ -3837,7 +3841,7 @@
     },
     {
       "id": "local-10",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Autobuses Oia e Imerovigli",
       "date": "2027-09-12",
       "cost": {
@@ -3849,7 +3853,7 @@
     },
     {
       "id": "local-11",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Autobús Akrotiri ida y vuelta",
       "date": "2027-09-13",
       "cost": {
@@ -3861,7 +3865,7 @@
     },
     {
       "id": "local-13",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Autobús urbano Halepa si se visita",
       "date": "2027-09-15",
       "cost": {
@@ -3873,7 +3877,7 @@
     },
     {
       "id": "local-15",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Autobús Cnosos ida y vuelta",
       "date": "2027-09-17",
       "cost": {
@@ -3885,7 +3889,7 @@
     },
     {
       "id": "local-20",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana de Atenas",
       "date": "2027-09-22",
       "cost": {
@@ -3897,18 +3901,22 @@
     },
     {
       "id": "local-mex",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Traslados al aeropuerto en Ciudad de México",
       "cost": {
         "amount": 600,
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Estimación ida y regreso; ajustar según transporte elegido."
+      "notes": "Estimación ida y regreso; ajustar según transporte elegido.",
+      "dates": [
+        "2027-09-03",
+        "2027-09-23"
+      ]
     },
     {
       "id": "transport-buffer",
-      "category": "transport",
+      "category": "local_transport",
       "concept": "Margen para taxis y conexiones",
       "cost": {
         "amount": 65,
@@ -3926,11 +3934,11 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Referencia IATI para 21 días 2.435,99 MXN; estimación, revisar cobertura y exclusiones."
+      "notes": "Estimación para una persona, 21 días; referencia pública IATI consultada el 2 de diciembre de 2026: $2,435.99 MXN. Confirmar cobertura, edad, exclusiones y condiciones de cancelación."
     },
     {
       "id": "contingency",
-      "category": "other",
+      "category": "contingency",
       "concept": "Imprevistos generales",
       "cost": {
         "amount": 4000,
@@ -3949,7 +3957,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Estimación de ferris y transporte local; fuera del escenario principal.",
+      "notes": "Estimación de ferris y transporte local; excluida del escenario principal. La alimentación del día ya está contemplada.",
       "optional": true
     },
     {
@@ -3961,7 +3969,7 @@
         "currency": "EUR"
       },
       "status": "estimated",
-      "notes": "Bolsa adicional para visitas secundarias en Naxos, La Canea, Rétino o Rodas; no incluida.",
+      "notes": "Estimación adicional para museos secundarios y Fortezza; no incluye transporte ya presupuestado. Fuera del escenario principal.",
       "optional": true
     }
   ],
@@ -3999,9 +4007,51 @@
     }
   ],
   "climate": "Del 3 al 23 de septiembre, la referencia ponderada es 27 °C / 20 °C (máxima media diurna / mínima media nocturna). Atenas 28 °C / 20 °C, Cícladas 25 °C / 20 °C (Naxos), Creta 27 °C / 20 °C (Heraclión) y Rodas 28 °C / 21 °C, según normales HNMS 1955–2010. Puede haber calor, especialmente en Atenas y Rodas, y viento meltemi que altere los ferris en las Cícladas. Son medias históricas mensuales, no pronósticos.\n\n*Qué llevar:* Ropa transpirable, capa ligera cortaviento para ferris, impermeable plegable, gorra, protección solar, botella de agua y calzado estable para adoquines y recintos arqueológicos. Elegir prendas combinables para el equipaje de mano.\n\n*Horas de luz:* Amanecer entre 06:50 y 07:10 y puesta de sol entre 19:05 y 19:50 (hora local, UTC+3). En Naxos y Fira, el sol se pone alrededor de las 19:30–19:40; en Creta, 19:25–19:35; en Rodas, 19:05–19:10. En Atenas, hacia las 19:50 al inicio y 19:20–19:25 al regreso. Aprovecha las mañanas para recintos expuestos y las tardes para miradores. Cálculos astronómicos aproximados, redondeados a cinco minutos.",
-  "budgetNote": "Estimación para una persona, sin compras: escenario económico $105,000 MXN, central $120,563 MXN y holgado $141,000 MXN. Incluye vuelos, 19 noches, movilidad, comidas, entradas principales, seguro e imprevistos. Paros y museos secundarios son opcionales. Tarifas de referencia consultadas el 2 de diciembre de 2026; no son cotizaciones para septiembre de 2027. Los rangos contemplan variaciones de vuelos, hoteles y consumo; no se suman al total. Cada transporte sin cotización se representa por una sola partida estimada; al obtener precio real, sustituirla y conservar el vínculo. El vuelo internacional se contabiliza una vez.",
+  "budgetNote": "Escenarios para una persona (MXN), sin reservas: económico $99,655, recomendado $120,563 y holgado $146,942. Vuelos: $28,844 / $35,767 / $42,475; Alojamientos: $38,658 / $47,682 / $56,705; Ferris, excursión y autobuses interurbanos: $7,048 / $7,988 / $10,038; Movilidad urbana, aeropuertos y taxis: $3,547 / $3,838 / $5,812; Alimentación: $12,500 / $14,517 / $17,500; Entradas principales: $4,058 / $4,272 / $4,912; Seguro: $2,000 / $2,500 / $3,500; Imprevistos: $3,000 / $4,000 / $6,000. Los tres importes de cada categoría corresponden a económico / recomendado / holgado. El escenario económico depende de vuelos más baratos, hoteles dentro de su límite inferior y un ferry convencional compatible; no elimina visitas principales ni el seguro. El holgado cubre hoteles más caros, vuelos con escala, taxis y mayor consumo. Paros y museos secundarios no están incluidos. Son estimaciones al tipo de cambio de referencia, no cotizaciones para septiembre de 2027.",
   "budgetRange": [
-    105000,
-    141000
+    99655,
+    146942
+  ],
+  "costs": [
+    [
+      "Vuelos",
+      28844,
+      42475
+    ],
+    [
+      "Alojamientos",
+      38658,
+      56705
+    ],
+    [
+      "Ferris, excursión y autobuses interurbanos",
+      7048,
+      10038
+    ],
+    [
+      "Movilidad urbana, aeropuertos y taxis",
+      3547,
+      5812
+    ],
+    [
+      "Alimentación",
+      12500,
+      17500
+    ],
+    [
+      "Entradas principales",
+      4058,
+      4912
+    ],
+    [
+      "Seguro",
+      2000,
+      3500
+    ],
+    [
+      "Imprevistos",
+      3000,
+      6000
+    ]
   ]
 }
