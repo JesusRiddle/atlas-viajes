@@ -131,7 +131,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "flight-international"
+      ]
     },
     {
       "n": 2,
@@ -146,7 +149,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "flight-international",
+        "ath-arrival"
+      ]
     },
     {
       "n": 3,
@@ -176,7 +183,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "ath-port",
+        "piraeus-naxos"
+      ]
     },
     {
       "n": 5,
@@ -207,7 +218,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Excursión combinada sujeta a calendario y viento. Si se prevé mal tiempo, reordenar visitas o buscar otro operador; el viernes 10 no garantiza salida.\nNo te pierdas en Delos la Terraza de los Leones (réplicas al aire libre), el santuario de Apolo y los mosaicos accesibles. En Míkonos prioriza molinos, Pequeña Venecia y Paraportiani. Museo de Delos solo si tiempo y acceso lo permiten."
+      "note": "Excursión combinada sujeta a calendario y viento. Si se prevé mal tiempo, reordenar visitas o buscar otro operador; el viernes 10 no garantiza salida.\nNo te pierdas en Delos la Terraza de los Leones (réplicas al aire libre), el santuario de Apolo y los mosaicos accesibles. En Míkonos prioriza molinos, Pequeña Venecia y Paraportiani. Museo de Delos solo si tiempo y acceso lo permiten.",
+      "transportRefs": [
+        "delos-mykonos"
+      ]
     },
     {
       "n": 7,
@@ -252,7 +266,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "naxos-santorini"
+      ]
     },
     {
       "n": 10,
@@ -298,7 +315,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Jornada exclusiva de traslado. Confirmar ferry y autobús con margen; si se pierde la conexión, traslado privado cotizado o pernocta excepcional en Heraclión."
+      "note": "Jornada exclusiva de traslado. Confirmar ferry y autobús con margen; si se pierde la conexión, traslado privado cotizado o pernocta excepcional en Heraclión.",
+      "transportRefs": [
+        "santorini-heraklion",
+        "heraklion-chania"
+      ]
     },
     {
       "n": 13,
@@ -329,7 +350,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo.\nNo te pierdas las murallas de la Fortezza y el puerto veneciano; interior de la fortaleza sujeto a custodia, tiempo y horario."
+      "note": "Visitar Rétino de paso solo con custodia de equipaje confirmada; alternativa traslado directo.\nNo te pierdas las murallas de la Fortezza y el puerto veneciano; interior de la fortaleza sujeto a custodia, tiempo y horario.",
+      "transportRefs": [
+        "chania-rethymno",
+        "rethymno-heraklion"
+      ]
     },
     {
       "n": 15,
@@ -359,7 +384,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Preferir vuelo directo HER–RHO si opera; alternativa vía ATH en un solo billete. Jornada completa reservada para traslado."
+      "note": "Preferir vuelo directo HER–RHO si opera; alternativa vía ATH en un solo billete. Jornada completa reservada para traslado.",
+      "transportRefs": [
+        "heraklion-rhodes"
+      ]
     },
     {
       "n": 17,
@@ -389,7 +417,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "No te pierdas el templo de Atenea Lindia; la subida tiene escalones, pendientes y poca sombra. Evitar horas de calor; si resulta excesiva, limitarse al pueblo y miradores."
+      "note": "No te pierdas el templo de Atenea Lindia; la subida tiene escalones, pendientes y poca sombra. Evitar horas de calor; si resulta excesiva, limitarse al pueblo y miradores.",
+      "transportRefs": [
+        "rhodes-lindos"
+      ]
     },
     {
       "n": 19,
@@ -404,7 +435,10 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": null
+      "note": null,
+      "transportRefs": [
+        "rhodes-athens"
+      ]
     },
     {
       "n": 20,
@@ -432,7 +466,11 @@
       "night": null,
       "mobility": null,
       "spend": null,
-      "note": "Llegada a México el mismo día condicionada al itinerario aéreo finalmente elegido."
+      "note": "Llegada a México el mismo día condicionada al itinerario aéreo finalmente elegido.",
+      "transportRefs": [
+        "ath-departure",
+        "flight-international"
+      ]
     }
   ],
   "budgetPreliminary": true,
@@ -876,5 +914,1282 @@
         }
       ]
     ]
+  ],
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos internacionales · México ↔ Atenas",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Air France",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "CDG",
+                  "operator": "Air France",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "ATH",
+                  "operator": "Air France / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "CDG",
+                  "operator": "Air France / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "CDG",
+                  "to": "MEX",
+                  "operator": "Air France",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                21
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas."
+        },
+        {
+          "id": "B",
+          "provider": "Lufthansa",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "FRA",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "ATH",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "FRA",
+                  "operator": "Lufthansa / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "FRA",
+                  "to": "MEX",
+                  "operator": "Lufthansa",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ],
+              "days": [
+                21
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Candidato con escala europea; buscar llegada 4 septiembre y regreso efectivo a México 23 septiembre. No hay cotización ni itinerario completo confirmado para estas fechas."
+        }
+      ],
+      "links": [
+        {
+          "label": "Air France México",
+          "url": "https://wwws.airfrance.com.mx/"
+        },
+        {
+          "label": "Lufthansa México",
+          "url": "https://www.lufthansa.com/mx/es/homepage"
+        },
+        {
+          "label": "Equipaje Air France",
+          "url": "https://wwws.airfrance.com.mx/information/bagages/bagage-cabine-soute"
+        }
+      ],
+      "ticketGuide": "Ida y vuelta en una reserva protegida, evitar cambios de aeropuerto; comprobar equipaje incluido y operador efectivo de cada tramo. Air France Economy permite 0–1 maleta de mano según tarifa, más artículo personal, máximo combinado 12 kg (referencia vigente 2026); Basic puede excluir maleta."
+    },
+    {
+      "id": "ath-arrival",
+      "type": "bus",
+      "title": "Aeropuerto de Atenas → centro",
+      "day": 2,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Syntagma",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Servicio de referencia 24 h; prever 60–90 min según tráfico."
+        },
+        {
+          "id": "B",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "ATH",
+                  "to": "Syntagma",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa durante horario operativo, confirmar última salida."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Aeropuerto de Atenas",
+          "url": "https://www.aia.gr/en/traveller/transportation-airport"
+        }
+      ],
+      "ticketGuide": "Billete específico de aeropuerto, validar según modalidad. Taxi autorizado como respaldo si llegada tardía o cansancio; cotizar según zona.",
+      "boardingLocations": [
+        {
+          "name": "Athens International Airport arrivals",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%20arrivals%2C%20Greece"
+        },
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "ath-port",
+      "type": "train",
+      "title": "Atenas centro → puerto del Pireo",
+      "day": 4,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Atenas centro",
+                  "to": "Pireo",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Confirmar estación de acceso y puerta de embarque; el puerto es extenso."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        },
+        {
+          "label": "Puerto del Pireo",
+          "url": "https://www.olp.gr/en/"
+        }
+      ],
+      "ticketGuide": "Llegar al puerto con margen recomendado de 60 min antes del ferry o el exigido por operador; comprobar puerta, no solo estación.",
+      "boardingLocations": [
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Port of Piraeus",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "piraeus-naxos",
+      "type": "ferry",
+      "title": "Pireo → Naxos",
+      "day": 4,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Pireo",
+                  "to": "Naxos (Chora)",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2026–2027: aproximadamente 5–8 h; cubierta y mayor espacio según buque. Confirmar salida del 6 septiembre; no asumir que horario hasta el 5 aplica al 6."
+        },
+        {
+          "id": "B",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Pireo",
+                  "to": "Naxos (Chora)",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2026–2027: desde 3 h 25 min; sensibilidad al oleaje y embarcación variable."
+        }
+      ],
+      "links": [
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Horarios de referencia",
+          "url": "https://www.gtp.gr/ferries/piraeusport/naxosport"
+        }
+      ],
+      "ticketGuide": "Comparar clase, asiento, equipaje, cancelación y hora de llegada. Preferir convencional si viento y horario lo aconsejan; no hay garantía de navegación.",
+      "boardingLocations": [
+        {
+          "name": "Port of Piraeus",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Port%20of%20Piraeus%2C%20Greece"
+        },
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "delos-mykonos",
+      "type": "ferry",
+      "title": "Naxos → Delos → Míkonos → Naxos",
+      "day": 6,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Alexander Boat",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Naxos",
+                  "to": "Delos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Delos",
+                  "to": "Míkonos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Míkonos",
+                  "to": "Naxos",
+                  "operator": "Alexander Boat",
+                  "service": "Excursión",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Día completo, patrón estacional de miércoles, unas 3 h en Delos; no confirmar salida 8 septiembre 2027. Comprobar idioma y si incluye entrada."
+        }
+      ],
+      "links": [
+        {
+          "label": "Alexander Boat",
+          "url": "https://alexander-boat.gr/en/timetable-naxos-delos-mykonos.html"
+        },
+        {
+          "label": "Cycladic Cruises",
+          "url": "https://www.cycladicruises.gr/en/routes-delos-mykonos"
+        }
+      ],
+      "ticketGuide": "Contratar excursión completa, no tres billetes independientes. Confirmar cancelación meteorológica, puerto y regreso; viernes 10 no garantiza repetición.",
+      "boardingLocations": [
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        },
+        {
+          "name": "Delos harbour",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Delos%20harbour%2C%20Greece"
+        },
+        {
+          "name": "Mykonos Old Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mykonos%20Old%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "naxos-santorini",
+      "type": "ferry",
+      "title": "Naxos → Santorini",
+      "day": 9,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Naxos (Chora)",
+                  "to": "Santorini (Athinios)",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia estacional publicada 2027; aproximadamente 1–2 h según servicio."
+        },
+        {
+          "id": "B",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Naxos (Chora)",
+                  "to": "Santorini (Athinios)",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa sujeta a calendario; aproximadamente 2–3 h o más según escalas."
+        }
+      ],
+      "links": [
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "Horarios de referencia",
+          "url": "https://www.gtp.gr/ferries/naxosport/santoriniport"
+        }
+      ],
+      "ticketGuide": "Confirmar 11 septiembre y traslado desde Athinios hasta alojamiento; no confundir puerto con Fira.",
+      "boardingLocations": [
+        {
+          "name": "Naxos Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Naxos%20Port%2C%20Greece"
+        },
+        {
+          "name": "Athinios Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "santorini-heraklion",
+      "type": "ferry",
+      "title": "Santorini → Heraclión",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SeaJets",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Santorini (Athinios)",
+                  "to": "Heraclión puerto",
+                  "operator": "SeaJets",
+                  "service": "Ferry rápido",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia de temporada 2027: 15:45–17:25 en determinadas fechas; no confirmado para 14 septiembre. Buscar llegada que permita autobús posterior."
+        },
+        {
+          "id": "B",
+          "provider": "Blue Star Ferries",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Santorini (Athinios)",
+                  "to": "Heraclión puerto",
+                  "operator": "Blue Star Ferries",
+                  "service": "Ferry convencional",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa solo si opera el día objetivo; no presumir servicio diario ni llegada conveniente."
+        }
+      ],
+      "links": [
+        {
+          "label": "SeaJets",
+          "url": "https://www.seajets.com/"
+        },
+        {
+          "label": "Blue Star Ferries",
+          "url": "https://www.bluestarferries.com/en-gb"
+        },
+        {
+          "label": "Corredor de referencia",
+          "url": "https://www.ferries.gr/en/ferry-companies/seajets/route/heraklion-cyclades/"
+        }
+      ],
+      "ticketGuide": "No comprar sin coordinar autobús a La Canea. Prever retrasos, cancelaciones y noche alternativa si es necesario.",
+      "boardingLocations": [
+        {
+          "name": "Athinios Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athinios%20Port%2C%20Greece"
+        },
+        {
+          "name": "Heraklion Port",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20Port%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "heraklion-chania",
+      "type": "bus",
+      "title": "Heraclión → La Canea",
+      "day": 12,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Heraclión estación A",
+                  "to": "La Canea estación KTEL",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia 2–3 h; KTEL publica salidas hasta 20:30 en FAQ y referencia septiembre 2026 hasta 21:30 en horario estacional; confirmar 2027. No es conexión protegida."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Heraclión",
+          "url": "https://www.ktelherlas.gr/en/"
+        },
+        {
+          "label": "KTEL La Canea–Rétino",
+          "url": "https://www.e-ktel.com/en/"
+        }
+      ],
+      "ticketGuide": "Billete separado del ferry; reservar margen de desembarque y acceso a estación. Si se pierde última salida: traslado privado previamente cotizado o noche excepcional en Heraclión.",
+      "boardingLocations": [
+        {
+          "name": "Heraklion KTEL Bus Station A",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
+        },
+        {
+          "name": "Chania KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "chania-rethymno",
+      "type": "bus",
+      "title": "La Canea → Rétino",
+      "day": 14,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "La Canea estación KTEL",
+                  "to": "Rétino estación KTEL",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Aproximadamente 1–1.5 h. Parada cultural solo con custodia de equipaje y horario confirmados."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL La Canea–Rétino",
+          "url": "https://www.e-ktel.com/en/"
+        },
+        {
+          "label": "KTEL Heraclión",
+          "url": "https://www.ktelherlas.gr/en/"
+        }
+      ],
+      "ticketGuide": "Confirmar salida y depósito de equipaje antes de contratar. Si no hay custodia, elegir autobús directo a Heraclión y omitir parada.",
+      "boardingLocations": [
+        {
+          "name": "Chania KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chania%20KTEL%20Bus%20Station%2C%20Greece"
+        },
+        {
+          "name": "Rethymno KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rethymno%20KTEL%20Bus%20Station%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "rethymno-heraklion",
+      "type": "bus",
+      "title": "Rétino → Heraclión",
+      "day": 14,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rétino estación KTEL",
+                  "to": "Heraclión estación A",
+                  "operator": "KTEL",
+                  "service": "Autobús interurbano",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Aproximadamente 1–1.5 h; prever margen tras recuperar equipaje."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL La Canea–Rétino",
+          "url": "https://www.e-ktel.com/en/"
+        },
+        {
+          "label": "KTEL Heraclión",
+          "url": "https://www.ktelherlas.gr/en/"
+        }
+      ],
+      "ticketGuide": "Billete independiente; si se omite Rétino, sustituir ambos boletos del día por uno directo La Canea–Heraclión.",
+      "boardingLocations": [
+        {
+          "name": "Rethymno KTEL Bus Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rethymno%20KTEL%20Bus%20Station%2C%20Greece"
+        },
+        {
+          "name": "Heraklion KTEL Bus Station A",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heraklion%20KTEL%20Bus%20Station%20A%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "heraklion-rhodes",
+      "type": "flight",
+      "title": "Heraclión → Rodas",
+      "day": 16,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "SKY express / Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "RHO",
+                  "operator": "SKY express / Aegean",
+                  "service": "Directo sujeto a operación",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Ruta directa documentada, unos 55–65 min; no confirmado para sábado 18 septiembre 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "ATH",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "ATH",
+                  "to": "RHO",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa con escala en un billete protegido; estimar 4–7 h, no horario confirmado."
+        },
+        {
+          "id": "C",
+          "provider": "SKY express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "HER",
+                  "to": "ATH",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "ATH",
+                  "to": "RHO",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa vía Atenas si existe combinación comercializada en una reserva; comprobar disponibilidad."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aegean",
+          "url": "https://en.aegeanair.com/"
+        },
+        {
+          "label": "SKY express",
+          "url": "https://www.skyexpress.gr/en"
+        },
+        {
+          "label": "Referencia ruta directa",
+          "url": "https://www.flightsfrom.com/HER-RHO"
+        }
+      ],
+      "ticketGuide": "Comprobar existencia del directo y operador real; elegir escala protegida si no opera. Ferry de larga duración solo como último recurso y exige revisar fechas. Confirmar franquicia de cabina y aeronave."
+    },
+    {
+      "id": "rhodes-lindos",
+      "type": "bus",
+      "title": "Rodas ↔ Lindos",
+      "day": 18,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "KTEL Rodas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Rodas estación KTEL",
+                  "to": "Lindos parada",
+                  "operator": "KTEL Rodas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Lindos parada",
+                  "to": "Rodas estación KTEL",
+                  "operator": "KTEL Rodas",
+                  "service": "Autobús",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Excursión terrestre, prever 1–2 h por sentido según servicio y recorrido."
+        }
+      ],
+      "links": [
+        {
+          "label": "KTEL Rodas",
+          "url": "https://www.ktelrodou.gr/en/"
+        }
+      ],
+      "ticketGuide": "Confirmar horario de regreso y distancia desde parada hasta acrópolis; billetes ida y vuelta por separado si corresponde.",
+      "boardingLocations": [
+        {
+          "name": "KTEL Rhodes bus station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=KTEL%20Rhodes%20bus%20station%2C%20Greece"
+        },
+        {
+          "name": "Lindos bus stop",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lindos%20bus%20stop%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    },
+    {
+      "id": "rhodes-athens",
+      "type": "flight",
+      "title": "Rodas → Atenas",
+      "day": 19,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Aegean",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "ATH",
+                  "operator": "Aegean / socio",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Referencia vuelo directo alrededor de 1 h; preferir diurno 21 septiembre."
+        },
+        {
+          "id": "B",
+          "provider": "SKY express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "RHO",
+                  "to": "ATH",
+                  "operator": "SKY express",
+                  "service": "Por confirmar",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Alternativa directa sujeta a operación."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aegean",
+          "url": "https://en.aegeanair.com/"
+        },
+        {
+          "label": "SKY express",
+          "url": "https://www.skyexpress.gr/en"
+        }
+      ],
+      "ticketGuide": "Mantener dos noches de seguridad en Atenas; comprobar equipaje de cabina y política de cambios."
+    },
+    {
+      "id": "ath-departure",
+      "type": "bus",
+      "title": "Atenas centro → aeropuerto",
+      "day": 21,
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "OASA",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Syntagma",
+                  "to": "ATH",
+                  "operator": "OASA",
+                  "service": "X95",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Servicio de referencia 24 h; añadir margen de tráfico."
+        },
+        {
+          "id": "B",
+          "provider": "Metro de Atenas",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Syntagma",
+                  "to": "ATH",
+                  "operator": "STASY",
+                  "service": "Línea 3",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null,
+              "changes": "Confirmar condiciones de cambio.",
+              "refunds": "Confirmar política de reembolso."
+            }
+          ],
+          "notes": "Solo si horario del vuelo permite usar metro."
+        }
+      ],
+      "links": [
+        {
+          "label": "OASA",
+          "url": "https://www.oasa.gr/en/"
+        }
+      ],
+      "ticketGuide": "Confirmar hora del vuelo; llegar al aeropuerto al menos 3 h antes de salida internacional. Taxi autorizado si el horario no permite transporte público.",
+      "boardingLocations": [
+        {
+          "name": "Syntagma Square",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syntagma%20Square%2C%20Greece"
+        },
+        {
+          "name": "Athens International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Athens%20International%20Airport%2C%20Greece"
+        }
+      ],
+      "boardingNote": "Puntos de referencia; confirmar parada, puerta y terminal exactas con operador."
+    }
+  ],
+  "local": "Atenas: metro OASA/STASY y autobuses; caminar en Plaka y Monastiraki. Naxos: KTEL desde Chora para Halki y Apíranthos; confirmar regreso antes de salir. Delos y Míkonos: excursión marítima, recorridos a pie con pausas. Paros opcional: ferry a Parikia y autobús a Naoussa o Lefkes, no ambos por obligación. Santorini: KTEL con nodo en Fira para Oia, Imerovigli, Akrotiri y Athinios; confirmar si la conexión al puerto coincide con ferry, taxi compartido como respaldo. La Canea: casco histórico a pie y autobús urbano a Halepa. Rétino: caminar desde estación solo si se confirma custodia de equipaje. Heraclión: autobús urbano a Cnosos y al aeropuerto, centro a pie. Rodas: autobús urbano RODA al aeropuerto, KTEL a Lindos; evitar subir a pie en horas de calor. Preferir taxi cuando el horario, equipaje o fatiga lo justifiquen. Confirmar horarios y tarifas de 2027.",
+  "ticketNotes": [
+    {
+      "title": "Vuelos · equipaje de mano",
+      "note": "Air France Economy: de 0 a 1 maleta de mano según tarifa más artículo personal, máximo combinado 12 kg; Basic puede excluir maleta. SKY express publica franquicias de cabina de 8 kg para productos elegibles. Aegean y Lufthansa: confirmar dimensiones, peso, producto y operador efectivo antes de pagar. Objetivo conservador: maleta de hasta 8 kg, sin asumir que está incluida."
+    },
+    {
+      "title": "Ferris convencionales y rápidos",
+      "note": "Convencionales suelen ofrecer más espacio, cubierta y menor sensibilidad al oleaje, pero tardan más; rápidos reducen tiempo de travesía, con mayor sensibilidad según buque y estado del mar. Consultar avisos, política de cancelación, asiento, embarque y equipaje; ambos pueden cancelarse. No planificar conexiones rígidas separadas."
+    },
+    {
+      "title": "Autobuses KTEL y OASA",
+      "note": "Operadores independientes por región. Comprobar terminal, billete, validación, asiento, equipaje y última salida. Metro y autobús de aeropuerto tienen tarifa específica; no confundir con billete urbano. Las conexiones separadas no están protegidas."
+    },
+    {
+      "title": "Excursiones y traslados privados",
+      "note": "Confirmar idioma, entradas incluidas, puntos de recogida y regreso, equipaje, cancelaciones por viento y precio final individual; no duplicar el costo de transporte incluido en excursión."
+    }
   ]
 }
