@@ -136,11 +136,11 @@
       "date": "2027-11-10",
       "title": "Freedom Trail · North End y Charlestown",
       "base": "Boston",
-      "am": "Ir a Charlestown para visitar USS Constitution al abrir; Bunker Hill exterior si hay tiempo. Cruzar hacia North End y Old North Church.",
-      "pm": "Paul Revere House (interior opcional), almuerzo en North End, Quincy Market, Faneuil Hall, Old State House y Granary Burying Ground. Terminar en Boston Common antes del ocaso.",
+      "am": "Ir a Long Wharf y tomar el ferry F4 hacia Charlestown Navy Yard si opera; visitar USS Constitution al abrir. Bunker Hill exterior opcional, únicamente si hay energía. Cruzar hacia North End por el Freedom Trail.",
+      "pm": "Old North Church y Paul Revere House (exteriores como opción sin entradas), almuerzo en North End, Quincy Market, Faneuil Hall, Old State House y Granary Burying Ground antes de su cierre. Si queda luz, Boston Common; de lo contrario se visita el martes 16.",
       "night": "Probar cannoli (masa crujiente rellena de ricotta dulce) y cenar en el centro.",
-      "mobility": "• *Hotel → Charlestown:* Orange Line desde State a Community College y caminar; regresar por el Freedom Trail en sentido inverso. Usar metro si hay cansancio.",
-      "note": "• *Acceso naval:* Llevar pasaporte y verificar controles, horarios y posibles cierres. El recorrido completo es largo; omitir Bunker Hill o interiores secundarios si hace falta.",
+      "mobility": "• *Hotel → Charlestown:* Caminar a Long Wharf (South) y ferry F4 al Navy Yard; travesía de unos diez minutos en el horario de referencia. Alternativa Orange Line State → Community College y caminata, o autobús según servicio.\n• *Regreso:* Freedom Trail en sentido inverso, con pausas; aproximadamente cuatro kilómetros de recorrido completo sin desvíos.",
+      "note": "• *Acceso naval:* Entrada gratuita al buque, pasaporte físico y control de seguridad; no confundir con el museo independiente. Consultar apertura 2027.\n• *Ritmo:* Descargar la audioguía gratuita del National Park Service; elegir como máximo un interior histórico adicional. Acortar antes de oscurecer si hay cansancio.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -154,6 +154,20 @@
         "Quincy Market",
         "Old State House",
         "Boston Common"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "MBTA · ferry Charlestown",
+          "url": "https://www.mbta.com/schedules/Boat-F4"
+        },
+        {
+          "label": "NPS · Freedom Trail y audioguía",
+          "url": "https://home.nps.gov/thingstodo/walk-the-freedom-trail.htm"
+        },
+        {
+          "label": "USS Constitution · acceso",
+          "url": "https://www.navy.mil/USS-Constitution/Hours-Visitor-Info/"
+        }
       ]
     },
     {
@@ -161,11 +175,11 @@
       "date": "2027-11-11",
       "title": "Boston marítimo · Tea Party, acuario y Harborwalk",
       "base": "Boston",
-      "am": "Caminar por Harborwalk hacia Long Wharf. Elegir New England Aquarium o crucero histórico si opera, con prioridad al acuario en caso de frío o lluvia.",
-      "pm": "Almorzar New England clam chowder (sopa cremosa de almejas y papas); cruzar a Congress Street para Boston Tea Party Ships & Museum, con margen para la visita guiada.",
-      "night": "Paseo corto por Seaport si el clima acompaña; cena y regreso al hotel.",
+      "am": "Caminar por Harborwalk hasta Long Wharf; acuario como visita principal, con unas dos horas. El crucero histórico puede sustituirlo únicamente si opera y el clima favorece la navegación.",
+      "pm": "Almorzar New England clam chowder (sopa cremosa de almejas y papas); caminar hacia Congress Street. Buscar entrada a Tea Party hacia las 13:30–14:30; la visita guiada dura aproximadamente una hora. Pasear por Seaport antes del ocaso si queda tiempo.",
+      "night": "Cena en Seaport o cerca del alojamiento; volver sin compromisos con horario fijo.",
       "mobility": "• *Puerto:* Recorrido a pie desde el alojamiento por Long Wharf y Congress Street; usar transporte urbano si hay viento fuerte.",
-      "note": "• *Veterans Day:* Reconfirmar apertura y horarios especiales. No acumular crucero y acuario por defecto; la biblioteca queda para el martes.",
+      "note": "• *Veterans Day:* Reconfirmar horarios especiales. Priorizar acuario y Tea Party; el crucero solo sustituye al acuario, no se añade.\n• *Reserva:* Tea Party es una experiencia guiada en inglés; comprobar opciones de idioma, llegada anticipada y política de cambios.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -177,6 +191,16 @@
         "Long Wharf",
         "Boston Tea Party Ships & Museum",
         "Harborwalk"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Acuario · visita",
+          "url": "https://www.neaq.org/visit/"
+        },
+        {
+          "label": "Tea Party · duración y acceso",
+          "url": "https://www.bostonteapartyship.com/faq"
+        }
       ]
     },
     {
@@ -184,11 +208,11 @@
       "date": "2027-11-12",
       "title": "Cambridge · Harvard y MIT",
       "base": "Boston",
-      "am": "Red Line a Harvard; Harvard Yard y Harvard Square. Visitar Harvard Museum of Natural History, en particular Glass Flowers, durante aproximadamente dos horas.",
+      "am": "Red Line a Harvard. Recorrer Harvard Yard si el acceso lo permite y Harvard Square. Elegir Harvard Museum of Natural History (Glass Flowers, unas dos horas) o Harvard Art Museums gratuito, según interés y costo del pase turístico.",
       "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Recorrer primero el campus exterior mientras haya luz; después visitar MIT Museum durante aproximadamente dos horas, dejando margen antes de su cierre.",
       "night": "Cena cerca de Kendall Square o regreso al centro de Boston.",
       "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
-      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa:* Elegir Harvard Art Museums o la colección gratuita de instrumentos científicos en lugar del museo de historia natural, no acumularlos. Confirmar acceso al campus.",
+      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa gratuita:* Harvard Art Museums o la colección de instrumentos científicos sustituyen al museo de historia natural. No sumar los tres; recalcular CityPASS si se cambia la visita.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -200,6 +224,20 @@
         "Harvard Square",
         "Harvard Museum of Natural History",
         "MIT Museum"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Harvard · museos",
+          "url": "https://www.harvard.edu/campus/museums/"
+        },
+        {
+          "label": "MIT Museum",
+          "url": "https://mitmuseum.mit.edu/"
+        },
+        {
+          "label": "MBTA · Red Line",
+          "url": "https://www.mbta.com/schedules/Red"
+        }
       ]
     },
     {
@@ -211,7 +249,7 @@
       "pm": "Recorrer Bearskin Neck y galerías abiertas; almorzar lobster roll (pan tostado con carne de langosta) o fried clams (almejas rebozadas y fritas). Volver hacia la estación antes de oscurecer.",
       "night": "Regreso a Boston en tren sin depender del último servicio; cena cerca del hotel.",
       "mobility": "• *Tren regional:* North Station ↔ Rockport; prever aproximadamente 1 h 15 min por sentido, sujeto al horario real. Usar el mismo pase de fin de semana el domingo.",
-      "note": "• *Plan B:* Si la costa está muy ventosa o llueve, intercambiar con Salem solo si horarios y entradas lo permiten; de lo contrario, quedarse en Boston y ajustar el gasto ferroviario. Verificar restaurantes estacionales.",
+      "note": "• *Plan B:* Intercambiar con Salem únicamente si ambas excursiones siguen dentro del fin de semana y hay entradas compatibles. Si se cancela Rockport, comparar el pase con la ida y vuelta restante.\n• *Temporada:* Confirmar comercios y restaurantes abiertos; llevar refrigerio y revisar el último tren antes de salir. Evitar caminatas por rocas mojadas.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -230,11 +268,11 @@
       "date": "2027-11-14",
       "title": "Salem · historia y patrimonio",
       "base": "Boston",
-      "am": "Tren a Salem; ir primero a Witch House durante su apertura habitual. Recorrer Essex Street y el Salem Witch Trials Memorial.",
-      "pm": "Almorzar en el centro y caminar a The House of the Seven Gables para la visita con margen. Paseo breve por Derby Street y puerto si queda luz.",
+      "am": "Tren a Salem con margen para llegar a Witch House al abrir y adquirir entrada del día según la política vigente. Recorrer Essex Street y Salem Witch Trials Memorial.",
+      "pm": "Almorzar temprano y caminar hacia The House of the Seven Gables para una franja objetivo 13:00–14:00. Recorrer Derby Street y el puerto antes de oscurecer si queda luz.",
       "night": "Tren a Boston antes del último servicio; cena y descanso.",
       "mobility": "• *Tren regional:* North Station ↔ Salem; aproximadamente 30–40 min por sentido según servicio. Reutilizar pase del sábado; centro y casas a pie.",
-      "note": "• *Prioridad:* Reservar Seven Gables cuando haya calendario; confirmar Witch House. Peabody Essex Museum solo sustituye una visita, no se suma al programa completo.",
+      "note": "• *Entradas:* Witch House vende entradas del día según política actual; Seven Gables requiere comprobar disponibilidad de la visita a la mansión y tiene audioguía en español. Reservar la mansión con margen para Witch House y el tren.\n• *Alternativa:* Peabody Essex Museum sustituye una de las casas si hay cierre o lluvia intensa; no intentar las tres visitas.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -247,6 +285,20 @@
         "Salem Witch Trials Memorial",
         "The House of the Seven Gables",
         "Essex Street"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Witch House · entradas",
+          "url": "https://www.thewitchhouse.org/new-page-5"
+        },
+        {
+          "label": "Seven Gables · entradas y audioguía",
+          "url": "https://7gables.org/tickets/"
+        },
+        {
+          "label": "MBTA · tren regional",
+          "url": "https://www.mbta.com/schedules/commuter-rail"
+        }
       ]
     },
     {
@@ -258,7 +310,7 @@
       "pm": "Almorzar cerca de Huntington Avenue y caminar a Isabella Stewart Gardner Museum. Buscar entrada a las 14:00 y dedicar aproximadamente dos horas al patio y colecciones, con margen antes del cierre.",
       "night": "Regresar al centro para cenar y descansar. Fenway Park exterior solo si se libera tiempo con luz durante la tarde; no prolongar el día por una fachada.",
       "mobility": "• *Museos:* Park Street → Museum of Fine Arts por Green Line E; caminar entre museos y volver desde Museum of Fine Arts o Northeastern.",
-      "note": "• *Horario:* Referencias habituales del lunes: MFA 10:00–17:00 y Gardner 11:00–17:00; reconfirmar para noviembre 2027. Gardner cierra martes. Reservar su entrada antes de fijar el resto del recorrido.",
+      "note": "• *Horario:* Referencias habituales del lunes: MFA 10:00–17:00 y Gardner 11:00–17:00; reconfirmar para noviembre 2027. Gardner cierra martes. Reservar su entrada antes de fijar el resto del recorrido.\n• *Pausa:* Almorzar cerca de los museos, sin volver al centro. Fenway Park es prescindible si no queda luz.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -267,8 +319,7 @@
       "hotel": "boston-club-quarters",
       "headerPlaces": [
         "Museum of Fine Arts Boston",
-        "Isabella Stewart Gardner Museum",
-        "Fenway Park"
+        "Isabella Stewart Gardner Museum"
       ]
     },
     {
@@ -276,11 +327,11 @@
       "date": "2027-11-16",
       "title": "Boston de postal · Beacon Hill, Back Bay y View Boston",
       "base": "Boston",
-      "am": "Caminar por Beacon Hill, Acorn Street y Charles Street; atravesar Public Garden y seguir por Commonwealth Avenue hacia Copley Square.",
+      "am": "Caminar por Boston Common, Beacon Hill, Acorn Street y Charles Street; atravesar Public Garden y seguir por Commonwealth Avenue hacia Copley Square.",
       "pm": "Visitar Boston Public Library y, si el tiempo lo permite, Trinity Church exterior/interior según apertura. Almorzar en Back Bay; llegar a View Boston para franja objetivo 15:30–16:00.",
       "night": "Contemplar la ciudad al anochecer, cenar en Back Bay y volver al centro.",
       "mobility": "• *Back Bay:* Recorrido a pie de este a oeste; regreso por Green Line desde Prudential o Copley hacia Park Street, según ubicación final.",
-      "note": "• *Visibilidad:* No comprar mirador no reembolsable sin considerar pronóstico. Mapparium opcional únicamente si sustituye otra visita; priorizar el mirador antes del ocaso.",
+      "note": "• *Visibilidad:* Reservar View Boston con margen para llegar antes del ocaso y revisar política de cambios; no asumir reembolso por niebla.\n• *Plan B:* Si no hay visibilidad, elegir Mapparium o una visita interior en Back Bay y recalcular el pase turístico; no pagar dos actividades de sustitución.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -288,12 +339,23 @@
       ],
       "hotel": "boston-club-quarters",
       "headerPlaces": [
+        "Boston Common",
         "Beacon Hill",
         "Acorn Street",
         "Public Garden",
         "Boston Public Library",
         "Copley Square",
         "View Boston"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Boston Public Library · horario",
+          "url": "https://www.bpl.org/locations/central/"
+        },
+        {
+          "label": "View Boston",
+          "url": "https://viewboston.com/"
+        }
       ]
     },
     {
@@ -450,10 +512,6 @@
       "url": "https://www.hmnh.harvard.edu/directions-and-parking"
     },
     {
-      "label": "CityPASS · siete opciones",
-      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
-    },
-    {
       "label": "Club Quarters · ubicación y habitaciones",
       "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
     },
@@ -484,6 +542,30 @@
     {
       "label": "Club Quarters · baño privado y consigna",
       "url": "https://www.expedia.com/Boston-Hotels-Club-Quarters-Hotel-In-Boston.h66938.Hotel-Information"
+    },
+    {
+      "label": "NPS · Freedom Trail y audioguía gratuita",
+      "url": "https://home.nps.gov/thingstodo/walk-the-freedom-trail.htm"
+    },
+    {
+      "label": "MBTA · ferry F4 y horarios",
+      "url": "https://www.mbta.com/schedules/Boat-F4"
+    },
+    {
+      "label": "MBTA · pase fin de semana",
+      "url": "https://www.mbta.com/fares/commuter-rail-weekends"
+    },
+    {
+      "label": "Harvard · museos gratuitos",
+      "url": "https://www.harvard.edu/campus/museums/"
+    },
+    {
+      "label": "Tea Party · preguntas frecuentes",
+      "url": "https://www.bostonteapartyship.com/faq"
+    },
+    {
+      "label": "Acuario · horario",
+      "url": "https://www.neaq.org/visit/"
     }
   ],
   "experiences": [
@@ -493,7 +575,7 @@
     },
     {
       "city": "Cambridge",
-      "description": "Explorar Harvard Yard, contemplar las flores de vidrio del Harvard Museum of Natural History y descubrir robótica y holografía en el MIT Museum. Como alternativa gratuita, visitar la colección de instrumentos científicos de Harvard."
+      "description": "Explorar Harvard Yard y las flores de vidrio del Harvard Museum of Natural History o las colecciones gratuitas de Harvard Art Museums; descubrir robótica y holografía en el MIT Museum."
     },
     {
       "city": "Rockport",
@@ -571,7 +653,7 @@
         },
         {
           "title": "Salem · Witch House y House of the Seven Gables",
-          "description": "Domingo 14 noviembre: Witch House antes del cambio de horario del 16 (después abre jueves a domingo); coordinar visita de Seven Gables y memorial. Peabody Essex Museum solo como alternativa si falta tiempo. Confirmar entradas y horarios 2027; sin comprar.",
+          "description": "Domingo 14: Witch House vende entradas del día según política actual; acudir al abrir antes del cambio de temporada. Seven Gables, franja objetivo 13:00–14:00 con audioguía en español disponible según operador. Confirmar horarios y entradas 2027; sin comprar.",
           "links": [
             {
               "label": "Witch House · horarios oficiales",
@@ -590,7 +672,7 @@
       [
         {
           "title": "Boston CityPASS",
-          "description": "Referencia 2026: elegir cuatro entre siete atracciones; comparar View Boston, Harvard Natural History, MFA y acuario o crucero. Vigencia de nueve días. Gardner, MIT y Tea Party se pagan aparte. Comparar coste de las cuatro visitas reales y reservas necesarias antes de comprar; no asumir que es siempre más barato.",
+          "description": "Elegir cuatro de siete atracciones, vigencia nueve días desde primera visita o reserva. Comparar acuario, Harvard Natural History, MFA y View Boston en el escenario central. Si se elige Harvard Art Museums gratuito o se cancela el mirador por niebla, recalcular tres entradas individuales frente al pase. Gardner, MIT y Tea Party aparte; no comprar hasta decidir.",
           "links": [
             {
               "label": "Boston CityPASS",
@@ -600,7 +682,7 @@
         },
         {
           "title": "Boston Tea Party y acuario o crucero histórico",
-          "description": "Jueves 11 noviembre: verificar apertura en Veterans Day, reservar Tea Party si hay cupo y elegir acuario o crucero, no ambos por defecto. Si el festivo altera horarios, intercambiar con otro día urbano compatible sin volver a programar la biblioteca el 11. Sin comprar.",
+          "description": "Jueves 11: acuario como visita principal; crucero solo como sustituto si opera. Tea Party hacia 13:30–14:30, visita guiada de una hora; comprobar idioma, llegada anticipada y apertura de Veterans Day. Sin comprar.",
           "links": [
             {
               "label": "Tea Party Ships & Museum",
@@ -867,7 +949,7 @@
               "price": null
             }
           ],
-          "notes": "Escenario provisional de 6–9 abordajes urbanos de pago, excluidos aeropuerto y trenes regionales. Caminar al centro, puerto y North Station si el clima lo permite; comparar con LinkPass si se alcanzan diez viajes equivalentes de metro. No sumar ambos."
+          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases."
         }
       ],
       "links": [
@@ -878,6 +960,10 @@
         {
           "label": "MyCharlie · medios de pago",
           "url": "https://mycharlie.mbta.com/"
+        },
+        {
+          "label": "MBTA · Charlestown Ferry",
+          "url": "https://www.mbta.com/schedules/Boat-F4"
         }
       ],
       "boardingLocations": [
@@ -894,7 +980,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kendall%20MIT%20Station%20Cambridge"
         }
       ],
-      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones. Para Charlestown, usar Orange Line a Community College y caminar, o regresar en transporte si se recorre Freedom Trail en sentido habitual. Comparar origen real del hotel; evitar viajes de metro innecesarios en el centro. Desde el hotel candidato, caminar a Downtown Crossing para Red Line/Orange Line, Park Street para Green Line; North Station a pie o por Orange Line desde State. Evaluar si pago por viaje resulta más barato al reducir abordajes.",
+      "notes": "Red Line para Harvard/Kendall, Green Line E para MFA/Gardner, Orange Line como respaldo para Charlestown y North Station. El ferry F4 desde Long Wharf al Navy Yard es una alternativa más directa el día 10: consultar tarifa independiente y cobertura del producto, no asumir que LinkPass lo incluye.",
       "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
     },
     {
@@ -1080,7 +1166,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salem%20MBTA%20Station"
         }
       ],
-      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales.",
+      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales. Si se cancela una excursión, comparar el costo de la ida y vuelta restante con el pase.",
       "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
     },
     {
@@ -1184,7 +1270,7 @@
       "day": 9
     }
   ],
-  "local": "Caminatas desde el alojamiento céntrico, metro y autobuses MBTA por viaje, y un pase ferroviario único para Rockport y Salem (13–14 noviembre). LinkPass alternativo si el conteo real lo justifica. Llegada SL1 gratuita; regreso Blue Line y shuttle, con SL1 como respaldo. Tarifas y operación 2027 pendientes.",
+  "local": "Caminatas desde el alojamiento céntrico; seis viajes de metro previstos más contingencias, ferry F4 opcional preferido hacia Charlestown si opera (tarifa independiente por verificar), y pase ferroviario único para Rockport y Salem. LinkPass alternativo según costo real de viajes cubiertos. Llegada SL1 gratuita; regreso Blue Line y shuttle. Operación y tarifas 2027 pendientes.",
   "ticketNotes": [
     {
       "title": "Pases urbanos y tren regional",
