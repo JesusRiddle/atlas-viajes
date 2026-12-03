@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 11 · Auditoría C en curso; conciliación dinámica corregida
-**Siguiente acción autónoma:** Verificar CI de conciliación, completar contraste de tarifas y presupuesto alimentario, certificar auditoría C.
+**Etapa actual:** 11 · Auditoría C económica completada; certificación CI pendiente
+**Siguiente acción autónoma:** Comprobar CI final y conciliación visual; cerrar auditoría C antes de fotografías.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Completar auditoría C
+**Próxima ejecución autónoma:** Certificar CI de etapa 11
 
 ## Contrato de trabajo con el usuario
 
@@ -125,3 +125,6 @@ CI 47170807773 de etapa 10 completado con éxito. Presupuesto integrado en commi
 
 ## Auditoría C · conciliación dinámica · 2026-12-03
 CI inicial 47175767746 aprobado. Detectado que budgetIncludedIn en cuatro tarjetas terrestres impedía actualizar el presupuesto al seleccionar alternativa. Commit 88a129a91f4d8b901b77ec19443aa1cb523c3764 elimina cuatro partidas duplicadas de referencia y usa precios ilustrativos 2026 en fares, status planning, sin fechas/horarios cotizados; vuelo sigue vinculado a provisión única. Simulación real del motor: llegada B +47.07 MXN, LinkPass A +64.73, trenes sencillos B +598.18, regreso A diferencia cero. Total antes/después idéntico 53,714.95; range 53,000–60,000; issues y validateTrip vacíos; render sin undefined/NaN/Invalid Date. CityPASS distribuido en cuatro fechas mediante dates, sin multiplicar costo. Confirmados Banxico FIX y CityPASS 84 USD cuatro de siete, Seven Gables 26 USD; fuente de comida Quincy Market agregada. Pendientes: precios de referencia MIT, Witch House, Gardner, ferry, contraste de comidas y CI posterior; certificación visual y auditoría C. No merge ni etapa 12.
+
+## Auditoría C · contraste de tarifas y alimentación · 2026-12-03
+Commit bb7da0352aa06e11929cab4d599f7219ceaf561e. Fuentes oficiales consultadas: MIT Museum adulto 20 USD (antes 25), Witch House adulto 17 USD (antes 15), Gardner 25 USD y Seven Gables Mansion Tour 26 USD confirmados. Ferry F4 referencias discrepantes 2.40 y 3.70 USD; mantener provisión 4 USD, no cotización. Alimentación 8,650 MXN contrastada con precios indicativos de Quincy Market (15–18 USD mostrador, 30–50 USD restaurante con bebida; lobster roll 26–40 USD) y menú Red's Best (38 USD lobster roll), sin afirmar precios de Rockport. Comidas económicas y servicio de mesa alternados, considerar impuestos y propinas. Total central revisado 53,656.11 MXN, rango 53,000–60,000 MXN, entradas 4,157.90 MXN; sin issues ni errores de transporte. Simulación de vuelo 15,000 MXN sustituye provisión 12,000 con delta exacto 3,000, no persistida. CI previo 47176107434 en ejecución al consultar; nuevo CI y DOM final pendientes. No avanzar a 12 ni merge.
