@@ -7,7 +7,7 @@
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
-    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje.",
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje. Revalidado el 3 diciembre 2026: NOAA, 12 pares de máximas/mínimas; durante 9–17 noviembre el amanecer pasa aproximadamente de 06:27 a 06:37 y el ocaso de 16:28 a 16:21 (hora local). Reservar exteriores antes de las 16:00. El 11 es Veterans Day en Estados Unidos; el lunes 15 es descanso obligatorio mexicano según art. 74 LFT, sujeto al calendario laboral individual: siete días entre semana, potencialmente seis días de vacaciones.",
     "referenceLinks": [
       {
         "label": "NOAA · normales mensuales Boston Logan 1991–2020",
@@ -20,6 +20,14 @@
       {
         "label": "Boston Tourism Guide · temporadas",
         "url": "https://www.bostontourism.org/best-time-to-visit-boston/"
+      },
+      {
+        "label": "Luz solar · Boston noviembre 2027",
+        "url": "https://sunrise-sunset.org/us/boston-ma/2027"
+      },
+      {
+        "label": "PROFEDET · descansos obligatorios",
+        "url": "https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso"
       }
     ],
     "months": {
@@ -110,7 +118,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": null,
+      "note": "• *Llegada:* No reservar actividades con hora fija; migración y hora real de llegada por confirmar.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -127,7 +135,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Priorizar USS Constitution antes del último acceso; llevar pasaporte y comprobar controles.",
+      "note": "• *Acceso naval:* Empezar en Charlestown con USS Constitution (entrada gratuita; identificación y control de seguridad) y recorrer Freedom Trail en sentido inverso hacia North End, Quincy Market y Boston Common. Priorizar exteriores antes de anochecer.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -137,13 +145,13 @@
     {
       "n": 3,
       "date": "2027-11-11",
-      "title": "Boston de postal · Beacon Hill y Back Bay",
+      "title": "Boston marítimo · Tea Party, acuario y Harborwalk",
       "base": "Boston",
       "am": null,
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Veterans Day (festivo estadounidense); verificar horarios especiales y eventos locales.",
+      "note": "• *Veterans Day:* Confirmar horarios especiales de Tea Party y acuario. Priorizar el paseo marítimo con luz; crucero solo si opera, elegirlo en lugar del acuario si conviene. La biblioteca cierra habitualmente este festivo.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -159,7 +167,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": null,
+      "note": "• *Cambridge:* Harvard por la mañana y MIT/Kendall por la tarde, unidos por Red Line. El acceso al patio universitario puede restringirse; hay rutas exteriores. Los museos gratuitos de Harvard son alternativas, no visitas acumulativas.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -175,7 +183,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Excursión ferroviaria de sábado; priorizar luz diurna y comprobar comercios estacionales. Alternativa urbana si hay mal tiempo.",
+      "note": "• *Luz y clima:* Salir temprano hacia Rockport y hacer puerto y Bearskin Neck antes de las 16:00. Si el sábado llueve y el domingo mejora, intercambiar excursiones solo si las entradas de Salem y los trenes lo permiten; no combinar ambos pueblos en un día.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -192,7 +200,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Domingo 14, antes del cambio de horario de Witch House; Peabody Essex Museum opcional.",
+      "note": "• *Visitas:* Witch House y Seven Gables antes del cambio de temporada, memorial y casco histórico a pie. Priorizar las dos casas; Peabody Essex Museum opcional, no acumular todas las entradas.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -209,7 +217,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Ambos museos abren habitualmente el lunes; no programarlos el martes. Confirmar calendario 2027.",
+      "note": "• *Museos:* Gardner y MFA abren habitualmente el lunes; reservar Gardner y limitar MFA a una selección de salas. El descanso obligatorio mexicano del tercer lunes de noviembre puede reducir a seis los días de vacaciones, según calendario laboral personal.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -219,13 +227,13 @@
     {
       "n": 8,
       "date": "2027-11-16",
-      "title": "Boston marítimo · Tea Party y acuario",
+      "title": "Boston de postal · Beacon Hill, Back Bay y View Boston",
       "base": "Boston",
       "am": null,
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": "Crucero sujeto a operación; acuario o Harborwalk como alternativa.",
+      "note": "• *Biblioteca y mirador:* Visitar Beacon Hill, Public Garden y Copley Square durante el día; biblioteca abierta normalmente el martes. Buscar View Boston antes de las 16:20–16:30, sujeto a visibilidad y entrada. Trinity Church o Mapparium opcionales, no ambos si comprometen el mirador.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -241,7 +249,7 @@
       "pm": null,
       "night": null,
       "mobility": null,
-      "note": null,
+      "note": "• *Regreso:* Priorizar aeropuerto; no programar entradas con hora fija hasta conocer el vuelo.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -356,16 +364,44 @@
     {
       "label": "Cape Ann · tarifas Rockport y Salem",
       "url": "https://capeanncurrent.com/getting-around/"
+    },
+    {
+      "label": "Biblioteca · cierres festivos",
+      "url": "https://www.bpl.org/holiday-closures/"
+    },
+    {
+      "label": "Biblioteca central · horarios",
+      "url": "https://www.bpl.org/locations/central/"
+    },
+    {
+      "label": "USS Constitution · visita gratuita",
+      "url": "https://www.navy.mil/USS-CONSTITUTION/Hours-Visitor-Info/"
+    },
+    {
+      "label": "Witch House · temporada",
+      "url": "https://www.thewitchhouse.org/new-page-5"
+    },
+    {
+      "label": "Harvard · museos gratuitos",
+      "url": "https://www.hmnh.harvard.edu/news/2026/06/harvard-museum-natural-history-admission-rates-increase-july-1-2026-0"
+    },
+    {
+      "label": "Harvard · acceso y transporte",
+      "url": "https://www.hmnh.harvard.edu/directions-and-parking"
+    },
+    {
+      "label": "CityPASS · siete opciones",
+      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
     }
   ],
   "experiences": [
     {
       "city": "Boston",
-      "description": "Recorrer el Freedom Trail, desde Boston Common hasta Charlestown, descubrir Beacon Hill y Public Garden y la biblioteca pública, y contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
+      "description": "Recorrer el Freedom Trail, descubrir Beacon Hill, Public Garden, Quincy Market y la biblioteca pública; contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
     },
     {
       "city": "Cambridge",
-      "description": "Explorar Harvard Yard y Harvard Square, contemplar las flores de vidrio del Harvard Museum of Natural History y descubrir robótica, holografía y tecnología en el MIT Museum."
+      "description": "Explorar Harvard Yard, contemplar las flores de vidrio del Harvard Museum of Natural History y descubrir robótica y holografía en el MIT Museum. Como alternativa gratuita, visitar la colección de instrumentos científicos de Harvard."
     },
     {
       "city": "Rockport",
@@ -373,15 +409,15 @@
     },
     {
       "city": "Boston · Puerto y Charlestown",
-      "description": "Visitar la fragata USS Constitution durante el Freedom Trail, recorrer el paseo marítimo y revivir el motín del té en Boston Tea Party Ships & Museum. Si opera, realizar un crucero histórico. Probar New England clam chowder (sopa cremosa de almejas y papas)."
+      "description": "Visitar la fragata USS Constitution, recorrer Harborwalk y revivir el motín del té en Boston Tea Party Ships & Museum. Elegir acuario o crucero histórico si opera. Probar New England clam chowder (sopa cremosa de almejas y papas)."
     },
     {
       "city": "Boston · Arte y arquitectura",
-      "description": "Contemplar el patio veneciano del Isabella Stewart Gardner Museum y las colecciones del Museum of Fine Arts; descubrir la arquitectura de Trinity Church y, si hay tiempo, visitar Mapparium o Fenway Park."
+      "description": "Contemplar el patio veneciano del Isabella Stewart Gardner Museum y una selección de salas del Museum of Fine Arts. En Back Bay, descubrir Trinity Church o Mapparium si hay tiempo."
     },
     {
       "city": "Salem",
-      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables, vinculada a Nathaniel Hawthorne. Explorar el Peabody Essex Museum si el tiempo lo permite."
+      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables. Peabody Essex Museum como alternativa."
     }
   ],
   "reservations": [
@@ -405,7 +441,7 @@
       [
         {
           "title": "View Boston",
-          "description": "Jueves 11 noviembre: buscar franja previa al atardecer, confirmar apertura en Veterans Day; si hay niebla, cambiar de fecha según condiciones del boleto. Sin comprar.",
+          "description": "Martes 16 noviembre: buscar franja aproximadamente 15:30–16:00 para ver la ciudad antes del ocaso, sujeto a horario, cupo y visibilidad. Verificar cambios o reembolsos antes de comprar; no asumir flexibilidad. Sin comprar.",
           "links": [
             {
               "label": "View Boston",
@@ -443,11 +479,11 @@
         },
         {
           "title": "Salem · Witch House y House of the Seven Gables",
-          "description": "Domingo 14 noviembre: coordinar Witch House y Seven Gables antes del cambio de horario invernal. Confirmar calendario 2027; sin comprar.",
+          "description": "Domingo 14 noviembre: Witch House antes del cambio de horario del 16 (después abre jueves a domingo); coordinar visita de Seven Gables y memorial. Peabody Essex Museum solo como alternativa si falta tiempo. Confirmar entradas y horarios 2027; sin comprar.",
           "links": [
             {
-              "label": "Witch House · turismo oficial",
-              "url": "https://www.salem.org/listing/witch-house/"
+              "label": "Witch House · horarios oficiales",
+              "url": "https://www.thewitchhouse.org/new-page-5"
             },
             {
               "label": "Seven Gables",
@@ -462,7 +498,7 @@
       [
         {
           "title": "Boston CityPASS",
-          "description": "Comparar cuatro entradas de entre las opciones vigentes, especialmente View Boston, Harvard Museum of Natural History, MFA y crucero histórico o acuario. No comprar hasta confirmar operación y ahorro frente a entradas individuales. No incluye automáticamente Gardner ni MIT.",
+          "description": "Referencia 2026: elegir cuatro entre siete atracciones; comparar View Boston, Harvard Natural History, MFA y acuario o crucero. Vigencia de nueve días. Gardner, MIT y Tea Party se pagan aparte. Comparar coste de las cuatro visitas reales y reservas necesarias antes de comprar; no asumir que es siempre más barato.",
           "links": [
             {
               "label": "Boston CityPASS",
@@ -471,8 +507,8 @@
           ]
         },
         {
-          "title": "Boston Tea Party y crucero histórico",
-          "description": "Martes 16 noviembre: verificar franjas de Tea Party y operación del crucero; si no opera, acuario o paseo terrestre. Sin comprar.",
+          "title": "Boston Tea Party y acuario o crucero histórico",
+          "description": "Jueves 11 noviembre: verificar apertura en Veterans Day, reservar Tea Party si hay cupo y elegir acuario o crucero, no ambos por defecto. Si el festivo altera horarios, intercambiar con otro día urbano compatible sin volver a programar la biblioteca el 11. Sin comprar.",
           "links": [
             {
               "label": "Tea Party Ships & Museum",
@@ -481,6 +517,10 @@
             {
               "label": "Crucero histórico",
               "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+            },
+            {
+              "label": "New England Aquarium",
+              "url": "https://www.neaq.org/visit/"
             }
           ]
         },
@@ -762,7 +802,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kendall%20MIT%20Station%20Cambridge"
         }
       ],
-      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones.",
+      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones. Para Charlestown, usar Orange Line a Community College y caminar, o regresar en transporte si se recorre Freedom Trail en sentido habitual. Comparar origen real del hotel; evitar viajes de metro innecesarios en el centro.",
       "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
     },
     {
@@ -948,7 +988,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salem%20MBTA%20Station"
         }
       ],
-      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales.",
+      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales.",
       "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
     },
     {
