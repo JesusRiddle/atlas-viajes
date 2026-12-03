@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 11 · Presupuesto integral desarrollado; auditoría C pendiente
-**Siguiente acción autónoma:** Auditar tarifas oficiales, comidas, escenarios alternativos y conciliación dinámica Inicio/Panorama/Presupuesto; comprobar CI.
+**Etapa actual:** 11 · Auditoría C en curso; conciliación dinámica corregida
+**Siguiente acción autónoma:** Verificar CI de conciliación, completar contraste de tarifas y presupuesto alimentario, certificar auditoría C.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Auditoría C de presupuesto
+**Próxima ejecución autónoma:** Completar auditoría C
 
 ## Contrato de trabajo con el usuario
 
@@ -122,3 +122,6 @@ Contrastados trip-editorial-guide, trip-master-standard, checklist, renderizador
 
 ## Etapa 11 · 2026-12-03
 CI 47170807773 de etapa 10 completado con éxito. Presupuesto integrado en commit 8ebd11c250985ecf2ac8f19c62e84bb3409fcabc. FIX Banxico 2026-12-02: 19.6127 MXN/USD, fuente oficial. CityPASS 84 USD (≈ $1,647 MXN) frente a 123.95 USD (≈ $2,431 MXN) de cuatro entradas; ahorro 32.2%. Pase ferroviario fin de semana frente a cuatro sencillos, metro pago individual frente a LinkPass. Provisión vuelo redondo $12,000 MXN, no cotización; tarifa real pendiente en majorTransport y partida estimada vinculada. 25 partidas de referencia, alojamiento 25,600, alimentación 8,650, transporte incluyendo vuelo 13,398.21, entradas 4,216.74, otros 1,850. Total AtlasBudget.summary 53,714.95 MXN; rango 53,000–60,000 MXN, margen 5,500. Sin errores del modelo ni issues de contabilidad; AtlasBudget.planningEstimate devuelve mismo rango. No sumar pases y entradas individuales, ni alternativas de transporte. Pendientes: auditar precios exactos de referencia MIT, Witch House, ferry, comidas y Seven Gables; validar categorías, asignación diaria y sustitución dinámica de tarifas (en particular vuelos y transporte), enlaces y render Inicio/Panorama/Presupuesto; auditoría C y CI. No avanzar a fotografías ni merge.
+
+## Auditoría C · conciliación dinámica · 2026-12-03
+CI inicial 47175767746 aprobado. Detectado que budgetIncludedIn en cuatro tarjetas terrestres impedía actualizar el presupuesto al seleccionar alternativa. Commit 88a129a91f4d8b901b77ec19443aa1cb523c3764 elimina cuatro partidas duplicadas de referencia y usa precios ilustrativos 2026 en fares, status planning, sin fechas/horarios cotizados; vuelo sigue vinculado a provisión única. Simulación real del motor: llegada B +47.07 MXN, LinkPass A +64.73, trenes sencillos B +598.18, regreso A diferencia cero. Total antes/después idéntico 53,714.95; range 53,000–60,000; issues y validateTrip vacíos; render sin undefined/NaN/Invalid Date. CityPASS distribuido en cuatro fechas mediante dates, sin multiplicar costo. Confirmados Banxico FIX y CityPASS 84 USD cuatro de siete, Seven Gables 26 USD; fuente de comida Quincy Market agregada. Pendientes: precios de referencia MIT, Witch House, Gardner, ferry, contraste de comidas y CI posterior; certificación visual y auditoría C. No merge ni etapa 12.
