@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 07 · Movilidad y conexiones  
-**Siguiente acción autónoma:** Modelar vuelos y trenes de ida y vuelta, pases urbanos y regionales; verificar conexiones y horarios, cerrar auditoría A pendiente de pruebas.  
+**Etapa actual:** 07 · Movilidad y conexiones (modelo guardado; validación pendiente)  
+**Siguiente acción autónoma:** Ejecutar validación AtlasTransportModel y renderizado, comparar tarifas con tipo de cambio documentado; después etapa 08.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 07 · Movilidad y conexiones; cerrar comprobaciones pendientes de auditoría A
+**Próxima ejecución autónoma:** 07 · Validar modelo y renderizado; después 08
 
 ## Contrato de trabajo con el usuario
 
@@ -86,3 +86,6 @@ Calendario provisional 9–17 noviembre; Rockport sábado 13, Cambridge viernes 
 
 ## Hito 05–06 · 2026-12-02
 Seis bloques editoriales y ocho fichas de reservaciones en tres prioridades. Gastronomía con explicación en español y atribución regional. CityPASS actualmente permite elegir cuatro atracciones; comparar condiciones y ahorro real en etapa 11. Gardner abre habitualmente lunes y cierra martes; Witch House opera normalmente hasta noviembre. Fuentes oficiales: Meet Boston, Destination Salem, Gardner, CityPASS y City Cruises. Ballenas excluidas del programa fijo por temporada; crucero histórico condicional, acuario como alternativa. MIT, Seven Gables, trenes y vuelos requieren comprobación adicional. Newport y Concord no se incorporan por ahora para conservar duración y ritmo. CI/navegador pendientes.
+
+## Hito 07 y correcciones 00–06 · 2026-12-02
+Salem pasa al domingo 14, Rockport sábado 13; USS Constitution se integra al Freedom Trail; Tea Party y acuario martes 16. Modelo de 5 tarjetas y 9 alternativas guardado, todas con tarifa pendiente y horarios nulos. Validación estructural JS de IDs, opciones, tarifas y referencias diarias aprobada. Referencias USD 2026 consultadas 2 diciembre: Rockport sencillo 12.25, Salem sencillo 8, total cuatro sencillos 40.50; pase ferroviario de fin de semana 10; ahorro 30.50 (75.3%). LinkPass 22.50 frente a metro sencillo 2.40: umbral diez viajes. Fuentes: https://massbytrain.com/faqs/ ; https://capeanncurrent.com/getting-around/ ; https://mbta.getanchor.io/fares/subway-fares.html . SL1 gratuito solo desde Logan; Aeroméxico directo publicado sin cotizar fechas. CityPASS cuatro atracciones elegibles, nueve días. No incorporar importes extranjeros a la UI sin snapshot cambiario documentado. Auditoría A parcialmente comprobada, falta validar fuentes climáticas y calendario de atracciones, AtlasTransportModel.validateTrip, render y CI. No marcar 07 verificada hasta dichas pruebas. Siguiente: completar validación y alojamiento.
