@@ -614,6 +614,22 @@
     {
       "label": "MBTA · tren regional",
       "url": "https://mbta.getanchor.io/fares/commuter-rail-fares.html"
+    },
+    {
+      "label": "CityPASS · precio y atracciones",
+      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
+    },
+    {
+      "label": "Banxico · serie histórica FIX",
+      "url": "https://www.banxico.org.mx/tipcamb/llenarTiposCambioAction.do"
+    },
+    {
+      "label": "Seven Gables · admisión",
+      "url": "https://7gables.org/tickets/"
+    },
+    {
+      "label": "Quincy Market · referencias alimentación",
+      "url": "https://www.quincy-market.com/best-food/"
     }
   ],
   "experiences": [
@@ -846,7 +862,7 @@
           "id": "A",
           "provider": "MBTA · Silver Line SL1",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -864,18 +880,21 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 0,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station."
+          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         },
         {
           "id": "B",
           "provider": "Massport + MBTA · Blue Line",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -901,12 +920,15 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 2.4,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel."
+          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         }
       ],
       "links": [
@@ -934,8 +956,7 @@
         }
       ],
       "notes": "Desde Logan, SL1 hasta South Station y caminar al hotel candidato por Devonshire Street si el clima y el equipaje lo permiten; alternativa shuttle gratuito a Airport Station y Blue Line a State, más cerca del hotel pero con tarifa. Confirmar terminal, última salida y acceso nocturno.",
-      "day": 1,
-      "budgetIncludedIn": "airport-arrival-ref"
+      "day": 1
     },
     {
       "id": "urban-transit",
@@ -947,7 +968,7 @@
           "id": "A",
           "provider": "MBTA · LinkPass 7 días",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -965,18 +986,21 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 22.5,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes."
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         },
         {
           "id": "B",
           "provider": "MBTA · pago por viaje",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -994,12 +1018,15 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 19.2,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases."
+          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         }
       ],
       "links": [
@@ -1031,8 +1058,7 @@
         }
       ],
       "notes": "Red Line para Harvard/Kendall, Green Line E para MFA/Gardner, Orange Line como respaldo para Charlestown y North Station. El ferry F4 desde Long Wharf al Navy Yard es una alternativa más directa el día 10: consultar tarifa independiente y cobertura del producto, no asumir que LinkPass lo incluye.",
-      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal.",
-      "budgetIncludedIn": "urban-ref"
+      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
     },
     {
       "id": "weekend-rail",
@@ -1044,7 +1070,7 @@
           "id": "A",
           "provider": "MBTA Commuter Rail · pase de fin de semana",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -1101,18 +1127,21 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 10,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto."
+          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         },
         {
           "id": "B",
           "provider": "MBTA Commuter Rail · cuatro sencillos",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -1169,12 +1198,15 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 40.5,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase."
+          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         }
       ],
       "links": [
@@ -1218,8 +1250,7 @@
         }
       ],
       "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales. Si se cancela una excursión, comparar el costo de la ida y vuelta restante con el pase.",
-      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase.",
-      "budgetIncludedIn": "weekend-ref"
+      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
     },
     {
       "id": "airport-return",
@@ -1231,7 +1262,7 @@
           "id": "A",
           "provider": "MBTA · Silver Line SL1",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -1249,18 +1280,21 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 2.4,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido."
+          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         },
         {
           "id": "B",
           "provider": "MBTA + Massport · Blue Line",
           "status": "planning",
-          "selectedFare": "pending",
+          "selectedFare": "reference",
           "journeys": [
             {
               "direction": "oneway",
@@ -1286,12 +1320,15 @@
           ],
           "fares": [
             {
-              "id": "pending",
-              "name": "Tarifa por cotizar",
-              "price": null
+              "id": "reference",
+              "name": "Referencia 2026 · no cotizada",
+              "price": {
+                "amount": 2.4,
+                "currency": "USD"
+              }
             }
           ],
-          "notes": "Metro de pago y shuttle gratuito."
+          "notes": "Metro de pago y shuttle gratuito. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
         }
       ],
       "links": [
@@ -1319,8 +1356,7 @@
         }
       ],
       "notes": "Preferir State (cerca del hotel) → Blue Line → Airport Station → shuttle gratuito a la terminal; SL1 desde South Station como respaldo. Consultar alertas, terminal y tiempo real; llegar tres horas antes del vuelo internacional.",
-      "day": 9,
-      "budgetIncludedIn": "airport-return-ref"
+      "day": 9
     }
   ],
   "local": "Caminatas desde el alojamiento céntrico; seis viajes de metro previstos más contingencias, ferry F4 opcional preferido hacia Charlestown si opera (tarifa independiente por verificar), y pase ferroviario único para Rockport y Salem. LinkPass alternativo según costo real de viajes cubiertos. Llegada SL1 gratuita; regreso Blue Line y shuttle. Operación y tarifas 2027 pendientes.",
@@ -1384,53 +1420,6 @@
       "notes": "Estimación de planeación; Aeroméxico mostraba desde $8,394 MXN para 8–14 diciembre 2026, no para noviembre 2027. Reservar margen para equipaje de mano y tarifa elegible."
     },
     {
-      "id": "airport-arrival-ref",
-      "category": "transport",
-      "concept": "Logan → South Station · SL1",
-      "date": "2027-11-09",
-      "cost": {
-        "amount": 0,
-        "currency": "USD"
-      },
-      "status": "estimated",
-      "notes": "Servicio gratuito desde aeropuerto según regla vigente; verificar 2027."
-    },
-    {
-      "id": "urban-ref",
-      "category": "transport",
-      "concept": "Metro · seis viajes previstos y dos de contingencia",
-      "cost": {
-        "amount": 19.2,
-        "currency": "USD"
-      },
-      "status": "estimated",
-      "notes": "Ocho viajes a tarifa de referencia de 2.40 USD (≈ $47 MXN); seis previstos, dos de contingencia. No sumar LinkPass."
-    },
-    {
-      "id": "weekend-ref",
-      "category": "transport",
-      "concept": "Rockport y Salem · pase ferroviario fin de semana",
-      "date": "2027-11-13",
-      "cost": {
-        "amount": 10,
-        "currency": "USD"
-      },
-      "status": "estimated",
-      "notes": "Un pase cubre ambos días; no sumar billetes sencillos."
-    },
-    {
-      "id": "airport-return-ref",
-      "category": "transport",
-      "concept": "Blue Line y shuttle Logan",
-      "date": "2027-11-17",
-      "cost": {
-        "amount": 2.4,
-        "currency": "USD"
-      },
-      "status": "estimated",
-      "notes": "Metro de pago; shuttle gratuito."
-    },
-    {
       "id": "ferry-ref",
       "category": "transport",
       "concept": "Ferry F4 a Charlestown",
@@ -1446,13 +1435,18 @@
       "id": "citypass-ref",
       "category": "admission",
       "concept": "Boston CityPASS · cuatro atracciones",
-      "date": "2027-11-11",
       "cost": {
         "amount": 84,
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Acuario, Harvard Natural History, MFA y View Boston. Referencia publicada 2026; no sumar entradas individuales."
+      "notes": "Acuario, Harvard Natural History, MFA y View Boston. Referencia publicada 2026; no sumar entradas individuales. Reparto contable entre cuatro jornadas de uso, no cuatro compras.",
+      "dates": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-15",
+        "2027-11-16"
+      ]
     },
     {
       "id": "tea-party-ref",
