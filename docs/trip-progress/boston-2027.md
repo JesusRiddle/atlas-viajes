@@ -4,10 +4,10 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 
 **Viaje:** Boston y Nueva Inglaterra  
 **JSON:** `data/trips/boston-2027.json`  
-**Rama / PR:** feat/boston-2027  
+**Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
-**Última actualización:** 2026-12-02  
-**Etapa actual:** 07 · Movilidad y conexiones (modelo y render verificados; CI pendiente)  
+**Última actualización:** 2026-12-03  
+**Etapa actual:** 07 · Movilidad y conexiones (auditoría 00–07 revisada; CI del nuevo commit pendiente)  
 **Siguiente acción autónoma:** Verificar CI del PR, cotizaciones futuras y presupuesto de pases cuando haya alojamiento; no avanzar a 08 hasta cerrar revisión solicitada.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
@@ -59,7 +59,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | En curso | 9 jornadas consecutivas, 8 noches, 7 días laborales validados por JS; NOAA/Engine y horarios MFA/Gardner | Verificar trenes, vuelos y CI |
+| 00–03 (Auditoría A) | Revisada | 12 pares NOAA contrastados, nueve jornadas, ocho noches, luz y festivos, cierre de Witch House | Horarios y tarifas 2027; CI final |
 | 04–08 (Auditoría B) | Pendiente | — | — |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
@@ -92,3 +92,6 @@ Salem pasa al domingo 14, Rockport sábado 13; USS Constitution se integra al Fr
 
 ## Auditoría técnica 07 · 2026-12-03
 Commit d00857a4bf44c01bb6fce1084cd041dfc1661f4e: eliminado `day` único de tarjeta ferroviaria multidía; cuatro trayectos `oneway` con fechas explícitas en service, dos referencias diarias válidas y una sola tarjeta presupuestaria. Verificadas fuentes Keolis North Station/Rockport/Salem (pase no disponible en máquinas), Massport y Aeroméxico (ruta directa vigente, siete frecuencias semanales de referencia, equipaje según tarifa). Ejecutados componentes originales transport-model, selections, budget y major-transport en contexto JS aislado: validateTrip devuelve [] tanto para JSON real como para copia con tarifas simuladas MXN; render produce HTML válido para ambos (sin undefined, NaN, Invalid Date), muestra Por cotizar y rótulos de sábado 13 y domingo 14. Tarifas simuladas no persistidas. No se ha ejecutado navegador ni suite completa; pendiente CI del PR. Sin cambios compartidos. No avanzar a etapa 08 por alcance solicitado. Fechas, horarios y precios 2027 no cotizados.
+
+## Auditoría integral 00–07 · 2026-12-03
+PR #36; ejecución 47145893604 falló por seis notas diarias sin formato editorial. Sintaxis, JSON y alcance aprobaron; funcional y navegador omitidos por fallo editorial. Commit b1a4098f5ef6901b7524542527a2c7fbd3aae7b4 corrige todas las notas con `• *Título:* Texto`, sin alterar pruebas. Validación real AtlasTransportModel devuelve []; render 22056 caracteres sin undefined/NaN/Invalid Date. Doce pares climáticos contrastados con NOAA USW00014739 1991–2020, cero discrepancias. Biblioteca cierra habitualmente Veterans Day (https://www.bpl.org/holiday-closures/): intercambiados días urbanos 11 y 16, reservas sincronizadas. Luz local 06:27–06:37 / 16:28–16:21; exteriores antes de 16:00. Lunes 15 tercer lunes de noviembre, descanso obligatorio mexicano conforme a art. 74 LFT; work=7 conserva conteo de lunes a viernes, seis días potenciales de vacaciones según empleador. Freedom Trail inverso desde USS Constitution gratuita; Cambridge por Red Line; Rockport/Salem a pie y pase único, cambio por clima solo sujeto a reservas y trenes. Acuario o crucero, no ambos por defecto. Harvard museos gratuitos alternativos, no acumulativos. CityPASS elección cuatro de siete, no contar Gardner/MIT/Tea Party. Sin cambios en otros viajes ni pruebas. No se ha cerrado etapa 07: CI posterior y verificación de precios/horarios futuros pendientes; no avanzar a 08 aún.
