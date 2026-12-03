@@ -142,7 +142,12 @@
       "mobility": "• *Hotel → Charlestown:* Caminar a Long Wharf (South) y ferry F4 al Navy Yard; travesía de unos diez minutos en el horario de referencia. Alternativa Orange Line State → Community College y caminata, o autobús según servicio.\n• *Regreso:* Freedom Trail en sentido inverso, con pausas; aproximadamente cuatro kilómetros de recorrido completo sin desvíos.",
       "note": "• *Acceso naval:* Entrada gratuita al buque, pasaporte físico y control de seguridad; no confundir con el museo independiente. Consultar apertura 2027.\n• *Ritmo:* Descargar la audioguía gratuita del National Park Service; elegir como máximo un interior histórico adicional. Acortar antes de oscurecer si hay cansancio.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-constitution",
+        "boston27-old-north",
+        "boston27-quincy",
+        "boston27-old-state"
+      ],
       "transportRefs": [
         "urban-transit"
       ],
@@ -1752,5 +1757,13 @@
   "budgetRange": [
     48000,
     67000
-  ]
+  ],
+  "placeDescriptions": {
+    "boston27-skyline": "El perfil de Back Bay se refleja en el río Charles, con las torres contemporáneas iluminadas al otro lado de Cambridge.",
+    "boston27-constitution": "La fragata de 1797 conserva su aparejo histórico en Charlestown Navy Yard, un testimonio de los primeros años de la marina estadounidense.",
+    "boston27-old-north": "El campanario de ladrillo recuerda las señales luminosas de 1775 que anunciaron el avance de las tropas británicas desde Boston.",
+    "boston27-quincy": "El mercado neoclásico reúne puestos de comida y especialidades de Nueva Inglaterra en pleno centro histórico, junto a Faneuil Hall.",
+    "boston27-old-state": "La antigua sede del gobierno colonial contrasta con los rascacielos del distrito financiero y recuerda los acontecimientos previos a la independencia."
+  },
+  "cover": "boston27-skyline"
 }
