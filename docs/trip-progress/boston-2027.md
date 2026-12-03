@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 09 · Día por día auditado; CI final pendiente
-**Siguiente acción autónoma:** Comprobar CI del último commit de etapa 09; después avanzar a 10 · Panorama.
+**Etapa actual:** 09 · Auditoría integral 00–09 aplicada; CI de cambios finales pendiente
+**Siguiente acción autónoma:** Verificar CI del último commit; cerrar 09 y avanzar a 10 · Panorama.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Comprobar CI final de 09
+**Próxima ejecución autónoma:** Verificar CI de auditoría integral 09
 
 ## Contrato de trabajo con el usuario
 
@@ -110,3 +110,6 @@ Nueve jornadas con mañana, tarde, noche, movilidad y tips en formato editorial,
 
 ## Auditoría de etapa 09 · 2026-12-03
 CI inicial 47152400146 aprobado. Commit c268f5631c6a900f5b1285828a4859d0866fe89c ajusta jornadas de vuelos según hora real pendiente; campus MIT antes del museo y de la oscuridad; MFA objetivo 10:00–13:00, Gardner 14:00–16:00, con una hora de almuerzo y caminata; Fenway exterior únicamente con luz sobrante. Reservas sincronizadas, horas propuestas no reservadas. AtlasTransportModel.validateTrip devuelve []; nueve jornadas completas y formato de notas/movilidad comprobado. Pendiente CI final; gastos e imágenes en etapas 11–12. No se hizo merge.
+
+## Auditoría integral 00–09 · 2026-12-03
+CI 47165546574 del SHA 5f69357bb70e5b852caa2a9ba7d7c519d0c01241 aprobado. Revisión posterior aplicada en commit 5e02bdf01ef6466699e5d97087df60617d121e4a: ferry F4 Long Wharf–Navy Yard (10 min de navegación de referencia, tarifa por verificar, Orange Line respaldo), audioguía gratuita NPS y USS Constitution gratuita con pasaporte físico; Freedom Trail completo ~4 km sin desvíos, reducir interiores y reservar Boston Common también el martes. Acuario prioritario y Tea Party objetivo 13:30–14:30 (tour ~1 h); Harvard Art Museums gratuito como sustituto; Salem Witch House entradas del día y Seven Gables 13:00–14:00 con audioguía española; contingencia por clima en Rockport, recalcular pase si se cancela una excursión; Fenway no prioritario, View Boston con alternativa interior. Seis abordajes de metro previstos más contingencias, ferry y aeropuerto separados; CityPASS recalcular si se sustituye una atracción de pago. Fuentes oficiales agregadas al JSON y enlaces de jornada, sin tarifas futuras inventadas. Comprobados nueve días consecutivos, ocho noches y referencias de hotel, una sola partida lodging, formato de todas las notas y movilidad, AtlasTransportModel.validateTrip sin errores y render sin valores inválidos. No se han incorporado fotos ni presupuesto integral (etapas 11–12). CI del nuevo SHA pendiente; no merge ni avance a 10.
