@@ -420,6 +420,18 @@
     {
       "label": "Massachusetts · impuesto de ocupación",
       "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax"
+    },
+    {
+      "label": "Boston · impuesto de ocupación 14.95%",
+      "url": "https://content.boston.gov/departments/budget/fy26-local-revenue"
+    },
+    {
+      "label": "Massachusetts · contribución turística adicional",
+      "url": "https://www.mass.gov/info-details/tourism-destination-marketing-district-tdmd-fund-faqs"
+    },
+    {
+      "label": "Club Quarters · baño privado y consigna",
+      "url": "https://www.expedia.com/Boston-Hotels-Club-Quarters-Hotel-In-Boston.h66938.Hotel-Information"
     }
   ],
   "experiences": [
@@ -803,7 +815,7 @@
               "price": null
             }
           ],
-          "notes": "Comparar número de viajes de pago y transbordos válidos; no sumar al LinkPass."
+          "notes": "Escenario provisional de 6–9 abordajes urbanos de pago, excluidos aeropuerto y trenes regionales. Caminar al centro, puerto y North Station si el clima lo permite; comparar con LinkPass si se alcanzan diez viajes equivalentes de metro. No sumar ambos."
         }
       ],
       "links": [
@@ -1023,7 +1035,7 @@
       "id": "airport-return",
       "type": "bus",
       "title": "Centro de Boston → Logan",
-      "selectedOption": "A",
+      "selectedOption": "B",
       "options": [
         {
           "id": "A",
@@ -1116,11 +1128,11 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
         }
       ],
-      "notes": "Desde el hotel candidato, caminar a State y usar Blue Line + shuttle, o caminar a South Station y tomar SL1. Comparar ruta según terminal, clima y alertas; llegar tres horas antes del vuelo internacional.",
+      "notes": "Preferir State (cerca del hotel) → Blue Line → Airport Station → shuttle gratuito a la terminal; SL1 desde South Station como respaldo. Consultar alertas, terminal y tiempo real; llegar tres horas antes del vuelo internacional.",
       "day": 9
     }
   ],
-  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado. La cobertura de ambos pases y los traslados adicionales se reconciliarán con la ubicación del hotel; no se suman alternativas. Con el hotel candidato céntrico se prioriza caminar y pago urbano por viaje; cambiar al LinkPass únicamente si el conteo real lo justifica. Pase ferroviario único sigue preferido.",
+  "local": "Caminatas desde el alojamiento céntrico, metro y autobuses MBTA por viaje, y un pase ferroviario único para Rockport y Salem (13–14 noviembre). LinkPass alternativo si el conteo real lo justifica. Llegada SL1 gratuita; regreso Blue Line y shuttle, con SL1 como respaldo. Tarifas y operación 2027 pendientes.",
   "ticketNotes": [
     {
       "title": "Pases urbanos y tren regional",
@@ -1141,20 +1153,12 @@
       "checkOut": "2027-11-17",
       "status": "Candidato principal · NO reservado",
       "rate": "Por cotizar. Provisión orientativa para ocho noches: $25,600 MXN, incluidos impuestos y cargos estimados; objetivo $22,400–$30,400 MXN. No es una tarifa observada para las fechas.",
-      "rateConditions": "Una persona, habitación y baño privados; comparar Club Room y Standard Room con cancelación flexible, precio final, impuestos, cargos obligatorios, depósito incidental y desayuno. No asumir disponibilidad ni cancelación gratuita.",
-      "notes": "Financial District, a unos 280 m de Downtown Crossing y 650 m de Faneuil Hall según ficha de alojamiento. Cerca de State (Blue/Orange Line) y South Station (Red Line/SL1); North Station accesible a pie o por Orange Line. Habitaciones compactas: preferir una silenciosa, con ascensor y espacio suficiente; confirmar recepción nocturna y consigna antes de llegada. Alternativas: citizenM Boston North Station, 70 Causeway Street (junto a trenes, habitación compacta y posible ruido de eventos), y The Godfrey Hotel Boston, 505 Washington Street (muy céntrico, cargo urbano diario obligatorio según condiciones actuales). Comparar únicamente totales de las ocho noches con impuestos y cargos; no reservar dos hoteles. Los impuestos de ocupación de Boston incluyen componentes estatal, local y centro de convenciones; verificar además cualquier contribución turística o cargo propio del establecimiento.",
+      "rateConditions": "Una persona, habitación y baño privados; comparar Club Room y Standard Room con cancelación flexible, importe final, depósito incidental y desayuno. Referencia fiscal vigente consultada el 3 diciembre 2026: 14.95% de impuesto de ocupación (5.7% estatal, 6.5% municipal y 2.75% centro de convenciones), más contribución turística aplicable al hotel y cargos obligatorios. Confirmar desglose para noviembre 2027; no asumir disponibilidad ni cancelación gratuita.",
+      "notes": "Financial District, cerca de Downtown Crossing y State; South Station y North Station accesibles a pie. La ficha del establecimiento confirma baño privado y consigna; solicitar habitación tranquila y confirmar recepción, depósito y custodia de equipaje para las fechas. Evitar cambiar de hotel durante las excursiones.",
       "links": [
         {
           "label": "Reserva oficial",
           "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
-        },
-        {
-          "label": "Alternativa citizenM · reserva oficial",
-          "url": "https://www.marriott.com/en-us/hotels/bosns-citizenm-boston-north-station/"
-        },
-        {
-          "label": "Alternativa Godfrey · sitio oficial",
-          "url": "https://www.godfreyhotelboston.com/"
         }
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Club%20Quarters%20Hotel%20Faneuil%20Hall%2C%20161%20Devonshire%20Street%2C%20Boston%2C%20MA%2002110%2C%20USA"
@@ -1179,5 +1183,6 @@
     }
   ],
   "budgetPreliminary": true,
-  "budgetNote": "Subtotal de alojamiento estimado; no representa el costo completo del viaje. Vuelos, transporte, entradas, alimentos y demás partidas se integrarán en la etapa 11."
+  "budgetNote": "Subtotal de alojamiento estimado; no representa el costo completo del viaje. Vuelos, transporte, entradas, alimentos y demás partidas se integrarán en la etapa 11.",
+  "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas."
 }
