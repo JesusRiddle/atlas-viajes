@@ -630,6 +630,22 @@
     {
       "label": "Quincy Market · referencias alimentación",
       "url": "https://www.quincy-market.com/best-food/"
+    },
+    {
+      "label": "Gardner · tarifas oficiales",
+      "url": "https://www.gardnermuseum.org/visit/admissions"
+    },
+    {
+      "label": "Witch House · tarifas y horarios",
+      "url": "https://www.thewitchhouse.org/new-page-5"
+    },
+    {
+      "label": "Ferry · tarifas de referencia",
+      "url": "https://mbta.getanchor.io/fares/ferry-fares.html"
+    },
+    {
+      "label": "Red's Best · menú y precio de lobster roll",
+      "url": "https://redsbest.com/bpm/"
     }
   ],
   "experiences": [
@@ -1429,7 +1445,7 @@
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Provisión redondeada, no tarifa confirmada; sustituir por Orange Line si no opera."
+      "notes": "Provisión conservadora: 4.00 USD (≈ $78 MXN). Referencias publicadas discrepan entre 2.40 USD (≈ $47 MXN) y 3.70 USD (≈ $73 MXN); verificar tarifa vigente del operador antes de viajar. Sustituir por metro si no opera."
     },
     {
       "id": "citypass-ref",
@@ -1466,11 +1482,11 @@
       "concept": "MIT Museum",
       "date": "2027-11-12",
       "cost": {
-        "amount": 25,
+        "amount": 20,
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Provisión de planeación, verificar precio adulto 2027."
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 20.00 USD (≈ $392 MXN). Referencia, no entrada comprada."
     },
     {
       "id": "witch-ref",
@@ -1478,11 +1494,11 @@
       "concept": "Witch House",
       "date": "2027-11-14",
       "cost": {
-        "amount": 15,
+        "amount": 17,
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Provisión de planeación, verificar entrada del día."
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 17.00 USD (≈ $333 MXN). Entrada del día; reconfirmar 2027."
     },
     {
       "id": "gables-ref",
@@ -1494,7 +1510,7 @@
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Referencia oficial adulto 2026."
+      "notes": "Tarifa oficial Mansion Tour adulto al 3 diciembre 2026: 26.00 USD (≈ $510 MXN). No confundir con acceso al jardín."
     },
     {
       "id": "gardner-ref",
@@ -1506,7 +1522,7 @@
         "currency": "USD"
       },
       "status": "estimated",
-      "notes": "Referencia oficial adulto 2026."
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 25.00 USD (≈ $490 MXN). Entrada con horario pendiente."
     },
     {
       "id": "insurance-ref",
@@ -1551,7 +1567,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado."
+      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-2",
@@ -1563,7 +1579,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-3",
@@ -1575,7 +1591,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-4",
@@ -1587,7 +1603,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-5",
@@ -1599,7 +1615,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen. Lobster roll de referencia 26.00 USD (≈ $510 MXN)–40.00 USD (≈ $785 MXN); confirmar opciones abiertas en Rockport, no es precio local cotizado."
     },
     {
       "id": "food-6",
@@ -1611,7 +1627,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-7",
@@ -1623,7 +1639,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-8",
@@ -1635,7 +1651,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     },
     {
       "id": "food-9",
@@ -1647,7 +1663,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado."
+      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
     }
   ],
   "budgetPreliminary": {
