@@ -114,155 +114,207 @@
       "date": "2027-11-09",
       "title": "CDMX → Boston · llegada",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Llegada:* No reservar actividades con hora fija; migración y hora real de llegada por confirmar.",
+      "am": "Comprobar pasaporte, visa, equipaje de mano y check-in; llegar al AICM tres horas antes del vuelo previsto.",
+      "pm": "Vuelo MEX → BOS; tras inmigración y aduana, traslado al alojamiento. Horas locales pendientes de cotización.",
+      "night": "Si la llegada lo permite, cenar cerca del hotel y descansar; no comprar entradas para este día.",
+      "mobility": "• *Logan → hotel:* SL1 a South Station y caminata; si hay mal tiempo, shuttle a Airport Station y Blue Line a State.",
+      "note": "• *Llegada:* No reservar actividades con hora fija. Confirmar hora de vuelo, terminal y recepción del hotel.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "flight-international",
         "airport-arrival"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Aeropuerto Internacional de la Ciudad de México (MEX)",
+        "Boston Logan (BOS)"
+      ]
     },
     {
       "n": 2,
       "date": "2027-11-10",
       "title": "Freedom Trail · North End y Charlestown",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Acceso naval:* Empezar en Charlestown con USS Constitution (entrada gratuita; identificación y control de seguridad) y recorrer Freedom Trail en sentido inverso hacia North End, Quincy Market y Boston Common. Priorizar exteriores antes de anochecer.",
+      "am": "Ir a Charlestown para visitar USS Constitution al abrir; Bunker Hill exterior si hay tiempo. Cruzar hacia North End y Old North Church.",
+      "pm": "Paul Revere House (interior opcional), almuerzo en North End, Quincy Market, Faneuil Hall, Old State House y Granary Burying Ground. Terminar en Boston Common antes del ocaso.",
+      "night": "Probar cannoli (masa crujiente rellena de ricotta dulce) y cenar en el centro.",
+      "mobility": "• *Hotel → Charlestown:* Orange Line desde State a Community College y caminar; regresar por el Freedom Trail en sentido inverso. Usar metro si hay cansancio.",
+      "note": "• *Acceso naval:* Llevar pasaporte y verificar controles, horarios y posibles cierres. El recorrido completo es largo; omitir Bunker Hill o interiores secundarios si hace falta.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "USS Constitution",
+        "Old North Church",
+        "Paul Revere House",
+        "Quincy Market",
+        "Old State House",
+        "Boston Common"
+      ]
     },
     {
       "n": 3,
       "date": "2027-11-11",
       "title": "Boston marítimo · Tea Party, acuario y Harborwalk",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Veterans Day:* Confirmar horarios especiales de Tea Party y acuario. Priorizar el paseo marítimo con luz; crucero solo si opera, elegirlo en lugar del acuario si conviene. La biblioteca cierra habitualmente este festivo.",
+      "am": "Caminar por Harborwalk hacia Long Wharf. Elegir New England Aquarium o crucero histórico si opera, con prioridad al acuario en caso de frío o lluvia.",
+      "pm": "Almorzar New England clam chowder (sopa cremosa de almejas y papas); cruzar a Congress Street para Boston Tea Party Ships & Museum, con margen para la visita guiada.",
+      "night": "Paseo corto por Seaport si el clima acompaña; cena y regreso al hotel.",
+      "mobility": "• *Puerto:* Recorrido a pie desde el alojamiento por Long Wharf y Congress Street; usar transporte urbano si hay viento fuerte.",
+      "note": "• *Veterans Day:* Reconfirmar apertura y horarios especiales. No acumular crucero y acuario por defecto; la biblioteca queda para el martes.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "New England Aquarium",
+        "Long Wharf",
+        "Boston Tea Party Ships & Museum",
+        "Harborwalk"
+      ]
     },
     {
       "n": 4,
       "date": "2027-11-12",
       "title": "Cambridge · Harvard y MIT",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Cambridge:* Harvard por la mañana y MIT/Kendall por la tarde, unidos por Red Line. El acceso al patio universitario puede restringirse; hay rutas exteriores. Los museos gratuitos de Harvard son alternativas, no visitas acumulativas.",
+      "am": "Red Line a Harvard; Harvard Yard y Harvard Square. Visitar Harvard Museum of Natural History, en particular Glass Flowers, durante aproximadamente dos horas.",
+      "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Visitar MIT Museum durante dos horas y recorrer el campus exterior según luz y acceso.",
+      "night": "Cena cerca de Kendall Square o regreso al centro de Boston.",
+      "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
+      "note": "• *Alternativa:* Si no interesa el museo de historia natural, elegir Harvard Art Museums o la colección gratuita de instrumentos científicos; no añadir los tres museos. Confirmar acceso al campus.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Harvard Yard",
+        "Harvard Square",
+        "Harvard Museum of Natural History",
+        "MIT Museum"
+      ]
     },
     {
       "n": 5,
       "date": "2027-11-13",
       "title": "Rockport · costa de Nueva Inglaterra",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Luz y clima:* Salir temprano hacia Rockport y hacer puerto y Bearskin Neck antes de las 16:00. Si el sábado llueve y el domingo mejora, intercambiar excursiones solo si las entradas de Salem y los trenes lo permiten; no combinar ambos pueblos en un día.",
+      "am": "Caminar a North Station; tren temprano hacia Rockport, no Newburyport. Desde estación, paseo al puerto, Dock Square y Motif No. 1.",
+      "pm": "Recorrer Bearskin Neck y galerías abiertas; almorzar lobster roll (pan tostado con carne de langosta) o fried clams (almejas rebozadas y fritas). Volver hacia la estación antes de oscurecer.",
+      "night": "Regreso a Boston en tren sin depender del último servicio; cena cerca del hotel.",
+      "mobility": "• *Tren regional:* North Station ↔ Rockport; prever aproximadamente 1 h 15 min por sentido, sujeto al horario real. Usar el mismo pase de fin de semana el domingo.",
+      "note": "• *Plan B:* Si la costa está muy ventosa o llueve, intercambiar con Salem solo si horarios y entradas lo permiten; de lo contrario, quedarse en Boston y ajustar el gasto ferroviario. Verificar restaurantes estacionales.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Rockport Harbor",
+        "Motif No. 1",
+        "Bearskin Neck"
+      ]
     },
     {
       "n": 6,
       "date": "2027-11-14",
       "title": "Salem · historia y patrimonio",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Visitas:* Witch House y Seven Gables antes del cambio de temporada, memorial y casco histórico a pie. Priorizar las dos casas; Peabody Essex Museum opcional, no acumular todas las entradas.",
+      "am": "Tren a Salem; ir primero a Witch House durante su apertura habitual. Recorrer Essex Street y el Salem Witch Trials Memorial.",
+      "pm": "Almorzar en el centro y caminar a The House of the Seven Gables para la visita con margen. Paseo breve por Derby Street y puerto si queda luz.",
+      "night": "Tren a Boston antes del último servicio; cena y descanso.",
+      "mobility": "• *Tren regional:* North Station ↔ Salem; aproximadamente 30–40 min por sentido según servicio. Reutilizar pase del sábado; centro y casas a pie.",
+      "note": "• *Prioridad:* Reservar Seven Gables cuando haya calendario; confirmar Witch House. Peabody Essex Museum solo sustituye una visita, no se suma al programa completo.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Witch House",
+        "Salem Witch Trials Memorial",
+        "The House of the Seven Gables",
+        "Essex Street"
+      ]
     },
     {
       "n": 7,
       "date": "2027-11-15",
       "title": "Arte y arquitectura · MFA y Gardner",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Museos:* Gardner y MFA abren habitualmente el lunes; reservar Gardner y limitar MFA a una selección de salas. El descanso obligatorio mexicano del tercer lunes de noviembre puede reducir a seis los días de vacaciones, según calendario laboral personal.",
+      "am": "Green Line E hacia Museum of Fine Arts; dedicar unas tres horas a una selección de arte egipcio, pintura europea y arte estadounidense.",
+      "pm": "Almorzar cerca de Huntington Avenue y caminar a Isabella Stewart Gardner Museum. Reservar franja de media tarde; dedicar unas dos horas al patio y colecciones.",
+      "night": "Si hay energía, exterior de Fenway Park antes de cenar; en caso contrario, regresar directamente.",
+      "mobility": "• *Museos:* Park Street → Museum of Fine Arts por Green Line E; caminar entre museos y volver desde Museum of Fine Arts o Northeastern.",
+      "note": "• *Horario:* Ambos museos abren habitualmente lunes; Gardner cierra martes. No contratar entradas hasta comprobar horarios 2027 y margen de comida.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Museum of Fine Arts Boston",
+        "Isabella Stewart Gardner Museum",
+        "Fenway Park"
+      ]
     },
     {
       "n": 8,
       "date": "2027-11-16",
       "title": "Boston de postal · Beacon Hill, Back Bay y View Boston",
       "base": "Boston",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Biblioteca y mirador:* Visitar Beacon Hill, Public Garden y Copley Square durante el día; biblioteca abierta normalmente el martes. Buscar View Boston antes de las 16:20–16:30, sujeto a visibilidad y entrada. Trinity Church o Mapparium opcionales, no ambos si comprometen el mirador.",
+      "am": "Caminar por Beacon Hill, Acorn Street y Charles Street; atravesar Public Garden y seguir por Commonwealth Avenue hacia Copley Square.",
+      "pm": "Visitar Boston Public Library y, si el tiempo lo permite, Trinity Church exterior/interior según apertura. Almorzar en Back Bay; llegar a View Boston para franja objetivo 15:30–16:00.",
+      "night": "Contemplar la ciudad al anochecer, cenar en Back Bay y volver al centro.",
+      "mobility": "• *Back Bay:* Recorrido a pie de este a oeste; regreso por Green Line desde Prudential o Copley hacia Park Street, según ubicación final.",
+      "note": "• *Visibilidad:* No comprar mirador no reembolsable sin considerar pronóstico. Mapparium opcional únicamente si sustituye otra visita; priorizar el mirador antes del ocaso.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "urban-transit"
       ],
-      "hotel": "boston-club-quarters"
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Beacon Hill",
+        "Acorn Street",
+        "Public Garden",
+        "Boston Public Library",
+        "Copley Square",
+        "View Boston"
+      ]
     },
     {
       "n": 9,
       "date": "2027-11-17",
       "title": "Boston → CDMX · regreso",
       "base": "Regreso",
-      "am": null,
-      "pm": null,
-      "night": null,
-      "mobility": null,
-      "note": "• *Regreso:* Priorizar aeropuerto; no programar entradas con hora fija hasta conocer el vuelo.",
+      "am": "Desayunar según hora de salida; hacer check-out y comprobar documentación, terminal y equipaje.",
+      "pm": "Traslado a Logan con margen de tres horas antes del vuelo; vuelo BOS → MEX según horario por confirmar.",
+      "night": "Llegada a México si el vuelo elegido aterriza el mismo día; no programar compromisos hasta confirmar horario.",
+      "mobility": "• *Hotel → Logan:* State → Airport Station por Blue Line y shuttle gratuito a terminal. SL1 desde South Station como respaldo.",
+      "note": "• *Regreso:* No reservar actividades con horario fijo. Si el vuelo sale temprano, adelantar todos los bloques; comprobar alertas de transporte.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "airport-return",
         "flight-international"
+      ],
+      "headerPlaces": [
+        "Boston Logan (BOS)",
+        "Aeropuerto Internacional de la Ciudad de México (MEX)"
       ]
     }
   ],
