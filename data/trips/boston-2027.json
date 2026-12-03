@@ -548,13 +548,17 @@
               "price": null
             }
           ],
-          "notes": "Ruta comercial publicada; fechas 9 y 17 noviembre 2027 sin cotización. Confirmar llegada y regreso el mismo día, terminal, equipaje de mano y condiciones."
+          "notes": "Ruta comercial publicada; fechas 9 y 17 noviembre 2027 sin cotización. Confirmar llegada y regreso el mismo día, terminal, equipaje de mano y condiciones. Referencia de diciembre 2026: ruta con siete frecuencias semanales; confirmar que la tarifa incluye equipaje de mano y artículo personal. No se presume una franquicia concreta."
         }
       ],
       "links": [
         {
-          "label": "Aeroméxico · MEX–BOS",
-          "url": "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-boston"
+          "label": "Aeroméxico · ruta MEX–BOS",
+          "url": "https://www.aeromexico.com/en_mx/flights-from-mexico-city-to-boston"
+        },
+        {
+          "label": "Aeroméxico · equipaje de mano",
+          "url": "https://www.aeromexico.com/en-us/travel-information/baggage/carry-on-baggage"
         }
       ],
       "boardingLocations": [
@@ -702,7 +706,7 @@
               "price": null
             }
           ],
-          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir."
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes."
         },
         {
           "id": "B",
@@ -774,7 +778,7 @@
           "selectedFare": "pending",
           "journeys": [
             {
-              "direction": "outbound",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "North Station",
@@ -782,12 +786,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "Newburyport/Rockport · sábado 13"
+                  "service": "Sábado 13 noviembre · ida"
                 }
               ]
             },
             {
-              "direction": "return",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "Rockport",
@@ -795,12 +799,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "sábado 13"
+                  "service": "Sábado 13 noviembre · regreso"
                 }
               ]
             },
             {
-              "direction": "outbound",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "North Station",
@@ -808,12 +812,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "Newburyport/Rockport · domingo 14"
+                  "service": "Domingo 14 noviembre · ida"
                 }
               ]
             },
             {
-              "direction": "return",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "Salem",
@@ -821,7 +825,7 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "domingo 14"
+                  "service": "Domingo 14 noviembre · regreso"
                 }
               ]
             }
@@ -842,7 +846,7 @@
           "selectedFare": "pending",
           "journeys": [
             {
-              "direction": "outbound",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "North Station",
@@ -850,12 +854,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "Newburyport/Rockport · sábado 13"
+                  "service": "Sábado 13 noviembre · ida"
                 }
               ]
             },
             {
-              "direction": "return",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "Rockport",
@@ -863,12 +867,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "sábado 13"
+                  "service": "Sábado 13 noviembre · regreso"
                 }
               ]
             },
             {
-              "direction": "outbound",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "North Station",
@@ -876,12 +880,12 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "Newburyport/Rockport · domingo 14"
+                  "service": "Domingo 14 noviembre · ida"
                 }
               ]
             },
             {
-              "direction": "return",
+              "direction": "oneway",
               "segments": [
                 {
                   "from": "Salem",
@@ -889,7 +893,7 @@
                   "departure": null,
                   "arrival": null,
                   "operator": "MBTA / Keolis",
-                  "service": "domingo 14"
+                  "service": "Domingo 14 noviembre · regreso"
                 }
               ]
             }
@@ -920,6 +924,14 @@
         {
           "label": "Keolis · estación Salem",
           "url": "https://massbytrain.com/stations/salem/"
+        },
+        {
+          "label": "Keolis · estación Rockport",
+          "url": "https://massbytrain.com/stations/rockport/"
+        },
+        {
+          "label": "Keolis · North Station",
+          "url": "https://massbytrain.com/stations/north-station/"
         }
       ],
       "boardingLocations": [
@@ -936,8 +948,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salem%20MBTA%20Station"
         }
       ],
-      "notes": "Comprar pase en canal autorizado; mostrar al personal. Verificar obras, destino del tren (Rockport, no Newburyport para sábado) y último regreso. Salem está en ambos ramales.",
-      "day": 5,
+      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales.",
       "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
     },
     {
@@ -1041,7 +1052,7 @@
       "day": 9
     }
   ],
-  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado.",
+  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado. La cobertura de ambos pases y los traslados adicionales se reconciliarán con la ubicación del hotel; no se suman alternativas.",
   "ticketNotes": [
     {
       "title": "Pases urbanos y tren regional",
