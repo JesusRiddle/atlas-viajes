@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 09 · Día por día (pendiente de desarrollo)
-**Siguiente acción autónoma:** Desarrollar las nueve jornadas con logística puerta a puerta, tiempos realistas, alternativas por clima y gastos pendientes de cotizar.
+**Etapa actual:** 09 · Día por día desarrollado; auditoría y CI pendientes
+**Siguiente acción autónoma:** Auditar las nueve jornadas, verificar horarios de referencia, márgenes y lugares; comprobar CI antes de cerrar 09.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 09 · Día por día
+**Próxima ejecución autónoma:** Auditoría de etapa 09
 
 ## Contrato de trabajo con el usuario
 
@@ -104,3 +104,6 @@ CI 47147312870 completado con éxito, incluido navegador Desktop/Mobile. Revisi�
 
 ## Cierre de auditorías A y B · 2026-12-03
 CI 47147760752, SHA 0424685f972455e260cd27cacf56deeb95616eae, completado con éxito. Etapas 00–08 verificadas en modalidad planeación general; no implica disponibilidad ni precios confirmados de 2027. Siguiente etapa 09; no se ha hecho merge.
+
+## Etapa 09 · 2026-12-03
+Nueve jornadas con mañana, tarde, noche, movilidad y tips en formato editorial, headerPlaces y referencias de transporte/hotel conservadas. Freedom Trail inverso, puerto agrupado, Cambridge por Red Line, Rockport/Salem con pase único, museos lunes, mirador martes antes del ocaso. Tiempos de referencia ferroviarios y franjas propuestas, no horarios reservados. Validador AtlasTransportModel sin errores. Commit 13205fb1d3f45d01667f46ce7832dbfa77b5f94b. Pendientes: verificación de horarios oficiales, auditoría de ritmo y desplazamientos, IDs de fotografías y placeDescriptions en etapa correspondiente, gastos por asignar etapa 11, CI. No cerrar 09 hasta revisión.
