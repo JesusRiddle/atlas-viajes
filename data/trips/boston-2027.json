@@ -124,7 +124,8 @@
       "transportRefs": [
         "flight-international",
         "airport-arrival"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 2,
@@ -140,7 +141,8 @@
       "places": [],
       "transportRefs": [
         "urban-transit"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 3,
@@ -156,7 +158,8 @@
       "places": [],
       "transportRefs": [
         "urban-transit"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 4,
@@ -172,7 +175,8 @@
       "places": [],
       "transportRefs": [
         "urban-transit"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 5,
@@ -189,7 +193,8 @@
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 6,
@@ -206,7 +211,8 @@
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 7,
@@ -222,7 +228,8 @@
       "places": [],
       "transportRefs": [
         "urban-transit"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 8,
@@ -238,7 +245,8 @@
       "places": [],
       "transportRefs": [
         "urban-transit"
-      ]
+      ],
+      "hotel": "boston-club-quarters"
     },
     {
       "n": 9,
@@ -392,6 +400,26 @@
     {
       "label": "CityPASS · siete opciones",
       "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
+    },
+    {
+      "label": "Club Quarters · ubicación y habitaciones",
+      "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
+    },
+    {
+      "label": "Club Quarters · dirección oficial",
+      "url": "https://www.clubquartershotels.com/boston/faneuil-hall/contact"
+    },
+    {
+      "label": "citizenM · alojamiento",
+      "url": "https://www.marriott.com/en-us/hotels/bosns-citizenm-boston-north-station/"
+    },
+    {
+      "label": "Godfrey · cargos obligatorios",
+      "url": "https://www.godfreyhotelboston.com/amenities"
+    },
+    {
+      "label": "Massachusetts · impuesto de ocupación",
+      "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax"
     }
   ],
   "experiences": [
@@ -710,14 +738,14 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Airport%20Station%20Boston"
         }
       ],
-      "notes": "Seguir señalización de transporte público; confirmar ubicación del hotel y último servicio.",
+      "notes": "Desde Logan, SL1 hasta South Station y caminar al hotel candidato por Devonshire Street si el clima y el equipaje lo permiten; alternativa shuttle gratuito a Airport Station y Blue Line a State, más cerca del hotel pero con tarifa. Confirmar terminal, última salida y acceso nocturno.",
       "day": 1
     },
     {
       "id": "urban-transit",
       "type": "train",
       "title": "Metro y autobuses · Boston y Cambridge",
-      "selectedOption": "A",
+      "selectedOption": "B",
       "options": [
         {
           "id": "A",
@@ -802,7 +830,7 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kendall%20MIT%20Station%20Cambridge"
         }
       ],
-      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones. Para Charlestown, usar Orange Line a Community College y caminar, o regresar en transporte si se recorre Freedom Trail en sentido habitual. Comparar origen real del hotel; evitar viajes de metro innecesarios en el centro.",
+      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones. Para Charlestown, usar Orange Line a Community College y caminar, o regresar en transporte si se recorre Freedom Trail en sentido habitual. Comparar origen real del hotel; evitar viajes de metro innecesarios en el centro. Desde el hotel candidato, caminar a Downtown Crossing para Red Line/Orange Line, Park Street para Green Line; North Station a pie o por Orange Line desde State. Evaluar si pago por viaje resulta más barato al reducir abordajes.",
       "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
     },
     {
@@ -1088,11 +1116,11 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
         }
       ],
-      "notes": "Llegar tres horas antes del vuelo internacional, considerando tráfico e incidencias; terminal y hora pendientes.",
+      "notes": "Desde el hotel candidato, caminar a State y usar Blue Line + shuttle, o caminar a South Station y tomar SL1. Comparar ruta según terminal, clima y alertas; llegar tres horas antes del vuelo internacional.",
       "day": 9
     }
   ],
-  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado. La cobertura de ambos pases y los traslados adicionales se reconciliarán con la ubicación del hotel; no se suman alternativas.",
+  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado. La cobertura de ambos pases y los traslados adicionales se reconciliarán con la ubicación del hotel; no se suman alternativas. Con el hotel candidato céntrico se prioriza caminar y pago urbano por viaje; cambiar al LinkPass únicamente si el conteo real lo justifica. Pase ferroviario único sigue preferido.",
   "ticketNotes": [
     {
       "title": "Pases urbanos y tren regional",
@@ -1102,5 +1130,54 @@
       "title": "Aeropuerto",
       "note": "SL1 gratuito únicamente desde Logan; regreso de pago. Alternativa Blue Line y shuttle gratuito de Massport."
     }
-  ]
+  ],
+  "hotels": [
+    {
+      "id": "boston-club-quarters",
+      "city": "Boston",
+      "name": "Club Quarters Hotel Faneuil Hall",
+      "address": "161 Devonshire Street, Boston, MA 02110, Estados Unidos",
+      "checkIn": "2027-11-09",
+      "checkOut": "2027-11-17",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión orientativa para ocho noches: $25,600 MXN, incluidos impuestos y cargos estimados; objetivo $22,400–$30,400 MXN. No es una tarifa observada para las fechas.",
+      "rateConditions": "Una persona, habitación y baño privados; comparar Club Room y Standard Room con cancelación flexible, precio final, impuestos, cargos obligatorios, depósito incidental y desayuno. No asumir disponibilidad ni cancelación gratuita.",
+      "notes": "Financial District, a unos 280 m de Downtown Crossing y 650 m de Faneuil Hall según ficha de alojamiento. Cerca de State (Blue/Orange Line) y South Station (Red Line/SL1); North Station accesible a pie o por Orange Line. Habitaciones compactas: preferir una silenciosa, con ascensor y espacio suficiente; confirmar recepción nocturna y consigna antes de llegada. Alternativas: citizenM Boston North Station, 70 Causeway Street (junto a trenes, habitación compacta y posible ruido de eventos), y The Godfrey Hotel Boston, 505 Washington Street (muy céntrico, cargo urbano diario obligatorio según condiciones actuales). Comparar únicamente totales de las ocho noches con impuestos y cargos; no reservar dos hoteles. Los impuestos de ocupación de Boston incluyen componentes estatal, local y centro de convenciones; verificar además cualquier contribución turística o cargo propio del establecimiento.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
+        },
+        {
+          "label": "Alternativa citizenM · reserva oficial",
+          "url": "https://www.marriott.com/en-us/hotels/bosns-citizenm-boston-north-station/"
+        },
+        {
+          "label": "Alternativa Godfrey · sitio oficial",
+          "url": "https://www.godfreyhotelboston.com/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Club%20Quarters%20Hotel%20Faneuil%20Hall%2C%20161%20Devonshire%20Street%2C%20Boston%2C%20MA%2002110%2C%20USA"
+    }
+  ],
+  "lodgingSummary": "Ocho noches en Boston (9–17 noviembre), un alojamiento candidato: Club Quarters Hotel Faneuil Hall. Provisión central $25,600 MXN, estimada y no cotizada; vuelos, transporte y entradas aún pendientes.",
+  "heroLodgingSummary": "8 noches, 1 alojamiento",
+  "expenses": [
+    {
+      "id": "lodging-boston-club-quarters",
+      "category": "lodging",
+      "hotelId": "boston-club-quarters",
+      "concept": "Club Quarters Hotel Faneuil Hall · 8 noches",
+      "date": "2027-11-09",
+      "nights": 8,
+      "cost": {
+        "amount": 25600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación $3,200 MXN/noche con impuestos y cargos estimados; banda objetivo $2,800–$3,800 MXN/noche. No es cotización, disponibilidad ni reserva. Ajustar al precio final para un adulto."
+    }
+  ],
+  "budgetPreliminary": true,
+  "budgetNote": "Subtotal de alojamiento estimado; no representa el costo completo del viaje. Vuelos, transporte, entradas, alimentos y demás partidas se integrarán en la etapa 11."
 }
