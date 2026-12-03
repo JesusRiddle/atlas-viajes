@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 09 · Día por día desarrollado; auditoría y CI pendientes
-**Siguiente acción autónoma:** Auditar las nueve jornadas, verificar horarios de referencia, márgenes y lugares; comprobar CI antes de cerrar 09.
+**Etapa actual:** 09 · Día por día auditado; CI final pendiente
+**Siguiente acción autónoma:** Comprobar CI del último commit de etapa 09; después avanzar a 10 · Panorama.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Auditoría de etapa 09
+**Próxima ejecución autónoma:** Comprobar CI final de 09
 
 ## Contrato de trabajo con el usuario
 
@@ -107,3 +107,6 @@ CI 47147760752, SHA 0424685f972455e260cd27cacf56deeb95616eae, completado con éx
 
 ## Etapa 09 · 2026-12-03
 Nueve jornadas con mañana, tarde, noche, movilidad y tips en formato editorial, headerPlaces y referencias de transporte/hotel conservadas. Freedom Trail inverso, puerto agrupado, Cambridge por Red Line, Rockport/Salem con pase único, museos lunes, mirador martes antes del ocaso. Tiempos de referencia ferroviarios y franjas propuestas, no horarios reservados. Validador AtlasTransportModel sin errores. Commit 13205fb1d3f45d01667f46ce7832dbfa77b5f94b. Pendientes: verificación de horarios oficiales, auditoría de ritmo y desplazamientos, IDs de fotografías y placeDescriptions en etapa correspondiente, gastos por asignar etapa 11, CI. No cerrar 09 hasta revisión.
+
+## Auditoría de etapa 09 · 2026-12-03
+CI inicial 47152400146 aprobado. Commit c268f5631c6a900f5b1285828a4859d0866fe89c ajusta jornadas de vuelos según hora real pendiente; campus MIT antes del museo y de la oscuridad; MFA objetivo 10:00–13:00, Gardner 14:00–16:00, con una hora de almuerzo y caminata; Fenway exterior únicamente con luz sobrante. Reservas sincronizadas, horas propuestas no reservadas. AtlasTransportModel.validateTrip devuelve []; nueve jornadas completas y formato de notas/movilidad comprobado. Pendiente CI final; gastos e imágenes en etapas 11–12. No se hizo merge.
