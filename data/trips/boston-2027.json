@@ -594,6 +594,26 @@
     {
       "label": "The House of the Seven Gables · historia",
       "url": "https://7gables.org/historic-structures/"
+    },
+    {
+      "label": "Banxico · FIX 2 diciembre 2026",
+      "url": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
+    },
+    {
+      "label": "Gardner · admisión adulto",
+      "url": "https://www.gardnermuseum.org/isabella-stewart-gardner-museum-announces-morning-museum"
+    },
+    {
+      "label": "MIT Museum · precios",
+      "url": "https://mitmuseum.mit.edu/admission-desk/prices"
+    },
+    {
+      "label": "Aeroméxico · referencias de vuelos",
+      "url": "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-boston"
+    },
+    {
+      "label": "MBTA · tren regional",
+      "url": "https://mbta.getanchor.io/fares/commuter-rail-fares.html"
     }
   ],
   "experiences": [
@@ -700,7 +720,7 @@
       [
         {
           "title": "Boston CityPASS",
-          "description": "Elegir cuatro de siete atracciones, vigencia nueve días desde primera visita o reserva. Comparar acuario, Harvard Natural History, MFA y View Boston en el escenario central. Si se elige Harvard Art Museums gratuito o se cancela el mirador por niebla, recalcular tres entradas individuales frente al pase. Gardner, MIT y Tea Party aparte; no comprar hasta decidir.",
+          "description": "Referencia consultada 3 diciembre 2026: CityPASS 84.00 USD (≈ $1,647 MXN) frente a acuario 39.95 USD (≈ $784 MXN), Harvard Natural History 20.00 USD (≈ $392 MXN), MFA 30.00 USD (≈ $588 MXN) y View Boston 34.00 USD (≈ $667 MXN); total individual 123.95 USD (≈ $2,431 MXN). Ahorro ≈ $784 MXN (32.2%). Vigencia nueve días, cubre 11–16 noviembre. Si se sustituye Harvard por museo gratuito, tres entradas suman 103.95 USD (≈ $2,039 MXN); si además se cancela mirador, comprar individualmente. Gardner, MIT y Tea Party aparte. Reconfirmar precio y cupo 2027; sin comprar.",
           "links": [
             {
               "label": "Boston CityPASS",
@@ -813,7 +833,8 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
         }
       ],
-      "notes": "Priorizar directo; si no existe para ambas fechas, comparar escalas protegidas en una sola reserva. No se han confirmado horas ni precio."
+      "notes": "Priorizar directo; si no existe para ambas fechas, comparar escalas protegidas en una sola reserva. No se han confirmado horas ni precio. Provisión de planeación $12,000 MXN, no cotización; referencia Aeroméxico publicada para otras fechas de diciembre 2026 desde $8,394 MXN, tarifa y equipaje sujetos a condiciones.",
+      "budgetIncludedIn": "flight-reference"
     },
     {
       "id": "airport-arrival",
@@ -913,7 +934,8 @@
         }
       ],
       "notes": "Desde Logan, SL1 hasta South Station y caminar al hotel candidato por Devonshire Street si el clima y el equipaje lo permiten; alternativa shuttle gratuito a Airport Station y Blue Line a State, más cerca del hotel pero con tarifa. Confirmar terminal, última salida y acceso nocturno.",
-      "day": 1
+      "day": 1,
+      "budgetIncludedIn": "airport-arrival-ref"
     },
     {
       "id": "urban-transit",
@@ -1009,7 +1031,8 @@
         }
       ],
       "notes": "Red Line para Harvard/Kendall, Green Line E para MFA/Gardner, Orange Line como respaldo para Charlestown y North Station. El ferry F4 desde Long Wharf al Navy Yard es una alternativa más directa el día 10: consultar tarifa independiente y cobertura del producto, no asumir que LinkPass lo incluye.",
-      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
+      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal.",
+      "budgetIncludedIn": "urban-ref"
     },
     {
       "id": "weekend-rail",
@@ -1195,7 +1218,8 @@
         }
       ],
       "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales. Si se cancela una excursión, comparar el costo de la ida y vuelta restante con el pase.",
-      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
+      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase.",
+      "budgetIncludedIn": "weekend-ref"
     },
     {
       "id": "airport-return",
@@ -1295,7 +1319,8 @@
         }
       ],
       "notes": "Preferir State (cerca del hotel) → Blue Line → Airport Station → shuttle gratuito a la terminal; SL1 desde South Station como respaldo. Consultar alertas, terminal y tiempo real; llegar tres horas antes del vuelo internacional.",
-      "day": 9
+      "day": 9,
+      "budgetIncludedIn": "airport-return-ref"
     }
   ],
   "local": "Caminatas desde el alojamiento céntrico; seis viajes de metro previstos más contingencias, ferry F4 opcional preferido hacia Charlestown si opera (tarifa independiente por verificar), y pase ferroviario único para Rockport y Salem. LinkPass alternativo según costo real de viajes cubiertos. Llegada SL1 gratuita; regreso Blue Line y shuttle. Operación y tarifas 2027 pendientes.",
@@ -1346,10 +1371,298 @@
       },
       "status": "estimated",
       "notes": "Supuesto de planeación $3,200 MXN/noche con impuestos y cargos estimados; banda objetivo $2,800–$3,800 MXN/noche. No es cotización, disponibilidad ni reserva. Ajustar al precio final para un adulto."
+    },
+    {
+      "id": "flight-reference",
+      "category": "transport",
+      "concept": "Vuelo redondo MEX–BOS · provisión",
+      "cost": {
+        "amount": 12000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Estimación de planeación; Aeroméxico mostraba desde $8,394 MXN para 8–14 diciembre 2026, no para noviembre 2027. Reservar margen para equipaje de mano y tarifa elegible."
+    },
+    {
+      "id": "airport-arrival-ref",
+      "category": "transport",
+      "concept": "Logan → South Station · SL1",
+      "date": "2027-11-09",
+      "cost": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Servicio gratuito desde aeropuerto según regla vigente; verificar 2027."
+    },
+    {
+      "id": "urban-ref",
+      "category": "transport",
+      "concept": "Metro · seis viajes previstos y dos de contingencia",
+      "cost": {
+        "amount": 19.2,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Ocho viajes a tarifa de referencia de 2.40 USD (≈ $47 MXN); seis previstos, dos de contingencia. No sumar LinkPass."
+    },
+    {
+      "id": "weekend-ref",
+      "category": "transport",
+      "concept": "Rockport y Salem · pase ferroviario fin de semana",
+      "date": "2027-11-13",
+      "cost": {
+        "amount": 10,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Un pase cubre ambos días; no sumar billetes sencillos."
+    },
+    {
+      "id": "airport-return-ref",
+      "category": "transport",
+      "concept": "Blue Line y shuttle Logan",
+      "date": "2027-11-17",
+      "cost": {
+        "amount": 2.4,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Metro de pago; shuttle gratuito."
+    },
+    {
+      "id": "ferry-ref",
+      "category": "transport",
+      "concept": "Ferry F4 a Charlestown",
+      "date": "2027-11-10",
+      "cost": {
+        "amount": 4,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión redondeada, no tarifa confirmada; sustituir por Orange Line si no opera."
+    },
+    {
+      "id": "citypass-ref",
+      "category": "admission",
+      "concept": "Boston CityPASS · cuatro atracciones",
+      "date": "2027-11-11",
+      "cost": {
+        "amount": 84,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Acuario, Harvard Natural History, MFA y View Boston. Referencia publicada 2026; no sumar entradas individuales."
+    },
+    {
+      "id": "tea-party-ref",
+      "category": "admission",
+      "concept": "Boston Tea Party Ships & Museum",
+      "date": "2027-11-11",
+      "cost": {
+        "amount": 40,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión redondeada a partir de referencia pública desde 36 USD (≈ $706 MXN), no cotización."
+    },
+    {
+      "id": "mit-ref",
+      "category": "admission",
+      "concept": "MIT Museum",
+      "date": "2027-11-12",
+      "cost": {
+        "amount": 25,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión de planeación, verificar precio adulto 2027."
+    },
+    {
+      "id": "witch-ref",
+      "category": "admission",
+      "concept": "Witch House",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 15,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión de planeación, verificar entrada del día."
+    },
+    {
+      "id": "gables-ref",
+      "category": "admission",
+      "concept": "House of the Seven Gables · mansión",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 26,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Referencia oficial adulto 2026."
+    },
+    {
+      "id": "gardner-ref",
+      "category": "admission",
+      "concept": "Isabella Stewart Gardner Museum",
+      "date": "2027-11-15",
+      "cost": {
+        "amount": 25,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Referencia oficial adulto 2026."
+    },
+    {
+      "id": "insurance-ref",
+      "category": "other",
+      "concept": "Seguro médico de viaje",
+      "cost": {
+        "amount": 1500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión orientativa; cotizar cobertura y deducible."
+    },
+    {
+      "id": "airport-mex-ref",
+      "category": "transport",
+      "concept": "Traslados terrestres CDMX · ida y vuelta",
+      "cost": {
+        "amount": 700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión local, ajustar al modo elegido."
+    },
+    {
+      "id": "connectivity-ref",
+      "category": "other",
+      "concept": "Conectividad móvil",
+      "cost": {
+        "amount": 350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión para datos móviles; excluir si plan existente cubre EE. UU."
+    },
+    {
+      "id": "food-1",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "date": "2027-11-09",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-2",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "date": "2027-11-10",
+      "cost": {
+        "amount": 1050,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-3",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "date": "2027-11-11",
+      "cost": {
+        "amount": 1200,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-4",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "date": "2027-11-12",
+      "cost": {
+        "amount": 1000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-5",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "date": "2027-11-13",
+      "cost": {
+        "amount": 1350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-6",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 1050,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-7",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "date": "2027-11-15",
+      "cost": {
+        "amount": 1000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-8",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "date": "2027-11-16",
+      "cost": {
+        "amount": 1150,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-9",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "date": "2027-11-17",
+      "cost": {
+        "amount": 400,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado."
     }
   ],
-  "budgetPreliminary": true,
-  "budgetNote": "Subtotal de alojamiento estimado; no representa el costo completo del viaje. Vuelos, transporte, entradas, alimentos y demás partidas se integrarán en la etapa 11.",
+  "budgetPreliminary": {
+    "model": "integrated",
+    "marginMXN": 5500,
+    "useBudgetRange": true,
+    "referenceFlightMXN": 12000
+  },
+  "budgetNote": "Proyección integral orientativa para una persona, con vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Incluye margen de planeación de $5,500 MXN en el extremo alto; no es un total cotizado. Tarifas 2027 pendientes. No incluye compras personales, renovación de visa ni actividades opcionales adicionales.",
   "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas.",
   "introHighlights": [
     "Boston",
@@ -1404,5 +1717,30 @@
     "weather": "Media",
     "weatherWhy": "Noviembre reduce la presión hotelera histórica, pero limita luz y oferta marítima; viento y lluvia pueden cambiar las excursiones.",
     "why": "Historia de la independencia, universidades, arte y pueblos costeros de Nueva Inglaterra."
-  }
+  },
+  "exchangeRates": {
+    "USD": 19.6127
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-02",
+    "baseCurrency": "MXN",
+    "description": "FIX de Banco de México, pesos por dólar. Referencia de planeación, no tasa de compra ni pronóstico para 2027.",
+    "sources": {
+      "USD": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
+    }
+  },
+  "railSummary": [
+    [
+      "Tren regional · Rockport y Salem",
+      "Referencia 2026: pase fin de semana 10.00 USD (≈ $196 MXN) frente a cuatro billetes sencillos 40.50 USD (≈ $794 MXN) (Rockport dos de 12.25 USD (≈ $240 MXN) y Salem dos de 8.00 USD (≈ $157 MXN)). Ahorro aproximado $598 MXN; un solo pase. Confirmar zonas, precio y vigencia 2027. Fuente: MBTA y Keolis."
+    ],
+    [
+      "Metro · pago por viaje o LinkPass",
+      "Ocho abordajes estimados: 19.20 USD (≈ $377 MXN) frente a LinkPass de siete días 22.50 USD (≈ $441 MXN). A partir de diez viajes de metro de 2.40 USD (≈ $47 MXN) conviene evaluar pase. Ferry y aeropuerto separados. Referencias 2026; verificar cobertura y tarifas 2027."
+    ]
+  ],
+  "budgetRange": [
+    53000,
+    60000
+  ]
 }
