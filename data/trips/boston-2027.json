@@ -114,8 +114,8 @@
       "date": "2027-11-09",
       "title": "CDMX → Boston · llegada",
       "base": "Boston",
-      "am": "Comprobar pasaporte, visa, equipaje de mano y check-in; llegar al AICM tres horas antes del vuelo previsto.",
-      "pm": "Vuelo MEX → BOS; tras inmigración y aduana, traslado al alojamiento. Horas locales pendientes de cotización.",
+      "am": "Comprobar pasaporte, visa, equipaje de mano y check-in. Llegar al AICM tres horas antes de la salida, aunque sea de madrugada si así lo exige el vuelo.",
+      "pm": "Vuelo MEX → BOS en la franja que finalmente se cotice; tras inmigración y aduana, traslado al alojamiento. Los bloques del día se ajustarán a la hora local real.",
       "night": "Si la llegada lo permite, cenar cerca del hotel y descansar; no comprar entradas para este día.",
       "mobility": "• *Logan → hotel:* SL1 a South Station y caminata; si hay mal tiempo, shuttle a Airport Station y Blue Line a State.",
       "note": "• *Llegada:* No reservar actividades con hora fija. Confirmar hora de vuelo, terminal y recepción del hotel.",
@@ -185,10 +185,10 @@
       "title": "Cambridge · Harvard y MIT",
       "base": "Boston",
       "am": "Red Line a Harvard; Harvard Yard y Harvard Square. Visitar Harvard Museum of Natural History, en particular Glass Flowers, durante aproximadamente dos horas.",
-      "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Visitar MIT Museum durante dos horas y recorrer el campus exterior según luz y acceso.",
+      "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Recorrer primero el campus exterior mientras haya luz; después visitar MIT Museum durante aproximadamente dos horas, dejando margen antes de su cierre.",
       "night": "Cena cerca de Kendall Square o regreso al centro de Boston.",
       "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
-      "note": "• *Alternativa:* Si no interesa el museo de historia natural, elegir Harvard Art Museums o la colección gratuita de instrumentos científicos; no añadir los tres museos. Confirmar acceso al campus.",
+      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa:* Elegir Harvard Art Museums o la colección gratuita de instrumentos científicos en lugar del museo de historia natural, no acumularlos. Confirmar acceso al campus.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -254,11 +254,11 @@
       "date": "2027-11-15",
       "title": "Arte y arquitectura · MFA y Gardner",
       "base": "Boston",
-      "am": "Green Line E hacia Museum of Fine Arts; dedicar unas tres horas a una selección de arte egipcio, pintura europea y arte estadounidense.",
-      "pm": "Almorzar cerca de Huntington Avenue y caminar a Isabella Stewart Gardner Museum. Reservar franja de media tarde; dedicar unas dos horas al patio y colecciones.",
-      "night": "Si hay energía, exterior de Fenway Park antes de cenar; en caso contrario, regresar directamente.",
+      "am": "Green Line E hacia Museum of Fine Arts; objetivo 10:00–13:00 para una selección de arte egipcio, pintura europea y arte estadounidense.",
+      "pm": "Almorzar cerca de Huntington Avenue y caminar a Isabella Stewart Gardner Museum. Buscar entrada a las 14:00 y dedicar aproximadamente dos horas al patio y colecciones, con margen antes del cierre.",
+      "night": "Regresar al centro para cenar y descansar. Fenway Park exterior solo si se libera tiempo con luz durante la tarde; no prolongar el día por una fachada.",
       "mobility": "• *Museos:* Park Street → Museum of Fine Arts por Green Line E; caminar entre museos y volver desde Museum of Fine Arts o Northeastern.",
-      "note": "• *Horario:* Ambos museos abren habitualmente lunes; Gardner cierra martes. No contratar entradas hasta comprobar horarios 2027 y margen de comida.",
+      "note": "• *Horario:* Referencias habituales del lunes: MFA 10:00–17:00 y Gardner 11:00–17:00; reconfirmar para noviembre 2027. Gardner cierra martes. Reservar su entrada antes de fijar el resto del recorrido.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -301,8 +301,8 @@
       "date": "2027-11-17",
       "title": "Boston → CDMX · regreso",
       "base": "Regreso",
-      "am": "Desayunar según hora de salida; hacer check-out y comprobar documentación, terminal y equipaje.",
-      "pm": "Traslado a Logan con margen de tres horas antes del vuelo; vuelo BOS → MEX según horario por confirmar.",
+      "am": "Desayunar si el horario lo permite, hacer check-out y comprobar documentación, terminal y equipaje. Si el vuelo sale temprano, trasladarse directamente al aeropuerto.",
+      "pm": "Vuelo BOS → MEX en la franja por cotizar. Traslado previo a Logan con objetivo de llegar tres horas antes de la salida internacional, más margen de transporte.",
       "night": "Llegada a México si el vuelo elegido aterriza el mismo día; no programar compromisos hasta confirmar horario.",
       "mobility": "• *Hotel → Logan:* State → Airport Station por Blue Line y shuttle gratuito a terminal. SL1 desde South Station como respaldo.",
       "note": "• *Regreso:* No reservar actividades con horario fijo. Si el vuelo sale temprano, adelantar todos los bloques; comprobar alertas de transporte.",
@@ -543,7 +543,7 @@
         },
         {
           "title": "MIT Museum y Harvard Museum of Natural History",
-          "description": "Viernes 12 noviembre: dedicar la mañana a Harvard y la tarde al MIT; verificar horario, cupos y entrada. Sin comprar.",
+          "description": "Viernes 12 noviembre: Harvard por la mañana, campus MIT con luz y museo hacia las 14:30. Confirmar horarios, cupos y entradas 2027. Sin comprar.",
           "links": [
             {
               "label": "MIT Museum",
@@ -557,7 +557,7 @@
         },
         {
           "title": "Museum of Fine Arts e Isabella Stewart Gardner Museum",
-          "description": "Lunes 15 noviembre: reservar Gardner con horario y coordinar MFA, ambos con apertura habitual los lunes. Gardner cierra martes; considerar reducir MFA a sus colecciones principales. Sin comprar.",
+          "description": "Lunes 15 noviembre: objetivo MFA 10:00–13:00 y Gardner 14:00–16:00, con almuerzo y caminata entre ambos. Apertura habitual lunes MFA 10:00–17:00, Gardner 11:00–17:00; verificar calendario 2027. Reservar Gardner primero. Sin comprar.",
           "links": [
             {
               "label": "Gardner · horarios",
