@@ -113,7 +113,10 @@
       "note": null,
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "flight-international",
+        "airport-arrival"
+      ]
     },
     {
       "n": 2,
@@ -127,7 +130,9 @@
       "note": "Priorizar USS Constitution antes del último acceso; llevar pasaporte y comprobar controles.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit"
+      ]
     },
     {
       "n": 3,
@@ -141,7 +146,9 @@
       "note": "Veterans Day (festivo estadounidense); verificar horarios especiales y eventos locales.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit"
+      ]
     },
     {
       "n": 4,
@@ -155,7 +162,9 @@
       "note": null,
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit"
+      ]
     },
     {
       "n": 5,
@@ -169,7 +178,10 @@
       "note": "Excursión ferroviaria de sábado; priorizar luz diurna y comprobar comercios estacionales. Alternativa urbana si hay mal tiempo.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit",
+        "weekend-rail"
+      ]
     },
     {
       "n": 6,
@@ -183,7 +195,10 @@
       "note": "Domingo 14, antes del cambio de horario de Witch House; Peabody Essex Museum opcional.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit",
+        "weekend-rail"
+      ]
     },
     {
       "n": 7,
@@ -197,7 +212,9 @@
       "note": "Ambos museos abren habitualmente el lunes; no programarlos el martes. Confirmar calendario 2027.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit"
+      ]
     },
     {
       "n": 8,
@@ -211,7 +228,9 @@
       "note": "Crucero sujeto a operación; acuario o Harborwalk como alternativa.",
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "urban-transit"
+      ]
     },
     {
       "n": 9,
@@ -225,7 +244,10 @@
       "note": null,
       "spend": null,
       "places": [],
-      "transportRefs": []
+      "transportRefs": [
+        "airport-return",
+        "flight-international"
+      ]
     }
   ],
   "mapPoints": [
@@ -306,6 +328,22 @@
     {
       "label": "City Cruises · temporada de ballenas",
       "url": "https://www.cityexperiences.com/blog/boston-whale-watching-tour/"
+    },
+    {
+      "label": "Aeroméxico · ruta directa",
+      "url": "https://www.aeromexico.com/en_mx/flights-to-boston"
+    },
+    {
+      "label": "Massport · shuttle",
+      "url": "https://acquia.massport.com/logan-airport/getting-to-logan/on-airport-shuttle"
+    },
+    {
+      "label": "Massport · SL1 gratuito",
+      "url": "https://acquia.massport.com/media/newsroom/massport-launch-first-its-kind-remote-terminal-june-1"
+    },
+    {
+      "label": "CityPASS · cuatro atracciones y vigencia",
+      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
     }
   ],
   "experiences": [
@@ -450,5 +488,552 @@
   "planningDetails": {
     "reservationTitle": "Reservaciones importantes",
     "reservationNote": "Ninguna compra ni reserva confirmada. Cotizar primero vuelos y alojamiento flexible, después visitas con horario fijo. Comparar CityPASS antes de comprar entradas individuales. Los calendarios de noviembre de 2027 y las políticas de cancelación se reconfirmarán; los paseos marítimos quedan sujetos a operación y clima."
-  }
+  },
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos México ↔ Boston",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Aeroméxico · directo",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "BOS",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Aeroméxico",
+                  "service": "Directo por confirmar"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "BOS",
+                  "to": "MEX",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Aeroméxico",
+                  "service": "Directo por confirmar"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Ruta comercial publicada; fechas 9 y 17 noviembre 2027 sin cotización. Confirmar llegada y regreso el mismo día, terminal, equipaje de mano y condiciones."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeroméxico · MEX–BOS",
+          "url": "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-boston"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeropuerto Internacional Ciudad de México MEX",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        }
+      ],
+      "notes": "Priorizar directo; si no existe para ambas fechas, comparar escalas protegidas en una sola reserva. No se han confirmado horas ni precio."
+    },
+    {
+      "id": "airport-arrival",
+      "type": "bus",
+      "title": "Logan → centro de Boston",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · Silver Line SL1",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston Logan · terminal de llegada",
+                  "to": "South Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "SL1"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station."
+        },
+        {
+          "id": "B",
+          "provider": "Massport + MBTA · Blue Line",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston Logan · terminal de llegada",
+                  "to": "Airport Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Massport",
+                  "service": "Shuttle"
+                },
+                {
+                  "from": "Airport Station",
+                  "to": "State",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Blue Line"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel."
+        }
+      ],
+      "links": [
+        {
+          "label": "Massport · transporte público",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        },
+        {
+          "name": "South Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Station%20Boston"
+        },
+        {
+          "name": "Airport Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Airport%20Station%20Boston"
+        }
+      ],
+      "notes": "Seguir señalización de transporte público; confirmar ubicación del hotel y último servicio.",
+      "day": 1
+    },
+    {
+      "id": "urban-transit",
+      "type": "train",
+      "title": "Metro y autobuses · Boston y Cambridge",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · LinkPass 7 días",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston · red urbana",
+                  "to": "Cambridge · red urbana",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Metro y autobuses durante siete días consecutivos"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA · pago por viaje",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston · red urbana",
+                  "to": "Cambridge · red urbana",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Viajes individuales"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Comparar número de viajes de pago y transbordos válidos; no sumar al LinkPass."
+        }
+      ],
+      "links": [
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        },
+        {
+          "label": "MyCharlie · medios de pago",
+          "url": "https://mycharlie.mbta.com/"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Downtown Crossing Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Downtown%20Crossing%20Station%20Boston"
+        },
+        {
+          "name": "Harvard Station Cambridge",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Harvard%20Station%20Cambridge"
+        },
+        {
+          "name": "Kendall MIT Station Cambridge",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kendall%20MIT%20Station%20Cambridge"
+        }
+      ],
+      "notes": "Red Line para Harvard y Kendall/MIT; Green Line E para MFA/Gardner. Caminar cuando sea razonable; confirmar interrupciones.",
+      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
+    },
+    {
+      "id": "weekend-rail",
+      "type": "train",
+      "title": "Rockport y Salem · trenes de fin de semana",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA Commuter Rail · pase de fin de semana",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Rockport",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Newburyport/Rockport · sábado 13"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Rockport",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "sábado 13"
+                }
+              ]
+            },
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Salem",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Newburyport/Rockport · domingo 14"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Salem",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "domingo 14"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA Commuter Rail · cuatro sencillos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Rockport",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Newburyport/Rockport · sábado 13"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Rockport",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "sábado 13"
+                }
+              ]
+            },
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Salem",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Newburyport/Rockport · domingo 14"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Salem",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "domingo 14"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase."
+        }
+      ],
+      "links": [
+        {
+          "label": "MBTA · horarios ferroviarios",
+          "url": "https://www.mbta.com/schedules/commuter-rail"
+        },
+        {
+          "label": "Keolis · información de trenes",
+          "url": "https://massbytrain.com/faqs/"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "North Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=North%20Station%20Boston"
+        },
+        {
+          "name": "Rockport MBTA Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rockport%20MBTA%20Station"
+        },
+        {
+          "name": "Salem MBTA Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salem%20MBTA%20Station"
+        }
+      ],
+      "notes": "Comprar pase en canal autorizado; mostrar al personal. Verificar obras, destino del tren (Rockport, no Newburyport para sábado) y último regreso. Salem está en ambos ramales.",
+      "day": 5,
+      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
+    },
+    {
+      "id": "airport-return",
+      "type": "bus",
+      "title": "Centro de Boston → Logan",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · Silver Line SL1",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "South Station",
+                  "to": "Boston Logan · terminal de salida",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "SL1"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA + Massport · Blue Line",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "State",
+                  "to": "Airport Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Blue Line"
+                },
+                {
+                  "from": "Airport Station",
+                  "to": "Boston Logan · terminal de salida",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Massport",
+                  "service": "Shuttle"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Metro de pago y shuttle gratuito."
+        }
+      ],
+      "links": [
+        {
+          "label": "Massport · transporte público",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "South Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Station%20Boston"
+        },
+        {
+          "name": "State Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=State%20Station%20Boston"
+        },
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        }
+      ],
+      "notes": "Llegar tres horas antes del vuelo internacional, considerando tráfico e incidencias; terminal y hora pendientes.",
+      "day": 9
+    }
+  ],
+  "local": "Metro y autobuses MBTA, caminatas y tren regional desde North Station. Un pase urbano de siete días (10–16 noviembre) y un único pase ferroviario para el fin de semana 13–14 son candidatos; precios y condiciones 2027 pendientes. Llegada SL1 gratuita según Massport; regreso de pago separado.",
+  "ticketNotes": [
+    {
+      "title": "Pases urbanos y tren regional",
+      "note": "Comparar LinkPass con pago individual según viajes reales. El pase ferroviario de fin de semana cubre Rockport y Salem si conserva sus reglas actuales; no cubre metro. No duplicar partidas."
+    },
+    {
+      "title": "Aeropuerto",
+      "note": "SL1 gratuito únicamente desde Logan; regreso de pago. Alternativa Blue Line y shuttle gratuito de Massport."
+    }
+  ]
 }
