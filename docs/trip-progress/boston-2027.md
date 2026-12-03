@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 08 · Alojamiento desarrollado; auditoría B y CI pendientes
-**Siguiente acción autónoma:** Auditoría B: verificar CI y coherencia de alojamiento, calendario, movilidad y presupuesto parcial; después etapa 09.
+**Etapa actual:** 08 · Auditoría B revisada; CI de ajustes finales pendiente
+**Siguiente acción autónoma:** Verificar CI del último commit de etapa 08; cerrar auditoría B antes de avanzar a 09.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -60,13 +60,13 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
 | 00–03 (Auditoría A) | Revisada | 12 pares NOAA contrastados, nueve jornadas, ocho noches, luz y festivos, cierre de Witch House | Horarios y tarifas 2027; CI final |
-| 04–08 (Auditoría B) | En curso | Alojamiento candidato, 8 noches y referencias diarias validadas; transportes sin errores | CI, navegador y cotizaciones futuras |
+| 04–08 (Auditoría B) | Revisada | CI 47147312870 aprobado; 8 noches, una partida, 8 referencias; transporte sin errores; comparación e impuestos refinados | CI posterior a ajustes y cotización futura |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Auditoría B; después etapa 09
+**Próxima ejecución autónoma:** Verificar CI final de 08; después 09
 
 ## Contrato de trabajo con el usuario
 
@@ -98,3 +98,6 @@ PR #36; ejecución 47145893604 falló por seis notas diarias sin formato editori
 
 ## Etapa 08 · 2026-12-03
 Comparados Club Quarters Faneuil Hall (161 Devonshire), Godfrey (505 Washington, cargo urbano obligatorio vigente) y citizenM North Station (70 Causeway, compacto, posible ruido TD Garden). Seleccionado Club Quarters como candidato, no reservado; habitación/baño privados a confirmar para tarifa elegida. Provisión central MXN 25,600 = 8 × 3,200, banda 22,400–30,400, impuestos/cargos estimados; no hay cotización de fechas exactas. Una partida lodging, ocho referencias hotel y ocho noches comprobadas; salida sin pernocta. Actualizados traslados aeropuerto y acceso a estaciones; pago por viaje urbano seleccionado provisionalmente, LinkPass alternativo; pase ferroviario único. AtlasTransportModel.validateTrip devuelve [] tras modificación. Commit f2b51653e17b7bbab6418548171b0c0cdf215535. Auditoría B pendiente de CI y navegador.
+
+## Revisión de etapa 08 y auditoría B · 2026-12-03
+CI 47147312870 completado con éxito, incluido navegador Desktop/Mobile. Revisión del alojamiento: impuesto de ocupación 14.95% (5.7% estatal, 6.5% municipal, 2.75% convenciones); comprobar contribución turística aplicable y cargos particulares en tarifa final. Fuente Boston FY26 y Mass.gov TDMD. Baño privado y consigna documentados en ficha Expedia. Alternativas separadas en hotelsComparison, sin sumar noches ni presupuesto; mantiene única reserva candidata y provisión MXN 25,600. Regreso preferido Blue Line desde State + shuttle gratuito, SL1 respaldo; pago individual urbano provisional con 6–9 abordajes estimados, LinkPass si el conteo lo justifica. Commit 617f2c6ea99ec0ef02f033f4ca0ea1d415d6307a: AtlasTransportModel.validateTrip devuelve [], 8 noches y 8 referencias de hotel correctas. No se modifica código compartido; CI posterior a los ajustes pendiente. No avanzar a etapa 09 sin autorización. Tarifas exactas y condiciones de 2027 aún por cotizar.
