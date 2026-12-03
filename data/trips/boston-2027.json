@@ -2,8 +2,8 @@
   "id": "boston-2027",
   "name": "Boston y Nueva Inglaterra",
   "travelerCount": 1,
-  "intro": null,
-  "introShort": null,
+  "intro": "En Boston, el Freedom Trail enlaza la fragata USS Constitution, las iglesias de North End y los escenarios de la independencia estadounidense. El puerto permite revivir el motín del té, mientras que Cambridge reúne los patios de Harvard y las colecciones científicas del MIT Museum. La costa de Nueva Inglaterra se descubre entre el puerto pesquero de Rockport, las galerías de Bearskin Neck y las casas históricas de Salem, vinculadas a los juicios de 1692. De regreso a Boston, el Museum of Fine Arts y el patio veneciano del Isabella Stewart Gardner Museum dan paso a Beacon Hill, la biblioteca pública y las vistas de Back Bay desde View Boston.",
+  "introShort": "Recorre el Freedom Trail de Boston, descubre Harvard y el MIT en Cambridge, explora el puerto pesquero de Rockport y la historia de Salem, y contempla las colecciones artísticas y la arquitectura de Nueva Inglaterra.",
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
@@ -566,6 +566,26 @@
     {
       "label": "Acuario · horario",
       "url": "https://www.neaq.org/visit/"
+    },
+    {
+      "label": "Departamento de Estado · visa de visitante",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+    },
+    {
+      "label": "CBP · documentos para mexicanos",
+      "url": "https://www.help.cbp.gov/s/article/Article-1670?lang=en&language=en_US"
+    },
+    {
+      "label": "CBP · registro de admisión",
+      "url": "https://i94.cbp.dhs.gov/"
+    },
+    {
+      "label": "IEC · enchufes y voltaje",
+      "url": "https://www.iec.ch/world-plugs"
+    },
+    {
+      "label": "Luz solar Boston 2027",
+      "url": "https://sunrise-sunset.org/us/boston-ma/2027"
     }
   ],
   "experiences": [
@@ -1322,5 +1342,56 @@
   ],
   "budgetPreliminary": true,
   "budgetNote": "Subtotal de alojamiento estimado; no representa el costo completo del viaje. Vuelos, transporte, entradas, alimentos y demás partidas se integrarán en la etapa 11.",
-  "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas."
+  "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas.",
+  "introHighlights": [
+    "Boston",
+    "Freedom Trail",
+    "USS Constitution",
+    "North End",
+    "Cambridge",
+    "Harvard",
+    "MIT Museum",
+    "Nueva Inglaterra",
+    "Rockport",
+    "Bearskin Neck",
+    "Salem",
+    "Museum of Fine Arts",
+    "Isabella Stewart Gardner Museum",
+    "Beacon Hill",
+    "Back Bay",
+    "View Boston"
+  ],
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "text": "Viaje independiente y viable en solitario, con ocho noches en un alojamiento céntrico. Metro, trenes regionales y caminatas por barrios históricos; prever pausas, calles adoquinadas y pendientes en Beacon Hill. Reducir recorridos exteriores si hay viento, lluvia o cansancio.",
+      "badge": "Moderado–activo",
+      "tone": "orange"
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "text": "El inglés es el idioma de uso habitual; útil para visitas guiadas y transporte. Pagar en dólares estadounidenses (USD), preferir tarjeta y llevar algo de efectivo. Rechazar la conversión a MXN en terminales y revisar comisiones y propinas.",
+      "badge": "Inglés · USD",
+      "tone": "green"
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "text": "Para viajar desde México por vía aérea: pasaporte mexicano vigente y visa estadounidense de visitante B1/B2 vigente (o tarjeta de cruce fronterizo válida acompañada del pasaporte); ESTA no sustituye la visa. Llevar comprobantes de regreso y alojamiento, verificar admisión I-94 tras entrar y reconfirmar requisitos antes del viaje. Contratar seguro médico de viaje. En Estados Unidos se usan enchufes A/B, como en México: no necesitas adaptador para clavijas mexicanas compatibles. Red de 120 V/60 Hz frente a 127 V/60 Hz en México; comprobar INPUT de cada equipo. Un adaptador no transforma voltaje.",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange"
+    }
+  ],
+  "climate": "Del 9 al 17 de noviembre, Boston tiene una referencia mensual histórica de 11 °C / 3 °C (máxima media diurna / mínima media nocturna, NOAA Logan 1991–2020). Cambridge presenta condiciones similares; Salem y Rockport pueden sentirse más fríos por el viento costero. Posibles lluvias, niebla y heladas; el follaje tardío no está garantizado. No es un pronóstico.\n\n*Qué llevar:* abrigo ligero pero térmico, capas, impermeable cortaviento, bufanda, guantes y calzado cómodo con buena adherencia; priorizar prendas combinables para equipaje de mano.\n\n*Horas de luz:* aproximadamente 9 h 44 min a 10 h, con amanecer entre 06:27 y 06:37 y atardecer entre 16:21 y 16:28, en horario local EST (UTC−5). Priorizar costa y barrios exteriores antes de las 16:00; museos y cenas después. View Boston antes del ocaso.",
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Caminatas urbanas, dos excursiones ferroviarias y museos con pausas y alternativas por clima.",
+    "solo": "Fácil con planificación",
+    "soloWhy": "Un alojamiento céntrico, red de metro y trenes regionales; no requiere automóvil.",
+    "weather": "Media",
+    "weatherWhy": "Noviembre reduce la presión hotelera histórica, pero limita luz y oferta marítima; viento y lluvia pueden cambiar las excursiones.",
+    "why": "Historia de la independencia, universidades, arte y pueblos costeros de Nueva Inglaterra."
+  }
 }
