@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 10 · Panorama auditado; CI del refinamiento pendiente
-**Siguiente acción autónoma:** Verificar CI de Panorama y después etapa 11: proyección global y tipo de cambio con fuente y fecha.
+**Etapa actual:** 11 · Presupuesto integral desarrollado; auditoría C pendiente
+**Siguiente acción autónoma:** Auditar tarifas oficiales, comidas, escenarios alternativos y conciliación dinámica Inicio/Panorama/Presupuesto; comprobar CI.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -25,7 +25,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
 - [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
 - [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
-- [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
+- [x] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
 - [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
 - [ ] **13 · Auditoría integral y entrega.** **Auditoría D:** nueve secciones en **orden visual**, datos, enlaces oficiales, mapa, fotografías, presupuesto, escenarios, rutas, noches, viaje aislado, comparación y portada; Node/JSON/JS y navegador Desktop/Mobile cuando disponible; reparar fallas, documentar pendientes y abrir PR. **Jamás hacer merge, compras o borrados sin aprobación.**
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Verificar CI de etapa 10
+**Próxima ejecución autónoma:** Auditoría C de presupuesto
 
 ## Contrato de trabajo con el usuario
 
@@ -119,3 +119,6 @@ CI 47166734614 de auditoría integral 00–09 aprobado. Panorama elaborado en tr
 
 ## Auditoría editorial etapa 10 · 2026-12-03
 Contrastados trip-editorial-guide, trip-master-standard, checklist, renderizador components/trip.js y tests/browser/editorial.cjs. Commit 10f3c7edb5fb039563da1f71d59cb2e4684607e5: introducción 114 palabras, resumen 35, precisión histórica Witch House frente al legado literario Seven Gables, highlights literales, indicadores exactos y concisos, badge Inglés · USD, pasaporte durante toda la estancia y B1/B2 o BCC con pasaporte, ESTA no necesario con visa, escalas a verificar, INPUT y enchufes A/B, clima de tres párrafos con 11 °C / 3 °C y luz local aproximada. Pasaporte inicial con mayúscula para activar énfasis del renderizador; noviembre recommended genera Recomendable mediante componente existente. No alterar rutas, hotel, gastos, componentes ni pruebas. El presupuesto global y tipo de cambio se completan en etapa 11; tarjeta actual identifica estimación parcial. CI inicial 47169254186 aún en ejecución al consultarlo; CI del nuevo commit y comprobación DOM pendientes. No avanzar a 11 ni hacer merge.
+
+## Etapa 11 · 2026-12-03
+CI 47170807773 de etapa 10 completado con éxito. Presupuesto integrado en commit 8ebd11c250985ecf2ac8f19c62e84bb3409fcabc. FIX Banxico 2026-12-02: 19.6127 MXN/USD, fuente oficial. CityPASS 84 USD (≈ $1,647 MXN) frente a 123.95 USD (≈ $2,431 MXN) de cuatro entradas; ahorro 32.2%. Pase ferroviario fin de semana frente a cuatro sencillos, metro pago individual frente a LinkPass. Provisión vuelo redondo $12,000 MXN, no cotización; tarifa real pendiente en majorTransport y partida estimada vinculada. 25 partidas de referencia, alojamiento 25,600, alimentación 8,650, transporte incluyendo vuelo 13,398.21, entradas 4,216.74, otros 1,850. Total AtlasBudget.summary 53,714.95 MXN; rango 53,000–60,000 MXN, margen 5,500. Sin errores del modelo ni issues de contabilidad; AtlasBudget.planningEstimate devuelve mismo rango. No sumar pases y entradas individuales, ni alternativas de transporte. Pendientes: auditar precios exactos de referencia MIT, Witch House, ferry, comidas y Seven Gables; validar categorías, asignación diaria y sustitución dinámica de tarifas (en particular vuelos y transporte), enlaces y render Inicio/Panorama/Presupuesto; auditoría C y CI. No avanzar a fotografías ni merge.
