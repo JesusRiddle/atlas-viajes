@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 08 · Auditoría B revisada; CI de ajustes finales pendiente
-**Siguiente acción autónoma:** Verificar CI del último commit de etapa 08; cerrar auditoría B antes de avanzar a 09.
+**Etapa actual:** 09 · Día por día (pendiente de desarrollo)
+**Siguiente acción autónoma:** Desarrollar las nueve jornadas con logística puerta a puerta, tiempos realistas, alternativas por clima y gastos pendientes de cotizar.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -22,8 +22,8 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
 - [x] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
 - [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
-- [ ] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
-- [ ] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
+- [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
+- [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
 - [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
@@ -46,8 +46,8 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Control | Tras etapas | Evidencia imprescindible | Resultado |
 | --- | --- | --- | --- |
-| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Pendiente |
-| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Pendiente |
+| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Aprobada en planeación general |
+| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Aprobada en planeación general |
 | C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Pendiente |
 | D · Visual y regresiones | 12–13 | Nueve secciones en orden visual, fotos, Inicio, sumas, links y CI Desktop/Mobile | Pendiente |
 
@@ -59,14 +59,14 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | Revisada | 12 pares NOAA contrastados, nueve jornadas, ocho noches, luz y festivos, cierre de Witch House | Horarios y tarifas 2027; CI final |
-| 04–08 (Auditoría B) | Revisada | CI 47147312870 aprobado; 8 noches, una partida, 8 referencias; transporte sin errores; comparación e impuestos refinados | CI posterior a ajustes y cotización futura |
+| 00–03 (Auditoría A) | Verificada | 12 pares NOAA, calendario, noches, cierres y conexiones; CI 47147760752 aprobado | Horarios y tarifas futuras por reconfirmar |
+| 04–08 (Auditoría B) | Verificada | CI 47147760752 aprobado; modelo, alojamiento, mapa, reservas y navegador | Cotizaciones futuras |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Verificar CI final de 08; después 09
+**Próxima ejecución autónoma:** 09 · Día por día
 
 ## Contrato de trabajo con el usuario
 
@@ -101,3 +101,6 @@ Comparados Club Quarters Faneuil Hall (161 Devonshire), Godfrey (505 Washington,
 
 ## Revisión de etapa 08 y auditoría B · 2026-12-03
 CI 47147312870 completado con éxito, incluido navegador Desktop/Mobile. Revisión del alojamiento: impuesto de ocupación 14.95% (5.7% estatal, 6.5% municipal, 2.75% convenciones); comprobar contribución turística aplicable y cargos particulares en tarifa final. Fuente Boston FY26 y Mass.gov TDMD. Baño privado y consigna documentados en ficha Expedia. Alternativas separadas en hotelsComparison, sin sumar noches ni presupuesto; mantiene única reserva candidata y provisión MXN 25,600. Regreso preferido Blue Line desde State + shuttle gratuito, SL1 respaldo; pago individual urbano provisional con 6–9 abordajes estimados, LinkPass si el conteo lo justifica. Commit 617f2c6ea99ec0ef02f033f4ca0ea1d415d6307a: AtlasTransportModel.validateTrip devuelve [], 8 noches y 8 referencias de hotel correctas. No se modifica código compartido; CI posterior a los ajustes pendiente. No avanzar a etapa 09 sin autorización. Tarifas exactas y condiciones de 2027 aún por cotizar.
+
+## Cierre de auditorías A y B · 2026-12-03
+CI 47147760752, SHA 0424685f972455e260cd27cacf56deeb95616eae, completado con éxito. Etapas 00–08 verificadas en modalidad planeación general; no implica disponibilidad ni precios confirmados de 2027. Siguiente etapa 09; no se ha hecho merge.
