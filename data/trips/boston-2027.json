@@ -344,6 +344,18 @@
     {
       "label": "CityPASS · cuatro atracciones y vigencia",
       "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
+    },
+    {
+      "label": "Tarifas MBTA · referencia consultada 2 diciembre 2026",
+      "url": "https://mbta.getanchor.io/fares/subway-fares.html"
+    },
+    {
+      "label": "Keolis · pase ferroviario de fin de semana",
+      "url": "https://massbytrain.com/faqs/"
+    },
+    {
+      "label": "Cape Ann · tarifas Rockport y Salem",
+      "url": "https://capeanncurrent.com/getting-around/"
     }
   ],
   "experiences": [
@@ -690,7 +702,7 @@
               "price": null
             }
           ],
-          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte."
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir."
         },
         {
           "id": "B",
@@ -821,7 +833,7 @@
               "price": null
             }
           ],
-          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia."
+          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto."
         },
         {
           "id": "B",
@@ -904,6 +916,10 @@
         {
           "label": "MBTA · tarifas",
           "url": "https://www.mbta.com/fares"
+        },
+        {
+          "label": "Keolis · estación Salem",
+          "url": "https://massbytrain.com/stations/salem/"
         }
       ],
       "boardingLocations": [
