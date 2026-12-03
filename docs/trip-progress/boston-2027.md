@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 09 · Auditoría integral 00–09 aplicada; CI de cambios finales pendiente
-**Siguiente acción autónoma:** Verificar CI del último commit; cerrar 09 y avanzar a 10 · Panorama.
+**Etapa actual:** 10 · Panorama desarrollado tras tres iteraciones; CI pendiente
+**Siguiente acción autónoma:** Verificar CI y DOM de Panorama; etapa 11 para presupuesto integral y tipo de cambio fechado.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -24,7 +24,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
 - [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
-- [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
+- [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
 - [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Verificar CI de auditoría integral 09
+**Próxima ejecución autónoma:** Validar etapa 10 y comenzar 11
 
 ## Contrato de trabajo con el usuario
 
@@ -113,3 +113,6 @@ CI inicial 47152400146 aprobado. Commit c268f5631c6a900f5b1285828a4859d0866fe89c
 
 ## Auditoría integral 00–09 · 2026-12-03
 CI 47165546574 del SHA 5f69357bb70e5b852caa2a9ba7d7c519d0c01241 aprobado. Revisión posterior aplicada en commit 5e02bdf01ef6466699e5d97087df60617d121e4a: ferry F4 Long Wharf–Navy Yard (10 min de navegación de referencia, tarifa por verificar, Orange Line respaldo), audioguía gratuita NPS y USS Constitution gratuita con pasaporte físico; Freedom Trail completo ~4 km sin desvíos, reducir interiores y reservar Boston Common también el martes. Acuario prioritario y Tea Party objetivo 13:30–14:30 (tour ~1 h); Harvard Art Museums gratuito como sustituto; Salem Witch House entradas del día y Seven Gables 13:00–14:00 con audioguía española; contingencia por clima en Rockport, recalcular pase si se cancela una excursión; Fenway no prioritario, View Boston con alternativa interior. Seis abordajes de metro previstos más contingencias, ferry y aeropuerto separados; CityPASS recalcular si se sustituye una atracción de pago. Fuentes oficiales agregadas al JSON y enlaces de jornada, sin tarifas futuras inventadas. Comprobados nueve días consecutivos, ocho noches y referencias de hotel, una sola partida lodging, formato de todas las notas y movilidad, AtlasTransportModel.validateTrip sin errores y render sin valores inválidos. No se han incorporado fotos ni presupuesto integral (etapas 11–12). CI del nuevo SHA pendiente; no merge ni avance a 10.
+
+## Etapa 10 · 2026-12-03
+CI 47166734614 de auditoría integral 00–09 aprobado. Panorama elaborado en tres revisiones antes de guardar: narrativa turística y secuencia; concreción de atractivos y coherencia con jornadas; ajuste editorial y verificación de requisitos prácticos. Commit b87404b338b363fcf38a53557a12016b72e648d8: intro 110 palabras, introShort 35, todos los highlights literales, exactamente tres indicadores style/language/entry en orden, clima independiente con tres párrafos y etiquetas obligatorias. Documentación mexicana por vía aérea contrastada con State Department y CBP; no requiere ESTA para el escenario con visa; enchufes A/B compatibles, voltaje 120 V/60 Hz frente a 127 V/60 Hz mexicano. NOAA Logan 1991–2020 y luz solar 9–17 noviembre 2027. Sin cambios en ruta, noches ni presupuesto de alojamiento. Presupuesto global y snapshot cambiario pendientes de etapa 11; CI y DOM de etapa 10 pendientes. No merge.
