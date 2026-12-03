@@ -752,7 +752,7 @@
       [
         {
           "title": "Boston CityPASS",
-          "description": "Referencia consultada 3 diciembre 2026: CityPASS 84.00 USD (≈ $1,647 MXN) frente a acuario 39.95 USD (≈ $784 MXN), Harvard Natural History 20.00 USD (≈ $392 MXN), MFA 30.00 USD (≈ $588 MXN) y View Boston 34.00 USD (≈ $667 MXN); total individual 123.95 USD (≈ $2,431 MXN). Ahorro ≈ $784 MXN (32.2%). Vigencia nueve días, cubre 11–16 noviembre. Si se sustituye Harvard por museo gratuito, tres entradas suman 103.95 USD (≈ $2,039 MXN); si además se cancela mirador, comprar individualmente. Gardner, MIT y Tea Party aparte. Reconfirmar precio y cupo 2027; sin comprar.",
+          "description": "Referencia consultada 3 diciembre 2026: CityPASS 84.00 USD (≈ $1,647 MXN) frente a acuario 39.95 USD (≈ $784 MXN), Harvard Natural History 20.00 USD (≈ $392 MXN), MFA 30.00 USD (≈ $588 MXN) y View Boston 34.00 USD (≈ $667 MXN); total individual 123.95 USD (≈ $2,431 MXN). Ahorro ≈ $784 MXN (32.2%). Vigencia nueve días, cubre 11–16 noviembre. Si se sustituye Harvard por museo gratuito, tres entradas suman 103.95 USD (≈ $2,039 MXN); si además se cancela mirador, acuario y MFA suman 69.95 USD (≈ $1,372 MXN), por debajo del pase. Comparar entradas realmente utilizadas, no sumar alternativas. Gardner, MIT y Tea Party aparte. Reconfirmar precio y cupo 2027; sin comprar.",
           "links": [
             {
               "label": "Boston CityPASS",
@@ -1422,7 +1422,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Supuesto de planeación $3,200 MXN/noche con impuestos y cargos estimados; banda objetivo $2,800–$3,800 MXN/noche. No es cotización, disponibilidad ni reserva. Ajustar al precio final para un adulto."
+      "notes": "Supuesto de planeación $3,200 MXN/noche con impuestos y cargos estimados; banda objetivo $2,800–$3,800 MXN/noche. No es cotización, disponibilidad ni reserva. Ajustar al precio final para un adulto. El rango global incorpora ambos extremos de la banda hotelera."
     },
     {
       "id": "flight-reference",
@@ -1433,7 +1433,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Estimación de planeación; Aeroméxico mostraba desde $8,394 MXN para 8–14 diciembre 2026, no para noviembre 2027. Reservar margen para equipaje de mano y tarifa elegible."
+      "notes": "Estimación de planeación; Aeroméxico mostraba desde $8,394 MXN para 8–14 diciembre 2026, no para noviembre 2027. Reservar margen para equipaje de mano y tarifa elegible. Banda de planeación $10,000–$15,000 MXN; no representa precios observados para las fechas."
     },
     {
       "id": "ferry-ref",
@@ -1567,7 +1567,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-2",
@@ -1579,7 +1579,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-3",
@@ -1591,7 +1591,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-4",
@@ -1603,7 +1603,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-5",
@@ -1615,7 +1615,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen. Lobster roll de referencia 26.00 USD (≈ $510 MXN)–40.00 USD (≈ $785 MXN); confirmar opciones abiertas en Rockport, no es precio local cotizado."
+      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado. Lobster roll: referencia regional de 26–40 USD (≈ $510–$785 MXN), no cotización local."
     },
     {
       "id": "food-6",
@@ -1627,7 +1627,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-7",
@@ -1639,7 +1639,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-8",
@@ -1651,7 +1651,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado."
     },
     {
       "id": "food-9",
@@ -1663,7 +1663,7 @@
         "currency": "MXN"
       },
       "status": "estimated",
-      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado. Referencias 2026: comida informal de mercado 15.00 USD (≈ $294 MXN)–18.00 USD (≈ $353 MXN), servicio de mesa con bebida 30.00 USD (≈ $588 MXN)–50.00 USD (≈ $981 MXN); elegir desayuno económico y alternar mostrador con cena sencilla, incluir impuestos y propinas cuando apliquen."
+      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado."
     }
   ],
   "budgetPreliminary": {
@@ -1672,7 +1672,7 @@
     "useBudgetRange": true,
     "referenceFlightMXN": 12000
   },
-  "budgetNote": "Proyección integral orientativa para una persona, con vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Incluye margen de planeación de $5,500 MXN en el extremo alto; no es un total cotizado. Tarifas 2027 pendientes. No incluye compras personales, renovación de visa ni actividades opcionales adicionales.",
+  "budgetNote": "Proyección orientativa para una persona: vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Escenario central $53,656 MXN; alojamiento $25,600 y vuelo $12,000. Rango $48,000–$67,000 MXN: alojamiento $22,400–$30,400 y vuelo supuesto $10,000–$15,000; extremo alto añade $5,500 para variaciones de divisa, tarifas y contingencias. Referencias de alimentación 2026: mostrador 15 USD (≈ $294 MXN) a 18 USD (≈ $353 MXN), restaurante con bebida 30 USD (≈ $588 MXN) a 50 USD (≈ $981 MXN); alternar comidas sencillas y especialidades, considerar impuestos y propinas. No es cotización. Excluye compras personales, renovación de visa y actividades opcionales. Si se sustituye Harvard por su museo gratuito, mantener CityPASS solo si las otras visitas justifican el precio.",
   "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas.",
   "introHighlights": [
     "Boston",
@@ -1750,7 +1750,7 @@
     ]
   ],
   "budgetRange": [
-    53000,
-    60000
+    48000,
+    67000
   ]
 }
