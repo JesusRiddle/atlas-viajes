@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 07 · Movilidad y conexiones (auditoría 00–07 revisada; CI del nuevo commit pendiente)  
-**Siguiente acción autónoma:** Verificar CI del PR, cotizaciones futuras y presupuesto de pases cuando haya alojamiento; no avanzar a 08 hasta cerrar revisión solicitada.  
+**Etapa actual:** 08 · Alojamiento desarrollado; auditoría B y CI pendientes
+**Siguiente acción autónoma:** Auditoría B: verificar CI y coherencia de alojamiento, calendario, movilidad y presupuesto parcial; después etapa 09.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -60,13 +60,13 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
 | 00–03 (Auditoría A) | Revisada | 12 pares NOAA contrastados, nueve jornadas, ocho noches, luz y festivos, cierre de Witch House | Horarios y tarifas 2027; CI final |
-| 04–08 (Auditoría B) | Pendiente | — | — |
+| 04–08 (Auditoría B) | En curso | Alojamiento candidato, 8 noches y referencias diarias validadas; transportes sin errores | CI, navegador y cotizaciones futuras |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 07 · Verificar CI y cierre de movilidad
+**Próxima ejecución autónoma:** Auditoría B; después etapa 09
 
 ## Contrato de trabajo con el usuario
 
@@ -95,3 +95,6 @@ Commit d00857a4bf44c01bb6fce1084cd041dfc1661f4e: eliminado `day` único de tarje
 
 ## Auditoría integral 00–07 · 2026-12-03
 PR #36; ejecución 47145893604 falló por seis notas diarias sin formato editorial. Sintaxis, JSON y alcance aprobaron; funcional y navegador omitidos por fallo editorial. Commit b1a4098f5ef6901b7524542527a2c7fbd3aae7b4 corrige todas las notas con `• *Título:* Texto`, sin alterar pruebas. Validación real AtlasTransportModel devuelve []; render 22056 caracteres sin undefined/NaN/Invalid Date. Doce pares climáticos contrastados con NOAA USW00014739 1991–2020, cero discrepancias. Biblioteca cierra habitualmente Veterans Day (https://www.bpl.org/holiday-closures/): intercambiados días urbanos 11 y 16, reservas sincronizadas. Luz local 06:27–06:37 / 16:28–16:21; exteriores antes de 16:00. Lunes 15 tercer lunes de noviembre, descanso obligatorio mexicano conforme a art. 74 LFT; work=7 conserva conteo de lunes a viernes, seis días potenciales de vacaciones según empleador. Freedom Trail inverso desde USS Constitution gratuita; Cambridge por Red Line; Rockport/Salem a pie y pase único, cambio por clima solo sujeto a reservas y trenes. Acuario o crucero, no ambos por defecto. Harvard museos gratuitos alternativos, no acumulativos. CityPASS elección cuatro de siete, no contar Gardner/MIT/Tea Party. Sin cambios en otros viajes ni pruebas. No se ha cerrado etapa 07: CI posterior y verificación de precios/horarios futuros pendientes; no avanzar a 08 aún.
+
+## Etapa 08 · 2026-12-03
+Comparados Club Quarters Faneuil Hall (161 Devonshire), Godfrey (505 Washington, cargo urbano obligatorio vigente) y citizenM North Station (70 Causeway, compacto, posible ruido TD Garden). Seleccionado Club Quarters como candidato, no reservado; habitación/baño privados a confirmar para tarifa elegida. Provisión central MXN 25,600 = 8 × 3,200, banda 22,400–30,400, impuestos/cargos estimados; no hay cotización de fechas exactas. Una partida lodging, ocho referencias hotel y ocho noches comprobadas; salida sin pernocta. Actualizados traslados aeropuerto y acceso a estaciones; pago por viaje urbano seleccionado provisionalmente, LinkPass alternativo; pase ferroviario único. AtlasTransportModel.validateTrip devuelve [] tras modificación. Commit f2b51653e17b7bbab6418548171b0c0cdf215535. Auditoría B pendiente de CI y navegador.
