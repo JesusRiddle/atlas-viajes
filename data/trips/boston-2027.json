@@ -2,8 +2,8 @@
   "id": "boston-2027",
   "name": "Boston y Nueva Inglaterra",
   "travelerCount": 1,
-  "intro": "En Boston, el Freedom Trail enlaza la fragata USS Constitution, las iglesias de North End y los escenarios de la independencia estadounidense. El puerto permite revivir el motín del té, mientras que Cambridge reúne los patios de Harvard y las colecciones científicas del MIT Museum. La costa de Nueva Inglaterra se descubre entre el puerto pesquero de Rockport, las galerías de Bearskin Neck y las casas históricas de Salem, vinculadas a los juicios de 1692. De regreso a Boston, el Museum of Fine Arts y el patio veneciano del Isabella Stewart Gardner Museum dan paso a Beacon Hill, la biblioteca pública y las vistas de Back Bay desde View Boston.",
-  "introShort": "Recorre el Freedom Trail de Boston, descubre Harvard y el MIT en Cambridge, explora el puerto pesquero de Rockport y la historia de Salem, y contempla las colecciones artísticas y la arquitectura de Nueva Inglaterra.",
+  "intro": "En Boston, el Freedom Trail conecta la fragata USS Constitution, North End y los escenarios de la independencia estadounidense. El puerto evoca el motín del té, mientras Cambridge reúne los patios de Harvard y las colecciones del MIT Museum. En Rockport, el Motif No. 1 y las galerías de Bearskin Neck muestran la tradición marítima de Nueva Inglaterra. Salem conserva la memoria de los juicios de 1692 en Witch House y el legado literario de Nathaniel Hawthorne en The House of the Seven Gables. De regreso a Boston, el Museum of Fine Arts y el patio veneciano del Isabella Stewart Gardner Museum preceden a Beacon Hill, Boston Public Library y el mirador View Boston.",
+  "introShort": "Recorre el Freedom Trail de Boston, descubre Harvard y MIT en Cambridge, explora el puerto pesquero de Rockport y el patrimonio histórico de Salem. Museos de arte y arquitectura completan el recorrido por Nueva Inglaterra.",
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
@@ -586,6 +586,14 @@
     {
       "label": "Luz solar Boston 2027",
       "url": "https://sunrise-sunset.org/us/boston-ma/2027"
+    },
+    {
+      "label": "CBP · vigencia de pasaporte y documentos",
+      "url": "https://www.help.cbp.gov/s/article/Article-1238?language=en_US"
+    },
+    {
+      "label": "The House of the Seven Gables · historia",
+      "url": "https://7gables.org/historic-structures/"
     }
   ],
   "experiences": [
@@ -1351,40 +1359,43 @@
     "Cambridge",
     "Harvard",
     "MIT Museum",
-    "Nueva Inglaterra",
     "Rockport",
+    "Motif No. 1",
     "Bearskin Neck",
+    "Nueva Inglaterra",
     "Salem",
+    "Witch House",
+    "The House of the Seven Gables",
     "Museum of Fine Arts",
     "Isabella Stewart Gardner Museum",
     "Beacon Hill",
-    "Back Bay",
+    "Boston Public Library",
     "View Boston"
   ],
   "practicalIndicators": [
     {
       "id": "style",
       "title": "Estilo de viaje",
-      "text": "Viaje independiente y viable en solitario, con ocho noches en un alojamiento céntrico. Metro, trenes regionales y caminatas por barrios históricos; prever pausas, calles adoquinadas y pendientes en Beacon Hill. Reducir recorridos exteriores si hay viento, lluvia o cansancio.",
+      "text": "Viaje independiente y viable en solitario: un alojamiento céntrico, metro, trenes regionales y caminatas. Alternar museos y exteriores con pausas; prever adoquines y pendientes en Beacon Hill. Acortar paseos por viento, lluvia o cansancio.",
       "badge": "Moderado–activo",
       "tone": "orange"
     },
     {
       "id": "language",
       "title": "Idioma y moneda",
-      "text": "El inglés es el idioma de uso habitual; útil para visitas guiadas y transporte. Pagar en dólares estadounidenses (USD), preferir tarjeta y llevar algo de efectivo. Rechazar la conversión a MXN en terminales y revisar comisiones y propinas.",
+      "text": "El inglés facilita las visitas guiadas y el transporte. Pagar en moneda local con tarjeta, llevar algo de efectivo y rechazar la conversión a MXN en terminales. Revisar comisiones y propinas.",
       "badge": "Inglés · USD",
       "tone": "green"
     },
     {
       "id": "entry",
       "title": "Documentación y consejos prácticos",
-      "text": "Para viajar desde México por vía aérea: pasaporte mexicano vigente y visa estadounidense de visitante B1/B2 vigente (o tarjeta de cruce fronterizo válida acompañada del pasaporte); ESTA no sustituye la visa. Llevar comprobantes de regreso y alojamiento, verificar admisión I-94 tras entrar y reconfirmar requisitos antes del viaje. Contratar seguro médico de viaje. En Estados Unidos se usan enchufes A/B, como en México: no necesitas adaptador para clavijas mexicanas compatibles. Red de 120 V/60 Hz frente a 127 V/60 Hz en México; comprobar INPUT de cada equipo. Un adaptador no transforma voltaje.",
+      "text": "Pasaporte mexicano válido durante toda la estancia y visa estadounidense de visitante B1/B2 vigente (o BCC con pasaporte). No necesitas ESTA con visa. Vuelo directo previsto; verificar requisitos si se añade una escala. Llevar comprobantes de regreso y alojamiento, comprobar el I-94 al entrar y contratar seguro médico de viaje. Enchufes A/B como en México: no necesitas adaptador. Red de 120 V/60 Hz frente a 127 V/60 Hz en México; verificar INPUT del equipo. Un adaptador no transforma voltaje.",
       "badge": "Verificar antes de viajar",
       "tone": "orange"
     }
   ],
-  "climate": "Del 9 al 17 de noviembre, Boston tiene una referencia mensual histórica de 11 °C / 3 °C (máxima media diurna / mínima media nocturna, NOAA Logan 1991–2020). Cambridge presenta condiciones similares; Salem y Rockport pueden sentirse más fríos por el viento costero. Posibles lluvias, niebla y heladas; el follaje tardío no está garantizado. No es un pronóstico.\n\n*Qué llevar:* abrigo ligero pero térmico, capas, impermeable cortaviento, bufanda, guantes y calzado cómodo con buena adherencia; priorizar prendas combinables para equipaje de mano.\n\n*Horas de luz:* aproximadamente 9 h 44 min a 10 h, con amanecer entre 06:27 y 06:37 y atardecer entre 16:21 y 16:28, en horario local EST (UTC−5). Priorizar costa y barrios exteriores antes de las 16:00; museos y cenas después. View Boston antes del ocaso.",
+  "climate": "En Boston, del 9 al 17 de noviembre, la referencia histórica mensual es 11 °C / 3 °C (máxima media diurna / mínima media nocturna; NOAA Logan, 1991–2020). Cambridge tiene condiciones similares; el viento costero puede aumentar la sensación de frío en Salem y Rockport. Posibles lluvias, niebla y heladas; follaje tardío no garantizado. Son normales climatológicas, no un pronóstico.\n\n*Qué llevar:* abrigo térmico, ropa por capas, impermeable cortaviento, bufanda, guantes y calzado cómodo con buena adherencia. Elegir prendas combinables para equipaje de mano.\n\n*Horas de luz:* unas 9 h 45 min a 10 h, con amanecer entre 06:27 y 06:37 y ocaso entre 16:21 y 16:28, hora local EST (UTC−5). Priorizar costa y paseos antes de las 16:00; aprovechar interiores al final de la tarde según su cierre. View Boston antes del ocaso.",
   "profile": {
     "pace": "Moderado–activo",
     "paceWhy": "Caminatas urbanas, dos excursiones ferroviarias y museos con pausas y alternativas por clima.",
