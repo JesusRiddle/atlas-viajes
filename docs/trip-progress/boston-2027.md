@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 11 · Auditoría C económica completada; certificación CI pendiente
-**Siguiente acción autónoma:** Comprobar CI final y conciliación visual; cerrar auditoría C antes de fotografías.
+**Etapa actual:** 11 · Auditoría C editorial refinada; CI final pendiente
+**Siguiente acción autónoma:** Verificar CI de los refinamientos finales y certificar auditoría C antes de etapa 12.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Certificar CI de etapa 11
+**Próxima ejecución autónoma:** Certificar CI final de auditoría C
 
 ## Contrato de trabajo con el usuario
 
@@ -128,3 +128,6 @@ CI inicial 47175767746 aprobado. Detectado que budgetIncludedIn en cuatro tarjet
 
 ## Auditoría C · contraste de tarifas y alimentación · 2026-12-03
 Commit bb7da0352aa06e11929cab4d599f7219ceaf561e. Fuentes oficiales consultadas: MIT Museum adulto 20 USD (antes 25), Witch House adulto 17 USD (antes 15), Gardner 25 USD y Seven Gables Mansion Tour 26 USD confirmados. Ferry F4 referencias discrepantes 2.40 y 3.70 USD; mantener provisión 4 USD, no cotización. Alimentación 8,650 MXN contrastada con precios indicativos de Quincy Market (15–18 USD mostrador, 30–50 USD restaurante con bebida; lobster roll 26–40 USD) y menú Red's Best (38 USD lobster roll), sin afirmar precios de Rockport. Comidas económicas y servicio de mesa alternados, considerar impuestos y propinas. Total central revisado 53,656.11 MXN, rango 53,000–60,000 MXN, entradas 4,157.90 MXN; sin issues ni errores de transporte. Simulación de vuelo 15,000 MXN sustituye provisión 12,000 con delta exacto 3,000, no persistida. CI previo 47176107434 en ejecución al consultar; nuevo CI y DOM final pendientes. No avanzar a 12 ni merge.
+
+## Auditoría C · revisión de aceptación editorial · 2026-12-03
+CI 47176528886 aprobado. Commit 48403be5db5fb7b232ffba291edeb2f5f8f761db: depuración de notas de alimentación repetitivas, sensibilidad explícita a alojamiento (22,400–30,400 MXN), vuelo (10,000–15,000 MXN como supuesto) y margen alto 5,500 MXN. Rango integrado revisado 48,000–67,000 MXN; central sin cambio 53,656.11 MXN. Si Harvard gratuito y mirador cancelado, entradas acuario+MFA 69.95 USD (≈ $1,372 MXN), inferiores al CityPASS. Conciliación real motor: asignado por jornada 38,533.42 + global 15,122.69 = 53,656.11; sin issues ni errores de transporte. Se mantiene el precio aéreo real pendiente y las tarifas terrestres como referencias ilustrativas no cotizadas. No se ha verificado DOM del nuevo SHA; tampoco disponibilidad 2027. No avanzar a 12 ni merge. Revisar visibilidad de budgetNote y tratamiento de tarifas de referencia frente a la regla de price:null para servicios no publicados en la certificación final.
