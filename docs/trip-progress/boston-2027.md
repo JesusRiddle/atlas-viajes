@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 10 · Panorama desarrollado tras tres iteraciones; CI pendiente
-**Siguiente acción autónoma:** Verificar CI y DOM de Panorama; etapa 11 para presupuesto integral y tipo de cambio fechado.
+**Etapa actual:** 10 · Panorama auditado; CI del refinamiento pendiente
+**Siguiente acción autónoma:** Verificar CI de Panorama y después etapa 11: proyección global y tipo de cambio con fuente y fecha.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** Validar etapa 10 y comenzar 11
+**Próxima ejecución autónoma:** Verificar CI de etapa 10
 
 ## Contrato de trabajo con el usuario
 
@@ -116,3 +116,6 @@ CI 47165546574 del SHA 5f69357bb70e5b852caa2a9ba7d7c519d0c01241 aprobado. Revisi
 
 ## Etapa 10 · 2026-12-03
 CI 47166734614 de auditoría integral 00–09 aprobado. Panorama elaborado en tres revisiones antes de guardar: narrativa turística y secuencia; concreción de atractivos y coherencia con jornadas; ajuste editorial y verificación de requisitos prácticos. Commit b87404b338b363fcf38a53557a12016b72e648d8: intro 110 palabras, introShort 35, todos los highlights literales, exactamente tres indicadores style/language/entry en orden, clima independiente con tres párrafos y etiquetas obligatorias. Documentación mexicana por vía aérea contrastada con State Department y CBP; no requiere ESTA para el escenario con visa; enchufes A/B compatibles, voltaje 120 V/60 Hz frente a 127 V/60 Hz mexicano. NOAA Logan 1991–2020 y luz solar 9–17 noviembre 2027. Sin cambios en ruta, noches ni presupuesto de alojamiento. Presupuesto global y snapshot cambiario pendientes de etapa 11; CI y DOM de etapa 10 pendientes. No merge.
+
+## Auditoría editorial etapa 10 · 2026-12-03
+Contrastados trip-editorial-guide, trip-master-standard, checklist, renderizador components/trip.js y tests/browser/editorial.cjs. Commit 10f3c7edb5fb039563da1f71d59cb2e4684607e5: introducción 114 palabras, resumen 35, precisión histórica Witch House frente al legado literario Seven Gables, highlights literales, indicadores exactos y concisos, badge Inglés · USD, pasaporte durante toda la estancia y B1/B2 o BCC con pasaporte, ESTA no necesario con visa, escalas a verificar, INPUT y enchufes A/B, clima de tres párrafos con 11 °C / 3 °C y luz local aproximada. Pasaporte inicial con mayúscula para activar énfasis del renderizador; noviembre recommended genera Recomendable mediante componente existente. No alterar rutas, hotel, gastos, componentes ni pruebas. El presupuesto global y tipo de cambio se completan en etapa 11; tarjeta actual identifica estimación parcial. CI inicial 47169254186 aún en ejecución al consultarlo; CI del nuevo commit y comprobación DOM pendientes. No avanzar a 11 ni hacer merge.
