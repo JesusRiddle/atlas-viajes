@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-02  
-**Etapa actual:** 07 · Movilidad y conexiones (modelo guardado; validación pendiente)  
-**Siguiente acción autónoma:** Ejecutar validación AtlasTransportModel y renderizado, comparar tarifas con tipo de cambio documentado; después etapa 08.  
+**Etapa actual:** 07 · Movilidad y conexiones (modelo y render verificados; CI pendiente)  
+**Siguiente acción autónoma:** Verificar CI del PR, cotizaciones futuras y presupuesto de pases cuando haya alojamiento; no avanzar a 08 hasta cerrar revisión solicitada.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -66,7 +66,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Última auditoría:** JSON generado con JSON.stringify; CI y navegador no ejecutados.  
 **Pendientes externos no bloqueantes:** Tarifas y horarios de 2027 pendientes; verificar servicios costeros y excursiones.  
-**Próxima ejecución autónoma:** 07 · Validar modelo y renderizado; después 08
+**Próxima ejecución autónoma:** 07 · Verificar CI y cierre de movilidad
 
 ## Contrato de trabajo con el usuario
 
@@ -89,3 +89,6 @@ Seis bloques editoriales y ocho fichas de reservaciones en tres prioridades. Gas
 
 ## Hito 07 y correcciones 00–06 · 2026-12-02
 Salem pasa al domingo 14, Rockport sábado 13; USS Constitution se integra al Freedom Trail; Tea Party y acuario martes 16. Modelo de 5 tarjetas y 9 alternativas guardado, todas con tarifa pendiente y horarios nulos. Validación estructural JS de IDs, opciones, tarifas y referencias diarias aprobada. Referencias USD 2026 consultadas 2 diciembre: Rockport sencillo 12.25, Salem sencillo 8, total cuatro sencillos 40.50; pase ferroviario de fin de semana 10; ahorro 30.50 (75.3%). LinkPass 22.50 frente a metro sencillo 2.40: umbral diez viajes. Fuentes: https://massbytrain.com/faqs/ ; https://capeanncurrent.com/getting-around/ ; https://mbta.getanchor.io/fares/subway-fares.html . SL1 gratuito solo desde Logan; Aeroméxico directo publicado sin cotizar fechas. CityPASS cuatro atracciones elegibles, nueve días. No incorporar importes extranjeros a la UI sin snapshot cambiario documentado. Auditoría A parcialmente comprobada, falta validar fuentes climáticas y calendario de atracciones, AtlasTransportModel.validateTrip, render y CI. No marcar 07 verificada hasta dichas pruebas. Siguiente: completar validación y alojamiento.
+
+## Auditoría técnica 07 · 2026-12-03
+Commit d00857a4bf44c01bb6fce1084cd041dfc1661f4e: eliminado `day` único de tarjeta ferroviaria multidía; cuatro trayectos `oneway` con fechas explícitas en service, dos referencias diarias válidas y una sola tarjeta presupuestaria. Verificadas fuentes Keolis North Station/Rockport/Salem (pase no disponible en máquinas), Massport y Aeroméxico (ruta directa vigente, siete frecuencias semanales de referencia, equipaje según tarifa). Ejecutados componentes originales transport-model, selections, budget y major-transport en contexto JS aislado: validateTrip devuelve [] tanto para JSON real como para copia con tarifas simuladas MXN; render produce HTML válido para ambos (sin undefined, NaN, Invalid Date), muestra Por cotizar y rótulos de sábado 13 y domingo 14. Tarifas simuladas no persistidas. No se ha ejecutado navegador ni suite completa; pendiente CI del PR. Sin cambios compartidos. No avanzar a etapa 08 por alcance solicitado. Fechas, horarios y precios 2027 no cotizados.
