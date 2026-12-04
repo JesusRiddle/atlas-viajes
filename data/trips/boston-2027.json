@@ -333,7 +333,10 @@
       "mobility": "• *Museos:* Park Street → Museum of Fine Arts por Green Line E; caminar entre museos y volver desde Museum of Fine Arts o Northeastern.",
       "note": "• *Horario:* Referencias habituales del lunes: MFA 10:00–17:00 y Gardner 11:00–17:00; reconfirmar para noviembre 2027. Gardner cierra martes. Reservar su entrada antes de fijar el resto del recorrido.\n• *Pausa:* Almorzar cerca de los museos, sin volver al centro. Fenway Park es prescindible si no queda luz.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-mfa",
+        "boston27-gardner"
+      ],
       "transportRefs": [
         "urban-transit"
       ],
@@ -354,7 +357,12 @@
       "mobility": "• *Back Bay:* Recorrido a pie de este a oeste; regreso por Green Line desde Prudential o Copley hacia Park Street, según ubicación final.",
       "note": "• *Visibilidad:* Reservar View Boston con margen para llegar antes del ocaso y revisar política de cambios; no asumir reembolso por niebla.\n• *Plan B:* Si no hay visibilidad, elegir Mapparium o una visita interior en Back Bay y recalcular el pase turístico; no pagar dos actividades de sustitución.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-acorn",
+        "boston27-public-garden",
+        "boston27-bates-hall",
+        "boston27-view-boston"
+      ],
       "transportRefs": [
         "urban-transit"
       ],
@@ -1791,7 +1799,13 @@
     "boston27-rockport-harbor": "Las embarcaciones pesqueras, muelles de granito y reflejos del puerto muestran el carácter marítimo de este pueblo costero de Cape Ann.",
     "boston27-witch-house": "La antigua residencia del juez Jonathan Corwin permite conocer la vida doméstica colonial y el contexto histórico de los juicios de 1692.",
     "boston27-witch-memorial": "Los bancos de piedra inscritos con los nombres de las víctimas ofrecen un espacio de memoria y reflexión sobre las persecuciones de 1692.",
-    "boston27-seven-gables": "Esta mansión colonial de 1668, vinculada a la novela de Nathaniel Hawthorne, conserva tejados a dos aguas y espacios domésticos históricos."
+    "boston27-seven-gables": "Esta mansión colonial de 1668, vinculada a la novela de Nathaniel Hawthorne, conserva tejados a dos aguas y espacios domésticos históricos.",
+    "boston27-mfa": "La entrada clásica de Huntington Avenue conduce a colecciones de arte egipcio, pintura europea y obras estadounidenses de distintos períodos.",
+    "boston27-gardner": "El patio ajardinado de inspiración veneciana está rodeado por galerías que reúnen pinturas, esculturas y objetos decorativos de distintas épocas.",
+    "boston27-acorn": "El empedrado irregular y las fachadas de ladrillo evocan el Boston del siglo XIX en una de sus calles residenciales históricas.",
+    "boston27-public-garden": "El estanque, los senderos y los árboles del jardín ofrecen una pausa entre Beacon Hill y Back Bay; el follaje cambia según la temporada.",
+    "boston27-bates-hall": "La sala de lectura del edificio McKim destaca por su bóveda ornamentada, largas mesas, lámparas verdes y estanterías de madera.",
+    "boston27-view-boston": "Desde la torre Prudential se distinguen las cuadrículas de Back Bay, los edificios del centro y la extensión de la bahía."
   },
   "cover": "boston27-skyline"
 }
