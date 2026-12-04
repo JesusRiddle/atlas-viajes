@@ -146,7 +146,9 @@
         "boston27-constitution",
         "boston27-old-north",
         "boston27-quincy",
-        "boston27-old-state"
+        "boston27-old-state",
+        "boston27-paul-revere",
+        "boston27-bunker-hill"
       ],
       "transportRefs": [
         "urban-transit"
@@ -173,6 +175,10 @@
           "label": "USS Constitution · acceso",
           "url": "https://www.navy.mil/USS-Constitution/Hours-Visitor-Info/"
         }
+      ],
+      "optionalPlaces": [
+        "boston27-paul-revere",
+        "boston27-bunker-hill"
       ]
     },
     {
@@ -226,7 +232,8 @@
       "places": [
         "boston27-harvard-yard",
         "boston27-glass-flowers",
-        "boston27-mit"
+        "boston27-mit",
+        "boston27-harvard-art"
       ],
       "transportRefs": [
         "urban-transit"
@@ -251,6 +258,9 @@
           "label": "MBTA · Red Line",
           "url": "https://www.mbta.com/schedules/Red"
         }
+      ],
+      "optionalPlaces": [
+        "boston27-harvard-art"
       ]
     },
     {
@@ -294,7 +304,8 @@
       "places": [
         "boston27-witch-house",
         "boston27-witch-memorial",
-        "boston27-seven-gables"
+        "boston27-seven-gables",
+        "boston27-peabody"
       ],
       "transportRefs": [
         "urban-transit",
@@ -320,6 +331,9 @@
           "label": "MBTA · tren regional",
           "url": "https://www.mbta.com/schedules/commuter-rail"
         }
+      ],
+      "optionalPlaces": [
+        "boston27-peabody"
       ]
     },
     {
@@ -335,7 +349,8 @@
       "spend": null,
       "places": [
         "boston27-mfa",
-        "boston27-gardner"
+        "boston27-gardner",
+        "boston27-fenway"
       ],
       "transportRefs": [
         "urban-transit"
@@ -344,6 +359,9 @@
       "headerPlaces": [
         "Museum of Fine Arts Boston",
         "Isabella Stewart Gardner Museum"
+      ],
+      "optionalPlaces": [
+        "boston27-fenway"
       ]
     },
     {
@@ -1805,7 +1823,12 @@
     "boston27-acorn": "El empedrado irregular y las fachadas de ladrillo evocan el Boston del siglo XIX en una de sus calles residenciales históricas.",
     "boston27-public-garden": "El estanque, los senderos y los árboles del jardín ofrecen una pausa entre Beacon Hill y Back Bay; el follaje cambia según la temporada.",
     "boston27-bates-hall": "La sala de lectura del edificio McKim destaca por su bóveda ornamentada, largas mesas, lámparas verdes y estanterías de madera.",
-    "boston27-view-boston": "Desde la torre Prudential se distinguen las cuadrículas de Back Bay, los edificios del centro y la extensión de la bahía."
+    "boston27-view-boston": "Desde la torre Prudential se distinguen las cuadrículas de Back Bay, los edificios del centro y la extensión de la bahía.",
+    "boston27-paul-revere": "La vivienda de madera del siglo XVII conserva la memoria del orfebre y mensajero asociado con los acontecimientos revolucionarios de 1775.",
+    "boston27-bunker-hill": "El obelisco de granito recuerda la batalla de junio de 1775 y domina el parque histórico del barrio de Charlestown.",
+    "boston27-harvard-art": "El edificio renovado por Renzo Piano reúne colecciones de arte europeo, asiático y estadounidense en una alternativa cultural gratuita al museo de historia natural.",
+    "boston27-peabody": "Las colecciones de arte y cultura material reflejan los intercambios marítimos de Salem con Asia y otros lugares del mundo.",
+    "boston27-fenway": "El estadio de los Red Sox, inaugurado en 1912, conserva su estructura histórica; la visita prevista se limita al exterior."
   },
   "cover": "boston27-skyline"
 }
