@@ -925,7 +925,7 @@
           "id": "A",
           "provider": "MBTA · Silver Line SL1",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -943,21 +943,18 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 0,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station. Referencia 2026: 0.00 USD (≈ $0 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         },
         {
           "id": "B",
           "provider": "Massport + MBTA · Blue Line",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -983,15 +980,12 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 2.4,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         }
       ],
       "links": [
@@ -1019,7 +1013,8 @@
         }
       ],
       "notes": "Desde Logan, SL1 hasta South Station y caminar al hotel candidato por Devonshire Street si el clima y el equipaje lo permiten; alternativa shuttle gratuito a Airport Station y Blue Line a State, más cerca del hotel pero con tarifa. Confirmar terminal, última salida y acceso nocturno.",
-      "day": 1
+      "day": 1,
+      "budgetIncludedIn": "airport-arrival-estimate"
     },
     {
       "id": "urban-transit",
@@ -1031,7 +1026,7 @@
           "id": "A",
           "provider": "MBTA · LinkPass 7 días",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1049,21 +1044,18 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 22.5,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes. Referencia 2026: 22.50 USD (≈ $441 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         },
         {
           "id": "B",
           "provider": "MBTA · pago por viaje",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1081,15 +1073,12 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 19.2,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases. Referencia 2026: 19.20 USD (≈ $377 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         }
       ],
       "links": [
@@ -1121,7 +1110,8 @@
         }
       ],
       "notes": "Red Line para Harvard/Kendall, Green Line E para MFA/Gardner, Orange Line como respaldo para Charlestown y North Station. El ferry F4 desde Long Wharf al Navy Yard es una alternativa más directa el día 10: consultar tarifa independiente y cobertura del producto, no asumir que LinkPass lo incluye.",
-      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal."
+      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal.",
+      "budgetIncludedIn": "urban-transit-estimate"
     },
     {
       "id": "weekend-rail",
@@ -1133,7 +1123,7 @@
           "id": "A",
           "provider": "MBTA Commuter Rail · pase de fin de semana",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1190,21 +1180,18 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 10,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto. Referencia 2026: 10.00 USD (≈ $196 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         },
         {
           "id": "B",
           "provider": "MBTA Commuter Rail · cuatro sencillos",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1261,15 +1248,12 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 40.5,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase. Referencia 2026: 40.50 USD (≈ $794 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         }
       ],
       "links": [
@@ -1313,7 +1297,8 @@
         }
       ],
       "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales. Si se cancela una excursión, comparar el costo de la ida y vuelta restante con el pase.",
-      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase."
+      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase.",
+      "budgetIncludedIn": "weekend-rail-estimate"
     },
     {
       "id": "airport-return",
@@ -1325,7 +1310,7 @@
           "id": "A",
           "provider": "MBTA · Silver Line SL1",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1343,21 +1328,18 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 2.4,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         },
         {
           "id": "B",
           "provider": "MBTA + Massport · Blue Line",
           "status": "planning",
-          "selectedFare": "reference",
+          "selectedFare": "pending",
           "journeys": [
             {
               "direction": "oneway",
@@ -1383,15 +1365,12 @@
           ],
           "fares": [
             {
-              "id": "reference",
-              "name": "Referencia 2026 · no cotizada",
-              "price": {
-                "amount": 2.4,
-                "currency": "USD"
-              }
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
             }
           ],
-          "notes": "Metro de pago y shuttle gratuito. Importe ilustrativo de referencia, no tarifa disponible para las fechas de 2027."
+          "notes": "Metro de pago y shuttle gratuito. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
         }
       ],
       "links": [
@@ -1419,7 +1398,8 @@
         }
       ],
       "notes": "Preferir State (cerca del hotel) → Blue Line → Airport Station → shuttle gratuito a la terminal; SL1 desde South Station como respaldo. Consultar alertas, terminal y tiempo real; llegar tres horas antes del vuelo internacional.",
-      "day": 9
+      "day": 9,
+      "budgetIncludedIn": "airport-return-estimate"
     }
   ],
   "local": "Caminatas desde el alojamiento céntrico; seis viajes de metro previstos más contingencias, ferry F4 opcional preferido hacia Charlestown si opera (tarifa independiente por verificar), y pase ferroviario único para Rockport y Salem. LinkPass alternativo según costo real de viajes cubiertos. Llegada SL1 gratuita; regreso Blue Line y shuttle. Operación y tarifas 2027 pendientes.",
@@ -1711,13 +1691,56 @@
       },
       "status": "estimated",
       "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "airport-arrival-estimate",
+      "title": "Llegada desde Logan · referencia",
+      "category": "transport",
+      "cost": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "date": "2027-11-09"
+    },
+    {
+      "id": "urban-transit-estimate",
+      "title": "Metro urbano · referencia",
+      "category": "transport",
+      "cost": {
+        "amount": 19.2,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección."
+    },
+    {
+      "id": "weekend-rail-estimate",
+      "title": "Tren regional fin de semana · referencia",
+      "category": "transport",
+      "cost": {
+        "amount": 10,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección."
+    },
+    {
+      "id": "airport-return-estimate",
+      "title": "Regreso a Logan · referencia",
+      "category": "transport",
+      "cost": {
+        "amount": 2.4,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "date": "2027-11-17"
     }
   ],
   "budgetPreliminary": {
     "model": "integrated",
     "marginMXN": 5500,
     "useBudgetRange": true,
-    "referenceFlightMXN": 12000
+    "referenceFlightMXN": 12000,
+    "notes": "Proyección orientativa para una persona: vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Escenario central $53,656 MXN; alojamiento $25,600 y vuelo $12,000. Rango $48,000–$67,000 MXN: alojamiento $22,400–$30,400 y vuelo supuesto $10,000–$15,000; extremo alto añade $5,500 para variaciones de divisa, tarifas y contingencias. Referencias de alimentación 2026: mostrador 15 USD (≈ $294 MXN) a 18 USD (≈ $353 MXN), restaurante con bebida 30 USD (≈ $588 MXN) a 50 USD (≈ $981 MXN); alternar comidas sencillas y especialidades, considerar impuestos y propinas. No es cotización. Excluye compras personales, renovación de visa y actividades opcionales. Si se sustituye Harvard por su museo gratuito, mantener CityPASS solo si las otras visitas justifican el precio. Las alternativas de transporte aún sin cotizar no recalculan la provisión: actualizar al confirmar la selección."
   },
   "budgetNote": "Proyección orientativa para una persona: vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Escenario central $53,656 MXN; alojamiento $25,600 y vuelo $12,000. Rango $48,000–$67,000 MXN: alojamiento $22,400–$30,400 y vuelo supuesto $10,000–$15,000; extremo alto añade $5,500 para variaciones de divisa, tarifas y contingencias. Referencias de alimentación 2026: mostrador 15 USD (≈ $294 MXN) a 18 USD (≈ $353 MXN), restaurante con bebida 30 USD (≈ $588 MXN) a 50 USD (≈ $981 MXN); alternar comidas sencillas y especialidades, considerar impuestos y propinas. No es cotización. Excluye compras personales, renovación de visa y actividades opcionales. Si se sustituye Harvard por su museo gratuito, mantener CityPASS solo si las otras visitas justifican el precio.",
   "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas.",
