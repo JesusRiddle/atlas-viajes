@@ -186,7 +186,11 @@
       "mobility": "• *Puerto:* Recorrido a pie desde el alojamiento por Long Wharf y Congress Street; usar transporte urbano si hay viento fuerte.",
       "note": "• *Veterans Day:* Reconfirmar horarios especiales. Priorizar acuario y Tea Party; el crucero solo sustituye al acuario, no se añade.\n• *Reserva:* Tea Party es una experiencia guiada en inglés; comprobar opciones de idioma, llegada anticipada y política de cambios.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-tea-party",
+        "boston27-aquarium",
+        "boston27-long-wharf"
+      ],
       "transportRefs": [
         "urban-transit"
       ],
@@ -219,7 +223,11 @@
       "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
       "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa gratuita:* Harvard Art Museums o la colección de instrumentos científicos sustituyen al museo de historia natural. No sumar los tres; recalcular CityPASS si se cambia la visita.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-harvard-yard",
+        "boston27-glass-flowers",
+        "boston27-mit"
+      ],
       "transportRefs": [
         "urban-transit"
       ],
@@ -1763,7 +1771,13 @@
     "boston27-constitution": "La fragata de 1797 conserva su aparejo histórico en Charlestown Navy Yard, un testimonio de los primeros años de la marina estadounidense.",
     "boston27-old-north": "El campanario de ladrillo recuerda las señales luminosas de 1775 que anunciaron el avance de las tropas británicas desde Boston.",
     "boston27-quincy": "El mercado neoclásico reúne puestos de comida y especialidades de Nueva Inglaterra en pleno centro histórico, junto a Faneuil Hall.",
-    "boston27-old-state": "La antigua sede del gobierno colonial contrasta con los rascacielos del distrito financiero y recuerda los acontecimientos previos a la independencia."
+    "boston27-old-state": "La antigua sede del gobierno colonial contrasta con los rascacielos del distrito financiero y recuerda los acontecimientos previos a la independencia.",
+    "boston27-tea-party": "Las réplicas de barcos y el museo del muelle recrean la protesta de 1773 contra los impuestos británicos sobre el té.",
+    "boston27-aquarium": "El acuario de Central Wharf reúne pingüinos, fauna marina y un gran tanque oceánico que permite observar especies de arrecifes tropicales.",
+    "boston27-long-wharf": "Este muelle histórico conserva edificios comerciales de piedra y ladrillo junto a los embarcaderos de ferris y paseos por la bahía.",
+    "boston27-harvard-yard": "Los senderos arbolados y edificios de ladrillo del recinto histórico de Harvard permiten descubrir el ambiente universitario de Cambridge.",
+    "boston27-glass-flowers": "Los modelos botánicos de vidrio de Leopold y Rudolf Blaschka reproducen flores, hojas y estructuras vegetales con extraordinaria precisión científica.",
+    "boston27-mit": "La sede de Kendall Square presenta investigaciones del MIT mediante exposiciones de robótica, holografía y otras aplicaciones de ciencia y tecnología."
   },
   "cover": "boston27-skyline"
 }
