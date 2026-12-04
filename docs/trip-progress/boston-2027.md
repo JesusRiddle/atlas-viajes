@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 12 · Galerías principales completas; opcionales y auditoría pendientes
-**Siguiente acción autónoma:** Añadir fotografías de opcionales y revalidar enlaces de todos los lotes; comprobar CI y DOM.
+**Etapa actual:** 12 · Integración fotográfica concluida; comprobaciones externas restantes en auditoría D
+**Siguiente acción autónoma:** Etapa 13 · Auditoría D, incluida carga de imágenes externas y Desktop/Mobile.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -143,3 +143,6 @@ Seis nuevas fotografías a color abiertas e inspeccionadas desde enlaces directo
 
 ## Etapa 12 · Opcionales
 Cinco fotos incorporadas con archivos abiertos e inspeccionados en esta ejecución: Paul Revere House, Bunker Hill, Harvard Art Museums, Peabody Essex Museum y Fenway Park. Licencias CC BY-SA 3.0/4.0 verificadas. 28 referencias únicas incluyendo portada, cinco optionalPlaces. Mapparium interior no incorporado por falta de licencia comprobada. Pendiente revalidación efectiva de los 23 enlaces previos y CI/DOM. Sin cambios de logística o presupuesto.
+
+## Etapa 12 · cierre de integración
+28 fotografías únicas, incluida portada, cinco opcionales y siete galerías turísticas. Validación estructural de referencias, créditos, HTTPS, descripciones 15–30 palabras y ausencia de galerías en vuelos superada. Reapertura efectiva de miniaturas de portada y USS Constitution confirmada; las otras 26 no se han revalidado en esta ejecución. Mapparium no incorporado por licencia no comprobada. Se cierra la integración de contenido; certificación de carga externa restante y DOM se incluyen en auditoría D, sin marcar verificaciones no ejecutadas. CI de etapa 11 47176891185 aprobado. No merge.
