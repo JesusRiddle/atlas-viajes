@@ -127,5 +127,10 @@ window.ATLAS_MODULES = [
     "id": "grecia-insular",
     "file": "grecia-insular.json",
     "available": true
+  },
+  {
+    "id": "boston-2027",
+    "file": "boston-2027.json",
+    "available": true
   }
 ];

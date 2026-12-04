@@ -1,0 +1,1869 @@
+{
+  "id": "boston-2027",
+  "name": "Boston y Nueva Inglaterra",
+  "travelerCount": 1,
+  "intro": "En Boston, el Freedom Trail conecta la fragata USS Constitution, North End y los escenarios de la independencia estadounidense. El puerto evoca el motín del té, mientras Cambridge reúne los patios de Harvard y las colecciones del MIT Museum. En Rockport, el Motif No. 1 y las galerías de Bearskin Neck muestran la tradición marítima de Nueva Inglaterra. Salem conserva la memoria de los juicios de 1692 en Witch House y el legado literario de Nathaniel Hawthorne en The House of the Seven Gables. De regreso a Boston, el Museum of Fine Arts y el patio veneciano del Isabella Stewart Gardner Museum preceden a Beacon Hill, Boston Public Library y el mirador View Boston.",
+  "introShort": "Recorre el Freedom Trail de Boston, descubre Harvard y MIT en Cambridge, explora el puerto pesquero de Rockport y el patrimonio histórico de Salem. Museos de arte y arquitectura completan el recorrido por Nueva Inglaterra.",
+  "flag": "🇺🇸",
+  "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
+  "seasonality": {
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje. Revalidado el 3 diciembre 2026: NOAA, 12 pares de máximas/mínimas; durante 9–17 noviembre el amanecer pasa aproximadamente de 06:27 a 06:37 y el ocaso de 16:28 a 16:21 (hora local). Reservar exteriores antes de las 16:00. El 11 es Veterans Day en Estados Unidos; el lunes 15 es descanso obligatorio mexicano según art. 74 LFT, sujeto al calendario laboral individual: siete días entre semana, potencialmente seis días de vacaciones.",
+    "referenceLinks": [
+      {
+        "label": "NOAA · normales mensuales Boston Logan 1991–2020",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00014739"
+      },
+      {
+        "label": "Engine · estacionalidad hotelera histórica",
+        "url": "https://engine.com/data/hotel-prices/boston-ma"
+      },
+      {
+        "label": "Boston Tourism Guide · temporadas",
+        "url": "https://www.bostontourism.org/best-time-to-visit-boston/"
+      },
+      {
+        "label": "Luz solar · Boston noviembre 2027",
+        "url": "https://sunrise-sunset.org/us/boston-ma/2027"
+      },
+      {
+        "label": "PROFEDET · descansos obligatorios",
+        "url": "https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso"
+      }
+    ],
+    "months": {
+      "10": {
+        "status": "conditional",
+        "description": "17 °C / 9 °C. Colores otoñales y Halloween en Salem; pico histórico de tarifas y multitudes.",
+        "icon": "partlyCloudy"
+      },
+      "11": {
+        "status": "recommended",
+        "description": "11 °C / 3 °C. Primera mitad: menor presión hotelera que octubre, clima fresco y días cortos; follaje tardío no garantizado y servicios marítimos sujetos a temporada.",
+        "icon": "cloudy"
+      },
+      "12": {
+        "status": "conditional",
+        "description": "6 °C / −2 °C. Ambiente festivo y hoteles habitualmente más baratos; frío, poca luz y posibles nevadas.",
+        "icon": "snow"
+      },
+      "01": {
+        "status": "avoid",
+        "description": "3 °C / −5 °C. Frío, nieve y hielo; poca luz, aunque el alojamiento suele ser más económico.",
+        "icon": "snow"
+      },
+      "02": {
+        "status": "avoid",
+        "description": "4 °C / −4 °C. Frío persistente y riesgo de nieve; conviene priorizar museos.",
+        "icon": "snow"
+      },
+      "03": {
+        "status": "conditional",
+        "description": "8 °C / 0 °C. Transición invernal, días más largos y tarifas generalmente inferiores a primavera; posibles heladas.",
+        "icon": "cloudy"
+      },
+      "04": {
+        "status": "recommended",
+        "description": "14 °C / 5 °C. Primavera fresca y floración progresiva; evitar la semana del maratón y verificar reapertura de servicios costeros.",
+        "icon": "partlyCloudy"
+      },
+      "05": {
+        "status": "conditional",
+        "description": "19 °C / 10 °C. Clima agradable y jardines verdes; graduaciones universitarias y demanda hotelera elevada.",
+        "icon": "partlyCloudy"
+      },
+      "06": {
+        "status": "conditional",
+        "description": "25 °C / 15 °C. Días largos y buena temporada marítima, con demanda hotelera alta.",
+        "icon": "sun"
+      },
+      "07": {
+        "status": "conditional",
+        "description": "28 °C / 19 °C. Calor húmedo, excursiones costeras y temporada de béisbol; posibles tormentas.",
+        "icon": "hot"
+      },
+      "08": {
+        "status": "recommended",
+        "description": "27 °C / 18 °C. Verano cálido y buena oferta de excursiones; comparar tarifas y evitar jornadas exteriores al mediodía.",
+        "icon": "hot"
+      },
+      "09": {
+        "status": "conditional",
+        "description": "23 °C / 15 °C. Clima excelente, pero fuerte demanda de congresos y alojamiento.",
+        "icon": "sun"
+      }
+    }
+  },
+  "start": "2027-11-09",
+  "end": "2027-11-17",
+  "work": 7,
+  "routeCities": [
+    "Boston",
+    "Cambridge",
+    "Rockport",
+    "Salem"
+  ],
+  "bases": [
+    [
+      "Boston",
+      8
+    ]
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-11-09",
+      "title": "CDMX → Boston · llegada",
+      "base": "Boston",
+      "am": "Comprobar pasaporte, visa, equipaje de mano y check-in. Llegar al AICM tres horas antes de la salida, aunque sea de madrugada si así lo exige el vuelo.",
+      "pm": "Vuelo MEX → BOS en la franja que finalmente se cotice; tras inmigración y aduana, traslado al alojamiento. Los bloques del día se ajustarán a la hora local real.",
+      "night": "Si la llegada lo permite, cenar cerca del hotel y descansar; no comprar entradas para este día.",
+      "mobility": "• *Logan → hotel:* SL1 a South Station y caminata; si hay mal tiempo, shuttle a Airport Station y Blue Line a State.",
+      "note": "• *Llegada:* No reservar actividades con hora fija. Confirmar hora de vuelo, terminal y recepción del hotel.",
+      "spend": null,
+      "places": [],
+      "transportRefs": [
+        "flight-international",
+        "airport-arrival"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Aeropuerto Internacional de la Ciudad de México (MEX)",
+        "Boston Logan (BOS)"
+      ]
+    },
+    {
+      "n": 2,
+      "date": "2027-11-10",
+      "title": "Freedom Trail · North End y Charlestown",
+      "base": "Boston",
+      "am": "Ir a Long Wharf y tomar el ferry F4 hacia Charlestown Navy Yard si opera; visitar USS Constitution al abrir. Bunker Hill exterior opcional, únicamente si hay energía. Cruzar hacia North End por el Freedom Trail.",
+      "pm": "Old North Church y Paul Revere House (exteriores como opción sin entradas), almuerzo en North End, Quincy Market, Faneuil Hall, Old State House y Granary Burying Ground antes de su cierre. Si queda luz, Boston Common; de lo contrario se visita el martes 16.",
+      "night": "Probar cannoli (masa crujiente rellena de ricotta dulce) y cenar en el centro.",
+      "mobility": "• *Hotel → Charlestown:* Caminar a Long Wharf (South) y ferry F4 al Navy Yard; travesía de unos diez minutos en el horario de referencia. Alternativa Orange Line State → Community College y caminata, o autobús según servicio.\n• *Regreso:* Freedom Trail en sentido inverso, con pausas; aproximadamente cuatro kilómetros de recorrido completo sin desvíos.\n• *Alternativa sin costo:* Si el tiempo acompaña, caminar por el puente North Washington Street desde North End hasta Charlestown; ahorrar el ferry y evitar depender de su frecuencia. Elegir esta opción solo si la caminata adicional resulta cómoda.",
+      "note": "• *Acceso naval:* Entrada gratuita al buque, pasaporte físico y control de seguridad; no confundir con el museo independiente. Consultar apertura 2027.\n• *Ritmo:* Descargar la audioguía gratuita del National Park Service; elegir como máximo un interior histórico adicional. Acortar antes de oscurecer si hay cansancio.",
+      "spend": null,
+      "places": [
+        "boston27-constitution",
+        "boston27-old-north",
+        "boston27-quincy",
+        "boston27-old-state",
+        "boston27-paul-revere",
+        "boston27-bunker-hill"
+      ],
+      "transportRefs": [
+        "urban-transit"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "USS Constitution",
+        "Old North Church",
+        "Paul Revere House",
+        "Quincy Market",
+        "Old State House",
+        "Boston Common"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "MBTA · ferry Charlestown",
+          "url": "https://www.mbta.com/schedules/Boat-F4"
+        },
+        {
+          "label": "NPS · Freedom Trail y audioguía",
+          "url": "https://home.nps.gov/thingstodo/walk-the-freedom-trail.htm"
+        },
+        {
+          "label": "USS Constitution · acceso",
+          "url": "https://www.navy.mil/USS-Constitution/Hours-Visitor-Info/"
+        }
+      ],
+      "optionalPlaces": [
+        "boston27-paul-revere",
+        "boston27-bunker-hill"
+      ]
+    },
+    {
+      "n": 3,
+      "date": "2027-11-11",
+      "title": "Boston marítimo · Tea Party, acuario y Harborwalk",
+      "base": "Boston",
+      "am": "Caminar por Harborwalk hasta Long Wharf; acuario como visita principal, con unas dos horas. El crucero histórico puede sustituirlo únicamente si opera y el clima favorece la navegación.",
+      "pm": "Almorzar New England clam chowder (sopa cremosa de almejas y papas); caminar hacia Congress Street. Buscar entrada a Tea Party hacia las 13:30–14:30; la visita guiada dura aproximadamente una hora. Pasear por Seaport antes del ocaso si queda tiempo.",
+      "night": "Cena en Seaport o cerca del alojamiento; volver sin compromisos con horario fijo.",
+      "mobility": "• *Puerto:* Recorrido a pie desde el alojamiento por Long Wharf y Congress Street; usar transporte urbano si hay viento fuerte.",
+      "note": "• *Veterans Day:* Reconfirmar horarios especiales. Priorizar acuario y Tea Party; el crucero solo sustituye al acuario, no se añade.\n• *Reserva:* Tea Party es una experiencia guiada en inglés; comprobar opciones de idioma, llegada anticipada y política de cambios.",
+      "spend": null,
+      "places": [
+        "boston27-tea-party",
+        "boston27-aquarium",
+        "boston27-long-wharf"
+      ],
+      "transportRefs": [
+        "urban-transit"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "New England Aquarium",
+        "Long Wharf",
+        "Boston Tea Party Ships & Museum",
+        "Harborwalk"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Acuario · visita",
+          "url": "https://www.neaq.org/visit/"
+        },
+        {
+          "label": "Tea Party · duración y acceso",
+          "url": "https://www.bostonteapartyship.com/faq"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "date": "2027-11-12",
+      "title": "Cambridge · Harvard y MIT",
+      "base": "Boston",
+      "am": "Red Line a Harvard. Recorrer Harvard Yard si el acceso lo permite y Harvard Square. Elegir Harvard Museum of Natural History (Glass Flowers, unas dos horas) o Harvard Art Museums gratuito, según interés y costo del pase turístico.",
+      "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Recorrer primero el campus exterior mientras haya luz; después visitar MIT Museum durante aproximadamente dos horas, dejando margen antes de su cierre.",
+      "night": "Cena cerca de Kendall Square o regreso al centro de Boston.",
+      "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
+      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa gratuita:* Harvard Art Museums o la colección de instrumentos científicos sustituyen al museo de historia natural. No sumar los tres; recalcular CityPASS si se cambia la visita.\n• *Regreso flexible:* Si queda luz y energía, caminar por Longfellow Bridge hacia Boston; si hace frío o ya oscureció, conservar Red Line.",
+      "spend": null,
+      "places": [
+        "boston27-harvard-yard",
+        "boston27-glass-flowers",
+        "boston27-mit",
+        "boston27-harvard-art"
+      ],
+      "transportRefs": [
+        "urban-transit"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Harvard Yard",
+        "Harvard Square",
+        "Harvard Museum of Natural History",
+        "MIT Museum"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Harvard · museos",
+          "url": "https://www.harvard.edu/campus/museums/"
+        },
+        {
+          "label": "MIT Museum",
+          "url": "https://mitmuseum.mit.edu/"
+        },
+        {
+          "label": "MBTA · Red Line",
+          "url": "https://www.mbta.com/schedules/Red"
+        }
+      ],
+      "optionalPlaces": [
+        "boston27-harvard-art"
+      ]
+    },
+    {
+      "n": 5,
+      "date": "2027-11-13",
+      "title": "Rockport · costa de Nueva Inglaterra",
+      "base": "Boston",
+      "am": "Caminar a North Station; tren temprano hacia Rockport, no Newburyport. Desde estación, paseo al puerto, Dock Square y Motif No. 1.",
+      "pm": "Recorrer Bearskin Neck y galerías abiertas; almorzar lobster roll (pan tostado con carne de langosta) o fried clams (almejas rebozadas y fritas). Volver hacia la estación antes de oscurecer.",
+      "night": "Regreso a Boston en tren sin depender del último servicio; cena cerca del hotel.",
+      "mobility": "• *Tren regional:* North Station ↔ Rockport; prever aproximadamente 1 h 15 min por sentido, sujeto al horario real. Usar el mismo pase de fin de semana el domingo.",
+      "note": "• *Plan B:* Intercambiar con Salem únicamente si ambas excursiones siguen dentro del fin de semana y hay entradas compatibles. Si se cancela Rockport, comparar el pase con la ida y vuelta restante.\n• *Temporada:* Confirmar comercios y restaurantes abiertos; llevar refrigerio y revisar el último tren antes de salir. Evitar caminatas por rocas mojadas.",
+      "spend": null,
+      "places": [
+        "boston27-motif",
+        "boston27-bearskin",
+        "boston27-rockport-harbor"
+      ],
+      "transportRefs": [
+        "urban-transit",
+        "weekend-rail"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Rockport Harbor",
+        "Motif No. 1",
+        "Bearskin Neck"
+      ]
+    },
+    {
+      "n": 6,
+      "date": "2027-11-14",
+      "title": "Salem · historia y patrimonio",
+      "base": "Boston",
+      "am": "Tren a Salem con margen para llegar a Witch House al abrir y adquirir entrada del día según la política vigente. Recorrer Essex Street y Salem Witch Trials Memorial.",
+      "pm": "Almorzar temprano y caminar hacia The House of the Seven Gables para una franja objetivo 13:00–14:00. Recorrer Derby Street y el puerto antes de oscurecer si queda luz.",
+      "night": "Tren a Boston antes del último servicio; cena y descanso.",
+      "mobility": "• *Tren regional:* North Station ↔ Salem; aproximadamente 30–40 min por sentido según servicio. Reutilizar pase del sábado; centro y casas a pie.",
+      "note": "• *Entradas:* Witch House vende entradas del día según política actual; Seven Gables requiere comprobar disponibilidad de la visita a la mansión y tiene audioguía en español. Reservar la mansión con margen para Witch House y el tren.\n• *Alternativa:* Peabody Essex Museum sustituye una de las casas si hay cierre o lluvia intensa; no intentar las tres visitas.",
+      "spend": null,
+      "places": [
+        "boston27-witch-house",
+        "boston27-witch-memorial",
+        "boston27-seven-gables",
+        "boston27-peabody"
+      ],
+      "transportRefs": [
+        "urban-transit",
+        "weekend-rail"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Witch House",
+        "Salem Witch Trials Memorial",
+        "The House of the Seven Gables",
+        "Essex Street"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Witch House · entradas",
+          "url": "https://www.thewitchhouse.org/new-page-5"
+        },
+        {
+          "label": "Seven Gables · entradas y audioguía",
+          "url": "https://7gables.org/tickets/"
+        },
+        {
+          "label": "MBTA · tren regional",
+          "url": "https://www.mbta.com/schedules/commuter-rail"
+        }
+      ],
+      "optionalPlaces": [
+        "boston27-peabody"
+      ]
+    },
+    {
+      "n": 7,
+      "date": "2027-11-15",
+      "title": "Arte y arquitectura · MFA y Gardner",
+      "base": "Boston",
+      "am": "Green Line E hacia Museum of Fine Arts; objetivo 10:00–13:00 para una selección de arte egipcio, pintura europea y arte estadounidense.",
+      "pm": "Almorzar cerca de Huntington Avenue y caminar a Isabella Stewart Gardner Museum. Buscar entrada a las 14:00 y dedicar aproximadamente dos horas al patio y colecciones, con margen antes del cierre.",
+      "night": "Regresar al centro para cenar y descansar. Fenway Park exterior solo si se libera tiempo con luz durante la tarde; no prolongar el día por una fachada.",
+      "mobility": "• *Museos:* Park Street → Museum of Fine Arts por Green Line E; caminar entre museos y volver desde Museum of Fine Arts o Northeastern.",
+      "note": "• *Horario:* Referencias habituales del lunes: MFA 10:00–17:00 y Gardner 11:00–17:00; reconfirmar para noviembre 2027. Gardner cierra martes. Reservar su entrada antes de fijar el resto del recorrido.\n• *Pausa:* Almorzar cerca de los museos, sin volver al centro. Fenway Park es prescindible si no queda luz.",
+      "spend": null,
+      "places": [
+        "boston27-mfa",
+        "boston27-gardner",
+        "boston27-fenway"
+      ],
+      "transportRefs": [
+        "urban-transit"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Museum of Fine Arts Boston",
+        "Isabella Stewart Gardner Museum"
+      ],
+      "optionalPlaces": [
+        "boston27-fenway"
+      ]
+    },
+    {
+      "n": 8,
+      "date": "2027-11-16",
+      "title": "Boston de postal · Beacon Hill, Back Bay y View Boston",
+      "base": "Boston",
+      "am": "Caminar por Boston Common, Beacon Hill, Acorn Street y Charles Street; atravesar Public Garden y seguir por Commonwealth Avenue hacia Copley Square.",
+      "pm": "Visitar Boston Public Library y, si el tiempo lo permite, Trinity Church exterior/interior según apertura. Almorzar en Back Bay; llegar a View Boston para franja objetivo 15:30.",
+      "night": "Contemplar la ciudad al anochecer, cenar en Back Bay y volver al centro.",
+      "mobility": "• *Back Bay:* Recorrido a pie de este a oeste; regreso por Green Line desde Prudential o Copley hacia Park Street, según ubicación final.",
+      "note": "• *Visibilidad:* Reservar View Boston con margen para llegar antes del ocaso y revisar política de cambios; no asumir reembolso por niebla.\n• *Plan B:* Si no hay visibilidad, elegir Mapparium o una visita interior en Back Bay y recalcular el pase turístico; no pagar dos actividades de sustitución.\n• *Mirador:* Preferir entrada hacia las 15:30 frente a las 16:00 para absorber el control de acceso y aprovechar la luz antes del ocaso.",
+      "spend": null,
+      "places": [
+        "boston27-acorn",
+        "boston27-public-garden",
+        "boston27-bates-hall",
+        "boston27-view-boston"
+      ],
+      "transportRefs": [
+        "urban-transit"
+      ],
+      "hotel": "boston-club-quarters",
+      "headerPlaces": [
+        "Boston Common",
+        "Beacon Hill",
+        "Acorn Street",
+        "Public Garden",
+        "Boston Public Library",
+        "Copley Square",
+        "View Boston"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Boston Public Library · horario",
+          "url": "https://www.bpl.org/locations/central/"
+        },
+        {
+          "label": "View Boston",
+          "url": "https://viewboston.com/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "date": "2027-11-17",
+      "title": "Boston → CDMX · regreso",
+      "base": "Regreso",
+      "am": "Desayunar si el horario lo permite, hacer check-out y comprobar documentación, terminal y equipaje. Si el vuelo sale temprano, trasladarse directamente al aeropuerto.",
+      "pm": "Vuelo BOS → MEX en la franja por cotizar. Traslado previo a Logan con objetivo de llegar tres horas antes de la salida internacional, más margen de transporte.",
+      "night": "Llegada a México si el vuelo elegido aterriza el mismo día; no programar compromisos hasta confirmar horario.",
+      "mobility": "• *Hotel → Logan:* State → Airport Station por Blue Line y shuttle gratuito a terminal. SL1 desde South Station como respaldo.",
+      "note": "• *Regreso:* No reservar actividades con horario fijo. Si el vuelo sale temprano, adelantar todos los bloques; comprobar alertas de transporte.",
+      "spend": null,
+      "places": [],
+      "transportRefs": [
+        "airport-return",
+        "flight-international"
+      ],
+      "headerPlaces": [
+        "Boston Logan (BOS)",
+        "Aeropuerto Internacional de la Ciudad de México (MEX)"
+      ]
+    }
+  ],
+  "mapPoints": [
+    {
+      "name": "Boston",
+      "coords": [
+        42.35843,
+        -71.05977
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Cambridge",
+      "coords": [
+        42.3751,
+        -71.10561
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 2
+    },
+    {
+      "name": "Rockport",
+      "coords": [
+        42.65565,
+        -70.62032
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 3
+    },
+    {
+      "name": "Salem",
+      "coords": [
+        42.51954,
+        -70.89672
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 4
+    }
+  ],
+  "sources": [
+    {
+      "label": "Museum of Fine Arts · horarios",
+      "url": "https://www.mfa.org/visit"
+    },
+    {
+      "label": "Gardner Museum · horarios",
+      "url": "https://www.gardnermuseum.org/visit/hours"
+    },
+    {
+      "label": "House of the Seven Gables · entradas",
+      "url": "https://7gables.org/tickets/"
+    },
+    {
+      "label": "Boston Harbor City Cruises",
+      "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+    },
+    {
+      "label": "Meet Boston · gastronomía marítima",
+      "url": "https://www.meetboston.com/blog/post/best-seafood-in-boston/"
+    },
+    {
+      "label": "Meet Boston · North End",
+      "url": "https://www.meetboston.com/explore/neighborhoods/north-end/"
+    },
+    {
+      "label": "Destination Salem · temporadas",
+      "url": "https://www.salem.org/blog/when-is-the-best-month-to-visit-salem/"
+    },
+    {
+      "label": "CityPASS · atracciones",
+      "url": "https://www.citypass.com/boston"
+    },
+    {
+      "label": "City Cruises · temporada de ballenas",
+      "url": "https://www.cityexperiences.com/blog/boston-whale-watching-tour/"
+    },
+    {
+      "label": "Aeroméxico · ruta directa",
+      "url": "https://www.aeromexico.com/en_mx/flights-to-boston"
+    },
+    {
+      "label": "Massport · shuttle",
+      "url": "https://acquia.massport.com/logan-airport/getting-to-logan/on-airport-shuttle"
+    },
+    {
+      "label": "Massport · SL1 gratuito",
+      "url": "https://acquia.massport.com/media/newsroom/massport-launch-first-its-kind-remote-terminal-june-1"
+    },
+    {
+      "label": "CityPASS · cuatro atracciones y vigencia",
+      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
+    },
+    {
+      "label": "Tarifas MBTA · referencia consultada 2 diciembre 2026",
+      "url": "https://mbta.getanchor.io/fares/subway-fares.html"
+    },
+    {
+      "label": "Keolis · pase ferroviario de fin de semana",
+      "url": "https://massbytrain.com/faqs/"
+    },
+    {
+      "label": "Cape Ann · tarifas Rockport y Salem",
+      "url": "https://capeanncurrent.com/getting-around/"
+    },
+    {
+      "label": "Biblioteca · cierres festivos",
+      "url": "https://www.bpl.org/holiday-closures/"
+    },
+    {
+      "label": "Biblioteca central · horarios",
+      "url": "https://www.bpl.org/locations/central/"
+    },
+    {
+      "label": "USS Constitution · visita gratuita",
+      "url": "https://www.navy.mil/USS-CONSTITUTION/Hours-Visitor-Info/"
+    },
+    {
+      "label": "Witch House · temporada",
+      "url": "https://www.thewitchhouse.org/new-page-5"
+    },
+    {
+      "label": "Harvard · museos gratuitos",
+      "url": "https://www.hmnh.harvard.edu/news/2026/06/harvard-museum-natural-history-admission-rates-increase-july-1-2026-0"
+    },
+    {
+      "label": "Harvard · acceso y transporte",
+      "url": "https://www.hmnh.harvard.edu/directions-and-parking"
+    },
+    {
+      "label": "Club Quarters · ubicación y habitaciones",
+      "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
+    },
+    {
+      "label": "Club Quarters · dirección oficial",
+      "url": "https://www.clubquartershotels.com/boston/faneuil-hall/contact"
+    },
+    {
+      "label": "citizenM · alojamiento",
+      "url": "https://www.marriott.com/en-us/hotels/bosns-citizenm-boston-north-station/"
+    },
+    {
+      "label": "Godfrey · cargos obligatorios",
+      "url": "https://www.godfreyhotelboston.com/amenities"
+    },
+    {
+      "label": "Massachusetts · impuesto de ocupación",
+      "url": "https://www.mass.gov/info-details/room-occupancy-excise-tax"
+    },
+    {
+      "label": "Boston · impuesto de ocupación 14.95%",
+      "url": "https://content.boston.gov/departments/budget/fy26-local-revenue"
+    },
+    {
+      "label": "Massachusetts · contribución turística adicional",
+      "url": "https://www.mass.gov/info-details/tourism-destination-marketing-district-tdmd-fund-faqs"
+    },
+    {
+      "label": "Club Quarters · baño privado y consigna",
+      "url": "https://www.expedia.com/Boston-Hotels-Club-Quarters-Hotel-In-Boston.h66938.Hotel-Information"
+    },
+    {
+      "label": "NPS · Freedom Trail y audioguía gratuita",
+      "url": "https://home.nps.gov/thingstodo/walk-the-freedom-trail.htm"
+    },
+    {
+      "label": "MBTA · ferry F4 y horarios",
+      "url": "https://www.mbta.com/schedules/Boat-F4"
+    },
+    {
+      "label": "MBTA · pase fin de semana",
+      "url": "https://www.mbta.com/fares/commuter-rail-weekends"
+    },
+    {
+      "label": "Harvard · museos gratuitos",
+      "url": "https://www.harvard.edu/campus/museums/"
+    },
+    {
+      "label": "Tea Party · preguntas frecuentes",
+      "url": "https://www.bostonteapartyship.com/faq"
+    },
+    {
+      "label": "Acuario · horario",
+      "url": "https://www.neaq.org/visit/"
+    },
+    {
+      "label": "Departamento de Estado · visa de visitante",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+    },
+    {
+      "label": "CBP · documentos para mexicanos",
+      "url": "https://www.help.cbp.gov/s/article/Article-1670?lang=en&language=en_US"
+    },
+    {
+      "label": "CBP · registro de admisión",
+      "url": "https://i94.cbp.dhs.gov/"
+    },
+    {
+      "label": "IEC · enchufes y voltaje",
+      "url": "https://www.iec.ch/world-plugs"
+    },
+    {
+      "label": "Luz solar Boston 2027",
+      "url": "https://sunrise-sunset.org/us/boston-ma/2027"
+    },
+    {
+      "label": "CBP · vigencia de pasaporte y documentos",
+      "url": "https://www.help.cbp.gov/s/article/Article-1238?language=en_US"
+    },
+    {
+      "label": "The House of the Seven Gables · historia",
+      "url": "https://7gables.org/historic-structures/"
+    },
+    {
+      "label": "Banxico · FIX 2 diciembre 2026",
+      "url": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
+    },
+    {
+      "label": "Gardner · admisión adulto",
+      "url": "https://www.gardnermuseum.org/isabella-stewart-gardner-museum-announces-morning-museum"
+    },
+    {
+      "label": "MIT Museum · precios",
+      "url": "https://mitmuseum.mit.edu/admission-desk/prices"
+    },
+    {
+      "label": "Aeroméxico · referencias de vuelos",
+      "url": "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-boston"
+    },
+    {
+      "label": "MBTA · tren regional",
+      "url": "https://mbta.getanchor.io/fares/commuter-rail-fares.html"
+    },
+    {
+      "label": "Banxico · serie histórica FIX",
+      "url": "https://www.banxico.org.mx/tipcamb/llenarTiposCambioAction.do"
+    },
+    {
+      "label": "Quincy Market · referencias alimentación",
+      "url": "https://www.quincy-market.com/best-food/"
+    },
+    {
+      "label": "Gardner · tarifas oficiales",
+      "url": "https://www.gardnermuseum.org/visit/admissions"
+    },
+    {
+      "label": "Ferry · tarifas de referencia",
+      "url": "https://mbta.getanchor.io/fares/ferry-fares.html"
+    },
+    {
+      "label": "Red's Best · menú y precio de lobster roll",
+      "url": "https://redsbest.com/bpm/"
+    },
+    {
+      "label": "NPS · horarios de invierno y acceso a Freedom Trail",
+      "url": "https://www.nps.gov/bost/planyourvisit/basicinfo.htm"
+    },
+    {
+      "label": "MBTA · guía del tren regional y pase de fin de semana",
+      "url": "https://mbta.getanchor.io/guides/commuter-rail-guide.html"
+    },
+    {
+      "label": "Harvard Natural History · horarios y entradas",
+      "url": "https://www.hmnh.harvard.edu/plan-your-visit"
+    }
+  ],
+  "experiences": [
+    {
+      "city": "Boston",
+      "description": "Recorrer el Freedom Trail, descubrir Beacon Hill, Public Garden, Quincy Market y la biblioteca pública; contemplar la ciudad desde View Boston. Probar Boston cream pie (bizcocho relleno de crema pastelera y cubierto de chocolate) y cannoli (masa crujiente rellena de ricotta dulce)."
+    },
+    {
+      "city": "Cambridge",
+      "description": "Explorar Harvard Yard y las flores de vidrio del Harvard Museum of Natural History o las colecciones gratuitas de Harvard Art Museums; descubrir robótica y holografía en el MIT Museum."
+    },
+    {
+      "city": "Rockport",
+      "description": "Pasear por Bearskin Neck, contemplar el cobertizo pesquero Motif No. 1 y descubrir galerías junto al puerto. Probar lobster roll (pan tostado con carne de langosta y mantequilla o mayonesa) o fried clams (almejas rebozadas y fritas), especialidades regionales."
+    },
+    {
+      "city": "Boston · Puerto y Charlestown",
+      "description": "Visitar la fragata USS Constitution, recorrer Harborwalk y revivir el motín del té en Boston Tea Party Ships & Museum. Elegir acuario o crucero histórico si opera. Probar New England clam chowder (sopa cremosa de almejas y papas)."
+    },
+    {
+      "city": "Boston · Arte y arquitectura",
+      "description": "Contemplar el patio veneciano del Isabella Stewart Gardner Museum y una selección de salas del Museum of Fine Arts. En Back Bay, descubrir Trinity Church o Mapparium si hay tiempo."
+    },
+    {
+      "city": "Salem",
+      "description": "Descubrir el contexto de los juicios de 1692 en Witch House y el memorial, recorrer Essex Street y conocer la mansión The House of the Seven Gables. Peabody Essex Museum como alternativa."
+    }
+  ],
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales y alojamiento",
+          "description": "9–17 noviembre: cotizar primero el viaje redondo y ocho noches en Boston con cancelación flexible; comprobar impuestos, equipaje y horario de llegada. Ninguna compra confirmada.",
+          "links": [
+            {
+              "label": "Aeroméxico",
+              "url": "https://www.aeromexico.com/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "View Boston",
+          "description": "Martes 16 noviembre: buscar franja aproximadamente 15:30–16:00 para ver la ciudad antes del ocaso, sujeto a horario, cupo y visibilidad. Verificar cambios o reembolsos antes de comprar; no asumir flexibilidad. Sin comprar.",
+          "links": [
+            {
+              "label": "View Boston",
+              "url": "https://viewboston.com/"
+            }
+          ]
+        },
+        {
+          "title": "MIT Museum y Harvard Museum of Natural History",
+          "description": "Viernes 12 noviembre: Harvard por la mañana, campus MIT con luz y museo hacia las 14:30. Confirmar horarios, cupos y entradas 2027. Sin comprar.",
+          "links": [
+            {
+              "label": "MIT Museum",
+              "url": "https://mitmuseum.mit.edu/"
+            },
+            {
+              "label": "Harvard Museum of Natural History",
+              "url": "https://hmnh.harvard.edu/"
+            }
+          ]
+        },
+        {
+          "title": "Museum of Fine Arts e Isabella Stewart Gardner Museum",
+          "description": "Lunes 15 noviembre: objetivo MFA 10:00–13:00 y Gardner 14:00–16:00, con almuerzo y caminata entre ambos. Apertura habitual lunes MFA 10:00–17:00, Gardner 11:00–17:00; verificar calendario 2027. Reservar Gardner primero. Sin comprar.",
+          "links": [
+            {
+              "label": "Gardner · horarios",
+              "url": "https://www.gardnermuseum.org/visit/hours"
+            },
+            {
+              "label": "MFA · visita",
+              "url": "https://www.mfa.org/visit"
+            }
+          ]
+        },
+        {
+          "title": "Salem · Witch House y House of the Seven Gables",
+          "description": "Domingo 14: Witch House vende entradas del día según política actual; acudir al abrir antes del cambio de temporada. Seven Gables, franja objetivo 13:00–14:00 con audioguía en español disponible según operador. Confirmar horarios y entradas 2027; sin comprar.",
+          "links": [
+            {
+              "label": "Witch House · horarios oficiales",
+              "url": "https://www.thewitchhouse.org/new-page-5"
+            },
+            {
+              "label": "Seven Gables",
+              "url": "https://7gables.org/tickets/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Boston CityPASS",
+          "description": "Referencia consultada 3 diciembre 2026: CityPASS 84.00 USD (≈ $1,647 MXN) frente a acuario 39.95 USD (≈ $784 MXN), Harvard Natural History 20.00 USD (≈ $392 MXN), MFA 30.00 USD (≈ $588 MXN) y View Boston 34.00 USD (≈ $667 MXN); total individual 123.95 USD (≈ $2,431 MXN). Ahorro ≈ $784 MXN (32.2%). Vigencia nueve días, cubre 11–16 noviembre. Si se sustituye Harvard por museo gratuito, tres entradas suman 103.95 USD (≈ $2,039 MXN); si además se cancela mirador, acuario y MFA suman 69.95 USD (≈ $1,372 MXN), por debajo del pase. Comparar entradas realmente utilizadas, no sumar alternativas. Gardner, MIT y Tea Party aparte. Reconfirmar precio y cupo 2027; sin comprar.",
+          "links": [
+            {
+              "label": "Boston CityPASS",
+              "url": "https://www.citypass.com/boston"
+            }
+          ]
+        },
+        {
+          "title": "Boston Tea Party y acuario o crucero histórico",
+          "description": "Jueves 11: acuario como visita principal; crucero solo como sustituto si opera. Tea Party hacia 13:30–14:30, visita guiada de una hora; comprobar idioma, llegada anticipada y apertura de Veterans Day. Sin comprar.",
+          "links": [
+            {
+              "label": "Tea Party Ships & Museum",
+              "url": "https://www.bostonteapartyship.com/"
+            },
+            {
+              "label": "Crucero histórico",
+              "url": "https://www.cityexperiences.com/boston/city-cruises/historic-sightseeing-cruise/"
+            },
+            {
+              "label": "New England Aquarium",
+              "url": "https://www.neaq.org/visit/"
+            }
+          ]
+        },
+        {
+          "title": "Rockport y Salem · tren",
+          "description": "Sábado 13 Rockport y domingo 14 Salem: comparar un único pase de fin de semana frente a cuatro billetes sencillos; confirmar servicio y vigencia 2027.",
+          "links": [
+            {
+              "label": "MBTA Commuter Rail",
+              "url": "https://www.mbta.com/schedules/commuter-rail"
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Ninguna compra ni reserva confirmada. Cotizar primero vuelos y alojamiento flexible, después visitas con horario fijo. Comparar CityPASS antes de comprar entradas individuales. Los calendarios de noviembre de 2027 y las políticas de cancelación se reconfirmarán; los paseos marítimos quedan sujetos a operación y clima."
+  },
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos México ↔ Boston",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Aeroméxico · directo",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "BOS",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Aeroméxico",
+                  "service": "Directo por confirmar"
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "BOS",
+                  "to": "MEX",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Aeroméxico",
+                  "service": "Directo por confirmar"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Ruta comercial publicada; fechas 9 y 17 noviembre 2027 sin cotización. Confirmar llegada y regreso el mismo día, terminal, equipaje de mano y condiciones. Referencia de diciembre 2026: ruta con siete frecuencias semanales; confirmar que la tarifa incluye equipaje de mano y artículo personal. No se presume una franquicia concreta."
+        }
+      ],
+      "links": [
+        {
+          "label": "Aeroméxico · ruta MEX–BOS",
+          "url": "https://www.aeromexico.com/en_mx/flights-from-mexico-city-to-boston"
+        },
+        {
+          "label": "Aeroméxico · equipaje de mano",
+          "url": "https://www.aeromexico.com/en-us/travel-information/baggage/carry-on-baggage"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeropuerto Internacional Ciudad de México MEX",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        }
+      ],
+      "notes": "Priorizar directo; si no existe para ambas fechas, comparar escalas protegidas en una sola reserva. No se han confirmado horas ni precio. Provisión de planeación $12,000 MXN, no cotización; referencia Aeroméxico publicada para otras fechas de diciembre 2026 desde $8,394 MXN, tarifa y equipaje sujetos a condiciones.",
+      "budgetIncludedIn": "flight-reference"
+    },
+    {
+      "id": "airport-arrival",
+      "type": "bus",
+      "title": "Logan → centro de Boston",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · Silver Line SL1",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston Logan · terminal de llegada",
+                  "to": "South Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "SL1"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Gratuito desde aeropuerto según Massport; reconfirmar 2027. Transbordo a Red Line gratuito en South Station. Referencia 2026: 0.00 USD (≈ $0 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        },
+        {
+          "id": "B",
+          "provider": "Massport + MBTA · Blue Line",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston Logan · terminal de llegada",
+                  "to": "Airport Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Massport",
+                  "service": "Shuttle"
+                },
+                {
+                  "from": "Airport Station",
+                  "to": "State",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Blue Line"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Shuttle gratuito, metro de pago; alternativa según ubicación del hotel. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "Massport · transporte público",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        },
+        {
+          "name": "South Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Station%20Boston"
+        },
+        {
+          "name": "Airport Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Airport%20Station%20Boston"
+        }
+      ],
+      "notes": "Desde Logan, SL1 hasta South Station y caminar al hotel candidato por Devonshire Street si el clima y el equipaje lo permiten; alternativa shuttle gratuito a Airport Station y Blue Line a State, más cerca del hotel pero con tarifa. Confirmar terminal, última salida y acceso nocturno.",
+      "day": 1,
+      "budgetIncludedIn": "airport-arrival-estimate"
+    },
+    {
+      "id": "urban-transit",
+      "type": "train",
+      "title": "Metro y autobuses · Boston y Cambridge",
+      "selectedOption": "B",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · LinkPass 7 días",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston · red urbana",
+                  "to": "Cambridge · red urbana",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Metro y autobuses durante siete días consecutivos"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Activar el 10 noviembre para cubrir hasta el 16 inclusive. Llegada SL1 gratuita; regreso al aeropuerto aparte. Comparar contra diez viajes de metro de pago; contar transbordos gratuitos antes de decidir. Si se necesita transporte urbano de pago al llegar el día 9, comparar activar el pase ese día frente al día 10; no pagar dos veces. La selección definitiva depende del alojamiento y del número de viajes. Referencia 2026: 22.50 USD (≈ $441 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA · pago por viaje",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Boston · red urbana",
+                  "to": "Cambridge · red urbana",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Viajes individuales"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Escenario central: seis viajes de metro de pago (tres Cambridge, dos museos, uno Back Bay), más posibles abordajes por clima/cansancio. El ferry F4 se compara por separado con Orange Line y el aeropuerto tiene partida independiente. LinkPass solo si la suma de los viajes cubiertos supera su precio; no duplicar pases. Referencia 2026: 19.20 USD (≈ $377 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        },
+        {
+          "label": "MyCharlie · medios de pago",
+          "url": "https://mycharlie.mbta.com/"
+        },
+        {
+          "label": "MBTA · Charlestown Ferry",
+          "url": "https://www.mbta.com/schedules/Boat-F4"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Downtown Crossing Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Downtown%20Crossing%20Station%20Boston"
+        },
+        {
+          "name": "Harvard Station Cambridge",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Harvard%20Station%20Cambridge"
+        },
+        {
+          "name": "Kendall MIT Station Cambridge",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kendall%20MIT%20Station%20Cambridge"
+        }
+      ],
+      "notes": "Red Line para Harvard/Kendall, Green Line E para MFA/Gardner, Orange Line como respaldo para Charlestown y North Station. El ferry F4 desde Long Wharf al Navy Yard es una alternativa más directa el día 10: consultar tarifa independiente y cobertura del producto, no asumir que LinkPass lo incluye.",
+      "ticketGuide": "Comprar pase en medio autorizado compatible; validar al entrar y al abordar según producto. No asumir que pagar con tarjeta bancaria activa un abono semanal.",
+      "budgetIncludedIn": "urban-transit-estimate"
+    },
+    {
+      "id": "weekend-rail",
+      "type": "train",
+      "title": "Rockport y Salem · trenes de fin de semana",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA Commuter Rail · pase de fin de semana",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Rockport",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Sábado 13 noviembre · ida"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rockport",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Sábado 13 noviembre · regreso"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Salem",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Domingo 14 noviembre · ida"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Salem",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Domingo 14 noviembre · regreso"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Un pase para ambos días y las cuatro direcciones según reglas de referencia; no cubre metro ni autobuses urbanos. Reconfirmar vigencia. Comprar un único pase en mTicket o canal habilitado; no en máquina que no venda el producto. Referencia 2026: 10.00 USD (≈ $196 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA Commuter Rail · cuatro sencillos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Rockport",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Sábado 13 noviembre · ida"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rockport",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Sábado 13 noviembre · regreso"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "North Station",
+                  "to": "Salem",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Domingo 14 noviembre · ida"
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Salem",
+                  "to": "North Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA / Keolis",
+                  "service": "Domingo 14 noviembre · regreso"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Dos billetes para Rockport y dos para Salem; alternativa si cambian reglas del pase. Referencia 2026: 40.50 USD (≈ $794 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "MBTA · horarios ferroviarios",
+          "url": "https://www.mbta.com/schedules/commuter-rail"
+        },
+        {
+          "label": "Keolis · información de trenes",
+          "url": "https://massbytrain.com/faqs/"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        },
+        {
+          "label": "Keolis · estación Salem",
+          "url": "https://massbytrain.com/stations/salem/"
+        },
+        {
+          "label": "Keolis · estación Rockport",
+          "url": "https://massbytrain.com/stations/rockport/"
+        },
+        {
+          "label": "Keolis · North Station",
+          "url": "https://massbytrain.com/stations/north-station/"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "North Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=North%20Station%20Boston"
+        },
+        {
+          "name": "Rockport MBTA Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rockport%20MBTA%20Station"
+        },
+        {
+          "name": "Salem MBTA Station",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salem%20MBTA%20Station"
+        }
+      ],
+      "notes": "Sábado 13: Boston ↔ Rockport. Domingo 14: Boston ↔ Salem. Una sola tarjeta de costo para los cuatro trayectos; los horarios y las tarifas de 2027 están pendientes. Comprar el pase en mTicket o taquilla habilitada, no en máquinas expendedoras. Verificar el destino Rockport (no Newburyport) y último regreso; Salem está en ambos ramales. En Rockport, caminar de la estación al puerto; en Salem, recorrer el centro y Derby Street a pie. Revisar alertas y último regreso antes de salir. El operador también admite compra a bordo con efectivo o tarjeta según reglas actuales. Si se cancela una excursión, comparar el costo de la ida y vuelta restante con el pase.",
+      "ticketGuide": "Confirmar validez de sábado y domingo del mismo fin de semana. No contabilizar dos pases ni billetes sencillos además del pase.",
+      "budgetIncludedIn": "weekend-rail-estimate"
+    },
+    {
+      "id": "airport-return",
+      "type": "bus",
+      "title": "Centro de Boston → Logan",
+      "selectedOption": "B",
+      "options": [
+        {
+          "id": "A",
+          "provider": "MBTA · Silver Line SL1",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "South Station",
+                  "to": "Boston Logan · terminal de salida",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "SL1"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Hacia Logan no es gratuito; adquirir tarifa válida. El pase semanal propuesto habrá vencido. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        },
+        {
+          "id": "B",
+          "provider": "MBTA + Massport · Blue Line",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "State",
+                  "to": "Airport Station",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "MBTA",
+                  "service": "Blue Line"
+                },
+                {
+                  "from": "Airport Station",
+                  "to": "Boston Logan · terminal de salida",
+                  "departure": null,
+                  "arrival": null,
+                  "operator": "Massport",
+                  "service": "Shuttle"
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Metro de pago y shuttle gratuito. Referencia 2026: 2.40 USD (≈ $47 MXN) por el producto o conjunto de viajes descrito; no cotizado para 2027."
+        }
+      ],
+      "links": [
+        {
+          "label": "Massport · transporte público",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "MBTA · tarifas",
+          "url": "https://www.mbta.com/fares"
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "South Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Station%20Boston"
+        },
+        {
+          "name": "State Station Boston",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=State%20Station%20Boston"
+        },
+        {
+          "name": "Boston Logan International Airport",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boston%20Logan%20International%20Airport"
+        }
+      ],
+      "notes": "Preferir State (cerca del hotel) → Blue Line → Airport Station → shuttle gratuito a la terminal; SL1 desde South Station como respaldo. Consultar alertas, terminal y tiempo real; llegar tres horas antes del vuelo internacional.",
+      "day": 9,
+      "budgetIncludedIn": "airport-return-estimate"
+    }
+  ],
+  "local": "Caminatas desde el alojamiento céntrico; seis viajes de metro previstos más contingencias, ferry F4 opcional preferido hacia Charlestown si opera (tarifa independiente por verificar), y pase ferroviario único para Rockport y Salem. LinkPass alternativo según costo real de viajes cubiertos. Llegada SL1 gratuita; regreso Blue Line y shuttle. Operación y tarifas 2027 pendientes.",
+  "ticketNotes": [
+    {
+      "title": "Pases urbanos y tren regional",
+      "note": "Comparar LinkPass con pago individual según viajes reales. El pase ferroviario de fin de semana cubre Rockport y Salem si conserva sus reglas actuales; no cubre metro. No duplicar partidas."
+    },
+    {
+      "title": "Aeropuerto",
+      "note": "SL1 gratuito únicamente desde Logan; regreso de pago. Alternativa Blue Line y shuttle gratuito de Massport."
+    },
+    {
+      "title": "Selección de CityPASS",
+      "note": "Comprar solo después de confirmar las cuatro visitas y sus requisitos de reserva. Si se elige una alternativa gratuita y se cancela el mirador, comparar entradas individuales antes de adquirir el pase."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "boston-club-quarters",
+      "city": "Boston",
+      "name": "Club Quarters Hotel Faneuil Hall",
+      "address": "161 Devonshire Street, Boston, MA 02110, Estados Unidos",
+      "checkIn": "2027-11-09",
+      "checkOut": "2027-11-17",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión orientativa para ocho noches: $25,600 MXN, incluidos impuestos y cargos estimados; objetivo $22,400–$30,400 MXN. No es una tarifa observada para las fechas.",
+      "rateConditions": "Una persona, habitación y baño privados; comparar Club Room y Standard Room con cancelación flexible, importe final, depósito incidental y desayuno. Referencia fiscal vigente consultada el 3 diciembre 2026: 14.95% de impuesto de ocupación (5.7% estatal, 6.5% municipal y 2.75% centro de convenciones), más contribución turística aplicable al hotel y cargos obligatorios. Confirmar desglose para noviembre 2027; no asumir disponibilidad ni cancelación gratuita.",
+      "notes": "Financial District, cerca de Downtown Crossing y State; South Station y North Station accesibles a pie. La ficha del establecimiento confirma baño privado y consigna; solicitar habitación tranquila y confirmar recepción, depósito y custodia de equipaje para las fechas. Evitar cambiar de hotel durante las excursiones.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.clubquartershotels.com/boston/faneuil-hall"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Club%20Quarters%20Hotel%20Faneuil%20Hall%2C%20161%20Devonshire%20Street%2C%20Boston%2C%20MA%2002110%2C%20USA"
+    }
+  ],
+  "lodgingSummary": "Ocho noches en Boston (9–17 noviembre), un alojamiento candidato: Club Quarters Hotel Faneuil Hall. Provisión central $25,600 MXN, estimada y no cotizada; vuelos, transporte y entradas aún pendientes.",
+  "heroLodgingSummary": "8 noches, 1 alojamiento",
+  "expenses": [
+    {
+      "id": "lodging-boston-club-quarters",
+      "category": "lodging",
+      "hotelId": "boston-club-quarters",
+      "concept": "Club Quarters Hotel Faneuil Hall · 8 noches",
+      "date": "2027-11-09",
+      "nights": 8,
+      "cost": {
+        "amount": 25600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación $3,200 MXN/noche con impuestos y cargos estimados; banda objetivo $2,800–$3,800 MXN/noche. No es cotización, disponibilidad ni reserva. Ajustar al precio final para un adulto. El rango global incorpora ambos extremos de la banda hotelera."
+    },
+    {
+      "id": "flight-reference",
+      "category": "transport",
+      "concept": "Vuelo redondo MEX–BOS · provisión",
+      "cost": {
+        "amount": 12000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Estimación de planeación; Aeroméxico mostraba desde $8,394 MXN para 8–14 diciembre 2026, no para noviembre 2027. Reservar margen para equipaje de mano y tarifa elegible. Banda de planeación $10,000–$15,000 MXN; no representa precios observados para las fechas."
+    },
+    {
+      "id": "ferry-ref",
+      "category": "transport",
+      "concept": "Ferry F4 a Charlestown",
+      "date": "2027-11-10",
+      "cost": {
+        "amount": 4,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión conservadora: 4.00 USD (≈ $78 MXN). Referencias publicadas discrepan entre 2.40 USD (≈ $47 MXN) y 3.70 USD (≈ $73 MXN); verificar tarifa vigente del operador antes de viajar. Sustituir por metro si no opera."
+    },
+    {
+      "id": "citypass-ref",
+      "category": "admission",
+      "concept": "Boston CityPASS · cuatro atracciones",
+      "cost": {
+        "amount": 84,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Acuario, Harvard Natural History, MFA y View Boston. Referencia publicada 2026; no sumar entradas individuales. Reparto contable entre cuatro jornadas de uso, no cuatro compras.",
+      "dates": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-15",
+        "2027-11-16"
+      ]
+    },
+    {
+      "id": "tea-party-ref",
+      "category": "admission",
+      "concept": "Boston Tea Party Ships & Museum",
+      "date": "2027-11-11",
+      "cost": {
+        "amount": 40,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Provisión redondeada a partir de referencia pública desde 36 USD (≈ $706 MXN), no cotización."
+    },
+    {
+      "id": "mit-ref",
+      "category": "admission",
+      "concept": "MIT Museum",
+      "date": "2027-11-12",
+      "cost": {
+        "amount": 20,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 20.00 USD (≈ $392 MXN). Referencia, no entrada comprada."
+    },
+    {
+      "id": "witch-ref",
+      "category": "admission",
+      "concept": "Witch House",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 17,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 17.00 USD (≈ $333 MXN). Entrada del día; reconfirmar 2027."
+    },
+    {
+      "id": "gables-ref",
+      "category": "admission",
+      "concept": "House of the Seven Gables · mansión",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 26,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Tarifa oficial Mansion Tour adulto al 3 diciembre 2026: 26.00 USD (≈ $510 MXN). No confundir con acceso al jardín."
+    },
+    {
+      "id": "gardner-ref",
+      "category": "admission",
+      "concept": "Isabella Stewart Gardner Museum",
+      "date": "2027-11-15",
+      "cost": {
+        "amount": 25,
+        "currency": "USD"
+      },
+      "status": "estimated",
+      "notes": "Tarifa adulto publicada al 3 diciembre 2026: 25.00 USD (≈ $490 MXN). Entrada con horario pendiente."
+    },
+    {
+      "id": "insurance-ref",
+      "category": "other",
+      "concept": "Seguro médico de viaje",
+      "cost": {
+        "amount": 1500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión orientativa; cotizar cobertura y deducible."
+    },
+    {
+      "id": "airport-mex-ref",
+      "category": "transport",
+      "concept": "Traslados terrestres CDMX · ida y vuelta",
+      "cost": {
+        "amount": 700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión local, ajustar al modo elegido."
+    },
+    {
+      "id": "connectivity-ref",
+      "category": "other",
+      "concept": "Conectividad móvil",
+      "cost": {
+        "amount": 350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión para datos móviles; excluir si plan existente cubre EE. UU."
+    },
+    {
+      "id": "food-1",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "date": "2027-11-09",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Una comida o cena terrestre según llegada; no duplicar alimentación a bordo. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-2",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "date": "2027-11-10",
+      "cost": {
+        "amount": 1050,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno sencillo, almuerzo North End, cena informal y cannoli. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-3",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "date": "2027-11-11",
+      "cost": {
+        "amount": 1200,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, clam chowder y cena en zona portuaria; impuestos y propina estimados. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-4",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "date": "2027-11-12",
+      "cost": {
+        "amount": 1000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo Harvard Square y cena informal. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-5",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "date": "2027-11-13",
+      "cost": {
+        "amount": 1350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, lobster roll o fried clams y cena en Boston; especialidad costera encarece la jornada. Supuesto de planeación, no menú cotizado. Lobster roll: referencia regional de 26–40 USD (≈ $510–$785 MXN), no cotización local."
+    },
+    {
+      "id": "food-6",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "date": "2027-11-14",
+      "cost": {
+        "amount": 1050,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo Salem y cena en Boston. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-7",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "date": "2027-11-15",
+      "cost": {
+        "amount": 1000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo próximo a museos y cena informal. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-8",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "date": "2027-11-16",
+      "cost": {
+        "amount": 1150,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno, almuerzo y cena en Back Bay. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "food-9",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "date": "2027-11-17",
+      "cost": {
+        "amount": 400,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Desayuno y refrigerio según salida; evitar duplicar comida a bordo. Supuesto de planeación, no menú cotizado."
+    },
+    {
+      "id": "airport-arrival-estimate",
+      "category": "transport",
+      "cost": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "date": "2027-11-09",
+      "concept": "Llegada desde Logan · referencia",
+      "status": "estimated"
+    },
+    {
+      "id": "urban-transit-estimate",
+      "category": "transport",
+      "cost": {
+        "amount": 19.2,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección. Seis abordajes previstos y dos de contingencia; no es necesario consumirlos.",
+      "concept": "Metro urbano · referencia",
+      "status": "estimated"
+    },
+    {
+      "id": "weekend-rail-estimate",
+      "category": "transport",
+      "cost": {
+        "amount": 10,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "concept": "Tren regional fin de semana · referencia",
+      "status": "estimated",
+      "dates": [
+        "2027-11-13",
+        "2027-11-14"
+      ]
+    },
+    {
+      "id": "airport-return-estimate",
+      "category": "transport",
+      "cost": {
+        "amount": 2.4,
+        "currency": "USD"
+      },
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "date": "2027-11-17",
+      "concept": "Regreso a Logan · referencia",
+      "status": "estimated"
+    }
+  ],
+  "budgetPreliminary": {
+    "model": "integrated",
+    "marginMXN": 5500,
+    "useBudgetRange": true,
+    "referenceFlightMXN": 12000,
+    "notes": "Proyección orientativa para una persona: vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Escenario central $53,656 MXN; alojamiento $25,600 y vuelo $12,000. Rango $48,000–$67,000 MXN: alojamiento $22,400–$30,400 y vuelo supuesto $10,000–$15,000; extremo alto añade $5,500 para variaciones de divisa, tarifas y contingencias. Referencias de alimentación 2026: mostrador 15 USD (≈ $294 MXN) a 18 USD (≈ $353 MXN), restaurante con bebida 30 USD (≈ $588 MXN) a 50 USD (≈ $981 MXN); alternar comidas sencillas y especialidades, considerar impuestos y propinas. No es cotización. Excluye compras personales, renovación de visa y actividades opcionales. Si se sustituye Harvard por su museo gratuito, mantener CityPASS solo si las otras visitas justifican el precio. Las alternativas de transporte aún sin cotizar no recalculan la provisión: actualizar al confirmar la selección."
+  },
+  "budgetNote": "Proyección orientativa para una persona: vuelo redondo, ocho noches, transporte, CityPASS, entradas restantes, comidas, seguro, conectividad y traslados CDMX. Escenario central $53,656 MXN; alojamiento $25,600 y vuelo $12,000. Rango $48,000–$67,000 MXN: alojamiento $22,400–$30,400 y vuelo supuesto $10,000–$15,000; extremo alto añade $5,500 para variaciones de divisa, tarifas y contingencias. Referencias de alimentación 2026: mostrador 15 USD (≈ $294 MXN) a 18 USD (≈ $353 MXN), restaurante con bebida 30 USD (≈ $588 MXN) a 50 USD (≈ $981 MXN); alternar comidas sencillas y especialidades, considerar impuestos y propinas. No es cotización. Excluye compras personales, renovación de visa y actividades opcionales. Si se sustituye Harvard por su museo gratuito, mantener CityPASS solo si las otras visitas justifican el precio.",
+  "hotelsComparison": "Club Quarters Faneuil Hall: candidato por acceso a líneas Red, Orange y Blue y recorridos a pie. citizenM North Station (70 Causeway Street): junto a los trenes regionales, habitación compacta, entrada habitual 14:00 y salida 11:00; considerar ruido de eventos. The Godfrey (505 Washington Street): ubicación céntrica y cargo urbano obligatorio vigente; comparar importe final, no solo tarifa nocturna. Sustituir el candidato únicamente si una alternativa ofrece un total inferior con condiciones equivalentes; no sumar noches ni partidas.",
+  "introHighlights": [
+    "Boston",
+    "Freedom Trail",
+    "USS Constitution",
+    "North End",
+    "Cambridge",
+    "Harvard",
+    "MIT Museum",
+    "Rockport",
+    "Motif No. 1",
+    "Bearskin Neck",
+    "Nueva Inglaterra",
+    "Salem",
+    "Witch House",
+    "The House of the Seven Gables",
+    "Museum of Fine Arts",
+    "Isabella Stewart Gardner Museum",
+    "Beacon Hill",
+    "Boston Public Library",
+    "View Boston"
+  ],
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "text": "Viaje independiente y viable en solitario: un alojamiento céntrico, metro, trenes regionales y caminatas. Alternar museos y exteriores con pausas; prever adoquines y pendientes en Beacon Hill. Acortar paseos por viento, lluvia o cansancio.",
+      "badge": "Moderado–activo",
+      "tone": "orange"
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "text": "El inglés facilita las visitas guiadas y el transporte. Pagar en moneda local con tarjeta, llevar algo de efectivo y rechazar la conversión a MXN en terminales. Revisar comisiones y propinas.",
+      "badge": "Inglés · USD",
+      "tone": "green"
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "text": "Pasaporte mexicano válido durante toda la estancia y visa estadounidense de visitante B1/B2 vigente (o BCC con pasaporte). No necesitas ESTA con visa. Vuelo directo previsto; verificar requisitos si se añade una escala. Llevar comprobantes de regreso y alojamiento, comprobar el I-94 al entrar y contratar seguro médico de viaje. Enchufes A/B como en México: no necesitas adaptador. Red de 120 V/60 Hz frente a 127 V/60 Hz en México; verificar INPUT del equipo. Un adaptador no transforma voltaje.",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange"
+    }
+  ],
+  "climate": "En Boston, del 9 al 17 de noviembre, la referencia histórica mensual es 11 °C / 3 °C (máxima media diurna / mínima media nocturna; NOAA Logan, 1991–2020). Cambridge tiene condiciones similares; el viento costero puede aumentar la sensación de frío en Salem y Rockport. Posibles lluvias, niebla y heladas; follaje tardío no garantizado. Son normales climatológicas, no un pronóstico.\n\n*Qué llevar:* abrigo térmico, ropa por capas, impermeable cortaviento, bufanda, guantes y calzado cómodo con buena adherencia. Elegir prendas combinables para equipaje de mano.\n\n*Horas de luz:* unas 9 h 45 min a 10 h, con amanecer entre 06:27 y 06:37 y ocaso entre 16:21 y 16:28, hora local EST (UTC−5). Priorizar costa y paseos antes de las 16:00; aprovechar interiores al final de la tarde según su cierre. View Boston antes del ocaso.",
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Caminatas urbanas, dos excursiones ferroviarias y museos con pausas y alternativas por clima.",
+    "solo": "Fácil con planificación",
+    "soloWhy": "Un alojamiento céntrico, red de metro y trenes regionales; no requiere automóvil.",
+    "weather": "Media",
+    "weatherWhy": "Noviembre reduce la presión hotelera histórica, pero limita luz y oferta marítima; viento y lluvia pueden cambiar las excursiones.",
+    "why": "Historia de la independencia, universidades, arte y pueblos costeros de Nueva Inglaterra."
+  },
+  "exchangeRates": {
+    "USD": 19.6127
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-02",
+    "baseCurrency": "MXN",
+    "description": "FIX de Banco de México, pesos por dólar. Referencia de planeación, no tasa de compra ni pronóstico para 2027.",
+    "sources": {
+      "USD": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
+    }
+  },
+  "railSummary": [
+    [
+      "Tren regional · Rockport y Salem",
+      "Referencia 2026: pase fin de semana 10.00 USD (≈ $196 MXN) frente a cuatro billetes sencillos 40.50 USD (≈ $794 MXN) (Rockport dos de 12.25 USD (≈ $240 MXN) y Salem dos de 8.00 USD (≈ $157 MXN)). Ahorro aproximado $598 MXN; un solo pase. Confirmar zonas, precio y vigencia 2027. Fuente: MBTA y Keolis."
+    ],
+    [
+      "Metro · pago por viaje o LinkPass",
+      "Ocho abordajes estimados: 19.20 USD (≈ $377 MXN) frente a LinkPass de siete días 22.50 USD (≈ $441 MXN). A partir de diez viajes de metro de 2.40 USD (≈ $47 MXN) conviene evaluar pase. Ferry y aeropuerto separados. Referencias 2026; verificar cobertura y tarifas 2027."
+    ]
+  ],
+  "budgetRange": [
+    48000,
+    67000
+  ],
+  "placeDescriptions": {
+    "boston27-skyline": "El perfil de Back Bay se refleja en el río Charles, con las torres contemporáneas iluminadas al otro lado de Cambridge.",
+    "boston27-constitution": "La fragata de 1797 conserva su aparejo histórico en Charlestown Navy Yard, un testimonio de los primeros años de la marina estadounidense.",
+    "boston27-old-north": "El campanario de ladrillo recuerda las señales luminosas de 1775 que anunciaron el avance de las tropas británicas desde Boston.",
+    "boston27-quincy": "El mercado neoclásico reúne puestos de comida y especialidades de Nueva Inglaterra en pleno centro histórico, junto a Faneuil Hall.",
+    "boston27-old-state": "La antigua sede del gobierno colonial contrasta con los rascacielos del distrito financiero y recuerda los acontecimientos previos a la independencia.",
+    "boston27-tea-party": "Las réplicas de barcos y el museo del muelle recrean la protesta de 1773 contra los impuestos británicos sobre el té.",
+    "boston27-aquarium": "El acuario de Central Wharf reúne pingüinos, fauna marina y un gran tanque oceánico que permite observar especies de arrecifes tropicales.",
+    "boston27-long-wharf": "Este muelle histórico conserva edificios comerciales de piedra y ladrillo junto a los embarcaderos de ferris y paseos por la bahía.",
+    "boston27-harvard-yard": "Los senderos arbolados y edificios de ladrillo del recinto histórico de Harvard permiten descubrir el ambiente universitario de Cambridge.",
+    "boston27-glass-flowers": "Los modelos botánicos de vidrio de Leopold y Rudolf Blaschka reproducen flores, hojas y estructuras vegetales con extraordinaria precisión científica.",
+    "boston27-mit": "La sede de Kendall Square presenta investigaciones del MIT mediante exposiciones de robótica, holografía y otras aplicaciones de ciencia y tecnología.",
+    "boston27-motif": "La célebre caseta roja de Bradley Wharf, reconstruida tras la tormenta de 1978, representa la tradición pesquera y artística de Rockport.",
+    "boston27-bearskin": "Las pequeñas casas de madera albergan galerías, comercios y restaurantes a lo largo de una península estrecha que se adentra en el Atlántico.",
+    "boston27-rockport-harbor": "Las embarcaciones pesqueras, muelles de granito y reflejos del puerto muestran el carácter marítimo de este pueblo costero de Cape Ann.",
+    "boston27-witch-house": "La antigua residencia del juez Jonathan Corwin permite conocer la vida doméstica colonial y el contexto histórico de los juicios de 1692.",
+    "boston27-witch-memorial": "Los bancos de piedra inscritos con los nombres de las víctimas ofrecen un espacio de memoria y reflexión sobre las persecuciones de 1692.",
+    "boston27-seven-gables": "Esta mansión colonial de 1668, vinculada a la novela de Nathaniel Hawthorne, conserva tejados a dos aguas y espacios domésticos históricos.",
+    "boston27-mfa": "La entrada clásica de Huntington Avenue conduce a colecciones de arte egipcio, pintura europea y obras estadounidenses de distintos períodos.",
+    "boston27-gardner": "El patio ajardinado de inspiración veneciana está rodeado por galerías que reúnen pinturas, esculturas y objetos decorativos de distintas épocas.",
+    "boston27-acorn": "El empedrado irregular y las fachadas de ladrillo evocan el Boston del siglo XIX en una de sus calles residenciales históricas.",
+    "boston27-public-garden": "El estanque, los senderos y los árboles del jardín ofrecen una pausa entre Beacon Hill y Back Bay; el follaje cambia según la temporada.",
+    "boston27-bates-hall": "La sala de lectura del edificio McKim destaca por su bóveda ornamentada, largas mesas, lámparas verdes y estanterías de madera.",
+    "boston27-view-boston": "Desde la torre Prudential se distinguen las cuadrículas de Back Bay, los edificios del centro y la extensión de la bahía.",
+    "boston27-paul-revere": "La vivienda de madera del siglo XVII conserva la memoria del orfebre y mensajero asociado con los acontecimientos revolucionarios de 1775.",
+    "boston27-bunker-hill": "El obelisco de granito recuerda la batalla de junio de 1775 y domina el parque histórico del barrio de Charlestown.",
+    "boston27-harvard-art": "El edificio renovado por Renzo Piano reúne colecciones de arte europeo, asiático y estadounidense en una alternativa cultural gratuita al museo de historia natural.",
+    "boston27-peabody": "Las colecciones de arte y cultura material reflejan los intercambios marítimos de Salem con Asia y otros lugares del mundo.",
+    "boston27-fenway": "El estadio de los Red Sox, inaugurado en 1912, conserva su estructura histórica; la visita prevista se limita al exterior."
+  },
+  "cover": "boston27-skyline"
+}
