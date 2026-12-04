@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 11 · Auditoría C editorial refinada; CI final pendiente
-**Siguiente acción autónoma:** Verificar CI de los refinamientos finales y certificar auditoría C antes de etapa 12.
+**Etapa actual:** 12 · Fotografías: portada, Freedom Trail, puerto y Cambridge incorporados
+**Siguiente acción autónoma:** Rockport y Salem, luego museos y Back Bay; verificar URLs de primer lote y CI de auditoría C.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -131,3 +131,6 @@ Commit bb7da0352aa06e11929cab4d599f7219ceaf561e. Fuentes oficiales consultadas: 
 
 ## Auditoría C · revisión de aceptación editorial · 2026-12-03
 CI 47176528886 aprobado. Commit 48403be5db5fb7b232ffba291edeb2f5f8f761db: depuración de notas de alimentación repetitivas, sensibilidad explícita a alojamiento (22,400–30,400 MXN), vuelo (10,000–15,000 MXN como supuesto) y margen alto 5,500 MXN. Rango integrado revisado 48,000–67,000 MXN; central sin cambio 53,656.11 MXN. Si Harvard gratuito y mirador cancelado, entradas acuario+MFA 69.95 USD (≈ $1,372 MXN), inferiores al CityPASS. Conciliación real motor: asignado por jornada 38,533.42 + global 15,122.69 = 53,656.11; sin issues ni errores de transporte. Se mantiene el precio aéreo real pendiente y las tarifas terrestres como referencias ilustrativas no cotizadas. No se ha verificado DOM del nuevo SHA; tampoco disponibilidad 2027. No avanzar a 12 ni merge. Revisar visibilidad de budgetNote y tratamiento de tarifas de referencia frente a la regla de price:null para servicios no publicados en la certificación final.
+
+## Etapa 12 · lote puerto y Cambridge · 2026-12-03
+Se incorporaron seis fotografías externas, abiertas directamente desde enlaces de miniaturas de las fichas Wikimedia Commons y verificadas visualmente a color: Tea Party (ajay_suresh CC BY 4.0), Aquarium y Long Wharf (Beyond My Ken CC BY-SA 4.0), Harvard Yard (Pundit CC BY-SA 3.0), Glass Flowers (Rhododendrites CC BY-SA 4.0), MIT Museum sede actual (Spaghettifier CC BY-SA 4.0). Commits fb8b352d631f423775376807feaf25ecc23654d2 y 7e47c75d64dd1ed30a4c8fe8a0be82a2417ae052. Seis descripciones de 15–30 palabras verificadas. Total 11 entradas de Boston contando portada y primer lote; días 2–4 con 4/3/3 imágenes. Sin cambios en presupuesto o logística. Pendiente revisar enlaces originales del primer lote, opcionales, Rockport, Salem, museos, Back Bay, CI y navegador. No merge.
