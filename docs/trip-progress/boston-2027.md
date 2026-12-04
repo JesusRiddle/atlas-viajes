@@ -140,3 +140,6 @@ Seis imágenes nuevas de Commons verificadas mediante apertura efectiva de las m
 
 ## Etapa 12 · museos y Back Bay · 2026-12-03
 Seis nuevas fotografías a color abiertas e inspeccionadas desde enlaces directos de Commons: MFA (Beyond My Ken BY-SA 4.0), Gardner (P. Hughes BY 4.0, 2025), Acorn Street (Shawn M. Kent BY-SA 4.0), Public Garden (Erik Cooper BY 2.0, noviembre 2016), Bates Hall (Hari Krishnan BY-SA 4.0), View Boston (S5A-0043 BY 4.0, 2024). Descripciones 15–30 palabras; 23 referencias únicas incluida portada. Sin cambios de logística o presupuesto. Pendientes opcionales, validación de URLs de lotes anteriores, CI y DOM final.
+
+## Etapa 12 · Opcionales
+Cinco fotos incorporadas con archivos abiertos e inspeccionados en esta ejecución: Paul Revere House, Bunker Hill, Harvard Art Museums, Peabody Essex Museum y Fenway Park. Licencias CC BY-SA 3.0/4.0 verificadas. 28 referencias únicas incluyendo portada, cinco optionalPlaces. Mapparium interior no incorporado por falta de licencia comprobada. Pendiente revalidación efectiva de los 23 enlaces previos y CI/DOM. Sin cambios de logística o presupuesto.
