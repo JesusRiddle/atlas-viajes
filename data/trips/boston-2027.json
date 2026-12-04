@@ -264,7 +264,11 @@
       "mobility": "• *Tren regional:* North Station ↔ Rockport; prever aproximadamente 1 h 15 min por sentido, sujeto al horario real. Usar el mismo pase de fin de semana el domingo.",
       "note": "• *Plan B:* Intercambiar con Salem únicamente si ambas excursiones siguen dentro del fin de semana y hay entradas compatibles. Si se cancela Rockport, comparar el pase con la ida y vuelta restante.\n• *Temporada:* Confirmar comercios y restaurantes abiertos; llevar refrigerio y revisar el último tren antes de salir. Evitar caminatas por rocas mojadas.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-motif",
+        "boston27-bearskin",
+        "boston27-rockport-harbor"
+      ],
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
@@ -287,7 +291,11 @@
       "mobility": "• *Tren regional:* North Station ↔ Salem; aproximadamente 30–40 min por sentido según servicio. Reutilizar pase del sábado; centro y casas a pie.",
       "note": "• *Entradas:* Witch House vende entradas del día según política actual; Seven Gables requiere comprobar disponibilidad de la visita a la mansión y tiene audioguía en español. Reservar la mansión con margen para Witch House y el tren.\n• *Alternativa:* Peabody Essex Museum sustituye una de las casas si hay cierre o lluvia intensa; no intentar las tres visitas.",
       "spend": null,
-      "places": [],
+      "places": [
+        "boston27-witch-house",
+        "boston27-witch-memorial",
+        "boston27-seven-gables"
+      ],
       "transportRefs": [
         "urban-transit",
         "weekend-rail"
@@ -1777,7 +1785,13 @@
     "boston27-long-wharf": "Este muelle histórico conserva edificios comerciales de piedra y ladrillo junto a los embarcaderos de ferris y paseos por la bahía.",
     "boston27-harvard-yard": "Los senderos arbolados y edificios de ladrillo del recinto histórico de Harvard permiten descubrir el ambiente universitario de Cambridge.",
     "boston27-glass-flowers": "Los modelos botánicos de vidrio de Leopold y Rudolf Blaschka reproducen flores, hojas y estructuras vegetales con extraordinaria precisión científica.",
-    "boston27-mit": "La sede de Kendall Square presenta investigaciones del MIT mediante exposiciones de robótica, holografía y otras aplicaciones de ciencia y tecnología."
+    "boston27-mit": "La sede de Kendall Square presenta investigaciones del MIT mediante exposiciones de robótica, holografía y otras aplicaciones de ciencia y tecnología.",
+    "boston27-motif": "La célebre caseta roja de Bradley Wharf, reconstruida tras la tormenta de 1978, representa la tradición pesquera y artística de Rockport.",
+    "boston27-bearskin": "Las pequeñas casas de madera albergan galerías, comercios y restaurantes a lo largo de una península estrecha que se adentra en el Atlántico.",
+    "boston27-rockport-harbor": "Las embarcaciones pesqueras, muelles de granito y reflejos del puerto muestran el carácter marítimo de este pueblo costero de Cape Ann.",
+    "boston27-witch-house": "La antigua residencia del juez Jonathan Corwin permite conocer la vida doméstica colonial y el contexto histórico de los juicios de 1692.",
+    "boston27-witch-memorial": "Los bancos de piedra inscritos con los nombres de las víctimas ofrecen un espacio de memoria y reflexión sobre las persecuciones de 1692.",
+    "boston27-seven-gables": "Esta mansión colonial de 1668, vinculada a la novela de Nathaniel Hawthorne, conserva tejados a dos aguas y espacios domésticos históricos."
   },
   "cover": "boston27-skyline"
 }
