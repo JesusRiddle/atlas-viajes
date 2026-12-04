@@ -139,7 +139,7 @@
       "am": "Ir a Long Wharf y tomar el ferry F4 hacia Charlestown Navy Yard si opera; visitar USS Constitution al abrir. Bunker Hill exterior opcional, únicamente si hay energía. Cruzar hacia North End por el Freedom Trail.",
       "pm": "Old North Church y Paul Revere House (exteriores como opción sin entradas), almuerzo en North End, Quincy Market, Faneuil Hall, Old State House y Granary Burying Ground antes de su cierre. Si queda luz, Boston Common; de lo contrario se visita el martes 16.",
       "night": "Probar cannoli (masa crujiente rellena de ricotta dulce) y cenar en el centro.",
-      "mobility": "• *Hotel → Charlestown:* Caminar a Long Wharf (South) y ferry F4 al Navy Yard; travesía de unos diez minutos en el horario de referencia. Alternativa Orange Line State → Community College y caminata, o autobús según servicio.\n• *Regreso:* Freedom Trail en sentido inverso, con pausas; aproximadamente cuatro kilómetros de recorrido completo sin desvíos.",
+      "mobility": "• *Hotel → Charlestown:* Caminar a Long Wharf (South) y ferry F4 al Navy Yard; travesía de unos diez minutos en el horario de referencia. Alternativa Orange Line State → Community College y caminata, o autobús según servicio.\n• *Regreso:* Freedom Trail en sentido inverso, con pausas; aproximadamente cuatro kilómetros de recorrido completo sin desvíos.\n• *Alternativa sin costo:* Si el tiempo acompaña, caminar por el puente North Washington Street desde North End hasta Charlestown; ahorrar el ferry y evitar depender de su frecuencia. Elegir esta opción solo si la caminata adicional resulta cómoda.",
       "note": "• *Acceso naval:* Entrada gratuita al buque, pasaporte físico y control de seguridad; no confundir con el museo independiente. Consultar apertura 2027.\n• *Ritmo:* Descargar la audioguía gratuita del National Park Service; elegir como máximo un interior histórico adicional. Acortar antes de oscurecer si hay cansancio.",
       "spend": null,
       "places": [
@@ -227,7 +227,7 @@
       "pm": "Almorzar en Harvard Square; Red Line a Kendall/MIT. Recorrer primero el campus exterior mientras haya luz; después visitar MIT Museum durante aproximadamente dos horas, dejando margen antes de su cierre.",
       "night": "Cena cerca de Kendall Square o regreso al centro de Boston.",
       "mobility": "• *Cambridge:* Downtown Crossing → Harvard → Kendall/MIT → Downtown Crossing por Red Line. Evitar regresar al hotel entre universidades.",
-      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa gratuita:* Harvard Art Museums o la colección de instrumentos científicos sustituyen al museo de historia natural. No sumar los tres; recalcular CityPASS si se cambia la visita.",
+      "note": "• *Horario:* Objetivo de entrada al MIT Museum hacia las 14:30, sujeto a apertura, cupo y traslado. Si se retrasa la mañana, acortar el paseo exterior.\n• *Alternativa gratuita:* Harvard Art Museums o la colección de instrumentos científicos sustituyen al museo de historia natural. No sumar los tres; recalcular CityPASS si se cambia la visita.\n• *Regreso flexible:* Si queda luz y energía, caminar por Longfellow Bridge hacia Boston; si hace frío o ya oscureció, conservar Red Line.",
       "spend": null,
       "places": [
         "boston27-harvard-yard",
@@ -370,10 +370,10 @@
       "title": "Boston de postal · Beacon Hill, Back Bay y View Boston",
       "base": "Boston",
       "am": "Caminar por Boston Common, Beacon Hill, Acorn Street y Charles Street; atravesar Public Garden y seguir por Commonwealth Avenue hacia Copley Square.",
-      "pm": "Visitar Boston Public Library y, si el tiempo lo permite, Trinity Church exterior/interior según apertura. Almorzar en Back Bay; llegar a View Boston para franja objetivo 15:30–16:00.",
+      "pm": "Visitar Boston Public Library y, si el tiempo lo permite, Trinity Church exterior/interior según apertura. Almorzar en Back Bay; llegar a View Boston para franja objetivo 15:30.",
       "night": "Contemplar la ciudad al anochecer, cenar en Back Bay y volver al centro.",
       "mobility": "• *Back Bay:* Recorrido a pie de este a oeste; regreso por Green Line desde Prudential o Copley hacia Park Street, según ubicación final.",
-      "note": "• *Visibilidad:* Reservar View Boston con margen para llegar antes del ocaso y revisar política de cambios; no asumir reembolso por niebla.\n• *Plan B:* Si no hay visibilidad, elegir Mapparium o una visita interior en Back Bay y recalcular el pase turístico; no pagar dos actividades de sustitución.",
+      "note": "• *Visibilidad:* Reservar View Boston con margen para llegar antes del ocaso y revisar política de cambios; no asumir reembolso por niebla.\n• *Plan B:* Si no hay visibilidad, elegir Mapparium o una visita interior en Back Bay y recalcular el pase turístico; no pagar dos actividades de sustitución.\n• *Mirador:* Preferir entrada hacia las 15:30 frente a las 16:00 para absorber el control de acceso y aprovechar la luz antes del ocaso.",
       "spend": null,
       "places": [
         "boston27-acorn",
@@ -663,16 +663,8 @@
       "url": "https://mbta.getanchor.io/fares/commuter-rail-fares.html"
     },
     {
-      "label": "CityPASS · precio y atracciones",
-      "url": "https://media.citypass.com/media-room/media-resources/destinations/boston-citypass"
-    },
-    {
       "label": "Banxico · serie histórica FIX",
       "url": "https://www.banxico.org.mx/tipcamb/llenarTiposCambioAction.do"
-    },
-    {
-      "label": "Seven Gables · admisión",
-      "url": "https://7gables.org/tickets/"
     },
     {
       "label": "Quincy Market · referencias alimentación",
@@ -683,16 +675,24 @@
       "url": "https://www.gardnermuseum.org/visit/admissions"
     },
     {
-      "label": "Witch House · tarifas y horarios",
-      "url": "https://www.thewitchhouse.org/new-page-5"
-    },
-    {
       "label": "Ferry · tarifas de referencia",
       "url": "https://mbta.getanchor.io/fares/ferry-fares.html"
     },
     {
       "label": "Red's Best · menú y precio de lobster roll",
       "url": "https://redsbest.com/bpm/"
+    },
+    {
+      "label": "NPS · horarios de invierno y acceso a Freedom Trail",
+      "url": "https://www.nps.gov/bost/planyourvisit/basicinfo.htm"
+    },
+    {
+      "label": "MBTA · guía del tren regional y pase de fin de semana",
+      "url": "https://mbta.getanchor.io/guides/commuter-rail-guide.html"
+    },
+    {
+      "label": "Harvard Natural History · horarios y entradas",
+      "url": "https://www.hmnh.harvard.edu/plan-your-visit"
     }
   ],
   "experiences": [
@@ -1411,6 +1411,10 @@
     {
       "title": "Aeropuerto",
       "note": "SL1 gratuito únicamente desde Logan; regreso de pago. Alternativa Blue Line y shuttle gratuito de Massport."
+    },
+    {
+      "title": "Selección de CityPASS",
+      "note": "Comprar solo después de confirmar las cuatro visitas y sus requisitos de reserva. Si se elige una alternativa gratuita y se cancela el mirador, comparar entradas individuales antes de adquirir el pase."
     }
   ],
   "hotels": [
@@ -1694,45 +1698,53 @@
     },
     {
       "id": "airport-arrival-estimate",
-      "title": "Llegada desde Logan · referencia",
       "category": "transport",
       "cost": {
         "amount": 0,
         "currency": "USD"
       },
       "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
-      "date": "2027-11-09"
+      "date": "2027-11-09",
+      "concept": "Llegada desde Logan · referencia",
+      "status": "estimated"
     },
     {
       "id": "urban-transit-estimate",
-      "title": "Metro urbano · referencia",
       "category": "transport",
       "cost": {
         "amount": 19.2,
         "currency": "USD"
       },
-      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección."
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección. Seis abordajes previstos y dos de contingencia; no es necesario consumirlos.",
+      "concept": "Metro urbano · referencia",
+      "status": "estimated"
     },
     {
       "id": "weekend-rail-estimate",
-      "title": "Tren regional fin de semana · referencia",
       "category": "transport",
       "cost": {
         "amount": 10,
         "currency": "USD"
       },
-      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección."
+      "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
+      "concept": "Tren regional fin de semana · referencia",
+      "status": "estimated",
+      "dates": [
+        "2027-11-13",
+        "2027-11-14"
+      ]
     },
     {
       "id": "airport-return-estimate",
-      "title": "Regreso a Logan · referencia",
       "category": "transport",
       "cost": {
         "amount": 2.4,
         "currency": "USD"
       },
       "notes": "Estimación a partir de tarifas de referencia 2026, no cotizada para noviembre de 2027. Las alternativas son ilustrativas; actualizar esta partida al confirmar tarifa y selección.",
-      "date": "2027-11-17"
+      "date": "2027-11-17",
+      "concept": "Regreso a Logan · referencia",
+      "status": "estimated"
     }
   ],
   "budgetPreliminary": {
