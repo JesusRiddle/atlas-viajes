@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 12 · Fotografías: portada, Freedom Trail, puerto y Cambridge incorporados
-**Siguiente acción autónoma:** Rockport y Salem, luego museos y Back Bay; verificar URLs de primer lote y CI de auditoría C.
+**Etapa actual:** 12 · Fotografías: portada y jornadas 2–6 incorporadas
+**Siguiente acción autónoma:** Museos de arte, Back Bay y opcionales; verificar enlaces previos, CI y DOM.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -134,3 +134,6 @@ CI 47176528886 aprobado. Commit 48403be5db5fb7b232ffba291edeb2f5f8f761db: depura
 
 ## Etapa 12 · lote puerto y Cambridge · 2026-12-03
 Se incorporaron seis fotografías externas, abiertas directamente desde enlaces de miniaturas de las fichas Wikimedia Commons y verificadas visualmente a color: Tea Party (ajay_suresh CC BY 4.0), Aquarium y Long Wharf (Beyond My Ken CC BY-SA 4.0), Harvard Yard (Pundit CC BY-SA 3.0), Glass Flowers (Rhododendrites CC BY-SA 4.0), MIT Museum sede actual (Spaghettifier CC BY-SA 4.0). Commits fb8b352d631f423775376807feaf25ecc23654d2 y 7e47c75d64dd1ed30a4c8fe8a0be82a2417ae052. Seis descripciones de 15–30 palabras verificadas. Total 11 entradas de Boston contando portada y primer lote; días 2–4 con 4/3/3 imágenes. Sin cambios en presupuesto o logística. Pendiente revisar enlaces originales del primer lote, opcionales, Rockport, Salem, museos, Back Bay, CI y navegador. No merge.
+
+## Etapa 12 · Rockport y Salem · 2026-12-03
+Seis imágenes nuevas de Commons verificadas mediante apertura efectiva de las miniaturas, inspección visual a color y fichas de autor/licencia: Motif No. 1 (RoastedGarlic2018, BY-SA 4.0), Bearskin Neck (John Phelan, BY 3.0), Rockport Harbor (mararie, BY-SA 2.0; noviembre de 2013), Witch House y Seven Gables (w_lemay, BY-SA 2.0; julio de 2024), Salem Witch Trials Memorial (Magicpiano, BY-SA 4.0). Tres fotos por excursión, descripciones 15–30 palabras, 17 referencias únicas totales incluyendo portada; todas resuelven al catálogo por ID. Solo se cambian places y placeDescriptions del viaje y se añaden claves al catálogo, sin alterar itinerario ni presupuesto. Pendiente verificación de enlaces de lotes anteriores, días 7–8 y opcionales, CI y navegador. No merge.
