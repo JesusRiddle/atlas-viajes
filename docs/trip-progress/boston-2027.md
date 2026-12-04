@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/boston-2027.md` al comenzar una **im
 **Rama / PR:** feat/boston-2027 · [PR #36](https://github.com/JesusRiddle/atlas-viajes/pull/36)  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-03  
-**Etapa actual:** 12 · Fotografías: portada y jornadas 2–6 incorporadas
-**Siguiente acción autónoma:** Museos de arte, Back Bay y opcionales; verificar enlaces previos, CI y DOM.
+**Etapa actual:** 12 · Galerías principales completas; opcionales y auditoría pendientes
+**Siguiente acción autónoma:** Añadir fotografías de opcionales y revalidar enlaces de todos los lotes; comprobar CI y DOM.
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -137,3 +137,6 @@ Se incorporaron seis fotografías externas, abiertas directamente desde enlaces 
 
 ## Etapa 12 · Rockport y Salem · 2026-12-03
 Seis imágenes nuevas de Commons verificadas mediante apertura efectiva de las miniaturas, inspección visual a color y fichas de autor/licencia: Motif No. 1 (RoastedGarlic2018, BY-SA 4.0), Bearskin Neck (John Phelan, BY 3.0), Rockport Harbor (mararie, BY-SA 2.0; noviembre de 2013), Witch House y Seven Gables (w_lemay, BY-SA 2.0; julio de 2024), Salem Witch Trials Memorial (Magicpiano, BY-SA 4.0). Tres fotos por excursión, descripciones 15–30 palabras, 17 referencias únicas totales incluyendo portada; todas resuelven al catálogo por ID. Solo se cambian places y placeDescriptions del viaje y se añaden claves al catálogo, sin alterar itinerario ni presupuesto. Pendiente verificación de enlaces de lotes anteriores, días 7–8 y opcionales, CI y navegador. No merge.
+
+## Etapa 12 · museos y Back Bay · 2026-12-03
+Seis nuevas fotografías a color abiertas e inspeccionadas desde enlaces directos de Commons: MFA (Beyond My Ken BY-SA 4.0), Gardner (P. Hughes BY 4.0, 2025), Acorn Street (Shawn M. Kent BY-SA 4.0), Public Garden (Erik Cooper BY 2.0, noviembre 2016), Bates Hall (Hari Krishnan BY-SA 4.0), View Boston (S5A-0043 BY 4.0, 2024). Descripciones 15–30 palabras; 23 referencias únicas incluida portada. Sin cambios de logística o presupuesto. Pendientes opcionales, validación de URLs de lotes anteriores, CI y DOM final.
