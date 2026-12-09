@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Rama / PR:** feat/brasil-clasico-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-09  
-**Etapa actual:** 02 · Temporadas  
-**Siguiente acción autónoma:** Documentar normales climáticas verificables de las cuatro regiones, eventos y doce meses; después completar esqueleto diario y auditoría A.  
+**Etapa actual:** 03 · Calendario, ruta y esqueleto diario  
+**Siguiente acción autónoma:** Completar 16 jornadas fechadas, validar alojamiento por noche y conexiones plausibles; ejecutar auditoría A.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -17,7 +17,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 - [x] **00 · Preparación.** Leer `AGENTS.md`, estándar, guía, contrato y plantilla; crear rama, JSON **visible de inmediato en Inicio**, y bitácora; sin etiquetas de estado ni modificación de viajes heredados.
 - [x] **01 · Alcance y geografía.** Recuperar restricciones ya acordadas: países, ciudades candidatas, prioridades, tipo de viaje, `travelerCount`, duración aproximada, presupuesto objetivo y ventanas sugeridas. **No fijar todavía alojamientos ni horarios inventados.**
-- [ ] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
+- [x] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
 - [ ] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
 - [ ] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
 - [ ] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
@@ -59,14 +59,14 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | En curso | Alcance acordado; fechas provisionales 21 agosto–5 septiembre de 2027; 14 noches, 4 alojamientos, 10 días laborables. Gramado 22–26 agosto, Río 26–31 agosto, Foz 31 agosto–3 septiembre, São Paulo 3–5 septiembre. | Normales climáticas y calendario diario pendientes. |
+| 00–03 (Auditoría A) | En curso | Alcance acordado; fechas provisionales 21 agosto–5 septiembre de 2027; 14 noches, 4 alojamientos, 10 días laborables. Gramado 22–26 agosto, Río 26–31 agosto, Foz 31 agosto–3 septiembre, São Paulo 3–5 septiembre. | Temporadas: Climate-Data.org 1991–2021, cuatro regiones, 12 meses, ponderación por 14 noches; commit 97b886b. Calendario diario y auditoría A pendientes. |
 | 04–08 (Auditoría B) | Pendiente | — | — |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** Verificación remota: JSON y catálogo parseados, registro único disponible y suma de 14 noches. Sin CI ni pruebas locales ejecutadas; el registro se implementó mediante API, equivalente a new-trip.cjs, sin ejecutar el script.  
 **Pendientes externos no bloqueantes:** Tarifas aéreas y hoteleras sin cotizar; comprobar conexión protegida MEX–GRU–POA, vuelos POA–Río–IGU–GRU y disponibilidad de Gramado 22–26 agosto tras el festival. Confirmar requisitos de entrada a Brasil y Argentina. Presupuesto objetivo orientativo: 59,000 MXN.  
-**Próxima ejecución autónoma:** 02 · Temporadas; verificar fuentes y período homogéneo.
+**Próxima ejecución autónoma:** 03 · Calendario, ruta y esqueleto diario; auditoría A.
 
 ## Contrato de trabajo con el usuario
 
