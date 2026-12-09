@@ -267,7 +267,7 @@
       "places": []
     }
   ],
-  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso el domingo sin día completo de descanso antes de trabajar. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: no garantizar apertura. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027.",
+  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso el domingo sin día completo de descanso antes de trabajar. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: el concesionario publicó cierre sin fecha de reapertura en 2026; priorizar circuitos Superior e Inferior, reconfirmar antes de viajar. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027.",
   "mapPoints": [
     {
       "name": "Gramado",
@@ -328,6 +328,36 @@
       "kind": "Alojamiento",
       "base": true,
       "order": 6
+    }
+  ],
+  "experiences": [
+    {
+      "city": "Gramado",
+      "description": "Recorrer Rua Coberta, contemplar las maquetas de Mini Mundo y pasear junto al Lago Negro. Probar café colonial (mesa abundante de panes, pasteles, embutidos y conservas), fondue (queso fundido, carnes o chocolate) y chocolate artesanal de la sierra."
+    },
+    {
+      "city": "Canela",
+      "description": "Contemplar la Cascata do Caracol desde los miradores y Bondinhos Aéreos; descubrir la Catedral de Pedra y cruzar la plataforma de cristal de Skyglass si el tiempo lo permite. Probar galeto com polenta (pollo joven asado acompañado de harina de maíz cocida), tradición regional."
+    },
+    {
+      "city": "Río de Janeiro · Montañas y bahía",
+      "description": "Subir en tren al Cristo Redentor, contemplar la bahía de Guanabara desde el Pan de Azúcar y descubrir los paisajes de Urca. Degustar feijoada (guiso de frijoles negros con carne de cerdo) y mate gelado (infusión fría de yerba mate)."
+    },
+    {
+      "city": "Río de Janeiro · Jardines y arquitectura",
+      "description": "Pasear entre las palmeras del Jardín Botánico, descubrir el entorno del Parque Lage y la arquitectura del Museo del Mañana. Recorrer Ipanema y Copacabana sin necesidad de dedicar tiempo a bañarse."
+    },
+    {
+      "city": "Foz do Iguaçu",
+      "description": "Contemplar las cataratas brasileñas desde sus pasarelas y observar tucanes y guacamayas en Parque das Aves. Visitar Itaipú si la llegada lo permite. Probar pirá de Foz (pescado de agua dulce preparado con salsa y jengibre)."
+    },
+    {
+      "city": "Puerto Iguazú",
+      "description": "Recorrer los circuitos Superior e Inferior del parque argentino, acercarse a la Garganta del Diablo si reabre y disfrutar las perspectivas de la selva. Probar bife de chorizo (corte de res a la parrilla) si hay tiempo."
+    },
+    {
+      "city": "São Paulo",
+      "description": "Descubrir la arquitectura del MASP, Avenida Paulista y el Parque Ibirapuera; contemplar la ciudad desde el SESC Paulista si hay cupo. Probar pizza paulistana (pizza de tradición italiana adaptada localmente) y sanduíche de mortadela (pan relleno de abundante mortadela)."
     }
   ]
 }
