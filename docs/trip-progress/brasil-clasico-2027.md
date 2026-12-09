@@ -15,7 +15,7 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 
 El **orden de producción** se organiza de lo más independiente a lo más dependiente. **NO** es el orden de las nueve secciones en la pantalla, que permanece definido por el estándar maestro. Marcar «verificado» solo tras cotejar fuente, consistencia y dependencias; cifras de temporadas o tarifas futuras pueden ser estimaciones documentadas, no disponibilidades confirmadas.
 
-- [ ] **00 · Preparación.** Leer `AGENTS.md`, estándar, guía, contrato y plantilla; crear rama, JSON **visible de inmediato en Inicio**, y bitácora; sin etiquetas de estado ni modificación de viajes heredados.
+- [x] **00 · Preparación.** Leer `AGENTS.md`, estándar, guía, contrato y plantilla; crear rama, JSON **visible de inmediato en Inicio**, y bitácora; sin etiquetas de estado ni modificación de viajes heredados.
 - [x] **01 · Alcance y geografía.** Recuperar restricciones ya acordadas: países, ciudades candidatas, prioridades, tipo de viaje, `travelerCount`, duración aproximada, presupuesto objetivo y ventanas sugeridas. **No fijar todavía alojamientos ni horarios inventados.**
 - [ ] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
 - [ ] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
@@ -64,7 +64,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** Sin CI ni pruebas locales ejecutadas todavía.  
+**Última auditoría:** Verificación remota: JSON y catálogo parseados, registro único disponible y suma de 14 noches. Sin CI ni pruebas locales ejecutadas; el registro se implementó mediante API, equivalente a new-trip.cjs, sin ejecutar el script.  
 **Pendientes externos no bloqueantes:** Tarifas aéreas y hoteleras sin cotizar; comprobar conexión protegida MEX–GRU–POA, vuelos POA–Río–IGU–GRU y disponibilidad de Gramado 22–26 agosto tras el festival. Confirmar requisitos de entrada a Brasil y Argentina. Presupuesto objetivo orientativo: 59,000 MXN.  
 **Próxima ejecución autónoma:** 02 · Temporadas; verificar fuentes y período homogéneo.
 
