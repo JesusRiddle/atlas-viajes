@@ -35,5 +35,58 @@
   ],
   "intro": null,
   "introShort": null,
-  "budgetPreliminary": true
+  "budgetPreliminary": true,
+  "seasonality": {
+    "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/america-do-sul/brasil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/south-america/brazil/sao-paulo/sao-paulo-655/ .",
+    "months": {
+      "10": {
+        "status": "conditional",
+        "description": "26 °C / 17 °C. Primavera, más lluvia en Gramado e Iguazú; Natal Luz puede elevar la demanda desde finales de mes. Lluvia media: Gramado 226 mm, Río 98 mm, Foz 207 mm, São Paulo 117 mm."
+      },
+      "11": {
+        "status": "conditional",
+        "description": "27 °C / 18 °C. Más calor y lluvia en Río y São Paulo; ambiente navideño en Gramado, con demanda adicional. Lluvia media: Gramado 167 mm, Río 143 mm, Foz 164 mm, São Paulo 152 mm."
+      },
+      "12": {
+        "status": "avoid",
+        "description": "28 °C / 20 °C. Verano, calor y lluvias, vacaciones y Natal Luz; mayor presión turística. Lluvia media: Gramado 190 mm, Río 156 mm, Foz 185 mm, São Paulo 175 mm."
+      },
+      "01": {
+        "status": "avoid",
+        "description": "29 °C / 21 °C. Calor en Río e Iguazú; lluvias de verano y demanda vacacional. Natal Luz puede extenderse a enero. Lluvia media: Gramado 222 mm, Río 172 mm, Foz 166 mm, São Paulo 228 mm."
+      },
+      "02": {
+        "status": "conditional",
+        "description": "29 °C / 21 °C. Calor y humedad, con posibles perturbaciones de Carnaval y mayor demanda. Lluvia media: Gramado 193 mm, Río 117 mm, Foz 158 mm, São Paulo 167 mm."
+      },
+      "03": {
+        "status": "conditional",
+        "description": "28 °C / 20 °C. Transición al otoño; persiste el calor en Río e Iguazú y la lluvia en São Paulo. Lluvia media: Gramado 174 mm, Río 153 mm, Foz 149 mm, São Paulo 150 mm."
+      },
+      "04": {
+        "status": "recommended",
+        "description": "26 °C / 18 °C. Otoño templado; buena alternativa climática fuera de Semana Santa, con lluvias posibles en la sierra. Lluvia media: Gramado 141 mm, Río 99 mm, Foz 145 mm, São Paulo 69 mm."
+      },
+      "05": {
+        "status": "recommended",
+        "description": "23 °C / 15 °C. Menos calor en Río y São Paulo; noches frescas en Gramado y lluvia en Iguazú. Lluvia media: Gramado 145 mm, Río 81 mm, Foz 169 mm, São Paulo 64 mm."
+      },
+      "06": {
+        "status": "conditional",
+        "description": "22 °C / 14 °C. Invierno próximo; días cortos, frío serrano y menor lluvia en Río y São Paulo. Lluvia media: Gramado 138 mm, Río 52 mm, Foz 140 mm, São Paulo 46 mm."
+      },
+      "07": {
+        "status": "conditional",
+        "description": "22 °C / 13 °C. Invierno austral, noches frías en Gramado; vacaciones escolares y posible demanda elevada. Lluvia media: Gramado 166 mm, Río 55 mm, Foz 122 mm, São Paulo 56 mm."
+      },
+      "08": {
+        "status": "recommended",
+        "description": "23 °C / 14 °C. Ventana elegida: temperaturas moderadas, menor precipitación relativa en Río, Foz y São Paulo; Gramado sigue húmedo y fresco. Llegada después del festival de cine, sin garantía de tarifas bajas. Lluvia media: Gramado 143 mm, Río 45 mm, Foz 97 mm, São Paulo 40 mm."
+      },
+      "09": {
+        "status": "recommended",
+        "description": "25 °C / 15 °C. Transición primaveral; más lluvia en la sierra e Iguazú. Evitar el festivo nacional del 7 si es posible. Lluvia media: Gramado 182 mm, Río 81 mm, Foz 165 mm, São Paulo 92 mm."
+      }
+    }
+  }
 }
