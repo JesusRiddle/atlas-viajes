@@ -37,7 +37,7 @@
   "introShort": null,
   "budgetPreliminary": true,
   "seasonality": {
-    "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/america-do-sul/brasil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/south-america/brazil/sao-paulo/sao-paulo-655/ .",
+    "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/south-america/brazil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/amerika-selatan/brasil/sao-paulo/sao-paulo-655/ . Auditoría del 9 diciembre 2026: se cotejaron las 48 filas mensuales de temperatura y precipitación. La valoración es editorial para turismo al aire libre, no una predicción del caudal de las cataratas ni de la visibilidad. Duración astronómica del día aproximada, calculada por latitud y declinación solar a mitad de mes: entre 10 y 11 horas en junio y entre 13 y 14 horas en diciembre; en las fechas del viaje, aproximadamente 11 a 12 horas. No confundir duración del día con horas de sol efectivo.",
     "months": {
       "10": {
         "status": "conditional",
@@ -81,11 +81,11 @@
       },
       "08": {
         "status": "recommended",
-        "description": "23 °C / 14 °C. Ventana elegida: temperaturas moderadas, menor precipitación relativa en Río, Foz y São Paulo; Gramado sigue húmedo y fresco. Llegada después del festival de cine, sin garantía de tarifas bajas. Lluvia media: Gramado 143 mm, Río 45 mm, Foz 97 mm, São Paulo 40 mm."
+        "description": "23 °C / 14 °C. Ventana elegida: temperaturas moderadas, menor precipitación relativa en Río, Foz y São Paulo; Gramado sigue húmedo y fresco. Llegada después del festival de cine, sin garantía de tarifas bajas. Lluvia media: Gramado 143 mm, Río 45 mm, Foz 97 mm, São Paulo 40 mm. El festival de cine termina el 21 de agosto; la llegada del 22 evita sus funciones, pero puede coincidir con salidas de asistentes."
       },
       "09": {
         "status": "recommended",
-        "description": "25 °C / 15 °C. Transición primaveral; más lluvia en la sierra e Iguazú. Evitar el festivo nacional del 7 si es posible. Lluvia media: Gramado 182 mm, Río 81 mm, Foz 165 mm, São Paulo 92 mm."
+        "description": "25 °C / 15 °C. Transición primaveral; más lluvia en la sierra e Iguazú. Evitar el festivo nacional del 7 si es posible. Lluvia media: Gramado 182 mm, Río 81 mm, Foz 165 mm, São Paulo 92 mm. En 2027, el fin de semana anterior al martes 7 puede tener demanda anticipada; el viaje termina el domingo 5."
       }
     }
   },
@@ -104,7 +104,7 @@
     {
       "n": 2,
       "date": "2027-08-22",
-      "title": "Llegada a Gramado",
+      "title": "Llegada a Gramado · paseo céntrico si hay tiempo",
       "base": "Gramado",
       "am": null,
       "pm": null,
@@ -115,7 +115,7 @@
     {
       "n": 3,
       "date": "2027-08-23",
-      "title": "Canela · Caracol y teleféricos",
+      "title": "Canela · Parque del Caracol y Bondinhos Aéreos",
       "base": "Gramado",
       "am": null,
       "pm": null,
@@ -137,7 +137,7 @@
     {
       "n": 5,
       "date": "2027-08-25",
-      "title": "Skyglass Canela y miradores",
+      "title": "Skyglass Canela y Catedral de Pedra · según visibilidad",
       "base": "Gramado",
       "am": null,
       "pm": null,
@@ -192,7 +192,7 @@
     {
       "n": 10,
       "date": "2027-08-30",
-      "title": "Jardín Botánico y costa · margen meteorológico",
+      "title": "Jardín Botánico y costa · jornada flexible",
       "base": "Río de Janeiro",
       "am": null,
       "pm": null,
@@ -203,7 +203,7 @@
     {
       "n": 11,
       "date": "2027-08-31",
-      "title": "Río → Foz do Iguaçu · Itaipú si el vuelo lo permite",
+      "title": "Río → Foz do Iguaçu · Itaipú opcional según llegada",
       "base": "Foz do Iguaçu",
       "am": null,
       "pm": null,
@@ -225,7 +225,7 @@
     {
       "n": 13,
       "date": "2027-09-02",
-      "title": "Cataratas argentinas · Puerto Iguazú",
+      "title": "Cataratas argentinas · excursión desde Foz",
       "base": "Foz do Iguaçu",
       "am": null,
       "pm": null,
@@ -236,7 +236,7 @@
     {
       "n": 14,
       "date": "2027-09-03",
-      "title": "Foz → São Paulo · Paulista",
+      "title": "Foz → São Paulo · Paulista según llegada",
       "base": "São Paulo",
       "am": null,
       "pm": null,
@@ -267,7 +267,7 @@
       "places": []
     }
   ],
-  "sourceNote": "Calendario orientativo; horarios, reservas y precios pendientes. Festival de Cine de Gramado: 7–21 agosto de 2027 (https://www.festivaldecinemadegramado.com/). Llegada prevista el 22, sin garantía de disponibilidad hotelera. Conexión aérea de ida protegida preferente; no se depende de POA–IGU. Horarios habituales de Museu do Amanhã y MASP consultados el 9 diciembre de 2026; reconfirmar en 2027.",
+  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso el domingo sin día completo de descanso antes de trabajar. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: no garantizar apertura. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027.",
   "mapPoints": [
     {
       "name": "Gramado",
