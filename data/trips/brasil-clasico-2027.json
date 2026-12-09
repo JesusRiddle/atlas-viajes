@@ -357,7 +357,184 @@
     },
     {
       "city": "São Paulo",
-      "description": "Descubrir la arquitectura del MASP, Avenida Paulista y el Parque Ibirapuera; contemplar la ciudad desde el SESC Paulista si hay cupo. Probar pizza paulistana (pizza de tradición italiana adaptada localmente) y sanduíche de mortadela (pan relleno de abundante mortadela)."
+      "description": "Descubrir la arquitectura del MASP, Avenida Paulista y el Parque Ibirapuera; contemplar la ciudad desde el SESC Paulista si ha reabierto y hay cupo. Probar pizza paulistana (pizza de tradición italiana adaptada localmente) y sanduíche de mortadela (pan relleno de abundante mortadela)."
     }
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Ninguna compra confirmada. Comparar primero vuelos y alojamiento de Gramado con cancelación flexible; asegurar después los cuatro alojamientos y conexiones. Comprar entradas de horario fijo solo con fechas aéreas consolidadas; conservar margen meteorológico. Ventanas orientativas, no cupos confirmados; precios, apertura de venta, identificación, idioma y condiciones de cambio se reconfirmarán para 2027."
+  },
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales y nacionales",
+          "description": "21–22 agosto: MEX–GRU–POA, preferentemente en una reservación protegida. 26 y 31 agosto y 3 septiembre: vuelos POA–GIG–IGU–GRU en tramos separados; 5 septiembre: GRU–MEX. Comparar equipaje de mano, horarios y condiciones antes de pagar; no depender de traslados entre aeropuertos. Sin comprar.",
+          "links": [
+            {
+              "label": "Aeroméxico",
+              "url": "https://www.aeromexico.com/"
+            },
+            {
+              "label": "LATAM",
+              "url": "https://www.latamairlines.com/"
+            },
+            {
+              "label": "GOL",
+              "url": "https://www.voegol.com.br/"
+            }
+          ]
+        },
+        {
+          "title": "Gramado y demás alojamientos",
+          "description": "22–26 agosto Gramado; 26–31 agosto Río; 31 agosto–3 septiembre Foz; 3–5 septiembre São Paulo. Priorizar habitación privada y cancelación flexible en Gramado por demanda residual del festival. Comparar impuestos y plazos de cancelación; hoteles concretos en etapa de alojamientos. Sin reservar.",
+          "links": [
+            {
+              "label": "Turismo de Gramado",
+              "url": "https://www.visitgramado.com.br/"
+            },
+            {
+              "label": "Festival de Cine",
+              "url": "https://www.festivaldecinemadegramado.com/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "Cristo Redentor · tren del Corcovado",
+          "description": "Viernes 27 agosto, mañana; prever 2–3 horas. Billete con salida programada, subida y bajada y acceso al monumento. Confirmar identificación, antelación y política de cambios; si hay nubes, intercambiar con la jornada flexible del 30 antes de comprar. Alternativa: transporte autorizado de Paineiras. Sin comprar.",
+          "links": [
+            {
+              "label": "Tren oficial",
+              "url": "https://www.tremdocorcovado.rio/es"
+            },
+            {
+              "label": "Política de compra",
+              "url": "https://www.tremdocorcovado.rio/es/institucional/politica-de-compra"
+            }
+          ]
+        },
+        {
+          "title": "Pan de Azúcar",
+          "description": "Sábado 28 agosto, mañana o tarde según visibilidad; dedicar 2–3 horas. Comprar por horario tras consultar condiciones meteorológicas; el operador publica restricciones de cancelación y cambio. Alternativa: paseo por Urca si no hay visibilidad. Sin comprar.",
+          "links": [
+            {
+              "label": "Bondinho oficial",
+              "url": "https://www.bondinho.com.br/comprar-ingresso"
+            }
+          ]
+        },
+        {
+          "title": "Cataratas de Brasil y Parque das Aves",
+          "description": "Miércoles 1 septiembre: cataratas al abrir y parque de aves por la tarde; reservar accesos por separado y dejar margen para el autobús interno. Verificar circuitos abiertos, identificación y condiciones de compra. Sin comprar.",
+          "links": [
+            {
+              "label": "Cataratas oficiales",
+              "url": "https://cataratasdoiguacu.com.br/"
+            },
+            {
+              "label": "Parque das Aves",
+              "url": "https://www.parquedasaves.com.br/"
+            }
+          ]
+        },
+        {
+          "title": "Cataratas de Argentina",
+          "description": "Jueves 2 septiembre: jornada completa, salida temprana desde Foz con tiempo para controles fronterizos. Comprar entrada argentina independiente; confirmar pasaporte, reingreso a Brasil y requisitos del traslado. Si Garganta del Diablo sigue cerrada, recorrer Superior e Inferior. Sin comprar.",
+          "links": [
+            {
+              "label": "Entradas oficiales",
+              "url": "https://iguazuargentina.com/planifica-tu-visita/compra-tus-entradas/"
+            },
+            {
+              "label": "Avisos de Parques Nacionales",
+              "url": "https://www.argentina.gob.ar/noticias/parque-nacional-iguazu-abierto-todo-el-ano"
+            }
+          ]
+        },
+        {
+          "title": "MASP",
+          "description": "Sábado 4 septiembre, mañana; reservar entrada en línea, actualmente obligatoria incluso en días gratuitos. Prever 2–3 horas, verificar exposiciones y condiciones de cancelación; el museo actualmente no permite reprogramar entradas. Alternativa: recorrido arquitectónico por Paulista e Ibirapuera. Sin comprar.",
+          "links": [
+            {
+              "label": "MASP · visita",
+              "url": "https://masp.com.br/pt-br/visite"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Caracol y Bondinhos Aéreos",
+          "description": "Lunes 23 agosto: combinar parques vecinos, con entradas independientes; prever la mayor parte del día. Confirmar apertura y política de cambios, intercambiar con 25 agosto si conviene por clima. Sin comprar.",
+          "links": [
+            {
+              "label": "Parque del Caracol",
+              "url": "https://www.parquecaracol.com.br/es"
+            },
+            {
+              "label": "Bondinhos · tienda oficial",
+              "url": "https://loja.parquesdaserra.com.br/duvida"
+            }
+          ]
+        },
+        {
+          "title": "Mini Mundo y Skyglass",
+          "description": "24 agosto Mini Mundo; 25 agosto Skyglass. Prever alrededor de 1–2 horas en cada uno, más traslados. Confirmar restricciones y funcionamiento de plataforma según clima; comprar cerca de la visita si la tarifa lo permite. Sin comprar.",
+          "links": [
+            {
+              "label": "Mini Mundo",
+              "url": "https://minimundo.com.br/"
+            },
+            {
+              "label": "Skyglass",
+              "url": "https://skyglasscanela.com.br/regulamento/"
+            }
+          ]
+        },
+        {
+          "title": "Museo del Mañana y Jardín Botánico",
+          "description": "29 agosto Museo del Mañana; 30 agosto Jardín Botánico, con posibilidad de intercambiar este último con Corcovado. Prever 2–3 horas por recinto; consultar apertura, entradas y condiciones. Sin comprar.",
+          "links": [
+            {
+              "label": "Museo del Mañana",
+              "url": "https://museudoamanha.org.br/visite/horarios-e-ingressos/"
+            },
+            {
+              "label": "Jardín Botánico",
+              "url": "https://www.gov.br/pt-br/servicos/visitar-o-jardim-botanico-do-rio-de-janeiro"
+            }
+          ]
+        },
+        {
+          "title": "Itaipú Especial · opcional",
+          "description": "31 agosto únicamente si la llegada aérea deja margen suficiente para traslado y registro. Confirmar edad, identificación, vestimenta, idioma, duración y cupo del recorrido interior. No sacrificar una jornada de cataratas; omitir si no cabe. Sin comprar.",
+          "links": [
+            {
+              "label": "Itaipú Turismo",
+              "url": "https://turismoitaipu.com.br/es/entradas-y-tours/itaip%C3%BA-especial/"
+            }
+          ]
+        },
+        {
+          "title": "Mirador SESC Paulista · opcional",
+          "description": "3 o 4 septiembre, solo si ha reabierto: el operador mantiene el mirador cerrado por obras y suspendido el agendamiento según aviso consultado el 9 diciembre 2026. Confirmar reapertura y método de acceso; alternativa Avenida Paulista y Parque Ibirapuera.",
+          "links": [
+            {
+              "label": "Aviso oficial SESC",
+              "url": "https://www.sescsp.org.br/editorial/mirante-fechado-temporariamente-para-reformas-a-partir-de-maio/"
+            }
+          ]
+        }
+      ]
+    ]
   ]
 }
