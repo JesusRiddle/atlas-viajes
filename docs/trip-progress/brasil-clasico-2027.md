@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Rama / PR:** feat/brasil-clasico-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-09  
-**Etapa actual:** 04 · Mapa  
-**Siguiente acción autónoma:** Verificar coordenadas y estructura mapPoints, registrar localidades y excursiones en orden de recorrido.  
+**Etapa actual:** 05 · Experiencias  
+**Siguiente acción autónoma:** Curar experiencias por localidad, confirmar aperturas habituales, prioridades y gastronomía; registrar fuentes y duración orientativa.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -19,7 +19,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **01 · Alcance y geografía.** Recuperar restricciones ya acordadas: países, ciudades candidatas, prioridades, tipo de viaje, `travelerCount`, duración aproximada, presupuesto objetivo y ventanas sugeridas. **No fijar todavía alojamientos ni horarios inventados.**
 - [x] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
 - [x] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
-- [ ] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
+- [x] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
 - [ ] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
 - [ ] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [ ] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
@@ -60,13 +60,13 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
 | 00–03 (Auditoría A) | En curso: calendario verificado, control externo pendiente | Alcance acordado; fechas provisionales 21 agosto–5 septiembre de 2027; 14 noches, 4 alojamientos, 10 días laborables. Gramado 22–26 agosto, Río 26–31 agosto, Foz 31 agosto–3 septiembre, São Paulo 3–5 septiembre. | Temporadas: Climate-Data.org 1991–2021, cuatro regiones, 12 meses, ponderación por 14 noches; commit 97b886b. Calendario de 16 jornadas, 14 noches y 10 laborables comprobados mediante API; commit 1f34bde. Auditoría A de consistencia interna realizada; confirmación de fuentes climáticas numéricas, horarios futuros y CI todavía pendientes. |
-| 04–08 (Auditoría B) | Pendiente | — | — |
+| 04–08 (Auditoría B) | En curso | Mapa: 6 localidades, 4 alojamientos y 2 excursiones; orden y correspondencia con bases comprobados. Commit 386e97b. Coordenadas de GeoNames, Geodatos y referencias geográficas: https://www.geonames.org/3462284 ; https://ca.drivebestway.com/distance/gramado-rs-br-415523859/canela-rs-br/ ; https://www.geodatos.net/en/coordinates/brazil/canela ; https://www.geonames.org/search.html?country=BR&q=Brasile ; https://www.geonames.org/3463030/foz-do-iguacu.html ; https://www.geodatos.net/coordenadas/argentina/puerto-iguazu ; https://population.mongabay.com/cities/argentina/puerto-iguazu.html . Consulta 9 diciembre 2026. Se conservan topónimos acordados; no se duplican nombres locales iguales ni variantes solo de acentuación. | Validar presentación de tarjetas en escritorio/móvil y completar 05–08. |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
-**Última auditoría:** Verificación remota: JSON y catálogo parseados, registro único disponible y suma de 14 noches. Sin CI ni pruebas locales ejecutadas; el registro se implementó mediante API, equivalente a new-trip.cjs, sin ejecutar el script.  
+**Última auditoría:** Mapa: comprobación programática de correspondencia de los seis puntos con routeCities y los cuatro alojamientos; sin prueba de navegador.  Verificación remota: JSON y catálogo parseados, registro único disponible y suma de 14 noches. Sin CI ni pruebas locales ejecutadas; el registro se implementó mediante API, equivalente a new-trip.cjs, sin ejecutar el script.  
 **Pendientes externos no bloqueantes:** Tarifas aéreas y hoteleras sin cotizar; comprobar conexión protegida MEX–GRU–POA, vuelos POA–Río–IGU–GRU y disponibilidad de Gramado 22–26 agosto tras el festival. Confirmar requisitos de entrada a Brasil y Argentina. Presupuesto objetivo orientativo: 59,000 MXN.  
-**Próxima ejecución autónoma:** 04 · Mapa; verificar coordenadas reales.
+**Próxima ejecución autónoma:** 05 · Experiencias; curación y verificación de fuentes.
 
 ## Contrato de trabajo con el usuario
 
