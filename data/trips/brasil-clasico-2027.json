@@ -1,0 +1,39 @@
+{
+  "id": "brasil-clasico-2027",
+  "name": "Brasil clásico",
+  "flag": "🇧🇷",
+  "travelerCount": 1,
+  "start": "2027-08-21",
+  "end": "2027-09-05",
+  "work": 10,
+  "tag": "Entre montañas, cataratas y sierras",
+  "routeCities": [
+    "Gramado",
+    "Canela",
+    "Río de Janeiro",
+    "Foz do Iguaçu",
+    "Puerto Iguazú",
+    "São Paulo"
+  ],
+  "bases": [
+    [
+      "Gramado",
+      4
+    ],
+    [
+      "Río de Janeiro",
+      5
+    ],
+    [
+      "Foz do Iguaçu",
+      3
+    ],
+    [
+      "São Paulo",
+      2
+    ]
+  ],
+  "intro": null,
+  "introShort": null,
+  "budgetPreliminary": true
+}
