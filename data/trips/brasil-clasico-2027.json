@@ -267,5 +267,67 @@
       "places": []
     }
   ],
-  "sourceNote": "Calendario orientativo; horarios, reservas y precios pendientes. Festival de Cine de Gramado: 7–21 agosto de 2027 (https://www.festivaldecinemadegramado.com/). Llegada prevista el 22, sin garantía de disponibilidad hotelera. Conexión aérea de ida protegida preferente; no se depende de POA–IGU. Horarios habituales de Museu do Amanhã y MASP consultados el 9 diciembre de 2026; reconfirmar en 2027."
+  "sourceNote": "Calendario orientativo; horarios, reservas y precios pendientes. Festival de Cine de Gramado: 7–21 agosto de 2027 (https://www.festivaldecinemadegramado.com/). Llegada prevista el 22, sin garantía de disponibilidad hotelera. Conexión aérea de ida protegida preferente; no se depende de POA–IGU. Horarios habituales de Museu do Amanhã y MASP consultados el 9 diciembre de 2026; reconfirmar en 2027.",
+  "mapPoints": [
+    {
+      "name": "Gramado",
+      "coords": [
+        -29.37875,
+        -50.87249
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Canela",
+      "coords": [
+        -29.35622,
+        -50.81357
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 2
+    },
+    {
+      "name": "Río de Janeiro",
+      "coords": [
+        -22.90642,
+        -43.18223
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 3
+    },
+    {
+      "name": "Foz do Iguaçu",
+      "coords": [
+        -25.54778,
+        -54.58806
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 4
+    },
+    {
+      "name": "Puerto Iguazú",
+      "coords": [
+        -25.59912,
+        -54.57355
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 5
+    },
+    {
+      "name": "São Paulo",
+      "coords": [
+        -23.5475,
+        -46.63611
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 6
+    }
+  ]
 }
