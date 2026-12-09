@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Rama / PR:** feat/brasil-clasico-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-09  
-**Etapa actual:** 03 · Calendario, ruta y esqueleto diario  
-**Siguiente acción autónoma:** Completar 16 jornadas fechadas, validar alojamiento por noche y conexiones plausibles; ejecutar auditoría A.  
+**Etapa actual:** 04 · Mapa  
+**Siguiente acción autónoma:** Verificar coordenadas y estructura mapPoints, registrar localidades y excursiones en orden de recorrido.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -18,7 +18,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **00 · Preparación.** Leer `AGENTS.md`, estándar, guía, contrato y plantilla; crear rama, JSON **visible de inmediato en Inicio**, y bitácora; sin etiquetas de estado ni modificación de viajes heredados.
 - [x] **01 · Alcance y geografía.** Recuperar restricciones ya acordadas: países, ciudades candidatas, prioridades, tipo de viaje, `travelerCount`, duración aproximada, presupuesto objetivo y ventanas sugeridas. **No fijar todavía alojamientos ni horarios inventados.**
 - [x] **02 · Temporadas (sección visible 3).** Investigar cada uno de los doce meses para **todos los destinos/regiones candidatos**, clima/luz, fenómenos, cierres y ocupación. Recomendar ventanas y advertir variaciones regionales; esta fase **no depende de hoteles ni tarifas**. Si el usuario ya eligió fechas, evaluarlas sin cambiarlas arbitrariamente.
-- [ ] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
+- [x] **03 · Calendario, ruta y esqueleto diario.** Elegir/validar ventana con `work`, festivos, llegada/salida, orden de ciudades, `bases`, noches, traslados plausibles, excursiones prioritarias y `days[]` por fecha. Investigar conexiones cruciales y reservas que **podrían invalidar** la ruta antes de cerrarla; horarios y precios definitivos quedan para etapas posteriores. **Auditoría A: temporadas → fechas → ruta → noches y días compatibles.**
 - [ ] **04 · Mapa (sección visible 2).** Poblar `mapPoints`, coordenadas reales y orden tras conocer la ruta; verificar correspondencia con ciudades, alojamientos/excursiones y continuidad espacial.
 - [ ] **05 · Experiencias (sección visible 4).** Curar atractivos, excursiones opcionales y gastronomía de todas las ciudades del recorrido. Verificar pertinencia, tiempos aproximados, cierres conocidos y ausencia de repeticiones; no prometer una actividad todavía no reservada.
 - [ ] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
@@ -46,7 +46,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Control | Tras etapas | Evidencia imprescindible | Resultado |
 | --- | --- | --- | --- |
-| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Pendiente |
+| A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Consistencia interna verificada; CI y confirmación externa pendientes |
 | B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Pendiente |
 | C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Pendiente |
 | D · Visual y regresiones | 12–13 | Nueve secciones en orden visual, fotos, Inicio, sumas, links y CI Desktop/Mobile | Pendiente |
@@ -59,14 +59,14 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 | Etapa | Estado (pendiente/en curso/verificado/bloqueado) | Evidencia / commit / fuente | Pendiente o causa de bloqueo |
 | --- | --- | --- | --- |
-| 00–03 (Auditoría A) | En curso | Alcance acordado; fechas provisionales 21 agosto–5 septiembre de 2027; 14 noches, 4 alojamientos, 10 días laborables. Gramado 22–26 agosto, Río 26–31 agosto, Foz 31 agosto–3 septiembre, São Paulo 3–5 septiembre. | Temporadas: Climate-Data.org 1991–2021, cuatro regiones, 12 meses, ponderación por 14 noches; commit 97b886b. Calendario diario y auditoría A pendientes. |
+| 00–03 (Auditoría A) | En curso: calendario verificado, control externo pendiente | Alcance acordado; fechas provisionales 21 agosto–5 septiembre de 2027; 14 noches, 4 alojamientos, 10 días laborables. Gramado 22–26 agosto, Río 26–31 agosto, Foz 31 agosto–3 septiembre, São Paulo 3–5 septiembre. | Temporadas: Climate-Data.org 1991–2021, cuatro regiones, 12 meses, ponderación por 14 noches; commit 97b886b. Calendario de 16 jornadas, 14 noches y 10 laborables comprobados mediante API; commit 1f34bde. Auditoría A de consistencia interna realizada; confirmación de fuentes climáticas numéricas, horarios futuros y CI todavía pendientes. |
 | 04–08 (Auditoría B) | Pendiente | — | — |
 | 09–11 (Auditoría C) | Pendiente | — | — |
 | 12–13 (Auditoría D) | Pendiente | — | — |
 
 **Última auditoría:** Verificación remota: JSON y catálogo parseados, registro único disponible y suma de 14 noches. Sin CI ni pruebas locales ejecutadas; el registro se implementó mediante API, equivalente a new-trip.cjs, sin ejecutar el script.  
 **Pendientes externos no bloqueantes:** Tarifas aéreas y hoteleras sin cotizar; comprobar conexión protegida MEX–GRU–POA, vuelos POA–Río–IGU–GRU y disponibilidad de Gramado 22–26 agosto tras el festival. Confirmar requisitos de entrada a Brasil y Argentina. Presupuesto objetivo orientativo: 59,000 MXN.  
-**Próxima ejecución autónoma:** 03 · Calendario, ruta y esqueleto diario; auditoría A.
+**Próxima ejecución autónoma:** 04 · Mapa; verificar coordenadas reales.
 
 ## Contrato de trabajo con el usuario
 
