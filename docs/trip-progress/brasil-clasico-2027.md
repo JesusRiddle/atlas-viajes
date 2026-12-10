@@ -8,7 +8,7 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-10  
 **Etapa actual:** 12 · Fotografías y portada implementadas; auditoría D siguiente  
-**Siguiente acción autónoma:** Ejecutar etapa 13, auditoría D integral; comprobar carga efectiva de imágenes y atribuciones, registrar cualquier corrección.  
+**Siguiente acción autónoma:** Auditoría D tras aprobación del propietario; verificar CI del último ajuste y carga efectiva/atribuciones de fotografías, enlaces oficiales y disponibilidad futura.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -88,7 +88,9 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Etapa 12:** 23 fotografías registradas, 14 jornadas turísticas con galería, portada brasil27-cristo elegida por el usuario. Las 23 páginas fuente de Commons fueron abiertas correctamente; no equivale a comprobar cada archivo de imagen ni su licencia individual. CI del catálogo y viaje aprobado: https://github.com/JesusRiddle/atlas-viajes/actions/runs/48583115372. Excepción: Skyglass sin imagen propia por falta de licencia de reutilización comprobada; se conserva la visita. La comprobación de carga efectiva y atribución individual queda como control explícito de auditoría D. 
 
-**Próxima ejecución autónoma:** etapa 13, auditoría D integral; sin merge.
+**Revisión previa a 13 (10 diciembre 2026):** calendario, 14 noches, 16 jornadas, 10 días laborales condicionados a llegada el domingo, referencias de hoteles y transportes, 12 reservaciones y catálogo interno conciliados. Fuente ARS corregida; total central 65,393.35 MXN y rango 59,000–72,000. CI 48601595112 aprobado. Ajustes finales de enlaces de Canela y contingencias en 11546f7415a6401590d414b2d179a263e6b7ff69; CI de ese ajuste pendiente. No se certifica carga efectiva ni licencia individual de todas las fotografías ni disponibilidad futura. Skyglass sin foto propia.
+
+**Próxima ejecución autónoma:** etapa 13, auditoría D integral, con los pendientes externos indicados; sin merge.
 
 ## Contrato de trabajo con el usuario
 
