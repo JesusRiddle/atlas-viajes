@@ -219,7 +219,9 @@
       "pm": "Recorrer centro, Igreja São Pedro y Rua Coberta; café colonial (mesa de panes, pasteles, embutidos y conservas) como comida abundante opcional.",
       "night": "Cena ligera o fondue (queso fundido, carnes o chocolate) según apetito.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-lago-negro"
+      ],
       "hotel": "gramado-vovo",
       "mobility": "• *Circuito:* Caminar por el centro; usar aplicación para Lago Negro si conviene evitar pendientes.",
       "note": "• *Ritmo:* No sumar café colonial y fondue completos si no hay apetito. Día intercambiable con Canela por clima.",
@@ -336,7 +338,10 @@
       "pm": "Almorzar y visitar Parque Lage, jardines y exterior del palacete según acceso vigente.",
       "night": "Regresar a Copacabana; probar feijoada (guiso de frijoles negros con carne de cerdo) si se ofrece.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-cristo",
+        "brasil27-parque-lage"
+      ],
       "hotel": "rio-ibis",
       "mobility": "• *Corcovado:* Aplicación autorizada al acceso del tren en Cosme Velho. Después, traslado corto por carretera a Parque Lage; no utilizar la senda empinada al Corcovado.",
       "note": "• *Plan B:* Intercambiar Corcovado con el día 10 antes de comprar billetes si hay nubes; verificar obras y acceso a Parque Lage.",
@@ -496,7 +501,9 @@
       "pm": "Almorzar y visitar Parque das Aves, situado junto al acceso; dedicar unas 2–3 horas y regresar con luz.",
       "night": "Cena cerca del hotel; preparar pasaporte original y confirmar recogida para Argentina.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-iguazu-br"
+      ],
       "transportRefs": [
         "foz-brazil-falls"
       ],
@@ -531,7 +538,9 @@
       "pm": "Almorzar en el parque y recorrer Circuito Inferior según energía, estado de pasarelas y hora límite. Regresar a Foz antes de anochecer, dejando margen fronterizo.",
       "night": "Cena y descanso en Foz; no programar actividades fijas al regreso.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-iguazu-ar"
+      ],
       "transportRefs": [
         "iguazu-border"
       ],
@@ -3158,5 +3167,13 @@
   "budgetRange": [
     59000,
     72000
-  ]
+  ],
+  "placeDescriptions": {
+    "brasil27-cristo": "El monumento domina Río de Janeiro desde la cima del Corcovado, rodeado de montañas, barrios urbanos y el bosque de Tijuca.",
+    "brasil27-lago-negro": "El lago artificial de Gramado está rodeado de árboles y jardines, con senderos junto al agua y embarcaciones recreativas en forma de cisne.",
+    "brasil27-parque-lage": "El palacete histórico se alza frente a una fuente y jardines, con las laderas boscosas del Corcovado como telón de fondo.",
+    "brasil27-iguazu-br": "La cortina de agua y la vegetación subtropical muestran la escala del sistema de cataratas que comparten Brasil y Argentina.",
+    "brasil27-iguazu-ar": "Las múltiples caídas del río Iguazú se desploman entre paredes rocosas y selva, formando un paisaje de agua, niebla y arcoíris."
+  },
+  "cover": "brasil27-cristo"
 }
