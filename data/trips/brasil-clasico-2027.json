@@ -99,7 +99,10 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "flight-international"
+      ]
     },
     {
       "n": 2,
@@ -110,7 +113,11 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "flight-international",
+        "serra-airport"
+      ]
     },
     {
       "n": 3,
@@ -121,7 +128,10 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "serra-excursions"
+      ]
     },
     {
       "n": 4,
@@ -143,7 +153,10 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "serra-excursions"
+      ]
     },
     {
       "n": 6,
@@ -154,7 +167,12 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "serra-airport",
+        "flight-poa-gig",
+        "rio-airport"
+      ]
     },
     {
       "n": 7,
@@ -209,7 +227,12 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "rio-airport",
+        "flight-gig-igu",
+        "foz-airport"
+      ]
     },
     {
       "n": 12,
@@ -220,7 +243,10 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "foz-brazil-falls"
+      ]
     },
     {
       "n": 13,
@@ -231,7 +257,10 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "iguazu-border"
+      ]
     },
     {
       "n": 14,
@@ -242,7 +271,12 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "foz-airport",
+        "flight-igu-gru",
+        "sp-airport"
+      ]
     },
     {
       "n": 15,
@@ -264,7 +298,11 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "transportRefs": [
+        "sp-airport",
+        "flight-international"
+      ]
     }
   ],
   "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso el domingo sin día completo de descanso antes de trabajar. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: el concesionario publicó cierre sin fecha de reapertura en 2026; priorizar circuitos Superior e Inferior, reconfirmar antes de viajar. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027.",
@@ -536,5 +574,1068 @@
         }
       ]
     ]
+  ],
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos internacionales · México, São Paulo y Porto Alegre",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "LATAM · multidestino protegido",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "GRU",
+                  "operator": "LATAM",
+                  "service": "21–22 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "POA",
+                  "operator": "LATAM",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "GRU",
+                  "to": "MEX",
+                  "operator": "LATAM",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Buscar una reserva protegida y regreso directo; disponibilidad exacta pendiente."
+        },
+        {
+          "id": "B",
+          "provider": "Aeroméxico + conexión doméstica",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "GRU",
+                  "operator": "Aeroméxico",
+                  "service": "21–22 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "POA",
+                  "operator": "LATAM / GOL",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "GRU",
+                  "to": "MEX",
+                  "operator": "Aeroméxico",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Solo preferible si se cotiza protección en una misma reserva; si son billetes separados, prever margen amplio y posible noche de contingencia."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeropuerto Internacional Ciudad de México MEX",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "Aeroméxico",
+          "url": "https://www.aeromexico.com/"
+        },
+        {
+          "label": "Ruta MEX–POA",
+          "url": "https://www.flightconnections.com/flights-from-mex-to-poa"
+        }
+      ],
+      "notes": "En GRU realizar migración, aduana y procedimientos de conexión doméstica; comprobar reentrega de equipaje si aplica. Evitar cambio a CGH. Elegir regreso que aterrice en México el 5. Incluye GRU–POA, no duplicar.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes."
+    },
+    {
+      "id": "serra-airport",
+      "type": "bus",
+      "title": "Porto Alegre ↔ Gramado · aeropuerto",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Citral · autobús regular",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+                  "operator": "Citral",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Dos trayectos; margen orientativo de 2–3 horas por sentido, sujeto a carretera y paradas."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "name": "Rodoviária de Gramado",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        }
+      ],
+      "links": [
+        {
+          "label": "Citral · aeropuerto y condiciones",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=737073&SubsecaoID=0&TroncoID=638072"
+        },
+        {
+          "label": "Citral · horarios y compra",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=849473&TroncoID=638072"
+        }
+      ],
+      "notes": "Elegir salida posterior al aterrizaje. Citral recomienda salir de Gramado cinco horas antes del vuelo; preferir vuelo de tarde. Traslado autorizado privado como respaldo.",
+      "ticketGuide": "Comprar ambos sentidos, comprobar punto de embarque y canje del billete digital; presentar identificación."
+    },
+    {
+      "id": "serra-excursions",
+      "type": "bus",
+      "title": "Gramado ↔ Canela · dos excursiones",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Citral · conexiones intermunicipales",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Rodoviária de Canela",
+                  "operator": "Citral",
+                  "service": "23 agosto ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Canela",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "23 agosto regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Rodoviária de Canela",
+                  "operator": "Citral",
+                  "service": "25 agosto ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Canela",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "25 agosto regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Cuatro sencillos; comparar con aplicaciones puerta a puerta."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Rodoviária de Gramado",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "name": "Rodoviária de Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "name": "Parque do Caracol Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20do%20Caracol%20Canela"
+        },
+        {
+          "name": "Skyglass Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Skyglass%20Canela"
+        }
+      ],
+      "links": [
+        {
+          "label": "Citral · aeropuerto y condiciones",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=737073&SubsecaoID=0&TroncoID=638072"
+        },
+        {
+          "label": "Citral · horarios y compra",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=849473&TroncoID=638072"
+        }
+      ],
+      "notes": "Para los parques alejados preferir traslado autorizado o aplicación con recogida de regreso acordada; no asumir disponibilidad en miradores. Sin coche de alquiler.",
+      "ticketGuide": "Verificar horarios y comprar billetes efectivamente utilizados."
+    },
+    {
+      "id": "flight-poa-gig",
+      "type": "flight",
+      "title": "Porto Alegre → Río de Janeiro",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "GOL / LATAM / Azul · directo",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "POA",
+                  "to": "GIG",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir tarde para permitir autobús desde Gramado."
+        },
+        {
+          "id": "B",
+          "provider": "Conexión protegida vía Guarulhos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "POA",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "GIG",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Solo si el directo no encaja, en una reserva sin cambiar aeropuerto."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-poa-to-gig"
+        }
+      ],
+      "notes": "Confirmar llegada a Río el mismo día y salida de Gramado cinco horas antes del vuelo.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 6
+    },
+    {
+      "id": "rio-airport",
+      "type": "bus",
+      "title": "Galeão ↔ Río · aeropuerto y alojamiento",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "BRT + conexión urbana",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+                  "to": "Terminal Gentileza",
+                  "operator": "BRT",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Terminal Gentileza",
+                  "to": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+                  "operator": "BRT",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Alternativa pública; completar hacia el alojamiento con conexión local según ubicación."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        }
+      ],
+      "links": [
+        {
+          "label": "Galeão · transporte",
+          "url": "https://www.riogaleao.com/passageiros/como-chegar-e-sair/metro/"
+        },
+        {
+          "label": "MetrôRio",
+          "url": "https://www.metrorio.com.br/"
+        }
+      ],
+      "notes": "Preferir taxi autorizado o aplicación puerta a puerta si llegada tardía o salida temprana; BRT como alternativa económica. Cotizar dos sentidos y sumar margen de aeropuerto.",
+      "ticketGuide": "Comprobar pago y transbordos; para taxi/app confirmar matrícula y punto de recogida."
+    },
+    {
+      "id": "flight-gig-igu",
+      "type": "flight",
+      "title": "Río de Janeiro → Foz do Iguaçu",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Vuelo directo · operador por seleccionar",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "GIG",
+                  "to": "IGU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir mañana; Itaipú solo si hay margen."
+        },
+        {
+          "id": "B",
+          "provider": "Conexión protegida vía GRU",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "GIG",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "IGU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Sacrificar Itaipú antes de alterar las dos jornadas de cataratas."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-gig-to-igu"
+        }
+      ],
+      "notes": "No comprar Itaipú hasta confirmar llegada.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 11
+    },
+    {
+      "id": "foz-airport",
+      "type": "bus",
+      "title": "Foz · aeropuerto ↔ centro",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano 120",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Foz do Iguaçu IGU",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Transporte urbano Foz",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Aeroporto Internacional Foz do Iguaçu IGU",
+                  "operator": "Transporte urbano Foz",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Ajustar al hotel y horario."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        }
+      ],
+      "links": [
+        {
+          "label": "Transporte público Foz",
+          "url": "https://www.destino.foz.br/gestao/ofertatur/transporte-publico.html"
+        },
+        {
+          "label": "Aeropuerto IGU",
+          "url": "https://aeroportos.motiva.com.br/foz-do-iguacu-pr/o-aeroporto/como-chegar-e-sair/"
+        }
+      ],
+      "notes": "Taxi autorizado o aplicación como respaldo si vuelo temprano o tardío.",
+      "ticketGuide": "Confirmar parada exacta, horario y medio de pago."
+    },
+    {
+      "id": "foz-brazil-falls",
+      "type": "bus",
+      "title": "Foz ↔ cataratas brasileñas y Parque das Aves",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano 120",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+                  "operator": "Transporte urbano Foz",
+                  "service": "1 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Transporte urbano Foz",
+                  "service": "1 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Parque das Aves junto al acceso; caminar según accesibilidad. Verificar transporte interno incluido con entrada."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "name": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20do%20Igua%C3%A7u%20Brasil"
+        },
+        {
+          "name": "Parque das Aves Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20das%20Aves%20Foz%20do%20Igua%C3%A7u"
+        }
+      ],
+      "links": [
+        {
+          "label": "Transporte público Foz",
+          "url": "https://www.destino.foz.br/gestao/ofertatur/transporte-publico.html"
+        },
+        {
+          "label": "Aeropuerto IGU",
+          "url": "https://aeroportos.motiva.com.br/foz-do-iguacu-pr/o-aeroporto/como-chegar-e-sair/"
+        }
+      ],
+      "notes": "Alternativa taxi/app; no confundir acceso brasileño y argentino.",
+      "ticketGuide": "Confirmar tarifa de ambos sentidos y último regreso.",
+      "day": 12
+    },
+    {
+      "id": "iguazu-border",
+      "type": "bus",
+      "title": "Foz ↔ cataratas argentinas · frontera",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Traslado turístico internacional autorizado",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Alojamiento en Foz",
+                  "to": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "operator": "Operador autorizado por seleccionar",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "to": "Alojamiento en Foz",
+                  "operator": "Operador autorizado por seleccionar",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferido por tiempo y gestión de controles. Cotizar servicio redondo, espera y permisos; no asumir entrada incluida."
+        },
+        {
+          "id": "B",
+          "provider": "Autobús internacional + Río Uruguay",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Terminal de Ómnibus Puerto Iguazú",
+                  "operator": "Crucero del Norte / Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Terminal de Ómnibus Puerto Iguazú",
+                  "to": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "operator": "Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "to": "Terminal de Ómnibus Puerto Iguazú",
+                  "operator": "Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Terminal de Ómnibus Puerto Iguazú",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Crucero del Norte / Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Cuatro trayectos; confirmar parada internacional próxima a TTU, espera durante migración y necesidad de otro billete."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "name": "Puente Internacional Tancredo Neves",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Puente%20Internacional%20Tancredo%20Neves"
+        },
+        {
+          "name": "Terminal de Ómnibus Puerto Iguazú",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20%C3%93mnibus%20Puerto%20Iguaz%C3%BA"
+        },
+        {
+          "name": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20Iguaz%C3%BA%20Argentina"
+        }
+      ],
+      "links": [
+        {
+          "label": "Frontera oficial",
+          "url": "https://www.argentina.gob.ar/interior/centros-de-frontera/iguazu"
+        },
+        {
+          "label": "Turismo Misiones",
+          "url": "https://misiones.tur.ar/iguazu/"
+        },
+        {
+          "label": "Seguridad turística Foz",
+          "url": "https://www.destino.foz.br/en/safety-tips-in-foz-do-iguacu/"
+        }
+      ],
+      "notes": "Llevar pasaporte mexicano original; completar controles de ambos países en ambos sentidos. Confirmar requisitos migratorios y reingreso a Brasil. No cruzar en aplicación sin autorización internacional. Prever colas y regresar de día.",
+      "ticketGuide": "Contratar traslado de ida y vuelta por escrito o comprar cuatro billetes; confirmar espera y última salida.",
+      "day": 13
+    },
+    {
+      "id": "flight-igu-gru",
+      "type": "flight",
+      "title": "Foz do Iguaçu → São Paulo",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Vuelo directo a Guarulhos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "IGU",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir llegada por la mañana o mediodía."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-igu-to-gru"
+        }
+      ],
+      "notes": "No reservar actividades fijas el día de llegada.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 14
+    },
+    {
+      "id": "sp-airport",
+      "type": "train",
+      "title": "Guarulhos ↔ São Paulo · tren y conexión urbana",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "CPTM · Airport Express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Estação Aeroporto-Guarulhos",
+                  "to": "Estação Luz",
+                  "operator": "CPTM",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Estação Luz",
+                  "to": "Estação Aeroporto-Guarulhos",
+                  "operator": "CPTM",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Usar enlace aeropuerto–estación y completar al hotel en metro o taxi."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "name": "Estação Aeroporto Guarulhos CPTM",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "name": "Estação da Luz São Paulo",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        }
+      ],
+      "links": [
+        {
+          "label": "GRU · tren",
+          "url": "https://www.gru.com.br/es/pasajero/c%C3%B3mo-llegar-salir/trem"
+        },
+        {
+          "label": "Metrô São Paulo",
+          "url": "https://www.metro.sp.gov.br/fale-conosco/faq/"
+        }
+      ],
+      "notes": "Taxi autorizado o aplicación como alternativa. El 5 septiembre llegar a terminal tres horas antes del vuelo internacional; sumar tráfico, enlace y espera.",
+      "ticketGuide": "Comprobar frecuencia y validez de billetes; no asumir enlace gratuito sin reconfirmar."
+    }
+  ],
+  "local": "Gramado y Canela: caminatas céntricas y aplicaciones o traslados autorizados a parques alejados. Río: metro en zonas conectadas, VLT en el centro y taxi/app para Corcovado, Parque Lage y miradores; evitar rutas aisladas. Foz: línea 120 para cataratas brasileñas y traslado internacional autorizado para Argentina. São Paulo: metro, caminatas y taxi/app para Ibirapuera. Itaipú opcional: traslado local separado si cabe tras aterrizar. Confirmar alojamiento antes de fijar paradas y tarifas.",
+  "ticketNotes": [
+    {
+      "title": "Vuelos y equipaje",
+      "note": "Comparar costo final con equipaje de mano y artículo personal en todos los segmentos. MEX–GRU–POA en reserva protegida preferente; no duplicar GRU–POA."
+    },
+    {
+      "title": "Autobús de la sierra",
+      "note": "Comprar ambos sentidos tras confirmar vuelos; consultar Citral para embarque y validación, salir de Gramado cinco horas antes del vuelo."
+    },
+    {
+      "title": "Cruce Argentina",
+      "note": "Traslado autorizado redondo o cuatro billetes de autobús. Confirmar espera en migración, reembarque y última salida."
+    },
+    {
+      "title": "Transporte urbano",
+      "note": "Comparar pagos individuales con productos vigentes según trayectos reales; confirmar medios de pago y no duplicar traslados incluidos."
+    }
   ]
 }
