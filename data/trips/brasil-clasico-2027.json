@@ -40,7 +40,7 @@
     "marginMXN": 6500,
     "useBudgetRange": true,
     "referenceFlightMXN": 17500,
-    "notes": "Estimación integral para una persona, no cotización. Entradas con referencias publicadas 2026; vuelos, hoteles y movilidad son provisiones sin disponibilidad confirmada. Excluye Itaipú opcional, consulta/vacuna si indicada y compras personales; añadir si proceden. Margen solo en extremo alto, no gasto duplicado. Central $65,399 MXN; rango $59,000–$72,000 MXN. Extremo bajo supone ahorro conjunto de vuelos y hotel; alto contempla variaciones y contingencia."
+    "notes": "Estimación integral para una persona, no cotización. Entradas con referencias publicadas 2026; vuelos, hoteles y movilidad son provisiones sin disponibilidad confirmada. Excluye Itaipú opcional, consulta/vacuna si indicada y compras personales; añadir si proceden. Margen solo en extremo alto, no gasto duplicado. Central $65,393 MXN; rango $59,000–$72,000 MXN. Extremo bajo supone ahorro conjunto de vuelos y hotel; alto contempla variaciones y contingencia."
   },
   "seasonality": {
     "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/south-america/brazil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/amerika-selatan/brasil/sao-paulo/sao-paulo-655/ . Auditoría del 9 diciembre 2026: se cotejaron las 48 filas mensuales de temperatura y precipitación. La valoración es editorial para turismo al aire libre, no una predicción del caudal de las cataratas ni de la visibilidad. Duración astronómica del día aproximada, calculada por latitud y declinación solar a mitad de mes: entre 10 y 11 horas en junio y entre 13 y 14 horas en diciembre; en las fechas del viaje, aproximadamente 11 a 12 horas. No confundir duración del día con horas de sol efectivo.",
@@ -685,7 +685,7 @@
       "base": null,
       "am": "Desayuno y salida del alojamiento según vuelo. Si sobra tiempo antes del traslado, paseo breve por Paulista; sin entradas ni excursiones.",
       "pm": "Traslado a GRU con margen de tres horas antes del vuelo internacional; realizar check-in y controles de seguridad.",
-      "night": "Vuelo directo GRU–MEX y llegada prevista el mismo día, condicionada al itinerario comprado.",
+      "night": "Regreso GRU–MEX, preferentemente directo y con llegada a México el domingo 5; horario sujeto al boleto definitivo.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -693,7 +693,7 @@
         "flight-international"
       ],
       "mobility": "• *Aeropuerto:* Metro hacia Luz, Airport Express y enlace a terminal; alternativa taxi autorizado si el horario o servicio dominical lo exige.",
-      "note": "• *Regreso:* Confirmar aterrizaje el 5 de septiembre y terminal; no contar con un día completo de descanso antes de trabajar.",
+      "note": "• *Regreso:* Comprar únicamente un itinerario que aterrice el 5 de septiembre si se quieren mantener diez días laborales de vacaciones. Una llegada el lunes 6 puede exigir otro día de permiso. No contar con un día completo de descanso antes de trabajar.",
       "headerPlaces": [
         "Avenida Paulista",
         "Guarulhos",
@@ -715,15 +715,11 @@
         {
           "label": "Aeropuerto Internacional Ciudad de México MEX",
           "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
-        },
-        {
-          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
-          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
         }
       ]
     }
   ],
-  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso el domingo sin día completo de descanso antes de trabajar. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: el concesionario publicó cierre sin fecha de reapertura en 2026; priorizar circuitos Superior e Inferior, reconfirmar antes de viajar. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027. Auditoría 10 diciembre 2026: seguro médico y declaración jurada para ingreso a Argentina conforme al art. 34 de Ley 25.871; reconfirmar aplicación en frontera. Festival confirmado por organizador. No garantizar pasarelas específicas de ninguno de los lados de cataratas; consultar concesionarios.",
+  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso previsto el domingo sin día completo de descanso antes de trabajar; si el boleto llega el lunes 6, puede requerirse otro día laboral de permiso. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: el concesionario indica cierre preventivo por caudal al 10 diciembre 2026, https://iguazuargentina.com/area-cataratas/circuito-garganta/; priorizar circuitos Superior e Inferior, reconfirmar antes de viajar. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027. Auditoría 10 diciembre 2026: seguro médico y declaración jurada para ingreso a Argentina conforme al art. 34 de Ley 25.871; reconfirmar aplicación en frontera. Festival confirmado por organizador. No garantizar pasarelas específicas de ninguno de los lados de cataratas; consultar concesionarios.",
   "mapPoints": [
     {
       "name": "Gramado",
@@ -2354,15 +2350,15 @@
   "heroEyebrow": "ENTRE MONTAÑAS, CATARATAS Y SIERRAS",
   "exchangeRates": {
     "BRL": 3.47994,
-    "ARS": 0.012254556550489386
+    "ARS": 0.012168662530132652
   },
   "exchangeRateSnapshot": {
     "date": "2026-12-09",
     "baseCurrency": "MXN",
-    "description": "BRL cruce BCE publicado por The Rates API; ARS inverso de 81.6023 ARS por MXN publicado por Investors Chronicle. Referencias indicativas, no tasa de tarjeta ni pronóstico.",
+    "description": "BRL cruce BCE publicado por The Rates API; ARS inverso del cierre histórico de 82.1783 ARS por MXN del 9 diciembre 2026 publicado por Investing.com. Referencias indicativas, no tasa de tarjeta ni pronóstico.",
     "sources": {
       "BRL": "https://theratesapi.com/convert/brl-to-mxn/",
-      "ARS": "https://markets.investorschronicle.co.uk/data/currencies/tearsheet/summary?s=BRLMXN"
+      "ARS": "https://mx.investing.com/currencies/mxn-ars-historical-data"
     }
   },
   "expenses": [
@@ -2817,7 +2813,7 @@
         "currency": "ARS"
       },
       "status": "estimated",
-      "notes": "60,000 ARS (≈ $735 MXN). Tarifa general vigente desde junio 2026; tren ecológico incluido. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://www.argentina.gob.ar/parquesnacionales/tarifas",
+      "notes": "60,000 ARS (≈ $730 MXN). Tarifa general vigente desde junio 2026; tren ecológico incluido. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://www.argentina.gob.ar/parquesnacionales/tarifas",
       "date": "2027-09-02"
     },
     {
