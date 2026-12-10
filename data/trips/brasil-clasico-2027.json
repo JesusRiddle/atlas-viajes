@@ -2505,7 +2505,7 @@
     },
     {
       "id": "flight-international-estimate",
-      "category": "transport",
+      "category": "flight",
       "concept": "Vuelos internacionales · México, São Paulo y Porto Alegre · provisión",
       "cost": {
         "amount": 17500,
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "flight-poa-gig-estimate",
-      "category": "transport",
+      "category": "flight",
       "concept": "Porto Alegre → Río de Janeiro · provisión",
       "cost": {
         "amount": 2800,
@@ -2528,7 +2528,7 @@
     },
     {
       "id": "flight-gig-igu-estimate",
-      "category": "transport",
+      "category": "flight",
       "concept": "Río de Janeiro → Foz do Iguaçu · provisión",
       "cost": {
         "amount": 2600,
@@ -2540,7 +2540,7 @@
     },
     {
       "id": "flight-igu-gru-estimate",
-      "category": "transport",
+      "category": "flight",
       "concept": "Foz do Iguaçu → São Paulo · provisión",
       "cost": {
         "amount": 2200,
@@ -2987,7 +2987,7 @@
     },
     {
       "id": "urban-2",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 2",
       "cost": {
         "amount": 100,
@@ -2999,7 +2999,7 @@
     },
     {
       "id": "urban-4",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 4",
       "cost": {
         "amount": 100,
@@ -3011,7 +3011,7 @@
     },
     {
       "id": "urban-7",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 7",
       "cost": {
         "amount": 250,
@@ -3023,7 +3023,7 @@
     },
     {
       "id": "urban-8",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 8",
       "cost": {
         "amount": 200,
@@ -3035,7 +3035,7 @@
     },
     {
       "id": "urban-9",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 9",
       "cost": {
         "amount": 160,
@@ -3047,7 +3047,7 @@
     },
     {
       "id": "urban-10",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 10",
       "cost": {
         "amount": 220,
@@ -3059,7 +3059,7 @@
     },
     {
       "id": "urban-14",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 14",
       "cost": {
         "amount": 100,
@@ -3071,7 +3071,7 @@
     },
     {
       "id": "urban-15",
-      "category": "localTransport",
+      "category": "local_transport",
       "concept": "Movilidad urbana · día 15",
       "cost": {
         "amount": 180,
