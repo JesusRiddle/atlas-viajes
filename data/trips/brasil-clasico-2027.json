@@ -138,7 +138,9 @@
       "pm": "Autobús Citral a Gramado y registro en el hotel candidato. Si queda luz, caminar por Rua Coberta y Praça Major Nicoletti.",
       "night": "Cena cercana y descanso; chocolate artesanal si apetece.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-rua-coberta"
+      ],
       "transportRefs": [
         "flight-international",
         "serra-airport"
@@ -180,7 +182,9 @@
       "pm": "Almorzar y visitar Bondinhos Aéreos, con unas 1–2 horas para estaciones y vistas. Regresar antes de anochecer.",
       "night": "Cena en Gramado; probar galeto com polenta (pollo joven asado con harina de maíz cocida).",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-caracol"
+      ],
       "transportRefs": [
         "serra-excursions"
       ],
@@ -220,7 +224,9 @@
       "night": "Cena ligera o fondue (queso fundido, carnes o chocolate) según apetito.",
       "spend": null,
       "places": [
-        "brasil27-lago-negro"
+        "brasil27-lago-negro",
+        "brasil27-rua-coberta",
+        "brasil27-mini-mundo"
       ],
       "hotel": "gramado-vovo",
       "mobility": "• *Circuito:* Caminar por el centro; usar aplicación para Lago Negro si conviene evitar pendientes.",
@@ -251,7 +257,9 @@
       "pm": "Regresar al centro de Canela para Catedral de Pedra y almuerzo; paseo por Praça João Corrêa. Volver a Gramado con margen.",
       "night": "Preparar equipaje para el traslado del jueves y cenar cerca del hotel.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-catedral"
+      ],
       "transportRefs": [
         "serra-excursions"
       ],
@@ -370,7 +378,9 @@
       "pm": "Almorzar en Urca, pasear por Praia Vermelha y el entorno de la bahía; si queda tiempo, continuar a Copacabana.",
       "night": "Cena en Copacabana; probar mate gelado (infusión fría de yerba mate).",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-pao-vermelha"
+      ],
       "hotel": "rio-ibis",
       "mobility": "• *Ida y vuelta:* Aplicación o transporte público hasta Praça General Tibúrcio; regresar desde Urca por vía urbana concurrida.",
       "note": "• *Reserva:* Consultar visibilidad y política de cambios antes de comprar. Si hay niebla, priorizar paseo de Urca o intercambiar con otra jornada.",
@@ -396,7 +406,9 @@
       "pm": "Recorrer Boulevard Olímpico; si el tiempo y la energía lo permiten, Escadaria Selarón durante el día. Evitar calles vacías del centro dominical.",
       "night": "Regresar a Copacabana antes de anochecer; cena cercana.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-selaron"
+      ],
       "hotel": "rio-ibis",
       "mobility": "• *Centro:* Metro y VLT hasta Praça Mauá, o aplicación. Para Selarón y regreso, preferir traslado directo si el entorno está poco concurrido.",
       "note": "• *Domingo:* Real Gabinete no se programa por cierre habitual de fin de semana. Confirmar horarios del museo en 2027.",
@@ -629,7 +641,10 @@
       "pm": "Almorzar y trasladarse a Ibirapuera; recorrer los edificios de Niemeyer y sectores del parque accesibles, con pausas. Si llueve, priorizar una exposición interior en Paulista.",
       "night": "Cena cercana al hotel y preparar equipaje. Probar sanduíche de mortadela (pan relleno de abundante mortadela) si se encuentra una opción conveniente.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-masp",
+        "brasil27-ibirapuera"
+      ],
       "hotel": "sp-ibis",
       "mobility": "• *MASP:* Caminar por Paulista desde el hotel candidato.\n• *Ibirapuera:* Aplicación o combinación metro/autobús según acceso; regreso directo al hotel.",
       "note": "• *Reserva:* MASP actualmente requiere agendamiento y no permite reprogramar; verificar calendario 2027. No añadir Mercado Municipal como desvío obligatorio.",
@@ -3173,7 +3188,15 @@
     "brasil27-lago-negro": "El lago artificial de Gramado está rodeado de árboles y jardines, con senderos junto al agua y embarcaciones recreativas en forma de cisne.",
     "brasil27-parque-lage": "El palacete histórico se alza frente a una fuente y jardines, con las laderas boscosas del Corcovado como telón de fondo.",
     "brasil27-iguazu-br": "La cortina de agua y la vegetación subtropical muestran la escala del sistema de cataratas que comparten Brasil y Argentina.",
-    "brasil27-iguazu-ar": "Las múltiples caídas del río Iguazú se desploman entre paredes rocosas y selva, formando un paisaje de agua, niebla y arcoíris."
+    "brasil27-iguazu-ar": "Las múltiples caídas del río Iguazú se desploman entre paredes rocosas y selva, formando un paisaje de agua, niebla y arcoíris.",
+    "brasil27-rua-coberta": "La galería peatonal cubierta por una estructura de vidrio y vegetación reúne cafés, restaurantes y comercios en el corazón de Gramado.",
+    "brasil27-mini-mundo": "Las maquetas arquitectónicas reproducen edificios de distintos países entre jardines, trenes diminutos y escenas urbanas que invitan a observar sus detalles.",
+    "brasil27-pao-vermelha": "La playa de Urca se extiende bajo la imponente silueta rocosa del Pan de Azúcar, entre vegetación tropical y aguas de la bahía.",
+    "brasil27-masp": "El edificio de Lina Bo Bardi suspende su volumen acristalado sobre Avenida Paulista mediante grandes soportes rojos, creando una plaza abierta.",
+    "brasil27-ibirapuera": "Los lagos y árboles del parque ofrecen un contraste tranquilo con la densidad urbana de São Paulo y sus edificios contemporáneos.",
+    "brasil27-caracol": "La cascada se precipita desde un paredón rocoso hacia un valle cubierto de bosque, uno de los paisajes emblemáticos de la Serra Gaúcha.",
+    "brasil27-catedral": "La iglesia de piedra de estilo neogótico destaca por su torre puntiaguda, sus arcos ojivales y la plaza ajardinada del centro de Canela.",
+    "brasil27-selaron": "Los escalones decorados con mosaicos de colores transforman una calle entre Lapa y Santa Teresa en una obra de arte urbano."
   },
   "cover": "brasil27-cristo"
 }
