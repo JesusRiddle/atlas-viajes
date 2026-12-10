@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Rama / PR:** feat/brasil-clasico-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-10  
-**Etapa actual:** Auditoría C · certificación CI pendiente  
-**Siguiente acción autónoma:** Verificar CI del presupuesto y conciliación visual; después etapa 12, fotografías y portada.  
+**Etapa actual:** 12 · Fotografías y portada implementadas; auditoría D siguiente  
+**Siguiente acción autónoma:** Ejecutar etapa 13, auditoría D integral; comprobar carga efectiva de imágenes y atribuciones, registrar cualquier corrección.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -27,7 +27,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [x] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [x] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
-- [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
+- [x] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
 - [ ] **13 · Auditoría integral y entrega.** **Auditoría D:** nueve secciones en **orden visual**, datos, enlaces oficiales, mapa, fotografías, presupuesto, escenarios, rutas, noches, viaje aislado, comparación y portada; Node/JSON/JS y navegador Desktop/Mobile cuando disponible; reparar fallas, documentar pendientes y abrir PR. **Jamás hacer merge, compras o borrados sin aprobación.**
 
 ## Orden visual inmutable (independiente del orden de llenado)
@@ -84,7 +84,11 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Etapa 11 / auditoría C parcial:** commit ba703cf; modelo real AtlasBudget.summary y planningEstimate ejecutados, 55 partidas activas, cero pendientes, cero incidencias, alternativas de hospedaje e Itaipú y consulta/vacuna condicional excluidas. Total central 65,398.50 MXN, rango 59,000–72,000; 45,598.50 asignados a jornadas y 19,800 globales (vuelo internacional y otros), sin duplicación. Las tarifas de entradas de referencia están fechadas en notas con moneda original y equivalencia; BRL 3.47994 MXN y ARS 1/81.6023 MXN al 9 diciembre 2026, fuentes en exchangeRateSnapshot. Vuelos y hoteles son provisiones, no cotizaciones; actualizar antes de comprar. Alimentación 16 partidas diferenciadas, precios de Gramado contrastados con https://gramado.poa.br/quanto-custa-gramado/onde-comer/ ; demás ciudades provisiones orientativas sin menú específico verificado. No se ha verificado disponibilidad 2027. Rango bajo requiere ahorro de 6,398.50 respecto al central; margen del escenario alto no se suma nuevamente. CI del presupuesto y validación visual pendientes.
 
-**Próxima ejecución autónoma:** verificar CI, cerrar auditoría C y avanzar a 12 · Fotografías y portada.
+**Cierre auditoría C:** CI 48581161539 aprobado tras corregir ocho categorías local_transport y clasificar vuelos; 55 partidas visibles, 65,398.50 MXN.
+
+**Etapa 12:** 23 fotografías registradas, 14 jornadas turísticas con galería, portada brasil27-cristo elegida por el usuario. Las 23 páginas fuente de Commons fueron abiertas correctamente; no equivale a comprobar cada archivo de imagen ni su licencia individual. CI del catálogo y viaje aprobado: https://github.com/JesusRiddle/atlas-viajes/actions/runs/48583115372. Excepción: Skyglass sin imagen propia por falta de licencia de reutilización comprobada; se conserva la visita. La comprobación de carga efectiva y atribución individual queda como control explícito de auditoría D. 
+
+**Próxima ejecución autónoma:** etapa 13, auditoría D integral; sin merge.
 
 ## Contrato de trabajo con el usuario
 
