@@ -33,8 +33,8 @@
       2
     ]
   ],
-  "intro": null,
-  "introShort": null,
+  "intro": "En la Serra Gaúcha, Gramado reúne arquitectura de inspiración europea, chocolaterías y el Lago Negro, mientras Canela ofrece la Cascata do Caracol, teleféricos y miradores sobre valles boscosos. Río de Janeiro combina la silueta del Cristo Redentor y el Pan de Azúcar con los jardines tropicales del Parque Lage y el diseño contemporáneo del Museo del Mañana. En Foz do Iguaçu, las pasarelas brasileñas y los circuitos del Parque Nacional Iguazú argentino permiten contemplar las cataratas desde perspectivas diferentes, junto a la fauna del Parque das Aves. São Paulo cierra el recorrido con la arquitectura del MASP, la Avenida Paulista y el Parque Ibirapuera.",
+  "introShort": "Descubre la arquitectura serrana de Gramado y Canela, los miradores de Río de Janeiro y las cataratas de Iguazú desde Brasil y Argentina. Completa el recorrido entre arte y arquitectura contemporánea en São Paulo.",
   "budgetPreliminary": true,
   "seasonality": {
     "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/south-america/brazil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/amerika-selatan/brasil/sao-paulo/sao-paulo-655/ . Auditoría del 9 diciembre 2026: se cotejaron las 48 filas mensuales de temperatura y precipitación. La valoración es editorial para turismo al aire libre, no una predicción del caudal de las cataratas ni de la visibilidad. Duración astronómica del día aproximada, calculada por latitud y declinación solar a mitad de mes: entre 10 y 11 horas en junio y entre 13 y 14 horas en diciembre; en las fechas del viaje, aproximadamente 11 a 12 horas. No confundir duración del día con horas de sol efectivo.",
@@ -2242,5 +2242,58 @@
     }
   ],
   "lodgingSummary": "14 noches en cuatro alojamientos: Gramado (4), Río de Janeiro (5), Foz do Iguaçu (3) y São Paulo (2). Tres candidatos por ciudad; seleccionar uno por estancia. Provisión orientativa $17,800 MXN para las cuatro estancias, no cotización ni suma de alternativas.",
-  "heroLodgingSummary": "14 noches, 4 alojamientos"
+  "heroLodgingSummary": "14 noches, 4 alojamientos",
+  "introHighlights": [
+    "Serra Gaúcha",
+    "Gramado",
+    "Lago Negro",
+    "Canela",
+    "Cascata do Caracol",
+    "Río de Janeiro",
+    "Cristo Redentor",
+    "Pan de Azúcar",
+    "Parque Lage",
+    "Museo del Mañana",
+    "Foz do Iguaçu",
+    "Parque Nacional Iguazú",
+    "Parque das Aves",
+    "São Paulo",
+    "MASP",
+    "Avenida Paulista",
+    "Parque Ibirapuera"
+  ],
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Cuatro alojamientos, vuelos entre regiones, caminatas en parques y jornadas flexibles para miradores.",
+    "solo": "Viable con planificación",
+    "soloWhy": "Sin automóvil; transporte urbano, autobuses y traslados autorizados para parques y frontera.",
+    "weather": "Variable por región",
+    "weatherWhy": "Invierno austral fresco en la sierra, más templado en Río y cataratas; niebla y lluvia posibles.",
+    "why": "Paisajes serranos, bahía de Guanabara, cataratas binacionales y arquitectura contemporánea."
+  },
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "text": "Viaje independiente para una persona, cuatro alojamientos y equipaje de mano. Alternar caminatas y miradores con pausas; usar traslados autorizados en parques alejados y frontera. Evitar recorridos aislados y regresar de día cuando sea conveniente.",
+      "badge": "Moderado–activo",
+      "tone": "orange"
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "text": "En Brasil se habla portugués y en la excursión argentina, español. El inglés ayuda en establecimientos turísticos, pero no es universal. Pagar en reales brasileños (BRL) o pesos argentinos (ARS) según el país; llevar efectivo moderado, usar tarjeta y rechazar la conversión a MXN del comercio.",
+      "badge": "Portugués / Español · BRL / ARS",
+      "tone": "green"
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "text": "Pasaporte mexicano vigente, preferentemente con seis meses de validez. Actualmente no necesitas visa turística para Brasil ni Argentina en estancias cortas; reconfirmar antes de viajar y al reingresar a Brasil. Llevar comprobantes de regreso y hospedaje. Argentina exige seguro médico y declaración jurada de ingreso según normativa vigente; verificar procedimiento fronterizo. Contratar cobertura para ambos países y consultar vacuna de fiebre amarilla al menos diez días antes. Brasil: enchufes N/C, 127/220 V, 60 Hz; Argentina: I/C, 220 V, 50 Hz. Desde México (A/B, 127 V/60 Hz), necesitas adaptador A/B a N para Brasil y a I si cargas equipos en Argentina; conservar tierra para clavijas B. Verificar INPUT 100–240 V, 50/60 Hz y voltaje de la toma; el adaptador no transforma voltaje.",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange"
+    }
+  ],
+  "climate": "Durante el 22 de agosto–5 de septiembre, las referencias históricas mensuales de máxima diurna / mínima nocturna son Gramado 19 °C / 10 °C, Río 27 °C / 17 °C, Foz 24 °C / 15 °C en agosto y 26 °C / 17 °C en septiembre, y São Paulo 24 °C / 15 °C. Posibles frentes fríos, lluvia y niebla en la sierra; bruma en miradores y rocío en cataratas. Son promedios históricos, no pronóstico.\n\n*Qué llevar:* ropa por capas, chamarra ligera de abrigo, impermeable cortaviento, calzado cómodo con buena adherencia, protección solar y funda impermeable para teléfono; prendas combinables para equipaje de mano.\n\n*Horas de luz:* aproximadamente 11–12 horas, en horario local UTC−3. En el recorrido, amanecer alrededor de 06:00–07:00 y ocaso de 17:35–18:30; los horarios varían por localidad. Priorizar parques y miradores por la mañana y reservar margen antes del cierre y del regreso fronterizo.",
+  "heroEyebrow": "ENTRE MONTAÑAS, CATARATAS Y SIERRAS"
 }
