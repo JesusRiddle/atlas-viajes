@@ -117,7 +117,8 @@
       "transportRefs": [
         "flight-international",
         "serra-airport"
-      ]
+      ],
+      "hotel": "gramado-vovo"
     },
     {
       "n": 3,
@@ -131,7 +132,8 @@
       "places": [],
       "transportRefs": [
         "serra-excursions"
-      ]
+      ],
+      "hotel": "gramado-vovo"
     },
     {
       "n": 4,
@@ -142,7 +144,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "gramado-vovo"
     },
     {
       "n": 5,
@@ -156,7 +159,8 @@
       "places": [],
       "transportRefs": [
         "serra-excursions"
-      ]
+      ],
+      "hotel": "gramado-vovo"
     },
     {
       "n": 6,
@@ -172,7 +176,8 @@
         "serra-airport",
         "flight-poa-gig",
         "rio-airport"
-      ]
+      ],
+      "hotel": "rio-ibis"
     },
     {
       "n": 7,
@@ -183,7 +188,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "rio-ibis"
     },
     {
       "n": 8,
@@ -194,7 +200,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "rio-ibis"
     },
     {
       "n": 9,
@@ -205,7 +212,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "rio-ibis"
     },
     {
       "n": 10,
@@ -216,7 +224,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "rio-ibis"
     },
     {
       "n": 11,
@@ -232,7 +241,8 @@
         "rio-airport",
         "flight-gig-igu",
         "foz-airport"
-      ]
+      ],
+      "hotel": "foz-aguas"
     },
     {
       "n": 12,
@@ -246,7 +256,8 @@
       "places": [],
       "transportRefs": [
         "foz-brazil-falls"
-      ]
+      ],
+      "hotel": "foz-aguas"
     },
     {
       "n": 13,
@@ -260,7 +271,8 @@
       "places": [],
       "transportRefs": [
         "iguazu-border"
-      ]
+      ],
+      "hotel": "foz-aguas"
     },
     {
       "n": 14,
@@ -276,7 +288,8 @@
         "foz-airport",
         "flight-igu-gru",
         "sp-airport"
-      ]
+      ],
+      "hotel": "sp-ibis"
     },
     {
       "n": 15,
@@ -287,7 +300,8 @@
       "pm": null,
       "night": null,
       "spend": null,
-      "places": []
+      "places": [],
+      "hotel": "sp-ibis"
     },
     {
       "n": 16,
@@ -1637,5 +1651,237 @@
       "title": "Transporte urbano",
       "note": "Comparar pagos individuales con productos vigentes según trayectos reales; confirmar medios de pago y no duplicar traslados incluidos."
     }
-  ]
+  ],
+  "hotels": [
+    {
+      "id": "gramado-vovo",
+      "city": "Gramado",
+      "name": "Hotel Vovó Carolina",
+      "address": "Av. Borges de Medeiros, 3129, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Hotel familiar céntrico; solicitar habitación tranquila y calefacción. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://vovocarolina.com.br/hotel-gramado/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Vov%C3%B3%20Carolina%2C%20Av.%20Borges%20de%20Medeiros%2C%203129%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "gramado-laghetto",
+      "city": "Gramado",
+      "name": "Laghetto Stilo Centro",
+      "address": "Rua São Pedro, 374, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Rua Coberta; comparar tarifa con desayuno. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.laghettohoteis.com.br/hoteis/centro"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laghetto%20Stilo%20Centro%2C%20Rua%20S%C3%A3o%20Pedro%2C%20374%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "gramado-fioreze",
+      "city": "Gramado",
+      "name": "Hotel Fioreze Centro",
+      "address": "Rua São Pedro, 438, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "A 180 m de Rua Coberta según el hotel; comparar precio final y ruido. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hoteisfioreze.com.br/hotel-fioreze-centro/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Fioreze%20Centro%2C%20Rua%20S%C3%A3o%20Pedro%2C%20438%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "rio-ibis",
+      "city": "Río de Janeiro",
+      "name": "ibis Copacabana Posto 2",
+      "address": "Rua Ministro Viveiros de Castro, 134, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Cardeal Arcoverde; buen acceso al metro y restaurantes.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/6497/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20Copacabana%20Posto%202%2C%20Rua%20Ministro%20Viveiros%20de%20Castro%2C%20134%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "rio-windsor",
+      "city": "Río de Janeiro",
+      "name": "Windsor Copa",
+      "address": "Av. Nossa Senhora de Copacabana, 335, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "En el mismo sector; comparar habitación interior y desayuno.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://windsorhoteis.com/hotel/windsor-copa/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Windsor%20Copa%2C%20Av.%20Nossa%20Senhora%20de%20Copacabana%2C%20335%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "rio-bb",
+      "city": "Río de Janeiro",
+      "name": "B&B Hotel Copacabana Forte",
+      "address": "Rua Francisco Otaviano, 38, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Alternativa en el extremo próximo a Ipanema; verificar acceso al metro y seleccionar el establecimiento Forte, no Posto 5.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hotel-bb.com/es/ciudad/hoteles-rio-de-janeiro"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=B%26B%20Hotel%20Copacabana%20Forte%2C%20Rua%20Francisco%20Otaviano%2C%2038%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "foz-aguas",
+      "city": "Foz do Iguaçu",
+      "name": "Águas do Iguaçu Hotel Centro",
+      "address": "Av. Brasil, 84, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Céntrico, cerca de terminal y servicios; práctico para línea 120.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.aguasdoiguacuhotel.com.br/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%81guas%20do%20Igua%C3%A7u%20Hotel%20Centro%2C%20Av.%20Brasil%2C%2084%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "foz-bogari",
+      "city": "Foz do Iguaçu",
+      "name": "Bogari Hotel",
+      "address": "Av. Brasil, 106, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Ubicación prácticamente equivalente; comparar total y desayuno.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.bogarihotel.com.br/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogari%20Hotel%2C%20Av.%20Brasil%2C%20106%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "foz-pietro",
+      "city": "Foz do Iguaçu",
+      "name": "Hotel Pietro Angelo",
+      "address": "Rua Almirante Barroso, 1864, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca del centro gastronómico; comprobar acceso al transporte y recogida internacional.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hotelpietroangelo.com/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Pietro%20Angelo%2C%20Rua%20Almirante%20Barroso%2C%201864%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "sp-ibis",
+      "city": "São Paulo",
+      "name": "ibis São Paulo Paulista",
+      "address": "Av. Paulista, 2355, Bela Vista, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Sobre Paulista, cerca del metro Consolação; práctico para MASP.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/3735/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20S%C3%A3o%20Paulo%20Paulista%2C%20Av.%20Paulista%2C%202355%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    },
+    {
+      "id": "sp-budget",
+      "city": "São Paulo",
+      "name": "ibis budget São Paulo Paulista",
+      "address": "Rua da Consolação, 2303, Consolação, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Alternativa compacta junto al metro Paulista; comprobar configuración del baño.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/5323/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20budget%20S%C3%A3o%20Paulo%20Paulista%2C%20Rua%20da%20Consola%C3%A7%C3%A3o%2C%202303%2C%20Consola%C3%A7%C3%A3o%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    },
+    {
+      "id": "sp-mercure",
+      "city": "São Paulo",
+      "name": "Mercure São Paulo Paulista",
+      "address": "Rua São Carlos do Pinhal, 87, Bela Vista, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Paulista, alternativa de mayor confort; comparar tarifa final.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/5176/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercure%20S%C3%A3o%20Paulo%20Paulista%2C%20Rua%20S%C3%A3o%20Carlos%20do%20Pinhal%2C%2087%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    }
+  ],
+  "lodgingSummary": "14 noches en cuatro alojamientos: Gramado (4), Río de Janeiro (5), Foz do Iguaçu (3) y São Paulo (2). Tres candidatos por ciudad; seleccionar uno por estancia. Provisión orientativa $17,800 MXN para las cuatro estancias, no cotización ni suma de alternativas.",
+  "heroLodgingSummary": "14 noches, 4 alojamientos"
 }
