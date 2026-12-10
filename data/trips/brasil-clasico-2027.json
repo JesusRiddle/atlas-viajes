@@ -95,13 +95,32 @@
       "date": "2027-08-21",
       "title": "CDMX → Brasil",
       "base": null,
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Preparar pasaporte, documentación de entrada, equipaje de mano y confirmación de la conexión protegida.",
+      "pm": "Llegar al AICM unas tres horas antes de la salida internacional, según horario finalmente adquirido. Facturación y seguridad.",
+      "night": "Vuelo MEX–GRU previsto nocturno; descansar a bordo.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "flight-international"
+      ],
+      "mobility": "• *Aeropuerto:* Traslado al AICM según terminal y tráfico.",
+      "note": "• *Vuelo:* No hay horario confirmado; adaptar los bloques al billete real.",
+      "headerPlaces": [
+        "Aeropuerto Internacional Ciudad de México"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        }
       ]
     },
     {
@@ -109,67 +128,160 @@
       "date": "2027-08-22",
       "title": "Llegada a Gramado · paseo céntrico si hay tiempo",
       "base": "Gramado",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Llegada a GRU, migración, aduana y conexión doméstica a POA; no programar visitas antes de aterrizar.",
+      "pm": "Autobús Citral a Gramado y registro en el hotel candidato. Si queda luz, caminar por Rua Coberta y Praça Major Nicoletti.",
+      "night": "Cena cercana y descanso; chocolate artesanal si apetece.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "flight-international",
         "serra-airport"
       ],
-      "hotel": "gramado-vovo"
+      "hotel": "gramado-vovo",
+      "mobility": "• *Conexión:* Seguir instrucciones de equipaje y terminal en GRU; en POA tomar Citral tras recuperar equipaje si corresponde.\n• *Gramado:* Desde la rodoviária, taxi o caminata según equipaje y clima.",
+      "note": "• *Llegada:* No comprar entradas con horario fijo; si hay demora, omitir el paseo.",
+      "headerPlaces": [
+        "Guarulhos",
+        "Porto Alegre",
+        "Rua Coberta",
+        "Praça Major Nicoletti"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        }
+      ]
     },
     {
       "n": 3,
       "date": "2027-08-23",
       "title": "Canela · Parque del Caracol y Bondinhos Aéreos",
       "base": "Gramado",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Salir temprano hacia Parque do Caracol; dedicar unas 2–3 horas a miradores y senderos habilitados.",
+      "pm": "Almorzar y visitar Bondinhos Aéreos, con unas 1–2 horas para estaciones y vistas. Regresar antes de anochecer.",
+      "night": "Cena en Gramado; probar galeto com polenta (pollo joven asado con harina de maíz cocida).",
       "spend": null,
       "places": [],
       "transportRefs": [
         "serra-excursions"
       ],
-      "hotel": "gramado-vovo"
+      "hotel": "gramado-vovo",
+      "mobility": "• *Ida:* Traslado autorizado o aplicación desde Gramado al parque; alternativa Citral a Canela más transporte local.\n• *Regreso:* Acordar recogida desde Bondinhos antes de salir.",
+      "note": "• *Clima:* Intercambiar con el día 4 si hay niebla o lluvia fuerte; verificar apertura de ambos parques y comprar por separado.",
+      "headerPlaces": [
+        "Parque do Caracol",
+        "Bondinhos Aéreos"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Rodoviária de Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "label": "Parque do Caracol Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20do%20Caracol%20Canela"
+        },
+        {
+          "label": "Skyglass Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Skyglass%20Canela"
+        }
+      ]
     },
     {
       "n": 4,
       "date": "2027-08-24",
       "title": "Gramado · Lago Negro y Mini Mundo",
       "base": "Gramado",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar Mini Mundo al abrir y caminar por Lago Negro; reservar unas 3 horas entre ambos.",
+      "pm": "Recorrer centro, Igreja São Pedro y Rua Coberta; café colonial (mesa de panes, pasteles, embutidos y conservas) como comida abundante opcional.",
+      "night": "Cena ligera o fondue (queso fundido, carnes o chocolate) según apetito.",
       "spend": null,
       "places": [],
-      "hotel": "gramado-vovo"
+      "hotel": "gramado-vovo",
+      "mobility": "• *Circuito:* Caminar por el centro; usar aplicación para Lago Negro si conviene evitar pendientes.",
+      "note": "• *Ritmo:* No sumar café colonial y fondue completos si no hay apetito. Día intercambiable con Canela por clima.",
+      "headerPlaces": [
+        "Mini Mundo",
+        "Lago Negro",
+        "Igreja São Pedro",
+        "Rua Coberta"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mini Mundo Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mini%20Mundo%20Gramado"
+        },
+        {
+          "label": "Lago Negro Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Lago%20Negro%20Gramado"
+        }
+      ]
     },
     {
       "n": 5,
       "date": "2027-08-25",
       "title": "Skyglass Canela y Catedral de Pedra · según visibilidad",
       "base": "Gramado",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar Skyglass Canela si hay buena visibilidad; reservar unas 2 horas, más traslado.",
+      "pm": "Regresar al centro de Canela para Catedral de Pedra y almuerzo; paseo por Praça João Corrêa. Volver a Gramado con margen.",
+      "night": "Preparar equipaje para el traslado del jueves y cenar cerca del hotel.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "serra-excursions"
       ],
-      "hotel": "gramado-vovo"
+      "hotel": "gramado-vovo",
+      "mobility": "• *Parques:* Traslado autorizado puerta a puerta a Skyglass; acordar retorno al centro de Canela.\n• *Regreso:* Citral o aplicación hacia Gramado.",
+      "note": "• *Plan B:* Si Skyglass no opera, dedicar la jornada al centro de Canela y chocolaterías; no contratar la plataforma con meteorología adversa.",
+      "headerPlaces": [
+        "Skyglass Canela",
+        "Catedral de Pedra",
+        "Praça João Corrêa"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Rodoviária de Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "label": "Parque do Caracol Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20do%20Caracol%20Canela"
+        },
+        {
+          "label": "Skyglass Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Skyglass%20Canela"
+        }
+      ]
     },
     {
       "n": 6,
       "date": "2027-08-26",
       "title": "Gramado → Río de Janeiro",
       "base": "Río de Janeiro",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Desayunar, salir del hotel y tomar Citral hacia POA con margen de cinco horas antes del vuelo.",
+      "pm": "Vuelo POA–GIG, preferentemente directo por la tarde; traslado al hotel de Copacabana según llegada.",
+      "night": "Cena cerca del hotel; paseo por zona concurrida solo si se llega con tiempo y energía.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -177,64 +289,160 @@
         "flight-poa-gig",
         "rio-airport"
       ],
-      "hotel": "rio-ibis"
+      "hotel": "rio-ibis",
+      "mobility": "• *Aeropuerto:* Citral desde Gramado; confirmar punto de embarque y terminal. En GIG, taxi autorizado o aplicación; BRT y conexión urbana como respaldo.",
+      "note": "• *Horarios:* No hay vuelo adquirido; no fijar actividades de pago para este día.",
+      "headerPlaces": [
+        "Rodoviária de Gramado",
+        "Aeropuerto Salgado Filho",
+        "Aeropuerto Galeão",
+        "Copacabana"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        }
+      ]
     },
     {
       "n": 7,
       "date": "2027-08-27",
       "title": "Cristo Redentor y Parque Lage",
       "base": "Río de Janeiro",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Tomar el tren del Corcovado temprano si hay visibilidad; dedicar 2–3 horas a subida, monumento y regreso.",
+      "pm": "Almorzar y visitar Parque Lage, jardines y exterior del palacete según acceso vigente.",
+      "night": "Regresar a Copacabana; probar feijoada (guiso de frijoles negros con carne de cerdo) si se ofrece.",
       "spend": null,
       "places": [],
-      "hotel": "rio-ibis"
+      "hotel": "rio-ibis",
+      "mobility": "• *Corcovado:* Aplicación autorizada al acceso del tren en Cosme Velho. Después, traslado corto por carretera a Parque Lage; no utilizar la senda empinada al Corcovado.",
+      "note": "• *Plan B:* Intercambiar Corcovado con el día 10 antes de comprar billetes si hay nubes; verificar obras y acceso a Parque Lage.",
+      "headerPlaces": [
+        "Cristo Redentor",
+        "Trem do Corcovado",
+        "Parque Lage"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Trem do Corcovado Cosme Velho",
+          "url": "https://www.google.com/maps/search/?api=1&query=Trem%20do%20Corcovado%20Cosme%20Velho"
+        },
+        {
+          "label": "Parque Lage Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Lage%20Rio"
+        }
+      ]
     },
     {
       "n": 8,
       "date": "2027-08-28",
       "title": "Pan de Azúcar y Urca",
       "base": "Río de Janeiro",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar Pan de Azúcar con buena visibilidad; recorrer las dos estaciones del teleférico.",
+      "pm": "Almorzar en Urca, pasear por Praia Vermelha y el entorno de la bahía; si queda tiempo, continuar a Copacabana.",
+      "night": "Cena en Copacabana; probar mate gelado (infusión fría de yerba mate).",
       "spend": null,
       "places": [],
-      "hotel": "rio-ibis"
+      "hotel": "rio-ibis",
+      "mobility": "• *Ida y vuelta:* Aplicación o transporte público hasta Praça General Tibúrcio; regresar desde Urca por vía urbana concurrida.",
+      "note": "• *Reserva:* Consultar visibilidad y política de cambios antes de comprar. Si hay niebla, priorizar paseo de Urca o intercambiar con otra jornada.",
+      "headerPlaces": [
+        "Pan de Azúcar",
+        "Praia Vermelha",
+        "Urca",
+        "Copacabana"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Bondinho Pão de Açúcar Praça General Tibúrcio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Bondinho%20P%C3%A3o%20de%20A%C3%A7%C3%BAcar%20Pra%C3%A7a%20General%20Tib%C3%BArcio"
+        }
+      ]
     },
     {
       "n": 9,
       "date": "2027-08-29",
       "title": "Museo del Mañana y centro cultural",
       "base": "Río de Janeiro",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar Museo del Mañana al abrir, con unas 2–3 horas para exposiciones y Praça Mauá.",
+      "pm": "Recorrer Boulevard Olímpico; si el tiempo y la energía lo permiten, Escadaria Selarón durante el día. Evitar calles vacías del centro dominical.",
+      "night": "Regresar a Copacabana antes de anochecer; cena cercana.",
       "spend": null,
       "places": [],
-      "hotel": "rio-ibis"
+      "hotel": "rio-ibis",
+      "mobility": "• *Centro:* Metro y VLT hasta Praça Mauá, o aplicación. Para Selarón y regreso, preferir traslado directo si el entorno está poco concurrido.",
+      "note": "• *Domingo:* Real Gabinete no se programa por cierre habitual de fin de semana. Confirmar horarios del museo en 2027.",
+      "headerPlaces": [
+        "Museu do Amanhã",
+        "Praça Mauá",
+        "Boulevard Olímpico",
+        "Escadaria Selarón"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Praça Mauá Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Mau%C3%A1%20Rio"
+        },
+        {
+          "label": "Estação VLT Parada dos Museus Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20VLT%20Parada%20dos%20Museus%20Rio"
+        }
+      ]
     },
     {
       "n": 10,
       "date": "2027-08-30",
       "title": "Jardín Botánico y costa · jornada flexible",
       "base": "Río de Janeiro",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar Jardín Botánico al abrir; recorrer avenida de palmeras y sectores habilitados durante 2–3 horas.",
+      "pm": "Almorzar y caminar por Ipanema y Arpoador; contemplar el litoral sin necesidad de entrar al mar. Si Corcovado se aplazó, priorizarlo sobre el paseo.",
+      "night": "Regresar al hotel y preparar equipaje para Foz.",
       "spend": null,
       "places": [],
-      "hotel": "rio-ibis"
+      "hotel": "rio-ibis",
+      "mobility": "• *Circuito:* Aplicación al Jardín Botánico; metro o aplicación hacia Ipanema y vuelta a Copacabana.",
+      "note": "• *Flexibilidad:* Si se intercambia con Corcovado, trasladar Jardín Botánico al viernes y ajustar Parque Lage; no intentar hacer todos los lugares en una tarde.",
+      "headerPlaces": [
+        "Jardim Botânico",
+        "Ipanema",
+        "Arpoador"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Jardim Botânico Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Jardim%20Bot%C3%A2nico%20Rio"
+        },
+        {
+          "label": "Estação General Osório Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20General%20Os%C3%B3rio%20Rio"
+        }
+      ]
     },
     {
       "n": 11,
       "date": "2027-08-31",
       "title": "Río → Foz do Iguaçu · Itaipú opcional según llegada",
       "base": "Foz do Iguaçu",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Traslado temprano a GIG y vuelo a Foz, preferentemente directo; ajustar a horario real.",
+      "pm": "Registro en hotel. Itaipú Especial solo si el vuelo, la recepción y el último turno permiten realizar el recorrido interior con margen; de otro modo descansar y pasear por el centro.",
+      "night": "Cena en Foz; probar pirá de Foz (pescado de agua dulce con salsa y jengibre) si está disponible.",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -242,46 +450,122 @@
         "flight-gig-igu",
         "foz-airport"
       ],
-      "hotel": "foz-aguas"
+      "hotel": "foz-aguas",
+      "mobility": "• *Aeropuerto:* Taxi autorizado o aplicación a GIG; desde IGU, línea 120 o aplicación al hotel.\n• *Itaipú:* Traslado autorizado de ida y vuelta únicamente si se confirma el turno.",
+      "note": "• *Prioridad:* No reservar Itaipú antes del vuelo ni trasladarla a costa de las cataratas.",
+      "headerPlaces": [
+        "Aeropuerto Galeão",
+        "Aeropuerto Foz do Iguaçu",
+        "Itaipú"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "label": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        },
+        {
+          "label": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        }
+      ]
     },
     {
       "n": 12,
       "date": "2027-09-01",
       "title": "Cataratas brasileñas y Parque das Aves",
       "base": "Foz do Iguaçu",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Llegar al parque brasileño al abrir; tomar transporte interno y recorrer pasarelas y miradores habilitados durante unas 3–4 horas.",
+      "pm": "Almorzar y visitar Parque das Aves, situado junto al acceso; dedicar unas 2–3 horas y regresar con luz.",
+      "night": "Cena cerca del hotel; preparar pasaporte original y confirmar recogida para Argentina.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "foz-brazil-falls"
       ],
-      "hotel": "foz-aguas"
+      "hotel": "foz-aguas",
+      "mobility": "• *Ida:* Línea 120 desde TTU o aplicación al centro de visitantes. Transporte interno según entrada.\n• *Regreso:* Caminar al parque de aves desde la entrada y volver en línea 120 o aplicación.",
+      "note": "• *Equipamiento:* Impermeable ligero, calzado adherente y protección para el teléfono. Confirmar pasarelas abiertas y no alimentar fauna.",
+      "headerPlaces": [
+        "Cataratas do Iguaçu",
+        "Parque das Aves"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+          "url": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20do%20Igua%C3%A7u%20Brasil"
+        },
+        {
+          "label": "Parque das Aves Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20das%20Aves%20Foz%20do%20Igua%C3%A7u"
+        }
+      ]
     },
     {
       "n": 13,
       "date": "2027-09-02",
       "title": "Cataratas argentinas · excursión desde Foz",
       "base": "Foz do Iguaçu",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Salir temprano en traslado internacional autorizado; controles de ambos países. Recorrer Circuito Superior y, si está habilitada, Garganta del Diablo en tren ecológico.",
+      "pm": "Almorzar en el parque y recorrer Circuito Inferior según energía, estado de pasarelas y hora límite. Regresar a Foz antes de anochecer, dejando margen fronterizo.",
+      "night": "Cena y descanso en Foz; no programar actividades fijas al regreso.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "iguazu-border"
       ],
-      "hotel": "foz-aguas"
+      "hotel": "foz-aguas",
+      "mobility": "• *Frontera:* Traslado contratado de ida y vuelta; alternativa autobús internacional a Puerto Iguazú y Río Uruguay al parque, cuatro billetes en total.\n• *Regreso:* Confirmar espera del conductor, última salida y controles migratorios.",
+      "note": "• *Documentos:* Pasaporte mexicano original y requisitos de reingreso a Brasil; verificar estado de los circuitos. Garganta del Diablo actualmente cerrada, no garantizar reapertura.",
+      "headerPlaces": [
+        "Puente Tancredo Neves",
+        "Parque Nacional Iguazú",
+        "Circuito Superior",
+        "Circuito Inferior",
+        "Garganta del Diablo"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Puente Internacional Tancredo Neves",
+          "url": "https://www.google.com/maps/search/?api=1&query=Puente%20Internacional%20Tancredo%20Neves"
+        },
+        {
+          "label": "Terminal de Ómnibus Puerto Iguazú",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20%C3%93mnibus%20Puerto%20Iguaz%C3%BA"
+        },
+        {
+          "label": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+          "url": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20Iguaz%C3%BA%20Argentina"
+        }
+      ]
     },
     {
       "n": 14,
       "date": "2027-09-03",
       "title": "Foz → São Paulo · Paulista según llegada",
       "base": "São Paulo",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Salir hacia IGU y volar a Guarulhos; preferir llegada por la mañana o mediodía.",
+      "pm": "Traslado y registro en hotel de Paulista. Si hay tiempo, pasear por Avenida Paulista y visitar Japan House, sujeto a apertura y exposiciones.",
+      "night": "Cenar pizza paulistana (pizza de tradición italiana adaptada localmente).",
       "spend": null,
       "places": [],
       "transportRefs": [
@@ -289,33 +573,108 @@
         "flight-igu-gru",
         "sp-airport"
       ],
-      "hotel": "sp-ibis"
+      "hotel": "sp-ibis",
+      "mobility": "• *Aeropuerto:* Línea 120 o aplicación a IGU; en GRU, enlace a estación CPTM, Airport Express hasta Luz y metro al hotel; taxi autorizado como respaldo.",
+      "note": "• *Llegada:* No fijar entrada de horario rígido. Mirador SESC únicamente si ha reabierto y hay cupo.",
+      "headerPlaces": [
+        "Aeropuerto Foz do Iguaçu",
+        "Guarulhos",
+        "Avenida Paulista",
+        "Japan House"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Estação Aeroporto Guarulhos CPTM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "label": "Estação da Luz São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        }
+      ]
     },
     {
       "n": 15,
       "date": "2027-09-04",
       "title": "São Paulo · MASP e Ibirapuera",
       "base": "São Paulo",
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Visitar MASP al abrir, con unas 2–3 horas para colecciones y arquitectura; entrada anticipada tras confirmar fecha.",
+      "pm": "Almorzar y trasladarse a Ibirapuera; recorrer los edificios de Niemeyer y sectores del parque accesibles, con pausas. Si llueve, priorizar una exposición interior en Paulista.",
+      "night": "Cena cercana al hotel y preparar equipaje. Probar sanduíche de mortadela (pan relleno de abundante mortadela) si se encuentra una opción conveniente.",
       "spend": null,
       "places": [],
-      "hotel": "sp-ibis"
+      "hotel": "sp-ibis",
+      "mobility": "• *MASP:* Caminar por Paulista desde el hotel candidato.\n• *Ibirapuera:* Aplicación o combinación metro/autobús según acceso; regreso directo al hotel.",
+      "note": "• *Reserva:* MASP actualmente requiere agendamiento y no permite reprogramar; verificar calendario 2027. No añadir Mercado Municipal como desvío obligatorio.",
+      "headerPlaces": [
+        "MASP",
+        "Parque Ibirapuera"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "MASP São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=MASP%20S%C3%A3o%20Paulo"
+        },
+        {
+          "label": "Parque Ibirapuera São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Ibirapuera%20S%C3%A3o%20Paulo"
+        }
+      ]
     },
     {
       "n": 16,
       "date": "2027-09-05",
       "title": "São Paulo → CDMX",
       "base": null,
-      "am": null,
-      "pm": null,
-      "night": null,
+      "am": "Desayuno y salida del alojamiento según vuelo. Si sobra tiempo antes del traslado, paseo breve por Paulista; sin entradas ni excursiones.",
+      "pm": "Traslado a GRU con margen de tres horas antes del vuelo internacional; realizar check-in y controles de seguridad.",
+      "night": "Vuelo directo GRU–MEX y llegada prevista el mismo día, condicionada al itinerario comprado.",
       "spend": null,
       "places": [],
       "transportRefs": [
         "sp-airport",
         "flight-international"
+      ],
+      "mobility": "• *Aeropuerto:* Metro hacia Luz, Airport Express y enlace a terminal; alternativa taxi autorizado si el horario o servicio dominical lo exige.",
+      "note": "• *Regreso:* Confirmar aterrizaje el 5 de septiembre y terminal; no contar con un día completo de descanso antes de trabajar.",
+      "headerPlaces": [
+        "Avenida Paulista",
+        "Guarulhos",
+        "Aeropuerto Internacional Ciudad de México"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Estação Aeroporto Guarulhos CPTM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "label": "Estação da Luz São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        },
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        }
       ]
     }
   ],
