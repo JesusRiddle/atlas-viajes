@@ -299,7 +299,9 @@
       "pm": "Vuelo POA–GIG, preferentemente directo por la tarde; traslado al hotel de Copacabana según llegada.",
       "night": "Cena cerca del hotel; paseo por zona concurrida solo si se llega con tiempo y energía.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-copacabana"
+      ],
       "transportRefs": [
         "serra-airport",
         "flight-poa-gig",
@@ -379,7 +381,8 @@
       "night": "Cena en Copacabana; probar mate gelado (infusión fría de yerba mate).",
       "spend": null,
       "places": [
-        "brasil27-pao-vermelha"
+        "brasil27-pao-vermelha",
+        "brasil27-copacabana"
       ],
       "hotel": "rio-ibis",
       "mobility": "• *Ida y vuelta:* Aplicación o transporte público hasta Praça General Tibúrcio; regresar desde Urca por vía urbana concurrida.",
@@ -407,7 +410,8 @@
       "night": "Regresar a Copacabana antes de anochecer; cena cercana.",
       "spend": null,
       "places": [
-        "brasil27-selaron"
+        "brasil27-selaron",
+        "brasil27-amanha"
       ],
       "hotel": "rio-ibis",
       "mobility": "• *Centro:* Metro y VLT hasta Praça Mauá, o aplicación. Para Selarón y regreso, preferir traslado directo si el entorno está poco concurrido.",
@@ -438,7 +442,9 @@
       "pm": "Almorzar y caminar por Ipanema y Arpoador; contemplar el litoral sin necesidad de entrar al mar. Si Corcovado se aplazó, priorizarlo sobre el paseo.",
       "night": "Regresar al hotel y preparar equipaje para Foz.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-botanico"
+      ],
       "hotel": "rio-ibis",
       "mobility": "• *Circuito:* Aplicación al Jardín Botánico; metro o aplicación hacia Ipanema y vuelta a Copacabana.",
       "note": "• *Flexibilidad:* Si se intercambia con Corcovado, trasladar Jardín Botánico al viernes y ajustar Parque Lage; no intentar hacer todos los lugares en una tarde.",
@@ -467,7 +473,9 @@
       "pm": "Registro en hotel. Itaipú Especial solo si el vuelo, la recepción y el último turno permiten realizar el recorrido interior con margen; de otro modo descansar y pasear por el centro.",
       "night": "Cena en Foz; probar pirá de Foz (pescado de agua dulce con salsa y jengibre) si está disponible.",
       "spend": null,
-      "places": [],
+      "places": [
+        "brasil27-itaipu"
+      ],
       "transportRefs": [
         "rio-airport",
         "flight-gig-igu",
@@ -514,7 +522,8 @@
       "night": "Cena cerca del hotel; preparar pasaporte original y confirmar recogida para Argentina.",
       "spend": null,
       "places": [
-        "brasil27-iguazu-br"
+        "brasil27-iguazu-br",
+        "brasil27-aves"
       ],
       "transportRefs": [
         "foz-brazil-falls"
@@ -3196,7 +3205,12 @@
     "brasil27-ibirapuera": "Los lagos y árboles del parque ofrecen un contraste tranquilo con la densidad urbana de São Paulo y sus edificios contemporáneos.",
     "brasil27-caracol": "La cascada se precipita desde un paredón rocoso hacia un valle cubierto de bosque, uno de los paisajes emblemáticos de la Serra Gaúcha.",
     "brasil27-catedral": "La iglesia de piedra de estilo neogótico destaca por su torre puntiaguda, sus arcos ojivales y la plaza ajardinada del centro de Canela.",
-    "brasil27-selaron": "Los escalones decorados con mosaicos de colores transforman una calle entre Lapa y Santa Teresa en una obra de arte urbano."
+    "brasil27-selaron": "Los escalones decorados con mosaicos de colores transforman una calle entre Lapa y Santa Teresa en una obra de arte urbano.",
+    "brasil27-botanico": "Las altas palmeras imperiales del Jardín Botánico forman un dosel tropical que destaca por sus troncos esbeltos y sus coronas verdes.",
+    "brasil27-amanha": "La estructura blanca de Santiago Calatrava se proyecta hacia la bahía de Guanabara, transformando el paisaje del antiguo puerto de Río.",
+    "brasil27-aves": "El tucán de garganta blanca destaca por su enorme pico y sus vivos colores, ejemplo de la diversidad de aves del parque.",
+    "brasil27-itaipu": "La enorme presa sobre el río Paraná muestra la escala de la central hidroeléctrica binacional compartida por Brasil y Paraguay.",
+    "brasil27-copacabana": "La curva de la playa de Copacabana bordea la Avenida Atlântica, donde el litoral urbano se encuentra con el océano y las montañas."
   },
   "cover": "brasil27-cristo"
 }
