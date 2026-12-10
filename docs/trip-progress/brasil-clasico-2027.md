@@ -7,8 +7,8 @@ Copiar esta plantilla a `docs/trip-progress/brasil-clasico-2027.md` al comenzar 
 **Rama / PR:** feat/brasil-clasico-2027  
 **Modalidad:** [x] Planeación general  [ ] Itinerario detallado  
 **Última actualización:** 2026-12-09  
-**Etapa actual:** Auditoría B · pendiente de certificación técnica  
-**Siguiente acción autónoma:** Revisar CI de alojamientos y cerrar auditoría B antes de desarrollar 09.  
+**Etapa actual:** 10 · Panorama  
+**Siguiente acción autónoma:** Redactar Panorama, indicadores prácticos y clima/luz, verificar documentación de México para Brasil y Argentina.  
 **Decisión que sí requiere al usuario (si existe):** Ninguna por ahora.
 
 ## Checklist numerado de ejecución · orden de dependencias
@@ -24,7 +24,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 - [x] **06 · Reservaciones importantes (sección visible 5).** Priorizar experiencias que requieren fecha/cupo, entradas, operadores oficiales, criterios de cancelación y alternativas; anotar dependencias con actividades. Si una disponibilidad vuelve inviable la ruta, volver a 03 antes de seguir.
 - [x] **07 · Movilidad y conexiones (sección visible 6).** Modelar vuelos, trenes, autobuses, aeropuertos y trasbordos; opciones reales y respaldos, ida y vuelta, condiciones, equipaje y tarifas históricas/propuestas/cotizadas claramente distinguidas. No inventar servicio futuro; vincular `transportRefs`.
 - [x] **08 · Dónde dormirás (sección visible 7).** Proponer alojamiento por zona y fecha, validar check-in/out, `travelerCount`, noches, Maps y URLs oficiales; costos de habitación/grupo, no multiplicar. **Auditoría B: mapa, experiencias, reservas, transportes y alojamientos contra la ruta.**
-- [ ] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
+- [x] **09 · Día por día (sección visible 8).** Completar mañana/tarde/noche, traslados puerta a puerta, tips, gastos por asignar, pausas, márgenes, opciones por clima y correspondencia de alojamientos y entradas. Verificar que el calendario operativo sostenga las experiencias.
 - [ ] **10 · Panorama (sección visible 1).** Redactar `intro`, `introShort`, `introHighlights`, `practicalIndicators`, `climate`, perfil y documentación **a partir del recorrido ya consolidado**; preparar narrativa de portada. La tarjeta de presupuesto del Panorama se **reconcilia obligatoriamente** en 11, no se rellena con costos inventados.
 - [ ] **11 · Presupuesto (sección visible 9).** **Después de vuelos, movilidad, entradas, comidas, hoteles y días**: llenar `expenses`, escenarios, categoría, estado, `exchangeRates` con fecha y `days[].spend` cuando aplique; evitar sumas duplicadas y mostrar equivalentes por persona solo con `travelerCount`. Actualizar el presupuesto del Panorama e Inicio. **Auditoría C: 09–11, costos, fechas y portadas reconciliados.**
 - [ ] **12 · Fotografías y portada.** Vincular URLs externas en `data/places.json` sin descargarlas, revisar correspondencia por lugar y opcionales, imagen de portada, `introShort`, tarjetas del Inicio y carga de imágenes cuando exista acceso; **no exigir fotos en días solo de vuelo**.
@@ -47,7 +47,7 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 | Control | Tras etapas | Evidencia imprescindible | Resultado |
 | --- | --- | --- | --- |
 | A · Clima y arquitectura del viaje | 01–03 | Destinos, 12 temporadas, fechas, noches, excursiones y trayectos viables | Verificada para planeación general; CI del cambio de auditoría pendiente |
-| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Pendiente |
+| B · Servicios y recorrido | 04–08 | Mapa, experiencias, reservas, movilidad y hoteles compatibles | Aprobada para planeación general; CI 48485985706 |
 | C · Itinerario y dinero | 09–11 | Jornada por jornada, narrativa, vuelos, entradas, comidas, hoteles, transportes y rango coherentes | Pendiente |
 | D · Visual y regresiones | 12–13 | Nueve secciones en orden visual, fotos, Inicio, sumas, links y CI Desktop/Mobile | Pendiente |
 
@@ -74,9 +74,11 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 
 **Etapa 07 · Evidencias:** se ejecutó el código real de AtlasTransportModel.validateTrip sobre el JSON actualizado: cero errores; AtlasMajorTransport.render(trip) devolvió 45,437 caracteres de HTML, mostró tarifa pendiente y escala en GRU, sin undefined, NaN ni Invalid Date. No equivale a revisión DOM en Chromium; CI de movilidad aprobado: https://github.com/JesusRiddle/atlas-viajes/actions/runs/48472196663 . 11 fichas, 15 opciones, todas las tarifas y horas desconocidas en null; cuatro vuelos nacionales (GRU–POA incluido en multidestino internacional), ida y regreso de autobús Citral y cruce argentino, referencias a jornadas. Fuentes consultadas 9 diciembre 2026: enlaces en cada ficha; rutas comerciales existentes, no disponibilidad confirmada para 2027. Confirmar conexión protegida, vuelos de mañana/tarde y aterrizaje MEX el 5; definir alojamiento y puntos exactos de embarque, operador autorizado para cruce y tarifas de traslado. Los traslados por aplicación/taxi son alternativas descritas, no productos cotizados ni tipos nuevos del modelo. Presupuesto se reconciliará en 11; no duplicar tramo GRU–POA ni entradas incluidas.
 
-**Etapa 08:** 12 candidatos, tres por ciudad; fechas y referencias de 14 noches verificadas, enlaces a sitios de operadores y búsquedas Maps con dirección. Provisión de planeación, no cotización: Gramado 5,000; Río 7,500; Foz 2,700; São Paulo 2,600 MXN; total 17,800 MXN, sin sumar alternativas. Una persona. Selección provisional de hotel principal para cada jornada; ninguna reserva. Consultados sitios de operadores y direcciones el 10 diciembre 2026; verificar tarifa efectiva, impuestos, cancelación, baño privado, ruido, recepción y custodia. Auditoría B parcial: 8 controles de consistencia aprobados; CI final y revisión de visualización de alojamientos pendientes. Commit 7deb227.
+**Etapa 08:** 12 candidatos, tres por ciudad; fechas y referencias de 14 noches verificadas, enlaces a sitios de operadores y búsquedas Maps con dirección. Provisión de planeación, no cotización: Gramado 5,000; Río 7,500; Foz 2,700; São Paulo 2,600 MXN; total 17,800 MXN, sin sumar alternativas. Una persona. Selección provisional de hotel principal para cada jornada; ninguna reserva. Consultados sitios de operadores y direcciones el 10 diciembre 2026; verificar tarifa efectiva, impuestos, cancelación, baño privado, ruido, recepción y custodia. Auditoría B parcial: 8 controles de consistencia aprobados; CI de alojamientos aprobado: https://github.com/JesusRiddle/atlas-viajes/actions/runs/48485985706 . Commit 7deb227.
 
-**Próxima ejecución autónoma:** verificar CI de alojamientos, cerrar auditoría B y desarrollar 09.
+**Etapa 09:** 16 jornadas con mañana, tarde y noche; movilidad y tips en formato editorial, referencias de hoteles y transporte validadas con modelo real, enlaces Maps para paradas. Sin horarios ni precios ficticios; spend pendiente para etapa 11 y places/fotografías para 12. Se conserva flexibilidad meteorológica y se protege cada día de cataratas. Fuentes adicionales: https://iguazuargentina.com/planifica-tu-visita/horarios-y-consejos/ ; https://iguazuargentina.com/area-cataratas/circuito-garganta/ ; https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos ; https://tremdocorcovado.rio/en/contato ; https://visite.museus.gov.br/instituicoes/museu-do-amanha/ ; https://www.sescsp.org.br/editorial/mirante-fechado-temporariamente-para-reformas-a-partir-de-maio/ . Consulta 10 diciembre 2026. Real Gabinete no se programa en domingo; horarios futuros deben reconfirmarse. Commit 22970db. CI de jornada detallada pendiente; no se ha realizado inspección visual manual.
+
+**Próxima ejecución autónoma:** 10 · Panorama.
 
 ## Contrato de trabajo con el usuario
 
