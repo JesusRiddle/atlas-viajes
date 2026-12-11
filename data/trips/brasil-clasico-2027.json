@@ -1,0 +1,3221 @@
+{
+  "id": "brasil-clasico-2027",
+  "name": "Brasil clásico",
+  "flag": "🇧🇷",
+  "travelerCount": 1,
+  "start": "2027-08-21",
+  "end": "2027-09-05",
+  "work": 10,
+  "tag": "Entre montañas, cataratas y sierras",
+  "routeCities": [
+    "Gramado",
+    "Canela",
+    "Río de Janeiro",
+    "Foz do Iguaçu",
+    "Puerto Iguazú",
+    "São Paulo"
+  ],
+  "bases": [
+    [
+      "Gramado",
+      4
+    ],
+    [
+      "Río de Janeiro",
+      5
+    ],
+    [
+      "Foz do Iguaçu",
+      3
+    ],
+    [
+      "São Paulo",
+      2
+    ]
+  ],
+  "intro": "En la Serra Gaúcha, Gramado reúne arquitectura de inspiración europea, chocolaterías y el Lago Negro, mientras Canela ofrece la Cascata do Caracol, teleféricos y miradores sobre valles boscosos. Río de Janeiro combina la silueta del Cristo Redentor y el Pan de Azúcar con los jardines tropicales del Parque Lage y el diseño contemporáneo del Museo del Mañana. En Foz do Iguaçu, las pasarelas brasileñas y los circuitos del Parque Nacional Iguazú argentino permiten contemplar las cataratas desde perspectivas diferentes, junto a la fauna del Parque das Aves. São Paulo cierra el recorrido con la arquitectura del MASP, la Avenida Paulista y el Parque Ibirapuera.",
+  "introShort": "Descubre la arquitectura serrana de Gramado y Canela, los miradores de Río de Janeiro y las cataratas de Iguazú desde Brasil y Argentina. Completa el recorrido entre arte y arquitectura contemporánea en São Paulo.",
+  "budgetPreliminary": {
+    "model": "integrated",
+    "marginMXN": 6500,
+    "useBudgetRange": true,
+    "referenceFlightMXN": 17500,
+    "notes": "Estimación integral para una persona, no cotización. Entradas con referencias publicadas 2026; vuelos, hoteles y movilidad son provisiones sin disponibilidad confirmada. Excluye Itaipú opcional, consulta/vacuna si indicada y compras personales; añadir si proceden. Margen solo en extremo alto, no gasto duplicado. Central $65,393 MXN; rango $59,000–$72,000 MXN. Extremo bajo supone ahorro conjunto de vuelos y hotel; alto contempla variaciones y contingencia."
+  },
+  "seasonality": {
+    "summary": "Climate-Data.org, series climatológicas 1991–2021 de Gramado (referencia también para Canela), Río de Janeiro, Foz do Iguaçu (referencia regional para la excursión argentina) y São Paulo. Máximas y mínimas medias diarias ponderadas por 4, 5, 3 y 2 noches respectivamente, redondeadas por separado; no representan extremos ni pronóstico. La sierra puede ser mucho más fría que Río. Precipitación mensual en mm, sin ponderar por noches: las diferencias regionales se detallan en cada mes. Consulta: 9 diciembre 2026. Se conserva 21 agosto–5 septiembre de 2027; tarifas y disponibilidad aún no verificadas. Fuentes: https://en.climate-data.org/south-america/brazil/rio-grande-do-sul/gramado-43839/ ; https://en.climate-data.org/south-america/brazil/rio-de-janeiro/rio-de-janeiro-853/ ; https://en.climate-data.org/south-america/brazil/parana/foz-do-iguacu-879808/ ; https://en.climate-data.org/amerika-selatan/brasil/sao-paulo/sao-paulo-655/ . Auditoría del 9 diciembre 2026: se cotejaron las 48 filas mensuales de temperatura y precipitación. La valoración es editorial para turismo al aire libre, no una predicción del caudal de las cataratas ni de la visibilidad. Duración astronómica del día aproximada, calculada por latitud y declinación solar a mitad de mes: entre 10 y 11 horas en junio y entre 13 y 14 horas en diciembre; en las fechas del viaje, aproximadamente 11 a 12 horas. No confundir duración del día con horas de sol efectivo.",
+    "months": {
+      "10": {
+        "status": "conditional",
+        "description": "26 °C / 17 °C. Primavera, más lluvia en Gramado e Iguazú; Natal Luz puede elevar la demanda desde finales de mes. Lluvia media: Gramado 226 mm, Río 98 mm, Foz 207 mm, São Paulo 117 mm."
+      },
+      "11": {
+        "status": "conditional",
+        "description": "27 °C / 18 °C. Más calor y lluvia en Río y São Paulo; ambiente navideño en Gramado, con demanda adicional. Lluvia media: Gramado 167 mm, Río 143 mm, Foz 164 mm, São Paulo 152 mm."
+      },
+      "12": {
+        "status": "avoid",
+        "description": "28 °C / 20 °C. Verano, calor y lluvias, vacaciones y Natal Luz; mayor presión turística. Lluvia media: Gramado 190 mm, Río 156 mm, Foz 185 mm, São Paulo 175 mm."
+      },
+      "01": {
+        "status": "avoid",
+        "description": "29 °C / 21 °C. Calor en Río e Iguazú; lluvias de verano y demanda vacacional. Natal Luz puede extenderse a enero. Lluvia media: Gramado 222 mm, Río 172 mm, Foz 166 mm, São Paulo 228 mm."
+      },
+      "02": {
+        "status": "conditional",
+        "description": "29 °C / 21 °C. Calor y humedad, con posibles perturbaciones de Carnaval y mayor demanda. Lluvia media: Gramado 193 mm, Río 117 mm, Foz 158 mm, São Paulo 167 mm."
+      },
+      "03": {
+        "status": "conditional",
+        "description": "28 °C / 20 °C. Transición al otoño; persiste el calor en Río e Iguazú y la lluvia en São Paulo. Lluvia media: Gramado 174 mm, Río 153 mm, Foz 149 mm, São Paulo 150 mm."
+      },
+      "04": {
+        "status": "recommended",
+        "description": "26 °C / 18 °C. Otoño templado; buena alternativa climática fuera de Semana Santa, con lluvias posibles en la sierra. Lluvia media: Gramado 141 mm, Río 99 mm, Foz 145 mm, São Paulo 69 mm."
+      },
+      "05": {
+        "status": "recommended",
+        "description": "23 °C / 15 °C. Menos calor en Río y São Paulo; noches frescas en Gramado y lluvia en Iguazú. Lluvia media: Gramado 145 mm, Río 81 mm, Foz 169 mm, São Paulo 64 mm."
+      },
+      "06": {
+        "status": "conditional",
+        "description": "22 °C / 14 °C. Invierno próximo; días cortos, frío serrano y menor lluvia en Río y São Paulo. Lluvia media: Gramado 138 mm, Río 52 mm, Foz 140 mm, São Paulo 46 mm."
+      },
+      "07": {
+        "status": "conditional",
+        "description": "22 °C / 13 °C. Invierno austral, noches frías en Gramado; vacaciones escolares y posible demanda elevada. Lluvia media: Gramado 166 mm, Río 55 mm, Foz 122 mm, São Paulo 56 mm."
+      },
+      "08": {
+        "status": "recommended",
+        "description": "23 °C / 14 °C. Ventana elegida: temperaturas moderadas, menor precipitación relativa en Río, Foz y São Paulo; Gramado sigue húmedo y fresco. Llegada después del festival de cine, sin garantía de tarifas bajas. Lluvia media: Gramado 143 mm, Río 45 mm, Foz 97 mm, São Paulo 40 mm. El festival de cine termina el 21 de agosto; la llegada del 22 evita sus funciones, pero puede coincidir con salidas de asistentes."
+      },
+      "09": {
+        "status": "recommended",
+        "description": "25 °C / 15 °C. Transición primaveral; más lluvia en la sierra e Iguazú. Evitar el festivo nacional del 7 si es posible. Lluvia media: Gramado 182 mm, Río 81 mm, Foz 165 mm, São Paulo 92 mm. En 2027, el fin de semana anterior al martes 7 puede tener demanda anticipada; el viaje termina el domingo 5."
+      }
+    }
+  },
+  "days": [
+    {
+      "n": 1,
+      "date": "2027-08-21",
+      "title": "CDMX → Brasil",
+      "base": null,
+      "am": "Preparar pasaporte, documentación de entrada, equipaje de mano y confirmación de la conexión protegida.",
+      "pm": "Llegar al AICM unas tres horas antes de la salida internacional, según horario finalmente adquirido. Facturación y seguridad.",
+      "night": "Vuelo MEX–GRU previsto nocturno; descansar a bordo.",
+      "spend": null,
+      "places": [],
+      "transportRefs": [
+        "flight-international"
+      ],
+      "mobility": "• *Aeropuerto:* Traslado al AICM según terminal y tráfico.",
+      "note": "• *Vuelo:* No hay horario confirmado; adaptar los bloques al billete real.",
+      "headerPlaces": [
+        "Aeropuerto Internacional Ciudad de México"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "date": "2027-08-22",
+      "title": "Llegada a Gramado · paseo céntrico si hay tiempo",
+      "base": "Gramado",
+      "am": "Llegada a GRU, migración, aduana y conexión doméstica a POA; no programar visitas antes de aterrizar.",
+      "pm": "Autobús Citral a Gramado y registro en el hotel candidato. Si queda luz, caminar por Rua Coberta y Praça Major Nicoletti.",
+      "night": "Cena cercana y descanso; chocolate artesanal si apetece.",
+      "spend": null,
+      "places": [
+        "brasil27-rua-coberta"
+      ],
+      "transportRefs": [
+        "flight-international",
+        "serra-airport"
+      ],
+      "hotel": "gramado-vovo",
+      "mobility": "• *Conexión:* Seguir instrucciones de equipaje y terminal en GRU; en POA tomar Citral tras recuperar equipaje si corresponde.\n• *Gramado:* Desde la rodoviária, taxi o caminata según equipaje y clima.",
+      "note": "• *Llegada:* No comprar entradas con horario fijo; si hay demora, omitir el paseo.",
+      "headerPlaces": [
+        "Guarulhos",
+        "Porto Alegre",
+        "Rua Coberta",
+        "Praça Major Nicoletti"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "date": "2027-08-23",
+      "title": "Canela · Parque del Caracol y Bondinhos Aéreos",
+      "base": "Gramado",
+      "am": "Salir temprano hacia Parque do Caracol; dedicar unas 2–3 horas a miradores y senderos habilitados.",
+      "pm": "Almorzar y visitar Bondinhos Aéreos, con unas 1–2 horas para estaciones y vistas. Regresar antes de anochecer.",
+      "night": "Cena en Gramado; probar galeto com polenta (pollo joven asado con harina de maíz cocida).",
+      "spend": null,
+      "places": [
+        "brasil27-caracol",
+        "brasil27-bondinhos"
+      ],
+      "transportRefs": [
+        "serra-excursions"
+      ],
+      "hotel": "gramado-vovo",
+      "mobility": "• *Ida:* Traslado autorizado o aplicación desde Gramado al parque; alternativa Citral a Canela más transporte local.\n• *Regreso:* Acordar recogida desde Bondinhos antes de salir.",
+      "note": "• *Clima:* Si hay niebla o lluvia fuerte, intercambiar con el martes 24 únicamente si los parques abren en las nuevas fechas y las entradas permiten cambios. Comprar por separado Caracol y Bondinhos.",
+      "headerPlaces": [
+        "Parque do Caracol",
+        "Bondinhos Aéreos"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Rodoviária de Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "label": "Parque do Caracol Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20do%20Caracol%20Canela"
+        },
+        {
+          "label": "Bondinhos Aéreos Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Bondinhos+A%C3%A9reos+Canela"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "date": "2027-08-24",
+      "title": "Gramado · Lago Negro y Mini Mundo",
+      "base": "Gramado",
+      "am": "Visitar Mini Mundo al abrir y caminar por Lago Negro; reservar unas 3 horas entre ambos.",
+      "pm": "Recorrer centro, Igreja São Pedro y Rua Coberta; café colonial (mesa de panes, pasteles, embutidos y conservas) como comida abundante opcional.",
+      "night": "Cena ligera o fondue (queso fundido, carnes o chocolate) según apetito.",
+      "spend": null,
+      "places": [
+        "brasil27-lago-negro",
+        "brasil27-rua-coberta",
+        "brasil27-mini-mundo"
+      ],
+      "hotel": "gramado-vovo",
+      "mobility": "• *Circuito:* Caminar por el centro; usar aplicación para Lago Negro si conviene evitar pendientes.",
+      "note": "• *Ritmo:* No sumar café colonial y fondue completos si no hay apetito. Día intercambiable con Canela por clima.",
+      "headerPlaces": [
+        "Mini Mundo",
+        "Lago Negro",
+        "Igreja São Pedro",
+        "Rua Coberta"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Mini Mundo Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mini%20Mundo%20Gramado"
+        },
+        {
+          "label": "Lago Negro Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Lago%20Negro%20Gramado"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "date": "2027-08-25",
+      "title": "Skyglass Canela y Catedral de Pedra · según visibilidad",
+      "base": "Gramado",
+      "am": "Visitar Skyglass Canela si hay buena visibilidad; reservar unas 2 horas, más traslado.",
+      "pm": "Regresar al centro de Canela para Catedral de Pedra y almuerzo; paseo por Praça João Corrêa. Volver a Gramado con margen.",
+      "night": "Preparar equipaje para el traslado del jueves y cenar cerca del hotel.",
+      "spend": null,
+      "places": [
+        "brasil27-catedral"
+      ],
+      "transportRefs": [
+        "serra-excursions"
+      ],
+      "hotel": "gramado-vovo",
+      "mobility": "• *Parques:* Traslado autorizado puerta a puerta a Skyglass; acordar retorno al centro de Canela.\n• *Regreso:* Citral o aplicación hacia Gramado.",
+      "note": "• *Plan B:* Si Skyglass no opera, dedicar la jornada al centro de Canela y chocolaterías; no contratar la plataforma con meteorología adversa.\n• *Traslados:* Si se intercambia esta visita con el 23, reprogramar también el transporte y las entradas.",
+      "headerPlaces": [
+        "Skyglass Canela",
+        "Catedral de Pedra",
+        "Praça João Corrêa"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Rodoviária de Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "label": "Skyglass Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Skyglass%20Canela"
+        },
+        {
+          "label": "Catedral de Pedra Canela",
+          "url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Pedra+Canela"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "date": "2027-08-26",
+      "title": "Gramado → Río de Janeiro",
+      "base": "Río de Janeiro",
+      "am": "Desayunar, salir del hotel y tomar Citral hacia POA con margen de cinco horas antes del vuelo.",
+      "pm": "Vuelo POA–GIG, preferentemente directo por la tarde; traslado al hotel de Copacabana según llegada.",
+      "night": "Cena cerca del hotel; paseo por zona concurrida solo si se llega con tiempo y energía.",
+      "spend": null,
+      "places": [
+        "brasil27-copacabana"
+      ],
+      "transportRefs": [
+        "serra-airport",
+        "flight-poa-gig",
+        "rio-airport"
+      ],
+      "hotel": "rio-ibis",
+      "mobility": "• *Aeropuerto:* Citral desde Gramado; confirmar punto de embarque y terminal. En GIG, taxi autorizado o aplicación; BRT y conexión urbana como respaldo.",
+      "note": "• *Horarios:* No hay vuelo adquirido; no fijar actividades de pago para este día.",
+      "headerPlaces": [
+        "Rodoviária de Gramado",
+        "Aeropuerto Salgado Filho",
+        "Aeropuerto Galeão",
+        "Copacabana"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "label": "Rodoviária de Gramado",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "label": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "date": "2027-08-27",
+      "title": "Cristo Redentor y Parque Lage",
+      "base": "Río de Janeiro",
+      "am": "Tomar el tren del Corcovado temprano si hay visibilidad; dedicar 2–3 horas a subida, monumento y regreso.",
+      "pm": "Almorzar y visitar Parque Lage, jardines y exterior del palacete según acceso vigente.",
+      "night": "Regresar a Copacabana; probar feijoada (guiso de frijoles negros con carne de cerdo) si se ofrece.",
+      "spend": null,
+      "places": [
+        "brasil27-cristo",
+        "brasil27-parque-lage"
+      ],
+      "hotel": "rio-ibis",
+      "mobility": "• *Corcovado:* Aplicación autorizada al acceso del tren en Cosme Velho. Después, traslado corto por carretera a Parque Lage; no utilizar la senda empinada al Corcovado.",
+      "note": "• *Plan B:* Intercambiar Corcovado con el día 10 antes de comprar billetes si hay nubes; verificar obras y acceso a Parque Lage.",
+      "headerPlaces": [
+        "Cristo Redentor",
+        "Trem do Corcovado",
+        "Parque Lage"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Trem do Corcovado Cosme Velho",
+          "url": "https://www.google.com/maps/search/?api=1&query=Trem%20do%20Corcovado%20Cosme%20Velho"
+        },
+        {
+          "label": "Parque Lage Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Lage%20Rio"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "date": "2027-08-28",
+      "title": "Pan de Azúcar y Urca",
+      "base": "Río de Janeiro",
+      "am": "Visitar Pan de Azúcar con buena visibilidad; recorrer las dos estaciones del teleférico.",
+      "pm": "Almorzar en Urca, pasear por Praia Vermelha y el entorno de la bahía; si queda tiempo, continuar a Copacabana.",
+      "night": "Cena en Copacabana; probar mate gelado (infusión fría de yerba mate).",
+      "spend": null,
+      "places": [
+        "brasil27-pao-vermelha",
+        "brasil27-copacabana"
+      ],
+      "hotel": "rio-ibis",
+      "mobility": "• *Ida y vuelta:* Aplicación o transporte público hasta Praça General Tibúrcio; regresar desde Urca por vía urbana concurrida.",
+      "note": "• *Reserva:* Consultar visibilidad y política de cambios antes de comprar. Si hay niebla, priorizar paseo de Urca o intercambiar con otra jornada.",
+      "headerPlaces": [
+        "Pan de Azúcar",
+        "Praia Vermelha",
+        "Urca",
+        "Copacabana"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Bondinho Pão de Açúcar Praça General Tibúrcio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Bondinho%20P%C3%A3o%20de%20A%C3%A7%C3%BAcar%20Pra%C3%A7a%20General%20Tib%C3%BArcio"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "date": "2027-08-29",
+      "title": "Museo del Mañana y centro cultural",
+      "base": "Río de Janeiro",
+      "am": "Visitar Museo del Mañana al abrir, con unas 2–3 horas para exposiciones y Praça Mauá.",
+      "pm": "Recorrer Boulevard Olímpico; si el tiempo y la energía lo permiten, Escadaria Selarón durante el día. Evitar calles vacías del centro dominical.",
+      "night": "Regresar a Copacabana antes de anochecer; cena cercana.",
+      "spend": null,
+      "places": [
+        "brasil27-selaron",
+        "brasil27-amanha"
+      ],
+      "hotel": "rio-ibis",
+      "mobility": "• *Centro:* Metro y VLT hasta Praça Mauá, o aplicación. Para Selarón y regreso, preferir traslado directo si el entorno está poco concurrido.",
+      "note": "• *Domingo:* Real Gabinete no se programa por cierre habitual de fin de semana. Confirmar horarios del museo en 2027.",
+      "headerPlaces": [
+        "Museu do Amanhã",
+        "Praça Mauá",
+        "Boulevard Olímpico",
+        "Escadaria Selarón"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Praça Mauá Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Mau%C3%A1%20Rio"
+        },
+        {
+          "label": "Estação VLT Parada dos Museus Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20VLT%20Parada%20dos%20Museus%20Rio"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "date": "2027-08-30",
+      "title": "Jardín Botánico y costa · jornada flexible",
+      "base": "Río de Janeiro",
+      "am": "Visitar Jardín Botánico al abrir; recorrer avenida de palmeras y sectores habilitados durante 2–3 horas.",
+      "pm": "Almorzar y caminar por Ipanema y Arpoador; contemplar el litoral sin necesidad de entrar al mar. Si Corcovado se aplazó, priorizarlo sobre el paseo.",
+      "night": "Regresar al hotel y preparar equipaje para Foz.",
+      "spend": null,
+      "places": [
+        "brasil27-botanico",
+        "brasil27-ipanema"
+      ],
+      "hotel": "rio-ibis",
+      "mobility": "• *Circuito:* Aplicación al Jardín Botánico; metro o aplicación hacia Ipanema y vuelta a Copacabana.",
+      "note": "• *Flexibilidad:* Si se intercambia con Corcovado, trasladar Jardín Botánico al viernes y ajustar Parque Lage; no intentar hacer todos los lugares en una tarde.",
+      "headerPlaces": [
+        "Jardim Botânico",
+        "Ipanema",
+        "Arpoador"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Jardim Botânico Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Jardim%20Bot%C3%A2nico%20Rio"
+        },
+        {
+          "label": "Estação General Osório Rio",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20General%20Os%C3%B3rio%20Rio"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "date": "2027-08-31",
+      "title": "Río → Foz do Iguaçu · Itaipú opcional según llegada",
+      "base": "Foz do Iguaçu",
+      "am": "Traslado temprano a GIG y vuelo a Foz, preferentemente directo; ajustar a horario real.",
+      "pm": "Registro en hotel. Itaipú Especial solo si el vuelo, la recepción y el último turno permiten realizar el recorrido interior con margen; de otro modo descansar y pasear por el centro.",
+      "night": "Cena en Foz; probar pirá de Foz (pescado de agua dulce con salsa y jengibre) si está disponible.",
+      "spend": null,
+      "places": [
+        "brasil27-itaipu"
+      ],
+      "transportRefs": [
+        "rio-airport",
+        "flight-gig-igu",
+        "foz-airport"
+      ],
+      "hotel": "foz-aguas",
+      "mobility": "• *Aeropuerto:* Taxi autorizado o aplicación a GIG; desde IGU, línea 120 o aplicación al hotel.\n• *Itaipú:* Traslado autorizado de ida y vuelta únicamente si se confirma el turno.",
+      "note": "• *Prioridad:* No reservar Itaipú antes del vuelo ni trasladarla a costa de las cataratas.",
+      "headerPlaces": [
+        "Aeropuerto Galeão",
+        "Aeropuerto Foz do Iguaçu",
+        "Itaipú"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "label": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        },
+        {
+          "label": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "date": "2027-09-01",
+      "title": "Cataratas brasileñas y Parque das Aves",
+      "base": "Foz do Iguaçu",
+      "am": "Llegar al parque brasileño al abrir; tomar transporte interno y recorrer pasarelas y miradores habilitados durante unas 3–4 horas.",
+      "pm": "Almorzar y visitar Parque das Aves, situado junto al acceso; dedicar unas 2–3 horas y regresar con luz.",
+      "night": "Cena cerca del hotel; preparar pasaporte original y confirmar recogida para Argentina.",
+      "spend": null,
+      "places": [
+        "brasil27-iguazu-br",
+        "brasil27-aves"
+      ],
+      "transportRefs": [
+        "foz-brazil-falls"
+      ],
+      "hotel": "foz-aguas",
+      "mobility": "• *Ida:* Línea 120 desde TTU o aplicación al centro de visitantes. Transporte interno según entrada.\n• *Regreso:* Caminar al parque de aves desde la entrada y volver en línea 120 o aplicación.",
+      "note": "• *Equipamiento:* Impermeable ligero, calzado adherente y protección para el teléfono. Confirmar pasarelas abiertas y no alimentar fauna.",
+      "headerPlaces": [
+        "Cataratas do Iguaçu",
+        "Parque das Aves"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+          "url": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20do%20Igua%C3%A7u%20Brasil"
+        },
+        {
+          "label": "Parque das Aves Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20das%20Aves%20Foz%20do%20Igua%C3%A7u"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "date": "2027-09-02",
+      "title": "Cataratas argentinas · excursión desde Foz",
+      "base": "Foz do Iguaçu",
+      "am": "Salir temprano en traslado internacional autorizado; controles de ambos países. Recorrer Circuito Superior y, si está habilitada, Garganta del Diablo en tren ecológico.",
+      "pm": "Almorzar en el parque y recorrer Circuito Inferior según energía, estado de pasarelas y hora límite. Regresar a Foz antes de anochecer, dejando margen fronterizo.",
+      "night": "Cena y descanso en Foz; no programar actividades fijas al regreso.",
+      "spend": null,
+      "places": [
+        "brasil27-iguazu-ar",
+        "brasil27-garganta"
+      ],
+      "transportRefs": [
+        "iguazu-border"
+      ],
+      "hotel": "foz-aguas",
+      "mobility": "• *Frontera:* Traslado contratado de ida y vuelta; alternativa autobús internacional a Puerto Iguazú y Río Uruguay al parque, cuatro billetes en total.\n• *Regreso:* Confirmar espera del conductor, última salida y controles migratorios.",
+      "note": "• *Documentos:* Pasaporte mexicano original y requisitos de reingreso a Brasil; verificar estado de los circuitos. Consultar el estado de Garganta del Diablo antes de viajar; no garantizar acceso a ninguna pasarela.\n• *Seguro:* Llevar comprobante de cobertura médica para Argentina y verificar declaración jurada y procedimiento fronterizo vigente.",
+      "headerPlaces": [
+        "Puente Tancredo Neves",
+        "Parque Nacional Iguazú",
+        "Circuito Superior",
+        "Circuito Inferior",
+        "Garganta del Diablo"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Puente Internacional Tancredo Neves",
+          "url": "https://www.google.com/maps/search/?api=1&query=Puente%20Internacional%20Tancredo%20Neves"
+        },
+        {
+          "label": "Terminal de Ómnibus Puerto Iguazú",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20%C3%93mnibus%20Puerto%20Iguaz%C3%BA"
+        },
+        {
+          "label": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+          "url": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20Iguaz%C3%BA%20Argentina"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "date": "2027-09-03",
+      "title": "Foz → São Paulo · Paulista según llegada",
+      "base": "São Paulo",
+      "am": "Salir hacia IGU y volar a Guarulhos; preferir llegada por la mañana o mediodía.",
+      "pm": "Traslado y registro en hotel de Paulista. Si hay tiempo, pasear por Avenida Paulista y visitar Japan House, sujeto a apertura y exposiciones.",
+      "night": "Cenar pizza paulistana (pizza de tradición italiana adaptada localmente).",
+      "spend": null,
+      "places": [
+        "brasil27-paulista"
+      ],
+      "transportRefs": [
+        "foz-airport",
+        "flight-igu-gru",
+        "sp-airport"
+      ],
+      "hotel": "sp-ibis",
+      "mobility": "• *Aeropuerto:* Línea 120 o aplicación a IGU; en GRU, enlace a estación CPTM, Airport Express hasta Luz y metro al hotel; taxi autorizado como respaldo.",
+      "note": "• *Llegada:* No fijar entrada de horario rígido. Mirador SESC únicamente si ha reabierto y hay cupo.",
+      "headerPlaces": [
+        "Aeropuerto Foz do Iguaçu",
+        "Guarulhos",
+        "Avenida Paulista",
+        "Japan House"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "label": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "url": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Estação Aeroporto Guarulhos CPTM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "label": "Estação da Luz São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "date": "2027-09-04",
+      "title": "São Paulo · MASP e Ibirapuera",
+      "base": "São Paulo",
+      "am": "Visitar MASP al abrir, con unas 2–3 horas para colecciones y arquitectura; entrada anticipada tras confirmar fecha.",
+      "pm": "Almorzar y trasladarse a Ibirapuera; recorrer los edificios de Niemeyer y sectores del parque accesibles, con pausas. Si llueve, priorizar una exposición interior en Paulista.",
+      "night": "Cena cercana al hotel y preparar equipaje. Probar sanduíche de mortadela (pan relleno de abundante mortadela) si se encuentra una opción conveniente.",
+      "spend": null,
+      "places": [
+        "brasil27-masp",
+        "brasil27-ibirapuera"
+      ],
+      "hotel": "sp-ibis",
+      "mobility": "• *MASP:* Caminar por Paulista desde el hotel candidato.\n• *Ibirapuera:* Aplicación o combinación metro/autobús según acceso; regreso directo al hotel.",
+      "note": "• *Reserva:* MASP actualmente requiere agendamiento y no permite reprogramar; verificar calendario 2027. No añadir Mercado Municipal como desvío obligatorio.",
+      "headerPlaces": [
+        "MASP",
+        "Parque Ibirapuera"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "MASP São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=MASP%20S%C3%A3o%20Paulo"
+        },
+        {
+          "label": "Parque Ibirapuera São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Ibirapuera%20S%C3%A3o%20Paulo"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "date": "2027-09-05",
+      "title": "São Paulo → CDMX",
+      "base": null,
+      "am": "Desayuno y salida del alojamiento según vuelo. Si sobra tiempo antes del traslado, paseo breve por Paulista; sin entradas ni excursiones.",
+      "pm": "Traslado a GRU con margen de tres horas antes del vuelo internacional; realizar check-in y controles de seguridad.",
+      "night": "Regreso GRU–MEX, preferentemente directo y con llegada a México el domingo 5; horario sujeto al boleto definitivo.",
+      "spend": null,
+      "places": [],
+      "transportRefs": [
+        "sp-airport",
+        "flight-international"
+      ],
+      "mobility": "• *Aeropuerto:* Metro hacia Luz, Airport Express y enlace a terminal; alternativa taxi autorizado si el horario o servicio dominical lo exige.",
+      "note": "• *Regreso:* Comprar únicamente un itinerario que aterrice el 5 de septiembre si se quieren mantener diez días laborales de vacaciones. Una llegada el lunes 6 puede exigir otro día de permiso. No contar con un día completo de descanso antes de trabajar.",
+      "headerPlaces": [
+        "Avenida Paulista",
+        "Guarulhos",
+        "Aeropuerto Internacional Ciudad de México"
+      ],
+      "mobilityLinks": [
+        {
+          "label": "Aeroporto Internacional Guarulhos GRU",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "label": "Estação Aeroporto Guarulhos CPTM",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "label": "Estação da Luz São Paulo",
+          "url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        },
+        {
+          "label": "Aeropuerto Internacional Ciudad de México MEX",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        }
+      ]
+    }
+  ],
+  "sourceNote": "Planeación general, sin vuelos, entradas ni hoteles comprados. Festival de Cine de Gramado: 7–21 agosto 2027 (organizador oficial); llegada el 22, posible demanda residual. Fechas acordadas: 21 agosto–5 septiembre; 10 días de lunes a viernes, regreso previsto el domingo sin día completo de descanso antes de trabajar; si el boleto llega el lunes 6, puede requerirse otro día laboral de permiso. Tramos directos existentes GRU–POA, POA–GIG, GIG–IGU, IGU–GRU y GRU–MEX; falta cotizar y confirmar operación para fechas exactas. Preferir conexión MEX–GRU–POA protegida en una reservación, sin cambio de aeropuerto; si no es posible, reconsiderar el margen de conexión antes de comprar. Citral recomienda iniciar traslado Gramado–POA al menos cinco horas antes del vuelo. Skyglass puede suspender actividades por meteorología; intercambiar días de Canela y Gramado según condiciones. Parque Lage: confirmar acceso al palacete; Garganta del Diablo: el concesionario indica cierre preventivo por caudal al 10 diciembre 2026, https://iguazuargentina.com/area-cataratas/circuito-garganta/; priorizar circuitos Superior e Inferior, reconfirmar antes de viajar. Itaipú solo si cabe después del vuelo sin reducir las dos jornadas de cataratas; alternativa omitirla. Puerto Iguazú representa la región de la excursión al parque argentino, no una estancia ni visita obligatoria al centro urbano. Confirmar documentación para reingreso a Brasil y cruce fronterizo. Horarios y fuentes revalidados el 9 diciembre 2026, no garantizados para 2027. Auditoría 10 diciembre 2026: seguro médico y declaración jurada para ingreso a Argentina conforme al art. 34 de Ley 25.871; reconfirmar aplicación en frontera. Festival confirmado por organizador. No garantizar pasarelas específicas de ninguno de los lados de cataratas; consultar concesionarios.",
+  "mapPoints": [
+    {
+      "name": "Gramado",
+      "coords": [
+        -29.37875,
+        -50.87249
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 1
+    },
+    {
+      "name": "Canela",
+      "coords": [
+        -29.35622,
+        -50.81357
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 2
+    },
+    {
+      "name": "Río de Janeiro",
+      "coords": [
+        -22.90642,
+        -43.18223
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 3
+    },
+    {
+      "name": "Foz do Iguaçu",
+      "coords": [
+        -25.54778,
+        -54.58806
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 4
+    },
+    {
+      "name": "Puerto Iguazú",
+      "coords": [
+        -25.59912,
+        -54.57355
+      ],
+      "kind": "Excursión / parada",
+      "base": false,
+      "order": 5
+    },
+    {
+      "name": "São Paulo",
+      "coords": [
+        -23.5475,
+        -46.63611
+      ],
+      "kind": "Alojamiento",
+      "base": true,
+      "order": 6
+    }
+  ],
+  "experiences": [
+    {
+      "city": "Gramado",
+      "description": "Recorrer Rua Coberta, contemplar las maquetas de Mini Mundo y pasear junto al Lago Negro. Probar café colonial (mesa abundante de panes, pasteles, embutidos y conservas), fondue (queso fundido, carnes o chocolate) y chocolate artesanal de la sierra."
+    },
+    {
+      "city": "Canela",
+      "description": "Contemplar la Cascata do Caracol desde los miradores y Bondinhos Aéreos; descubrir la Catedral de Pedra y cruzar la plataforma de cristal de Skyglass si el tiempo lo permite. Probar galeto com polenta (pollo joven asado acompañado de harina de maíz cocida), tradición regional."
+    },
+    {
+      "city": "Río de Janeiro · Montañas y bahía",
+      "description": "Subir en tren al Cristo Redentor, contemplar la bahía de Guanabara desde el Pan de Azúcar y descubrir los paisajes de Urca. Degustar feijoada (guiso de frijoles negros con carne de cerdo) y mate gelado (infusión fría de yerba mate)."
+    },
+    {
+      "city": "Río de Janeiro · Jardines y arquitectura",
+      "description": "Pasear entre las palmeras del Jardín Botánico, descubrir el entorno del Parque Lage y la arquitectura del Museo del Mañana. Recorrer Ipanema y Copacabana sin necesidad de dedicar tiempo a bañarse."
+    },
+    {
+      "city": "Foz do Iguaçu",
+      "description": "Contemplar las cataratas brasileñas desde sus pasarelas y observar tucanes y guacamayas en Parque das Aves. Visitar Itaipú si la llegada lo permite. Probar pirá de Foz (pescado de agua dulce preparado con salsa y jengibre)."
+    },
+    {
+      "city": "Puerto Iguazú",
+      "description": "Recorrer los circuitos Superior e Inferior del parque argentino, acercarse a la Garganta del Diablo si está habilitada y disfrutar las perspectivas de la selva. Probar bife de chorizo (corte de res a la parrilla) si hay tiempo."
+    },
+    {
+      "city": "São Paulo",
+      "description": "Descubrir la arquitectura del MASP, Avenida Paulista y el Parque Ibirapuera; contemplar la ciudad desde el SESC Paulista si ha reabierto y hay cupo. Probar pizza paulistana (pizza de tradición italiana adaptada localmente) y sanduíche de mortadela (pan relleno de abundante mortadela)."
+    }
+  ],
+  "planningDetails": {
+    "reservationTitle": "Reservaciones importantes",
+    "reservationNote": "Ninguna compra confirmada. Comparar primero vuelos y alojamiento de Gramado con cancelación flexible; asegurar después los cuatro alojamientos y conexiones. Comprar entradas de horario fijo solo con fechas aéreas consolidadas; conservar margen meteorológico. Ventanas orientativas, no cupos confirmados; precios, apertura de venta, identificación, idioma y condiciones de cambio se reconfirmarán para 2027."
+  },
+  "reservations": [
+    [
+      "Prioridad muy alta",
+      [
+        {
+          "title": "Vuelos internacionales y nacionales",
+          "description": "21–22 agosto: MEX–GRU–POA, preferentemente en una reservación protegida. 26 y 31 agosto y 3 septiembre: vuelos POA–GIG–IGU–GRU en tramos separados; 5 septiembre: GRU–MEX. Comparar equipaje de mano, horarios y condiciones antes de pagar; no depender de traslados entre aeropuertos. Sin comprar.",
+          "links": [
+            {
+              "label": "Aeroméxico",
+              "url": "https://www.aeromexico.com/"
+            },
+            {
+              "label": "LATAM",
+              "url": "https://www.latamairlines.com/"
+            },
+            {
+              "label": "GOL",
+              "url": "https://www.voegol.com.br/"
+            }
+          ]
+        },
+        {
+          "title": "Gramado y demás alojamientos",
+          "description": "22–26 agosto Gramado; 26–31 agosto Río; 31 agosto–3 septiembre Foz; 3–5 septiembre São Paulo. Priorizar habitación privada y cancelación flexible en Gramado por demanda residual del festival. Comparar impuestos y plazos de cancelación; hoteles concretos en etapa de alojamientos. Sin reservar.",
+          "links": [
+            {
+              "label": "Turismo de Gramado",
+              "url": "https://www.visitgramado.com.br/"
+            },
+            {
+              "label": "Festival de Cine",
+              "url": "https://www.festivaldecinemadegramado.com/"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Prioridad alta",
+      [
+        {
+          "title": "Cristo Redentor · tren del Corcovado",
+          "description": "Viernes 27 agosto, mañana; prever 2–3 horas. Billete con salida programada, subida y bajada y acceso al monumento. Confirmar identificación, antelación y política de cambios; si hay nubes, intercambiar con la jornada flexible del 30 antes de comprar. Alternativa: transporte autorizado de Paineiras. Sin comprar.",
+          "links": [
+            {
+              "label": "Tren oficial",
+              "url": "https://www.tremdocorcovado.rio/es"
+            },
+            {
+              "label": "Política de compra",
+              "url": "https://www.tremdocorcovado.rio/es/institucional/politica-de-compra"
+            }
+          ]
+        },
+        {
+          "title": "Pan de Azúcar",
+          "description": "Sábado 28 agosto, mañana o tarde según visibilidad; dedicar 2–3 horas. Comprar por horario tras consultar condiciones meteorológicas; el operador publica restricciones de cancelación y cambio. Alternativa: paseo por Urca si no hay visibilidad. Sin comprar.",
+          "links": [
+            {
+              "label": "Bondinho oficial",
+              "url": "https://www.bondinho.com.br/comprar-ingresso"
+            }
+          ]
+        },
+        {
+          "title": "Cataratas de Brasil y Parque das Aves",
+          "description": "Miércoles 1 septiembre: cataratas al abrir y parque de aves por la tarde; reservar accesos por separado y dejar margen para el autobús interno. Verificar circuitos abiertos, identificación y condiciones de compra. Sin comprar.",
+          "links": [
+            {
+              "label": "Cataratas oficiales",
+              "url": "https://cataratasdoiguacu.com.br/"
+            },
+            {
+              "label": "Parque das Aves",
+              "url": "https://www.parquedasaves.com.br/"
+            }
+          ]
+        },
+        {
+          "title": "Cataratas de Argentina",
+          "description": "Jueves 2 septiembre: jornada completa, salida temprana desde Foz con tiempo para controles fronterizos. Comprar entrada argentina independiente; confirmar pasaporte, seguro médico válido en Argentina, declaración jurada de ingreso, reingreso a Brasil y requisitos del traslado. Si Garganta del Diablo sigue cerrada, recorrer Superior e Inferior. Sin comprar.",
+          "links": [
+            {
+              "label": "Entradas oficiales",
+              "url": "https://iguazuargentina.com/planifica-tu-visita/compra-tus-entradas/"
+            },
+            {
+              "label": "Avisos de Parques Nacionales",
+              "url": "https://www.argentina.gob.ar/noticias/parque-nacional-iguazu-abierto-todo-el-ano"
+            }
+          ]
+        },
+        {
+          "title": "MASP",
+          "description": "Sábado 4 septiembre, mañana; reservar entrada en línea, actualmente obligatoria incluso en días gratuitos. Prever 2–3 horas, verificar exposiciones y condiciones de cancelación; el museo actualmente no permite reprogramar entradas. Alternativa: recorrido arquitectónico por Paulista e Ibirapuera. Sin comprar.",
+          "links": [
+            {
+              "label": "MASP · visita",
+              "url": "https://masp.com.br/pt-br/visite"
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      "Planificación flexible",
+      [
+        {
+          "title": "Caracol y Bondinhos Aéreos",
+          "description": "Lunes 23 agosto: combinar parques vecinos, con entradas independientes; prever la mayor parte del día. Confirmar apertura y política de cambios, intercambiar con 25 agosto si conviene por clima. Sin comprar.",
+          "links": [
+            {
+              "label": "Parque del Caracol",
+              "url": "https://www.parquecaracol.com.br/es"
+            },
+            {
+              "label": "Bondinhos · tienda oficial",
+              "url": "https://loja.parquesdaserra.com.br/duvida"
+            }
+          ]
+        },
+        {
+          "title": "Mini Mundo y Skyglass",
+          "description": "24 agosto Mini Mundo; 25 agosto Skyglass. Prever alrededor de 1–2 horas en cada uno, más traslados. Confirmar restricciones y funcionamiento de plataforma según clima; comprar cerca de la visita si la tarifa lo permite. Sin comprar.",
+          "links": [
+            {
+              "label": "Mini Mundo",
+              "url": "https://minimundo.com.br/"
+            },
+            {
+              "label": "Skyglass",
+              "url": "https://skyglasscanela.com.br/regulamento/"
+            }
+          ]
+        },
+        {
+          "title": "Museo del Mañana y Jardín Botánico",
+          "description": "29 agosto Museo del Mañana; 30 agosto Jardín Botánico, con posibilidad de intercambiar este último con Corcovado. Prever 2–3 horas por recinto; consultar apertura, entradas y condiciones. Sin comprar.",
+          "links": [
+            {
+              "label": "Museo del Mañana",
+              "url": "https://museudoamanha.org.br/visite/horarios-e-ingressos/"
+            },
+            {
+              "label": "Jardín Botánico",
+              "url": "https://www.gov.br/pt-br/servicos/visitar-o-jardim-botanico-do-rio-de-janeiro"
+            }
+          ]
+        },
+        {
+          "title": "Itaipú Especial · opcional",
+          "description": "31 agosto únicamente si la llegada aérea deja margen suficiente para traslado y registro. Confirmar edad, identificación, vestimenta, idioma, duración y cupo del recorrido interior. No sacrificar una jornada de cataratas; omitir si no cabe. Sin comprar.",
+          "links": [
+            {
+              "label": "Itaipú Turismo",
+              "url": "https://turismoitaipu.com.br/es/entradas-y-tours/itaip%C3%BA-especial/"
+            }
+          ]
+        },
+        {
+          "title": "Mirador SESC Paulista · opcional",
+          "description": "3 o 4 septiembre, solo si ha reabierto: el operador mantiene el mirador cerrado por obras y suspendido el agendamiento según aviso consultado el 9 diciembre 2026. Confirmar reapertura y método de acceso; alternativa Avenida Paulista y Parque Ibirapuera.",
+          "links": [
+            {
+              "label": "Aviso oficial SESC",
+              "url": "https://www.sescsp.org.br/editorial/mirante-fechado-temporariamente-para-reformas-a-partir-de-maio/"
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "majorTransport": [
+    {
+      "id": "flight-international",
+      "type": "flight",
+      "title": "Vuelos internacionales · México, São Paulo y Porto Alegre",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "LATAM · multidestino protegido",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "GRU",
+                  "operator": "LATAM",
+                  "service": "21–22 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "POA",
+                  "operator": "LATAM",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "GRU",
+                  "to": "MEX",
+                  "operator": "LATAM",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Buscar una reserva protegida y regreso directo; disponibilidad exacta pendiente."
+        },
+        {
+          "id": "B",
+          "provider": "Aeroméxico + conexión doméstica",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "MEX",
+                  "to": "GRU",
+                  "operator": "Aeroméxico",
+                  "service": "21–22 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "POA",
+                  "operator": "LATAM / GOL",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "GRU",
+                  "to": "MEX",
+                  "operator": "Aeroméxico",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Solo preferible si se cotiza protección en una misma reserva; si son billetes separados, prever margen amplio y posible noche de contingencia."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeropuerto Internacional Ciudad de México MEX",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeropuerto%20Internacional%20Ciudad%20de%20M%C3%A9xico%20MEX"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "Aeroméxico",
+          "url": "https://www.aeromexico.com/"
+        },
+        {
+          "label": "Ruta MEX–POA",
+          "url": "https://www.flightconnections.com/flights-from-mex-to-poa"
+        }
+      ],
+      "notes": "En GRU realizar migración, aduana y procedimientos de conexión doméstica; comprobar reentrega de equipaje si aplica. Evitar cambio a CGH. Elegir regreso que aterrice en México el 5. Incluye GRU–POA, no duplicar.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "budgetIncludedIn": "flight-international-estimate"
+    },
+    {
+      "id": "serra-airport",
+      "type": "bus",
+      "title": "Porto Alegre ↔ Gramado · aeropuerto",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Citral · autobús regular",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "22 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+                  "operator": "Citral",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Dos trayectos; margen orientativo de 2–3 horas por sentido, sujeto a carretera y paradas."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "name": "Rodoviária de Gramado",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        }
+      ],
+      "links": [
+        {
+          "label": "Citral · aeropuerto y condiciones",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=737073&SubsecaoID=0&TroncoID=638072"
+        },
+        {
+          "label": "Citral · horarios y compra",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=849473&TroncoID=638072"
+        }
+      ],
+      "notes": "Elegir salida posterior al aterrizaje. Citral recomienda salir de Gramado cinco horas antes del vuelo; preferir vuelo de tarde. Traslado autorizado privado como respaldo.",
+      "ticketGuide": "Comprar ambos sentidos, comprobar punto de embarque y canje del billete digital; presentar identificación.",
+      "budgetIncludedIn": "serra-airport-estimate"
+    },
+    {
+      "id": "serra-excursions",
+      "type": "bus",
+      "title": "Gramado ↔ Canela · dos excursiones",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Citral · conexiones intermunicipales",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Rodoviária de Canela",
+                  "operator": "Citral",
+                  "service": "23 agosto ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Canela",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "23 agosto regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Gramado",
+                  "to": "Rodoviária de Canela",
+                  "operator": "Citral",
+                  "service": "25 agosto ida",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Rodoviária de Canela",
+                  "to": "Rodoviária de Gramado",
+                  "operator": "Citral",
+                  "service": "25 agosto regreso",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Cuatro sencillos; comparar con aplicaciones puerta a puerta."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Rodoviária de Gramado",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Gramado"
+        },
+        {
+          "name": "Rodoviária de Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rodovi%C3%A1ria%20de%20Canela"
+        },
+        {
+          "name": "Parque do Caracol Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20do%20Caracol%20Canela"
+        },
+        {
+          "name": "Skyglass Canela",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Skyglass%20Canela"
+        }
+      ],
+      "links": [
+        {
+          "label": "Citral · aeropuerto y condiciones",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=737073&SubsecaoID=0&TroncoID=638072"
+        },
+        {
+          "label": "Citral · horarios y compra",
+          "url": "https://www.citral.tur.br/site/default.asp?SecaoID=849473&TroncoID=638072"
+        }
+      ],
+      "notes": "Para los parques alejados preferir traslado autorizado o aplicación con recogida de regreso acordada; no asumir disponibilidad en miradores. Sin coche de alquiler.",
+      "ticketGuide": "Verificar horarios y comprar billetes efectivamente utilizados.",
+      "budgetIncludedIn": "serra-excursions-estimate"
+    },
+    {
+      "id": "flight-poa-gig",
+      "type": "flight",
+      "title": "Porto Alegre → Río de Janeiro",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "GOL / LATAM / Azul · directo",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "POA",
+                  "to": "GIG",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir tarde para permitir autobús desde Gramado."
+        },
+        {
+          "id": "B",
+          "provider": "Conexión protegida vía Guarulhos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "POA",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "GIG",
+                  "operator": "Por seleccionar",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Solo si el directo no encaja, en una reserva sin cambiar aeropuerto."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Salgado Filho Porto Alegre POA",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Salgado%20Filho%20Porto%20Alegre%20POA"
+        },
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-poa-to-gig"
+        }
+      ],
+      "notes": "Confirmar llegada a Río el mismo día y salida de Gramado cinco horas antes del vuelo.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 6,
+      "budgetIncludedIn": "flight-poa-gig-estimate"
+    },
+    {
+      "id": "rio-airport",
+      "type": "bus",
+      "title": "Galeão ↔ Río · aeropuerto y alojamiento",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "BRT + conexión urbana",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+                  "to": "Terminal Gentileza",
+                  "operator": "BRT",
+                  "service": "26 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Terminal Gentileza",
+                  "to": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+                  "operator": "BRT",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Alternativa pública; completar hacia el alojamiento con conexión local según ubicación."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Terminal Intermodal Gentileza Rio de Janeiro",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20Intermodal%20Gentileza%20Rio%20de%20Janeiro"
+        }
+      ],
+      "links": [
+        {
+          "label": "Galeão · transporte",
+          "url": "https://www.riogaleao.com/passageiros/como-chegar-e-sair/metro/"
+        },
+        {
+          "label": "MetrôRio",
+          "url": "https://www.metrorio.com.br/"
+        }
+      ],
+      "notes": "Preferir taxi autorizado o aplicación puerta a puerta si llegada tardía o salida temprana; BRT como alternativa económica. Cotizar dos sentidos y sumar margen de aeropuerto.",
+      "ticketGuide": "Comprobar pago y transbordos; para taxi/app confirmar matrícula y punto de recogida.",
+      "budgetIncludedIn": "rio-airport-estimate"
+    },
+    {
+      "id": "flight-gig-igu",
+      "type": "flight",
+      "title": "Río de Janeiro → Foz do Iguaçu",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Vuelo directo · operador por seleccionar",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "GIG",
+                  "to": "IGU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir mañana; Itaipú solo si hay margen."
+        },
+        {
+          "id": "B",
+          "provider": "Conexión protegida vía GRU",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "GIG",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "GRU",
+                  "to": "IGU",
+                  "operator": "Por seleccionar",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Sacrificar Itaipú antes de alterar las dos jornadas de cataratas."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Galeão Rio de Janeiro GIG",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Gale%C3%A3o%20Rio%20de%20Janeiro%20GIG"
+        },
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-gig-to-igu"
+        }
+      ],
+      "notes": "No comprar Itaipú hasta confirmar llegada.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 11,
+      "budgetIncludedIn": "flight-gig-igu-estimate"
+    },
+    {
+      "id": "foz-airport",
+      "type": "bus",
+      "title": "Foz · aeropuerto ↔ centro",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano 120",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Aeroporto Internacional Foz do Iguaçu IGU",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Transporte urbano Foz",
+                  "service": "31 agosto",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Aeroporto Internacional Foz do Iguaçu IGU",
+                  "operator": "Transporte urbano Foz",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Ajustar al hotel y horario."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        }
+      ],
+      "links": [
+        {
+          "label": "Transporte público Foz",
+          "url": "https://www.destino.foz.br/gestao/ofertatur/transporte-publico.html"
+        },
+        {
+          "label": "Aeropuerto IGU",
+          "url": "https://aeroportos.motiva.com.br/foz-do-iguacu-pr/o-aeroporto/como-chegar-e-sair/"
+        }
+      ],
+      "notes": "Taxi autorizado o aplicación como respaldo si vuelo temprano o tardío.",
+      "ticketGuide": "Confirmar parada exacta, horario y medio de pago.",
+      "budgetIncludedIn": "foz-airport-estimate"
+    },
+    {
+      "id": "foz-brazil-falls",
+      "type": "bus",
+      "title": "Foz ↔ cataratas brasileñas y Parque das Aves",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Autobús urbano 120",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+                  "operator": "Transporte urbano Foz",
+                  "service": "1 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Transporte urbano Foz",
+                  "service": "1 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Parque das Aves junto al acceso; caminar según accesibilidad. Verificar transporte interno incluido con entrada."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "name": "Centro de Visitantes Parque Nacional do Iguaçu Brasil",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20do%20Igua%C3%A7u%20Brasil"
+        },
+        {
+          "name": "Parque das Aves Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20das%20Aves%20Foz%20do%20Igua%C3%A7u"
+        }
+      ],
+      "links": [
+        {
+          "label": "Transporte público Foz",
+          "url": "https://www.destino.foz.br/gestao/ofertatur/transporte-publico.html"
+        },
+        {
+          "label": "Aeropuerto IGU",
+          "url": "https://aeroportos.motiva.com.br/foz-do-iguacu-pr/o-aeroporto/como-chegar-e-sair/"
+        }
+      ],
+      "notes": "Alternativa taxi/app; no confundir acceso brasileño y argentino.",
+      "ticketGuide": "Confirmar tarifa de ambos sentidos y último regreso.",
+      "day": 12,
+      "budgetIncludedIn": "foz-brazil-falls-estimate"
+    },
+    {
+      "id": "iguazu-border",
+      "type": "bus",
+      "title": "Foz ↔ cataratas argentinas · frontera",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Traslado turístico internacional autorizado",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Alojamiento en Foz",
+                  "to": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "operator": "Operador autorizado por seleccionar",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "to": "Alojamiento en Foz",
+                  "operator": "Operador autorizado por seleccionar",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferido por tiempo y gestión de controles. Cotizar servicio redondo, espera y permisos; no asumir entrada incluida."
+        },
+        {
+          "id": "B",
+          "provider": "Autobús internacional + Río Uruguay",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "outbound",
+              "segments": [
+                {
+                  "from": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "to": "Terminal de Ómnibus Puerto Iguazú",
+                  "operator": "Crucero del Norte / Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Terminal de Ómnibus Puerto Iguazú",
+                  "to": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "operator": "Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "segments": [
+                {
+                  "from": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+                  "to": "Terminal de Ómnibus Puerto Iguazú",
+                  "operator": "Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                },
+                {
+                  "from": "Terminal de Ómnibus Puerto Iguazú",
+                  "to": "Terminal de Transporte Urbano Foz do Iguaçu",
+                  "operator": "Crucero del Norte / Río Uruguay",
+                  "service": "2 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Cuatro trayectos; confirmar parada internacional próxima a TTU, espera durante migración y necesidad de otro billete."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Terminal de Transporte Urbano Foz do Iguaçu",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20Transporte%20Urbano%20Foz%20do%20Igua%C3%A7u"
+        },
+        {
+          "name": "Puente Internacional Tancredo Neves",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Puente%20Internacional%20Tancredo%20Neves"
+        },
+        {
+          "name": "Terminal de Ómnibus Puerto Iguazú",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terminal%20de%20%C3%93mnibus%20Puerto%20Iguaz%C3%BA"
+        },
+        {
+          "name": "Centro de Visitantes Parque Nacional Iguazú Argentina",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Visitantes%20Parque%20Nacional%20Iguaz%C3%BA%20Argentina"
+        }
+      ],
+      "links": [
+        {
+          "label": "Frontera oficial",
+          "url": "https://www.argentina.gob.ar/interior/centros-de-frontera/iguazu"
+        },
+        {
+          "label": "Turismo Misiones",
+          "url": "https://misiones.tur.ar/iguazu/"
+        },
+        {
+          "label": "Seguridad turística Foz",
+          "url": "https://www.destino.foz.br/en/safety-tips-in-foz-do-iguacu/"
+        }
+      ],
+      "notes": "Llevar pasaporte mexicano original; completar controles de ambos países en ambos sentidos. Confirmar requisitos migratorios y reingreso a Brasil. No cruzar en aplicación sin autorización internacional. Prever colas y regresar de día. Llevar comprobante de seguro médico válido en Argentina y verificar procedimiento de declaración jurada.",
+      "ticketGuide": "Contratar traslado de ida y vuelta por escrito o comprar cuatro billetes; confirmar espera y última salida.",
+      "day": 13,
+      "budgetIncludedIn": "iguazu-border-estimate"
+    },
+    {
+      "id": "flight-igu-gru",
+      "type": "flight",
+      "title": "Foz do Iguaçu → São Paulo",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "Vuelo directo a Guarulhos",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "IGU",
+                  "to": "GRU",
+                  "operator": "Por seleccionar",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Preferir llegada por la mañana o mediodía."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Foz do Iguaçu IGU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Foz%20do%20Igua%C3%A7u%20IGU"
+        },
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        }
+      ],
+      "links": [
+        {
+          "label": "LATAM",
+          "url": "https://www.latamairlines.com/"
+        },
+        {
+          "label": "GOL",
+          "url": "https://www.voegol.com.br/"
+        },
+        {
+          "label": "Azul",
+          "url": "https://www.voeazul.com.br/"
+        },
+        {
+          "label": "Ruta directa publicada",
+          "url": "https://www.flightconnections.com/flights-from-igu-to-gru"
+        }
+      ],
+      "notes": "No reservar actividades fijas el día de llegada.",
+      "ticketGuide": "Cotizar en canal oficial; comprobar operador efectivo, artículo personal y equipaje de mano, cambios, reembolsos, terminal y check-in. Horas y precios 2027 pendientes.",
+      "day": 14,
+      "budgetIncludedIn": "flight-igu-gru-estimate"
+    },
+    {
+      "id": "sp-airport",
+      "type": "train",
+      "title": "Guarulhos ↔ São Paulo · tren y conexión urbana",
+      "selectedOption": "A",
+      "options": [
+        {
+          "id": "A",
+          "provider": "CPTM · Airport Express",
+          "status": "planning",
+          "selectedFare": "pending",
+          "journeys": [
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Estação Aeroporto-Guarulhos",
+                  "to": "Estação Luz",
+                  "operator": "CPTM",
+                  "service": "3 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            },
+            {
+              "direction": "oneway",
+              "segments": [
+                {
+                  "from": "Estação Luz",
+                  "to": "Estação Aeroporto-Guarulhos",
+                  "operator": "CPTM",
+                  "service": "5 septiembre",
+                  "departure": null,
+                  "arrival": null
+                }
+              ]
+            }
+          ],
+          "fares": [
+            {
+              "id": "pending",
+              "name": "Tarifa por cotizar",
+              "price": null
+            }
+          ],
+          "notes": "Usar enlace aeropuerto–estación y completar al hotel en metro o taxi."
+        }
+      ],
+      "boardingLocations": [
+        {
+          "name": "Aeroporto Internacional Guarulhos GRU",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aeroporto%20Internacional%20Guarulhos%20GRU"
+        },
+        {
+          "name": "Estação Aeroporto Guarulhos CPTM",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20Aeroporto%20Guarulhos%20CPTM"
+        },
+        {
+          "name": "Estação da Luz São Paulo",
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20da%20Luz%20S%C3%A3o%20Paulo"
+        }
+      ],
+      "links": [
+        {
+          "label": "GRU · tren",
+          "url": "https://www.gru.com.br/es/pasajero/c%C3%B3mo-llegar-salir/trem"
+        },
+        {
+          "label": "Metrô São Paulo",
+          "url": "https://www.metro.sp.gov.br/fale-conosco/faq/"
+        }
+      ],
+      "notes": "Taxi autorizado o aplicación como alternativa. El 5 septiembre llegar a terminal tres horas antes del vuelo internacional; sumar tráfico, enlace y espera.",
+      "ticketGuide": "Comprobar frecuencia y validez de billetes; no asumir enlace gratuito sin reconfirmar.",
+      "budgetIncludedIn": "sp-airport-estimate"
+    }
+  ],
+  "local": "Gramado y Canela: caminatas céntricas y aplicaciones o traslados autorizados a parques alejados. Río: metro en zonas conectadas, VLT en el centro y taxi/app para Corcovado, Parque Lage y miradores; evitar rutas aisladas. Foz: línea 120 para cataratas brasileñas y traslado internacional autorizado para Argentina. São Paulo: metro, caminatas y taxi/app para Ibirapuera. Itaipú opcional: traslado local separado si cabe tras aterrizar. Confirmar alojamiento antes de fijar paradas y tarifas.",
+  "ticketNotes": [
+    {
+      "title": "Vuelos y equipaje",
+      "note": "Comparar costo final con equipaje de mano y artículo personal en todos los segmentos. MEX–GRU–POA en reserva protegida preferente; no duplicar GRU–POA."
+    },
+    {
+      "title": "Autobús de la sierra",
+      "note": "Comprar ambos sentidos tras confirmar vuelos; consultar Citral para embarque y validación, salir de Gramado cinco horas antes del vuelo."
+    },
+    {
+      "title": "Cruce Argentina",
+      "note": "Traslado autorizado redondo o cuatro billetes de autobús. Confirmar espera en migración, reembarque y última salida."
+    },
+    {
+      "title": "Transporte urbano",
+      "note": "Comparar pagos individuales con productos vigentes según trayectos reales; confirmar medios de pago y no duplicar traslados incluidos."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "gramado-vovo",
+      "city": "Gramado",
+      "name": "Hotel Vovó Carolina",
+      "address": "Av. Borges de Medeiros, 3129, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Hotel familiar céntrico; solicitar habitación tranquila y calefacción. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://vovocarolina.com.br/hotel-gramado/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Vov%C3%B3%20Carolina%2C%20Av.%20Borges%20de%20Medeiros%2C%203129%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "gramado-laghetto",
+      "city": "Gramado",
+      "name": "Laghetto Stilo Centro",
+      "address": "Rua São Pedro, 374, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Rua Coberta; comparar tarifa con desayuno. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.laghettohoteis.com.br/hoteis/centro"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laghetto%20Stilo%20Centro%2C%20Rua%20S%C3%A3o%20Pedro%2C%20374%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "gramado-fioreze",
+      "city": "Gramado",
+      "name": "Hotel Fioreze Centro",
+      "address": "Rua São Pedro, 438, Centro, Gramado, RS, Brasil",
+      "checkIn": "2027-08-22",
+      "checkOut": "2027-08-26",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $5,000 MXN (4 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "A 180 m de Rua Coberta según el hotel; comparar precio final y ruido. Priorizar tarifa flexible por demanda residual del festival.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hoteisfioreze.com.br/hotel-fioreze-centro/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Fioreze%20Centro%2C%20Rua%20S%C3%A3o%20Pedro%2C%20438%2C%20Centro%2C%20Gramado%2C%20RS%2C%20Brasil"
+    },
+    {
+      "id": "rio-ibis",
+      "city": "Río de Janeiro",
+      "name": "ibis Copacabana Posto 2",
+      "address": "Rua Ministro Viveiros de Castro, 134, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Cardeal Arcoverde; buen acceso al metro y restaurantes.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/6497/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20Copacabana%20Posto%202%2C%20Rua%20Ministro%20Viveiros%20de%20Castro%2C%20134%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "rio-windsor",
+      "city": "Río de Janeiro",
+      "name": "Windsor Copa",
+      "address": "Av. Nossa Senhora de Copacabana, 335, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "En el mismo sector; comparar habitación interior y desayuno.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://windsorhoteis.com/hotel/windsor-copa/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Windsor%20Copa%2C%20Av.%20Nossa%20Senhora%20de%20Copacabana%2C%20335%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "rio-bb",
+      "city": "Río de Janeiro",
+      "name": "B&B Hotel Copacabana Forte",
+      "address": "Rua Francisco Otaviano, 38, Copacabana, Rio de Janeiro, RJ, Brasil",
+      "checkIn": "2027-08-26",
+      "checkOut": "2027-08-31",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $7,500 MXN (5 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Alternativa en el extremo próximo a Ipanema; verificar acceso al metro y seleccionar el establecimiento Forte, no Posto 5.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hotel-bb.com/es/hotel/rio-de-janeiro-copacabana-forte"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=B%26B%20Hotel%20Copacabana%20Forte%2C%20Rua%20Francisco%20Otaviano%2C%2038%2C%20Copacabana%2C%20Rio%20de%20Janeiro%2C%20RJ%2C%20Brasil"
+    },
+    {
+      "id": "foz-aguas",
+      "city": "Foz do Iguaçu",
+      "name": "Águas do Iguaçu Hotel Centro",
+      "address": "Av. Brasil, 84, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Céntrico, cerca de terminal y servicios; práctico para línea 120.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.aguasdoiguacuhotel.com.br/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%81guas%20do%20Igua%C3%A7u%20Hotel%20Centro%2C%20Av.%20Brasil%2C%2084%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "foz-bogari",
+      "city": "Foz do Iguaçu",
+      "name": "Bogari Hotel",
+      "address": "Av. Brasil, 106, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Ubicación prácticamente equivalente; comparar total y desayuno.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.bogarihotel.com.br/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogari%20Hotel%2C%20Av.%20Brasil%2C%20106%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "foz-pietro",
+      "city": "Foz do Iguaçu",
+      "name": "Hotel Pietro Angelo",
+      "address": "Rua Almirante Barroso, 1864, Centro, Foz do Iguaçu, PR, Brasil",
+      "checkIn": "2027-08-31",
+      "checkOut": "2027-09-03",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,700 MXN (3 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca del centro gastronómico; comprobar acceso al transporte y recogida internacional.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://www.hotelpietroangelo.com/"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Pietro%20Angelo%2C%20Rua%20Almirante%20Barroso%2C%201864%2C%20Centro%2C%20Foz%20do%20Igua%C3%A7u%2C%20PR%2C%20Brasil"
+    },
+    {
+      "id": "sp-ibis",
+      "city": "São Paulo",
+      "name": "ibis São Paulo Paulista",
+      "address": "Av. Paulista, 2355, Bela Vista, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato principal · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Sobre Paulista, cerca del metro Consolação; práctico para MASP.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/3735/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20S%C3%A3o%20Paulo%20Paulista%2C%20Av.%20Paulista%2C%202355%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    },
+    {
+      "id": "sp-budget",
+      "city": "São Paulo",
+      "name": "ibis budget São Paulo Paulista",
+      "address": "Rua da Consolação, 2303, Consolação, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Alternativa compacta junto al metro Paulista; comprobar configuración del baño.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/5323/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20budget%20S%C3%A3o%20Paulo%20Paulista%2C%20Rua%20da%20Consola%C3%A7%C3%A3o%2C%202303%2C%20Consola%C3%A7%C3%A3o%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    },
+    {
+      "id": "sp-mercure",
+      "city": "São Paulo",
+      "name": "Mercure São Paulo Paulista",
+      "address": "Rua São Carlos do Pinhal, 87, Bela Vista, São Paulo, SP, Brasil",
+      "checkIn": "2027-09-03",
+      "checkOut": "2027-09-05",
+      "status": "Candidato alternativo · NO reservado",
+      "rate": "Por cotizar. Provisión de la estancia: $2,600 MXN (2 noches), supuesto de planeación compartido entre alternativas, no precio observado.",
+      "rateConditions": "Una persona, habitación y baño privados; comprobar disponibilidad, importe final con impuestos y cargos, desayuno, depósito, horarios de recepción, custodia de equipaje y plazo de cancelación de la tarifa exacta. No asumir cancelación gratuita.",
+      "notes": "Cerca de Paulista, alternativa de mayor confort; comparar tarifa final.",
+      "links": [
+        {
+          "label": "Reserva oficial",
+          "url": "https://all.accor.com/hotel/5176/index.es.shtml"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercure%20S%C3%A3o%20Paulo%20Paulista%2C%20Rua%20S%C3%A3o%20Carlos%20do%20Pinhal%2C%2087%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%20Brasil"
+    }
+  ],
+  "lodgingSummary": "14 noches en cuatro alojamientos: Gramado (4), Río de Janeiro (5), Foz do Iguaçu (3) y São Paulo (2). Tres candidatos por ciudad; seleccionar uno por estancia. Provisión orientativa $17,800 MXN para las cuatro estancias, no cotización ni suma de alternativas.",
+  "heroLodgingSummary": "14 noches, 4 alojamientos",
+  "introHighlights": [
+    "Serra Gaúcha",
+    "Gramado",
+    "Lago Negro",
+    "Canela",
+    "Cascata do Caracol",
+    "Río de Janeiro",
+    "Cristo Redentor",
+    "Pan de Azúcar",
+    "Parque Lage",
+    "Museo del Mañana",
+    "Foz do Iguaçu",
+    "Parque Nacional Iguazú",
+    "Parque das Aves",
+    "São Paulo",
+    "MASP",
+    "Avenida Paulista",
+    "Parque Ibirapuera"
+  ],
+  "profile": {
+    "pace": "Moderado–activo",
+    "paceWhy": "Cuatro alojamientos, vuelos entre regiones, caminatas en parques y jornadas flexibles para miradores.",
+    "solo": "Viable con planificación",
+    "soloWhy": "Sin automóvil; transporte urbano, autobuses y traslados autorizados para parques y frontera.",
+    "weather": "Variable por región",
+    "weatherWhy": "Invierno austral fresco en la sierra, más templado en Río y cataratas; niebla y lluvia posibles.",
+    "why": "Paisajes serranos, bahía de Guanabara, cataratas binacionales y arquitectura contemporánea."
+  },
+  "practicalIndicators": [
+    {
+      "id": "style",
+      "title": "Estilo de viaje",
+      "text": "Viaje independiente para una persona, cuatro alojamientos y equipaje de mano. Alternar caminatas y miradores con pausas; usar traslados autorizados en parques alejados y frontera. Evitar recorridos aislados y regresar de día cuando sea conveniente.",
+      "badge": "Moderado–activo",
+      "tone": "orange"
+    },
+    {
+      "id": "language",
+      "title": "Idioma y moneda",
+      "text": "En Brasil se habla portugués y en la excursión argentina, español. El inglés ayuda en establecimientos turísticos, pero no es universal. Pagar en reales brasileños (BRL) o pesos argentinos (ARS) según el país; llevar efectivo moderado, usar tarjeta y rechazar la conversión a MXN del comercio.",
+      "badge": "Portugués · BRL; español · ARS",
+      "tone": "green"
+    },
+    {
+      "id": "entry",
+      "title": "Documentación y consejos prácticos",
+      "text": "Pasaporte mexicano vigente, preferentemente con seis meses de validez. Actualmente no necesitas visa turística para Brasil ni Argentina en estancias cortas; reconfirmar antes de viajar y al reingresar a Brasil. Llevar comprobantes de regreso y hospedaje. Argentina exige seguro médico y declaración jurada de ingreso según normativa vigente; verificar procedimiento fronterizo. Contratar cobertura para ambos países y consultar con medicina del viajero con antelación; si se indica vacuna de fiebre amarilla, aplicarla al menos diez días antes de la exposición. Brasil: enchufes N/C, 127/220 V, 60 Hz; Argentina: I/C, 220 V, 50 Hz. Desde México (A/B, 127 V/60 Hz), necesitas adaptador A/B a N para Brasil y a I si cargas equipos en Argentina; conservar tierra para clavijas B. Verificar INPUT 100–240 V, 50/60 Hz y voltaje de la toma; el adaptador no transforma voltaje.",
+      "badge": "Verificar antes de viajar",
+      "tone": "orange"
+    }
+  ],
+  "climate": "Durante el 22 de agosto–5 de septiembre, las referencias históricas mensuales de máxima diurna / mínima nocturna son Gramado 19 °C / 10 °C, Río 27 °C / 17 °C, Foz 24 °C / 15 °C en agosto y 26 °C / 17 °C en septiembre, y São Paulo 24 °C / 15 °C. Posibles frentes fríos, lluvia y niebla en la sierra; bruma en miradores y rocío en cataratas. Son promedios históricos, no pronóstico.\n\n*Qué llevar:* ropa por capas, chamarra ligera de abrigo, impermeable cortaviento, calzado cómodo con buena adherencia, protección solar y funda impermeable para teléfono; prendas combinables para equipaje de mano.\n\n*Horas de luz:* aproximadamente 11–12 horas, en horario local UTC−3. En el recorrido, amanecer alrededor de 06:00–07:00 y ocaso de 17:35–18:30; los horarios varían por localidad. Priorizar parques y miradores por la mañana y reservar margen antes del cierre y del regreso fronterizo.",
+  "heroEyebrow": "ENTRE MONTAÑAS, CATARATAS Y SIERRAS",
+  "exchangeRates": {
+    "BRL": 3.47994,
+    "ARS": 0.012168662530132652
+  },
+  "exchangeRateSnapshot": {
+    "date": "2026-12-09",
+    "baseCurrency": "MXN",
+    "description": "BRL cruce BCE publicado por The Rates API; ARS inverso del cierre histórico de 82.1783 ARS por MXN del 9 diciembre 2026 publicado por Investing.com. Referencias indicativas, no tasa de tarjeta ni pronóstico.",
+    "sources": {
+      "BRL": "https://theratesapi.com/convert/brl-to-mxn/",
+      "ARS": "https://mx.investing.com/currencies/mxn-ars-historical-data"
+    }
+  },
+  "expenses": [
+    {
+      "id": "lodging-gramado-vovo",
+      "category": "lodging",
+      "concept": "Hotel Vovó Carolina · 4 noches",
+      "cost": {
+        "amount": 5000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por estancia para una persona; incluye margen estimado de impuestos. No cotizado.",
+      "hotelId": "gramado-vovo",
+      "date": "2027-08-22",
+      "nights": 4
+    },
+    {
+      "id": "lodging-rio-ibis",
+      "category": "lodging",
+      "concept": "ibis Copacabana Posto 2 · 5 noches",
+      "cost": {
+        "amount": 7500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por estancia para una persona; incluye margen estimado de impuestos. No cotizado.",
+      "hotelId": "rio-ibis",
+      "date": "2027-08-26",
+      "nights": 5
+    },
+    {
+      "id": "lodging-foz-aguas",
+      "category": "lodging",
+      "concept": "Águas do Iguaçu Hotel Centro · 3 noches",
+      "cost": {
+        "amount": 2700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por estancia para una persona; incluye margen estimado de impuestos. No cotizado.",
+      "hotelId": "foz-aguas",
+      "date": "2027-08-31",
+      "nights": 3
+    },
+    {
+      "id": "lodging-sp-ibis",
+      "category": "lodging",
+      "concept": "ibis São Paulo Paulista · 2 noches",
+      "cost": {
+        "amount": 2600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por estancia para una persona; incluye margen estimado de impuestos. No cotizado.",
+      "hotelId": "sp-ibis",
+      "date": "2027-09-03",
+      "nights": 2
+    },
+    {
+      "id": "lodging-gramado-laghetto",
+      "category": "lodging",
+      "concept": "Laghetto Stilo Centro · alternativa",
+      "cost": {
+        "amount": 5000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "gramado-laghetto",
+      "date": "2027-08-22",
+      "nights": 4,
+      "optional": true
+    },
+    {
+      "id": "lodging-gramado-fioreze",
+      "category": "lodging",
+      "concept": "Hotel Fioreze Centro · alternativa",
+      "cost": {
+        "amount": 5000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "gramado-fioreze",
+      "date": "2027-08-22",
+      "nights": 4,
+      "optional": true
+    },
+    {
+      "id": "lodging-rio-windsor",
+      "category": "lodging",
+      "concept": "Windsor Copa · alternativa",
+      "cost": {
+        "amount": 7500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "rio-windsor",
+      "date": "2027-08-26",
+      "nights": 5,
+      "optional": true
+    },
+    {
+      "id": "lodging-rio-bb",
+      "category": "lodging",
+      "concept": "B&B Hotel Copacabana Forte · alternativa",
+      "cost": {
+        "amount": 7500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "rio-bb",
+      "date": "2027-08-26",
+      "nights": 5,
+      "optional": true
+    },
+    {
+      "id": "lodging-foz-bogari",
+      "category": "lodging",
+      "concept": "Bogari Hotel · alternativa",
+      "cost": {
+        "amount": 2700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "foz-bogari",
+      "date": "2027-08-31",
+      "nights": 3,
+      "optional": true
+    },
+    {
+      "id": "lodging-foz-pietro",
+      "category": "lodging",
+      "concept": "Hotel Pietro Angelo · alternativa",
+      "cost": {
+        "amount": 2700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "foz-pietro",
+      "date": "2027-08-31",
+      "nights": 3,
+      "optional": true
+    },
+    {
+      "id": "lodging-sp-budget",
+      "category": "lodging",
+      "concept": "ibis budget São Paulo Paulista · alternativa",
+      "cost": {
+        "amount": 2600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "sp-budget",
+      "date": "2027-09-03",
+      "nights": 2,
+      "optional": true
+    },
+    {
+      "id": "lodging-sp-mercure",
+      "category": "lodging",
+      "concept": "Mercure São Paulo Paulista · alternativa",
+      "cost": {
+        "amount": 2600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Alternativa excluida del total; misma provisión, no cotización.",
+      "hotelId": "sp-mercure",
+      "date": "2027-09-03",
+      "nights": 2,
+      "optional": true
+    },
+    {
+      "id": "flight-international-estimate",
+      "category": "flight",
+      "concept": "Vuelos internacionales · México, São Paulo y Porto Alegre · provisión",
+      "cost": {
+        "amount": 17500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables."
+    },
+    {
+      "id": "flight-poa-gig-estimate",
+      "category": "flight",
+      "concept": "Porto Alegre → Río de Janeiro · provisión",
+      "cost": {
+        "amount": 2800,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "date": "2027-08-26"
+    },
+    {
+      "id": "flight-gig-igu-estimate",
+      "category": "flight",
+      "concept": "Río de Janeiro → Foz do Iguaçu · provisión",
+      "cost": {
+        "amount": 2600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "date": "2027-08-31"
+    },
+    {
+      "id": "flight-igu-gru-estimate",
+      "category": "flight",
+      "concept": "Foz do Iguaçu → São Paulo · provisión",
+      "cost": {
+        "amount": 2200,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "date": "2027-09-03"
+    },
+    {
+      "id": "serra-airport-estimate",
+      "category": "transport",
+      "concept": "Porto Alegre ↔ Gramado · aeropuerto · provisión",
+      "cost": {
+        "amount": 800,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "dates": [
+        "2027-08-22",
+        "2027-08-26"
+      ]
+    },
+    {
+      "id": "serra-excursions-estimate",
+      "category": "transport",
+      "concept": "Gramado ↔ Canela · dos excursiones · provisión",
+      "cost": {
+        "amount": 1100,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "dates": [
+        "2027-08-23",
+        "2027-08-25"
+      ]
+    },
+    {
+      "id": "rio-airport-estimate",
+      "category": "transport",
+      "concept": "Galeão ↔ Río · aeropuerto y alojamiento · provisión",
+      "cost": {
+        "amount": 750,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "dates": [
+        "2027-08-26",
+        "2027-08-31"
+      ]
+    },
+    {
+      "id": "foz-airport-estimate",
+      "category": "transport",
+      "concept": "Foz · aeropuerto ↔ centro · provisión",
+      "cost": {
+        "amount": 350,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "dates": [
+        "2027-08-31",
+        "2027-09-03"
+      ]
+    },
+    {
+      "id": "foz-brazil-falls-estimate",
+      "category": "transport",
+      "concept": "Foz ↔ cataratas brasileñas y Parque das Aves · provisión",
+      "cost": {
+        "amount": 150,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "date": "2027-09-01"
+    },
+    {
+      "id": "iguazu-border-estimate",
+      "category": "transport",
+      "concept": "Foz ↔ cataratas argentinas · frontera · provisión",
+      "cost": {
+        "amount": 950,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "date": "2027-09-02"
+    },
+    {
+      "id": "sp-airport-estimate",
+      "category": "transport",
+      "concept": "Guarulhos ↔ São Paulo · tren y conexión urbana · provisión",
+      "cost": {
+        "amount": 400,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Supuesto de planeación, no tarifa observada. Incluye los trayectos seleccionados y margen para equipaje cuando corresponda; alternativas no acumulables.",
+      "dates": [
+        "2027-09-03",
+        "2027-09-05"
+      ]
+    },
+    {
+      "id": "entry-caracol",
+      "category": "admission",
+      "concept": "Parque do Caracol",
+      "cost": {
+        "amount": 135,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "135 BRL (≈ $470 MXN). Referencia 134.90 BRL, redondeada. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://gramado.poa.br/quanto-custa-gramado/parques/",
+      "date": "2027-08-23"
+    },
+    {
+      "id": "entry-bondinhos",
+      "category": "admission",
+      "concept": "Bondinhos Aéreos",
+      "cost": {
+        "amount": 130,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "130 BRL (≈ $452 MXN). Referencia 120–130 BRL; extremo alto. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://gramado.poa.br/roteiro-4-dias-em-gramado/",
+      "date": "2027-08-23"
+    },
+    {
+      "id": "entry-mini-mundo",
+      "category": "admission",
+      "concept": "Mini Mundo",
+      "cost": {
+        "amount": 156,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "156 BRL (≈ $543 MXN). Referencia diciembre 2026. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://gramado.poa.br/roteiro-4-dias-em-gramado/",
+      "date": "2027-08-24"
+    },
+    {
+      "id": "entry-skyglass",
+      "category": "admission",
+      "concept": "Skyglass · plataforma",
+      "cost": {
+        "amount": 165,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "165 BRL (≈ $574 MXN). Referencia tarifa completa; no incluye Abusado. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://gramado.poa.br/roteiro-4-dias-em-gramado/",
+      "date": "2027-08-25"
+    },
+    {
+      "id": "entry-corcovado",
+      "category": "admission",
+      "concept": "Tren del Corcovado y Cristo Redentor",
+      "cost": {
+        "amount": 134,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "134 BRL (≈ $466 MXN). Incluye ida, vuelta y monumento. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://tremdocorcovado.rio/institucional/informacoes-uteis",
+      "date": "2027-08-27"
+    },
+    {
+      "id": "entry-pao",
+      "category": "admission",
+      "concept": "Pan de Azúcar",
+      "cost": {
+        "amount": 230,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "230 BRL (≈ $800 MXN). Desde 210 BRL; provisión 230 BRL. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://sac.bondinho.com.br/hc/pt-br/articles/24239141433883-Tipos-de-bilhetes",
+      "date": "2027-08-28"
+    },
+    {
+      "id": "entry-amanha",
+      "category": "admission",
+      "concept": "Museo del Mañana",
+      "cost": {
+        "amount": 40,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "40 BRL (≈ $139 MXN). Tarifa general publicada. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://museudoamanha.org.br/visite/horarios-e-ingressos/",
+      "date": "2027-08-29"
+    },
+    {
+      "id": "entry-botanico",
+      "category": "admission",
+      "concept": "Jardín Botánico",
+      "cost": {
+        "amount": 80,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "80 BRL (≈ $278 MXN). Tarifa de visitante extranjero. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+      "date": "2027-08-30"
+    },
+    {
+      "id": "entry-falls-br",
+      "category": "admission",
+      "concept": "Cataratas brasileñas",
+      "cost": {
+        "amount": 134,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "134 BRL (≈ $466 MXN). Tarifa integral 2026, incluye contribución voluntaria. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://cataratasdoiguacu.com.br/blog/valor-ingressos-para-2026/",
+      "date": "2027-09-01"
+    },
+    {
+      "id": "entry-aves",
+      "category": "admission",
+      "concept": "Parque das Aves",
+      "cost": {
+        "amount": 120,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "120 BRL (≈ $418 MXN). Válida hasta junio 2027, reconfirmar septiembre. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://www.parquedasaves.com.br/planeje-sua-visita/valores/",
+      "date": "2027-09-01"
+    },
+    {
+      "id": "entry-falls-ar",
+      "category": "admission",
+      "concept": "Cataratas argentinas",
+      "cost": {
+        "amount": 60000,
+        "currency": "ARS"
+      },
+      "status": "estimated",
+      "notes": "60,000 ARS (≈ $730 MXN). Tarifa general vigente desde junio 2026; tren ecológico incluido. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://www.argentina.gob.ar/parquesnacionales/tarifas",
+      "date": "2027-09-02"
+    },
+    {
+      "id": "entry-masp",
+      "category": "admission",
+      "concept": "MASP",
+      "cost": {
+        "amount": 85,
+        "currency": "BRL"
+      },
+      "status": "estimated",
+      "notes": "85 BRL (≈ $296 MXN). Tarifa general; viernes tarde gratis si llegada y cupo permiten sustituir sábado. Referencia consultada 10 diciembre 2026; no cotizada para viaje. Fuente: https://masp.com.br/pt-br/visite",
+      "date": "2027-09-04"
+    },
+    {
+      "id": "food-1",
+      "category": "food",
+      "concept": "Alimentación · día 1",
+      "cost": {
+        "amount": 250,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Refrigerio y comida terrestre; no duplicar servicio a bordo.",
+      "date": "2027-08-21"
+    },
+    {
+      "id": "food-2",
+      "category": "food",
+      "concept": "Alimentación · día 2",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-22"
+    },
+    {
+      "id": "food-3",
+      "category": "food",
+      "concept": "Alimentación · día 3",
+      "cost": {
+        "amount": 550,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-23"
+    },
+    {
+      "id": "food-4",
+      "category": "food",
+      "concept": "Alimentación · día 4",
+      "cost": {
+        "amount": 700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-24"
+    },
+    {
+      "id": "food-5",
+      "category": "food",
+      "concept": "Alimentación · día 5",
+      "cost": {
+        "amount": 550,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-25"
+    },
+    {
+      "id": "food-6",
+      "category": "food",
+      "concept": "Alimentación · día 6",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-26"
+    },
+    {
+      "id": "food-7",
+      "category": "food",
+      "concept": "Alimentación · día 7",
+      "cost": {
+        "amount": 550,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-27"
+    },
+    {
+      "id": "food-8",
+      "category": "food",
+      "concept": "Alimentación · día 8",
+      "cost": {
+        "amount": 550,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-28"
+    },
+    {
+      "id": "food-9",
+      "category": "food",
+      "concept": "Alimentación · día 9",
+      "cost": {
+        "amount": 500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-29"
+    },
+    {
+      "id": "food-10",
+      "category": "food",
+      "concept": "Alimentación · día 10",
+      "cost": {
+        "amount": 500,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-30"
+    },
+    {
+      "id": "food-11",
+      "category": "food",
+      "concept": "Alimentación · día 11",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-08-31"
+    },
+    {
+      "id": "food-12",
+      "category": "food",
+      "concept": "Alimentación · día 12",
+      "cost": {
+        "amount": 600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-09-01"
+    },
+    {
+      "id": "food-13",
+      "category": "food",
+      "concept": "Alimentación · día 13",
+      "cost": {
+        "amount": 650,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-09-02"
+    },
+    {
+      "id": "food-14",
+      "category": "food",
+      "concept": "Alimentación · día 14",
+      "cost": {
+        "amount": 450,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-09-03"
+    },
+    {
+      "id": "food-15",
+      "category": "food",
+      "concept": "Alimentación · día 15",
+      "cost": {
+        "amount": 550,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión por comidas efectivas y bebidas; ajustar si desayuno incluido. Gramado: referencia de bufés desde 44.90 BRL (≈ $156 MXN), fondue y café colonial con precios variables. No es menú cotizado.",
+      "date": "2027-09-04"
+    },
+    {
+      "id": "food-16",
+      "category": "food",
+      "concept": "Alimentación · día 16",
+      "cost": {
+        "amount": 300,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Refrigerio y comida terrestre; no duplicar servicio a bordo.",
+      "date": "2027-09-05"
+    },
+    {
+      "id": "urban-2",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 2",
+      "cost": {
+        "amount": 100,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-22"
+    },
+    {
+      "id": "urban-4",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 4",
+      "cost": {
+        "amount": 100,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-24"
+    },
+    {
+      "id": "urban-7",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 7",
+      "cost": {
+        "amount": 250,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-27"
+    },
+    {
+      "id": "urban-8",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 8",
+      "cost": {
+        "amount": 200,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-28"
+    },
+    {
+      "id": "urban-9",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 9",
+      "cost": {
+        "amount": 160,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-29"
+    },
+    {
+      "id": "urban-10",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 10",
+      "cost": {
+        "amount": 220,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-08-30"
+    },
+    {
+      "id": "urban-14",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 14",
+      "cost": {
+        "amount": 100,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-09-03"
+    },
+    {
+      "id": "urban-15",
+      "category": "local_transport",
+      "concept": "Movilidad urbana · día 15",
+      "cost": {
+        "amount": 180,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión de metro, autobús o aplicación; no incluye traslados principales ya registrados.",
+      "date": "2027-09-04"
+    },
+    {
+      "id": "mex-airport",
+      "category": "transport",
+      "concept": "Traslados CDMX ida y vuelta",
+      "cost": {
+        "amount": 700,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión no cotizada.",
+      "dates": [
+        "2027-08-21",
+        "2027-09-05"
+      ]
+    },
+    {
+      "id": "insurance",
+      "category": "other",
+      "concept": "Seguro médico Brasil y Argentina",
+      "cost": {
+        "amount": 1600,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión; verificar cobertura fronteriza y deducible."
+    },
+    {
+      "id": "connectivity",
+      "category": "other",
+      "concept": "Datos móviles",
+      "cost": {
+        "amount": 400,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión para ambos países."
+    },
+    {
+      "id": "adapter",
+      "category": "other",
+      "concept": "Adaptador eléctrico",
+      "cost": {
+        "amount": 300,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Excluir si ya se dispone de uno compatible."
+    },
+    {
+      "id": "itaipu-optional",
+      "category": "admission",
+      "concept": "Itaipú Especial y traslado opcional",
+      "cost": {
+        "amount": 1100,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión conjunta, no cotización; solo si vuelo permite.",
+      "optional": true,
+      "date": "2027-08-31"
+    },
+    {
+      "id": "yellow-fever-optional",
+      "category": "other",
+      "concept": "Consulta y vacuna de fiebre amarilla si indicada",
+      "cost": {
+        "amount": 2000,
+        "currency": "MXN"
+      },
+      "status": "estimated",
+      "notes": "Provisión adicional no cotizada; verificar necesidad y precio antes de viajar.",
+      "optional": true
+    }
+  ],
+  "budgetRange": [
+    59000,
+    72000
+  ],
+  "placeDescriptions": {
+    "brasil27-cristo": "El monumento domina Río de Janeiro desde la cima del Corcovado, rodeado de montañas, barrios urbanos y el bosque de Tijuca.",
+    "brasil27-lago-negro": "El lago artificial de Gramado está rodeado de árboles y jardines, con senderos junto al agua y embarcaciones recreativas en forma de cisne.",
+    "brasil27-parque-lage": "El palacete histórico se alza frente a una fuente y jardines, con las laderas boscosas del Corcovado como telón de fondo.",
+    "brasil27-iguazu-br": "La cortina de agua y la vegetación subtropical muestran la escala del sistema de cataratas que comparten Brasil y Argentina.",
+    "brasil27-iguazu-ar": "Las múltiples caídas del río Iguazú se desploman entre paredes rocosas y selva, formando un paisaje de agua, niebla y arcoíris.",
+    "brasil27-rua-coberta": "La galería peatonal cubierta por una estructura de vidrio y vegetación reúne cafés, restaurantes y comercios en el corazón de Gramado.",
+    "brasil27-mini-mundo": "Las maquetas arquitectónicas reproducen edificios de distintos países entre jardines, trenes diminutos y escenas urbanas que invitan a observar sus detalles.",
+    "brasil27-pao-vermelha": "La playa de Urca se extiende bajo la imponente silueta rocosa del Pan de Azúcar, entre vegetación tropical y aguas de la bahía.",
+    "brasil27-masp": "El edificio de Lina Bo Bardi suspende su volumen acristalado sobre Avenida Paulista mediante grandes soportes rojos, creando una plaza abierta.",
+    "brasil27-ibirapuera": "Los lagos y árboles del parque ofrecen un contraste tranquilo con la densidad urbana de São Paulo y sus edificios contemporáneos.",
+    "brasil27-caracol": "La cascada se precipita desde un paredón rocoso hacia un valle cubierto de bosque, uno de los paisajes emblemáticos de la Serra Gaúcha.",
+    "brasil27-catedral": "La iglesia de piedra de estilo neogótico destaca por su torre puntiaguda, sus arcos ojivales y la plaza ajardinada del centro de Canela.",
+    "brasil27-selaron": "Los escalones decorados con mosaicos de colores transforman una calle entre Lapa y Santa Teresa en una obra de arte urbano.",
+    "brasil27-botanico": "Las altas palmeras imperiales del Jardín Botánico forman un dosel tropical que destaca por sus troncos esbeltos y sus coronas verdes.",
+    "brasil27-amanha": "La estructura blanca de Santiago Calatrava se proyecta hacia la bahía de Guanabara, transformando el paisaje del antiguo puerto de Río.",
+    "brasil27-aves": "El tucán de garganta blanca destaca por su enorme pico y sus vivos colores, ejemplo de la diversidad de aves del parque.",
+    "brasil27-itaipu": "La enorme presa sobre el río Paraná muestra la escala de la central hidroeléctrica binacional compartida por Brasil y Paraguay.",
+    "brasil27-copacabana": "La curva de la playa de Copacabana bordea la Avenida Atlântica, donde el litoral urbano se encuentra con el océano y las montañas.",
+    "brasil27-bondinhos": "Los teleféricos de colores recorren las laderas boscosas de Canela, ofreciendo una perspectiva de la cascada del Caracol y su valle.",
+    "brasil27-ipanema": "Desde las rocas del Arpoador se aprecia la extensa playa de Ipanema, el perfil urbano y las montañas que cierran el horizonte.",
+    "brasil27-garganta": "El agua se precipita entre acantilados cubiertos de selva y forma una nube de rocío en uno de los sectores más espectaculares de Iguazú.",
+    "brasil27-paulista": "La avenida reúne edificios de oficinas, centros culturales y comercios entre amplias aceras, reflejo de la intensa vida urbana de São Paulo."
+  },
+  "cover": "brasil27-cristo"
+}
