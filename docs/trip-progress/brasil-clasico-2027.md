@@ -97,3 +97,18 @@ El **orden de producción** se organiza de lo más independiente a lo más depen
 Cuando el usuario diga **«refléjalo en el Atlas»** después de definir la ruta, ejecutar consecutivamente las etapas 00–13 en la misma tarea **hasta donde permitan herramientas, límites y datos**; no pedir permiso entre secciones ni exigir respuestas «adelante». Agrupar escrituras y consultas, comprobar cada bloque y corregir fallas antes de seguir. Si no se logra terminar en esa ejecución, dejar esta bitácora actualizada con etapa exacta, pruebas y siguiente paso para que **un nuevo turno** continúe sin redescubrir el estado. No afirmar que se seguirá trabajando en segundo plano.
 
 Mostrar al usuario un reporte compacto por hitos: **completadas / en curso / pendientes / bloqueadas, siguiente etapa y decisión requerida**; evitar narrar cada archivo. Las decisiones de ruta, gastos relevantes, compras, cambios destructivos y el merge siguen requiriendo aprobación explícita.
+
+
+**Revisión de temporadas · 12 diciembre 2026:** textos cualitativos y festivos 2027, sin alterar temperaturas ni estados. Referencia histórica original de precipitación mensual (Gramado, Río, Foz y São Paulo):
+- 01: Gramado 222 mm, Río 172 mm, Foz 166 mm, São Paulo 228 mm
+- 02: Gramado 193 mm, Río 117 mm, Foz 158 mm, São Paulo 167 mm
+- 03: Gramado 174 mm, Río 153 mm, Foz 149 mm, São Paulo 150 mm
+- 04: Gramado 141 mm, Río 99 mm, Foz 145 mm, São Paulo 69 mm
+- 05: Gramado 145 mm, Río 81 mm, Foz 169 mm, São Paulo 64 mm
+- 06: Gramado 138 mm, Río 52 mm, Foz 140 mm, São Paulo 46 mm
+- 07: Gramado 166 mm, Río 55 mm, Foz 122 mm, São Paulo 56 mm
+- 08: Gramado 143 mm, Río 45 mm, Foz 97 mm, São Paulo 40 mm
+- 09: Gramado 182 mm, Río 81 mm, Foz 165 mm, São Paulo 92 mm
+- 10: Gramado 226 mm, Río 98 mm, Foz 207 mm, São Paulo 117 mm
+- 11: Gramado 167 mm, Río 143 mm, Foz 164 mm, São Paulo 152 mm
+- 12: Gramado 190 mm, Río 156 mm, Foz 185 mm, São Paulo 175 mm
