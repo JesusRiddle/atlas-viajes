@@ -1372,66 +1372,66 @@
   ],
   "stays": [],
   "seasonality": {
-    "summary": "Máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 11 noches: Medellín 3, Santa Marta 3, Tayrona 2 y Cartagena 3. Para Tayrona se usa Santa Marta como aproximación costera, no como medición local; el relieve y la vegetación pueden cambiar las condiciones. Se emplean las normales IDEAM 1991–2020 de las estaciones Olaya Herrera, Simón Bolívar y Rafael Núñez, reproducidas por Colombia Bound; se ponderan ambas series por separado y se redondea al grado solo al final. Las noches en Medellín y Minca pueden ser más frescas que el promedio de la ruta; las temperaturas son referencias históricas, no pronósticos. Enero se elige por baja lluvia en Santa Marta, aunque con viento y oleaje posibles. Verificar apertura del Tayrona y circunstancias sanitarias y de seguridad antes del viaje.",
+    "summary": "Máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 11 noches: Medellín 3, Santa Marta 3, Tayrona 2 y Cartagena 3. Para Tayrona se usa Santa Marta como aproximación costera, no como medición local; el relieve y la vegetación pueden cambiar las condiciones. Se emplean las normales IDEAM 1991–2020 de las estaciones Olaya Herrera, Simón Bolívar y Rafael Núñez, reproducidas por Colombia Bound; se ponderan ambas series por separado y se redondea al grado solo al final. Las noches en Medellín y Minca pueden ser más frescas que el promedio de la ruta; las temperaturas son referencias históricas, no pronósticos. Enero destaca por baja lluvia en Santa Marta, aunque con viento y oleaje posibles. Verificar apertura del Tayrona y circunstancias sanitarias y de seguridad antes del viaje. Festivos nacionales de 2027 según la Ley 51 de 1983 y la incorporación de Nuestra Señora del Rosario de Chiquinquirá (Ley 2578 de 2026), con traslados al lunes cuando corresponde. Calendario recurrente de Tayrona según Parques Nacionales; confirmar cierres extraordinarios. Feria de las Flores y fiestas de Cartagena: fechas exactas de programación 2027 pendientes.",
     "months": {
       "10": {
         "status": "avoid",
-        "description": "31 °C / 23 °C. Octubre es muy lluvioso en Santa Marta; Tayrona suele cerrar del 19 de octubre al 2 de noviembre.",
+        "description": "31 °C / 23 °C. Mes muy lluvioso en Santa Marta; cierre recurrente de Tayrona del 19 de octubre al 2 de noviembre.\nFestivos: 18, Día de la Diversidad Étnica y Cultural.",
         "icon": "cloudy"
       },
       "11": {
         "status": "conditional",
-        "description": "31 °C / 23 °C. Todavía puede llover, sobre todo al inicio del mes; la reapertura de Tayrona depende del anuncio oficial.",
+        "description": "31 °C / 23 °C. Todavía puede llover, sobre todo al inicio del mes; la reapertura de Tayrona depende del anuncio oficial. Fiestas de Independencia de Cartagena alrededor del 11 de noviembre; programación por confirmar.\nFestivos: 1, Todos los Santos; 15, Independencia de Cartagena.",
         "icon": "partlyCloudy"
       },
       "12": {
         "status": "recommended",
-        "description": "31 °C / 22 °C. Mejora la temporada seca del Caribe y siguen las temperaturas cálidas; Navidad y fin de año pueden encarecer hoteles.",
+        "description": "31 °C / 22 °C. Mejora la temporada seca del Caribe y siguen las temperaturas cálidas; Navidad y fin de año pueden encarecer hoteles.\nFestivos: 8, Inmaculada Concepción; 25, Navidad.",
         "icon": "sun"
       },
       "01": {
         "status": "recommended",
-        "description": "31 °C / 22 °C. Caribe relativamente seco, con posibles vientos y oleaje. Enero es temporada alta de Tayrona (1 dic–31 ene): tarifa de extranjero y seguro de asistencia, sujetos a confirmación.",
+        "description": "31 °C / 22 °C. Caribe relativamente seco, con posibles vientos y oleaje. Enero es temporada alta de Tayrona (1 dic–31 ene): tarifa de extranjero y seguro de asistencia, sujetos a confirmación.\nFestivos: 1, Año Nuevo; 11, Reyes Magos.",
         "icon": "sun"
       },
       "02": {
         "status": "conditional",
-        "description": "32 °C / 22 °C. Caribe seco, pero Tayrona cierra normalmente del 1 al 15 de febrero; descartar esas fechas para esta ruta.",
+        "description": "32 °C / 22 °C. Caribe seco, pero Tayrona cierra normalmente del 1 al 15 de febrero; descartar esas fechas para esta ruta.\nFestivos: ninguno.",
         "icon": "partlyCloudy"
       },
       "03": {
         "status": "recommended",
-        "description": "32 °C / 23 °C. El Caribe continúa seco en general; Medellín empieza a recibir más lluvia. Es alternativa si las fechas y tarifas encajan.",
+        "description": "32 °C / 23 °C. El Caribe continúa seco en general; Medellín empieza a recibir más lluvia. Semana Santa (21–28 de marzo): mayor demanda y tarifa alta en Tayrona.\nFestivos: 22, San José; 25, Jueves Santo; 26, Viernes Santo.",
         "icon": "sun"
       },
       "04": {
         "status": "conditional",
-        "description": "32 °C / 24 °C. Aumentan los aguaceros de Medellín, aunque Santa Marta todavía registra pocas lluvias; prever planes alternativos.",
+        "description": "32 °C / 24 °C. Aumentan los aguaceros de Medellín, aunque Santa Marta todavía registra pocas lluvias; prever planes alternativos.\nFestivos: ninguno.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "conditional",
-        "description": "31 °C / 24 °C. Comienza la temporada de lluvias más persistentes y aumenta la humedad; revisar carreteras y senderos.",
+        "description": "31 °C / 24 °C. Comienza la temporada de lluvias más persistentes y aumenta la humedad; revisar carreteras y senderos.\nFestivos: 1, Día del Trabajo; 10, Ascensión del Señor; 31, Corpus Christi.",
         "icon": "partlyCloudy"
       },
       "06": {
         "status": "conditional",
-        "description": "32 °C / 23 °C. Santa Marta tiene más lluvia y Tayrona cierra normalmente del 1 al 15 de junio; revisar apertura y mar.",
+        "description": "32 °C / 23 °C. Santa Marta tiene más lluvia y Tayrona cierra normalmente del 1 al 15 de junio; revisar apertura y mar. Temporada alta de Tayrona del 1 de junio al 31 de julio.\nFestivos: 7, Sagrado Corazón de Jesús.",
         "icon": "partlyCloudy"
       },
       "07": {
         "status": "conditional",
-        "description": "32 °C / 23 °C. Días cálidos, con chubascos en Caribe y Medellín; no garantizar buenas condiciones de playa.",
+        "description": "32 °C / 23 °C. Días cálidos, con chubascos en Caribe y Medellín; no garantizar buenas condiciones de playa. Temporada alta de Tayrona; posible Feria de las Flores en Medellín a finales de mes, fechas pendientes.\nFestivos: 5, San Pedro y San Pablo; 12, Nuestra Señora del Rosario de Chiquinquirá; 20, Independencia de Colombia.",
         "icon": "partlyCloudy"
       },
       "08": {
         "status": "conditional",
-        "description": "32 °C / 23 °C. Se intensifican algunas lluvias en la costa y continúa el calor húmedo; transporte marítimo sujeto a condiciones.",
+        "description": "32 °C / 23 °C. Se intensifican algunas lluvias en la costa y continúa el calor húmedo; transporte marítimo sujeto a condiciones. Feria de las Flores prevista entre finales de julio y principios de agosto, fechas por confirmar.\nFestivos: 7, Batalla de Boyacá; 16, Asunción de la Virgen.",
         "icon": "partlyCloudy"
       },
       "09": {
         "status": "avoid",
-        "description": "31 °C / 23 °C. Suben las lluvias en Santa Marta y Medellín; los itinerarios de senderismo requieren flexibilidad.",
+        "description": "31 °C / 23 °C. Suben las lluvias en Santa Marta y Medellín; los itinerarios de senderismo requieren flexibilidad.\nFestivos: ninguno.",
         "icon": "cloudy"
       }
     },
@@ -1451,6 +1451,18 @@
       {
         "label": "Colombia Bound · Cartagena (Rafael Núñez), series IDEAM 1991–2020",
         "url": "https://colombiabound.com/en/cartagena/data/climate"
+      },
+      {
+        "label": "Colombia · calendario de festivos 2027",
+        "url": "https://www.elespectador.com/colombia/planea-sus-vacaciones-colombia-tendra-tres-meses-sin-festivos-en-2027/"
+      },
+      {
+        "label": "Parques Nacionales · Tayrona, cierres y temporadas",
+        "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/"
+      },
+      {
+        "label": "Medellín · previsión de eventos 2027",
+        "url": "https://medellin.com/es/eventos/"
       }
     ]
   },
