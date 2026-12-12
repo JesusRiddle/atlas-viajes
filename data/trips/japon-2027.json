@@ -3,7 +3,7 @@
   "name": "Japón · Entre templos y metrópolis",
   "status": "draft",
   "seasonality": {
-    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 16 noches: Tokio 7 (6 + 1), Kioto 5 y Osaka 4. Se utilizan normales oficiales de la Agencia Meteorológica de Japón (JMA) del período 1991–2020, con ambas medias ponderadas por separado y redondeadas al grado al final. Kawaguchiko es sensiblemente más frío y no forma parte de la ponderación porque se visita en excursión. Son referencias climatológicas, no pronósticos para 2027. Fuentes consultadas el 1 de diciembre de 2026. Abril, mayo, octubre y noviembre suelen ofrecer buen clima para esta ruta. Octubre combina paseos cómodos con menor probabilidad de follaje intenso en Kioto; finales de noviembre favorece los colores otoñales, pero puede aumentar la demanda. La floración, el follaje y el clima varían de un año a otro.",
+    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 16 noches: Tokio 7 (6 + 1), Kioto 5 y Osaka 4. Se utilizan normales oficiales de la Agencia Meteorológica de Japón (JMA) del período 1991–2020, con ambas medias ponderadas por separado y redondeadas al grado al final. Kawaguchiko es sensiblemente más frío y no forma parte de la ponderación porque se visita en excursión. Son referencias climatológicas, no pronósticos para 2027. Fuentes consultadas el 1 de diciembre de 2026. Abril, mayo, octubre y noviembre suelen ofrecer buen clima para esta ruta. Octubre combina paseos cómodos con menor probabilidad de follaje intenso en Kioto; finales de noviembre favorece los colores otoñales, pero puede aumentar la demanda. La floración, el follaje y el clima varían de un año a otro. Festivos de 2027 según la Oficina del Gabinete de Japón, incluido el descanso compensatorio del 22 de marzo. Festivales de Kioto según su calendario turístico oficial recurrente; reconfirmar programación de 2027.",
     "referenceLinks": [
       {
         "label": "JMA · normales climatológicas 1991–2020 de Tokio y Osaka",
@@ -12,67 +12,75 @@
       {
         "label": "JMA · Kioto, normales mensuales 1991–2020 (estación 47759)",
         "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?block_no=47759&day=&month=&prec_no=61&view=a2&year=1938"
+      },
+      {
+        "label": "Gobierno de Japón · calendario oficial de festivos 2027",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      },
+      {
+        "label": "Kioto Turismo · festivales anuales",
+        "url": "https://kyoto.travel/es/events/"
       }
     ],
     "months": {
       "10": {
         "status": "recommended",
-        "description": "23 °C / 15 °C. Clima generalmente agradable para caminar por Tokio, Kioto y Osaka, con lluvia ocasional; el color rojo intenso del otoño suele llegar más tarde a estas ciudades.",
+        "description": "23 °C / 15 °C. Clima generalmente agradable para caminar por Tokio, Kioto y Osaka, con lluvia ocasional; el color rojo intenso del otoño suele llegar más tarde a estas ciudades. Festival Jidai Matsuri en Kioto el 22 de octubre (fecha habitual, sujeta al tiempo).\nFestivos: 11, Día del Deporte.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "recommended",
-        "description": "17 °C / 9 °C. Días frescos y buenas posibilidades de follaje otoñal en Kioto hacia finales de mes; las zonas más populares pueden registrar mayor demanda hotelera.",
+        "description": "17 °C / 9 °C. Días frescos y buenas posibilidades de follaje otoñal en Kioto hacia finales de mes; las zonas más populares pueden registrar mayor demanda hotelera.\nFestivos: 3, Día de la Cultura; 23, Agradecimiento al Trabajo.",
         "icon": "partlyCloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "12 °C / 4 °C. Invierno fresco, cielos frecuentemente despejados y menor afluencia al principio; noches frías y cierres o aglomeraciones hacia Año Nuevo.",
+        "description": "12 °C / 4 °C. Invierno fresco, cielos frecuentemente despejados y menor afluencia al principio; noches frías y cierres o aglomeraciones hacia Año Nuevo.\nFestivos: ninguno.",
         "icon": "snow"
       },
       "01": {
         "status": "conditional",
-        "description": "10 °C / 2 °C. Frío seco y días a menudo despejados en Tokio y Osaka; menos visitantes entre semana, salvo Año Nuevo. Kawaguchiko requiere abrigo intenso.",
+        "description": "10 °C / 2 °C. Frío seco y días a menudo despejados en Tokio y Osaka; menos visitantes entre semana, salvo Año Nuevo. Kawaguchiko requiere abrigo intenso.\nFestivos: 1, Año Nuevo; 11, Día de la Mayoría de Edad.",
         "icon": "snow"
       },
       "02": {
         "status": "conditional",
-        "description": "11 °C / 2 °C. Invierno frío y relativamente tranquilo, apropiado para templos y vistas del Fuji si el cielo está despejado; días cortos y frío en Kioto.",
+        "description": "11 °C / 2 °C. Invierno frío y relativamente tranquilo, apropiado para templos y vistas del Fuji si el cielo está despejado; días cortos y frío en Kioto.\nFestivos: 11, Fundación Nacional; 23, Cumpleaños del Emperador.",
         "icon": "snow"
       },
       "03": {
         "status": "recommended",
-        "description": "14 °C / 5 °C. El clima empieza a suavizarse; a finales de mes puede iniciar la floración del cerezo en Tokio, pero las fechas varían y aumenta la demanda.",
+        "description": "14 °C / 5 °C. El clima empieza a suavizarse; a finales de mes puede iniciar la floración del cerezo en Tokio, pero las fechas varían y aumenta la demanda.\nFestivos: 21, Equinoccio de primavera (descanso compensatorio el 22).",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "recommended",
-        "description": "20 °C / 10 °C. Primavera templada para caminar; la floración del cerezo puede continuar a principios de mes. La Semana Dorada, desde finales de abril, eleva la afluencia.",
+        "description": "20 °C / 10 °C. Primavera templada para caminar; la floración del cerezo puede continuar a principios de mes. La Semana Dorada, del 29 de abril al 5 de mayo, eleva la afluencia.\nFestivos: 29, Día de Shōwa.",
         "icon": "sun"
       },
       "05": {
         "status": "recommended",
-        "description": "24 °C / 15 °C. Días largos y temperaturas agradables tras la Semana Dorada; hacia finales de mes aumentan el calor y la humedad.",
+        "description": "24 °C / 15 °C. Días largos y temperaturas agradables tras la Semana Dorada; hacia finales de mes aumentan el calor y la humedad. Festival Aoi Matsuri en Kioto el 15 de mayo (fecha habitual).\nFestivos: 3, Constitución; 4, Día de la Naturaleza; 5, Día de los Niños.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "27 °C / 19 °C. Inicio habitual de la temporada de lluvias en buena parte de la ruta; humedad y chubascos pueden alterar excursiones al Fuji.",
+        "description": "27 °C / 19 °C. Inicio habitual de la temporada de lluvias en buena parte de la ruta; humedad y chubascos pueden alterar excursiones al Fuji.\nFestivos: ninguno.",
         "icon": "cloudy"
       },
       "07": {
         "status": "avoid",
-        "description": "31 °C / 23 °C. Calor húmedo y lluvias intensas ocasionales; visitar templos, caminar por la ciudad o pasar el día en Universal Studios puede resultar agotador.",
+        "description": "31 °C / 23 °C. Calor húmedo y lluvias intensas ocasionales; visitar templos, caminar por la ciudad o pasar el día en Universal Studios puede resultar agotador. Gion Matsuri en Kioto durante julio, con desfiles principales el 17 y 24 (fechas habituales).\nFestivos: 19, Día del Mar.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "33 °C / 24 °C. Calor y humedad muy elevados, posibilidad de tifones y mayor demanda durante Obon; condiciones difíciles para largas jornadas al aire libre.",
+        "description": "33 °C / 24 °C. Calor y humedad muy elevados, posibilidad de tifones y mayor demanda durante Obon (habitualmente 13–16 de agosto, no festivo nacional); condiciones difíciles para largas jornadas al aire libre.\nFestivos: 11, Día de la Montaña.",
         "icon": "hot"
       },
       "09": {
         "status": "conditional",
-        "description": "29 °C / 21 °C. Continúan el calor húmedo y el riesgo de tifones; las lluvias pueden afectar traslados y excursiones, aunque el tiempo suele refrescar al avanzar el mes.",
+        "description": "29 °C / 21 °C. Continúan el calor húmedo y el riesgo de tifones; las lluvias pueden afectar traslados y excursiones, aunque el tiempo suele refrescar al avanzar el mes.\nFestivos: 20, Respeto a los Mayores; 23, Equinoccio de otoño.",
         "icon": "hot"
       }
     }
