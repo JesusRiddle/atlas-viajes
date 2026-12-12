@@ -100,6 +100,8 @@ La orden **«refléjalo en el Atlas»** activa el flujo completo de construcció
 **No incluir:** ubicaciones genéricas no visitadas ni pines ficticios para rutas por confirmar.
 
 ### 3. Temporadas (`temporadas`)
+
+**Clima comprensible y calendario anual:** describir la lluvia mediante condiciones prácticas y diferencias regionales, sin milímetros en las tarjetas. Conservar los datos numéricos y fuentes en la bitácora de investigación; no deducir días lluviosos de acumulados mensuales. Usar días de lluvia solo si hay normales fiables. Incluir en cada mes fechas y nombres de los festivos nacionales del año del viaje, o indicar que no hay; distinguir descansos facultativos y añadir eventos locales de impacto turístico con fechas verificadas, indicando si son provisionales. En itinerarios multinacionales, identificar el país de cada festivo y priorizar los que afecten las regiones visitadas; en excursiones fronterizas, advertir los relevantes para esa visita. Evitar «Ventana elegida» y referencias a las fechas seleccionadas en las tarjetas mensuales. Mantener textos concisos y el diseño existente. Aplicar a viajes nuevos o revisados expresamente, sin migración masiva de históricos.
 **Campos:** `seasonality.summary`, `seasonality.months`.
 **Cómo:** los doce meses con estado y justificación concreta de clima, masificación, festividades y disponibilidad. Anotar incertidumbre y no inferir seguridad futura a partir de noticias de hoy.
 **No incluir:** predicciones meteorológicas de fechas lejanas como hechos.
