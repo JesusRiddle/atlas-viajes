@@ -794,7 +794,7 @@
     }
   ],
   "seasonality": {
-    "summary": "Mayo de 2027 se recomienda para Milán, Turín, Liguria y Toscana: primavera templada, vegetación y días largos, con mayor afluencia en Cinque Terre y posibles incrementos hoteleros. No afirmar menor turismo ni precios más bajos que abril. En Milano coinciden ferias comerciales del 9 al 13 mayo de 2027, posible presión sobre tarifas hoteleras. Verificar horarios concretos, senderos y salidas marítimas próximos a la fecha; la meteorología puede cambiar la secuencia de Cinque Terre y Portovenere. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 12 noches: Milano 4, La Spezia 3 y Firenze 5. Normales 1991–2020 de Milano-Linate y Firenze-Peretola (tablas climatológicas de estaciones reproducidas por Wikipedia) y estimaciones de La Spezia publicadas por Climate Zone, ya redondeadas al grado; esta última serie no se presenta como medición de estación. Los resultados son referencias históricas aproximadas, no pronósticos. Las excursiones a Torino y los pueblos de Liguria pueden presentar condiciones distintas; el litoral y Firenze no tienen el mismo régimen térmico. Fuentes consultadas el 1 de diciembre de 2026.",
+    "summary": "Mayo de 2027 se recomienda para Milán, Turín, Liguria y Toscana: primavera templada, vegetación y días largos, con mayor afluencia en Cinque Terre y posibles incrementos hoteleros. No afirmar menor turismo ni precios más bajos que abril. En Milano coinciden ferias comerciales del 9 al 13 mayo de 2027, posible presión sobre tarifas hoteleras. Verificar horarios concretos, senderos y salidas marítimas próximos a la fecha; la meteorología puede cambiar la secuencia de Cinque Terre y Portovenere. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 12 noches: Milano 4, La Spezia 3 y Firenze 5. Normales 1991–2020 de Milano-Linate y Firenze-Peretola (tablas climatológicas de estaciones reproducidas por Wikipedia) y estimaciones de La Spezia publicadas por Climate Zone, ya redondeadas al grado; esta última serie no se presenta como medición de estación. Los resultados son referencias históricas aproximadas, no pronósticos. Las excursiones a Torino y los pueblos de Liguria pueden presentar condiciones distintas; el litoral y Firenze no tienen el mismo régimen térmico. Fuentes consultadas el 1 de diciembre de 2026. Festivos nacionales de Italia de 2027 y fiestas patronales relevantes de las ciudades del recorrido. Los cierres comerciales locales pueden variar. Verificar fechas de ferias con los organizadores.",
     "referenceLinks": [
       {
         "label": "Milano-Linate · normales 1991–2020",
@@ -807,67 +807,75 @@
       {
         "label": "Firenze-Peretola · normales 1991–2020",
         "url": "https://en.wikipedia.org/wiki/Florence#Climate"
+      },
+      {
+        "label": "Italia · festivos 2027",
+        "url": "https://www.timeanddate.com/holidays/italy/2027"
+      },
+      {
+        "label": "Salone del Mobile · organizador",
+        "url": "https://www.salonemilano.it/en"
       }
     ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "21 °C / 11 °C. Otoño agradable al principio y menor afluencia; aumenta el riesgo de lluvias fuertes y cierres de senderos/barcos.",
+        "description": "21 °C / 11 °C. Otoño agradable al principio y menor afluencia; aumenta el riesgo de lluvias fuertes y cierres de senderos/barcos.\nFestivos: 4, San Francisco de Asís.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "avoid",
-        "description": "15 °C / 7 °C. Lluvia, días cortos y servicios costeros reducidos; las ciudades siguen siendo visitables, pero la costa pierde atractivo.",
+        "description": "15 °C / 7 °C. Lluvia, días cortos y servicios costeros reducidos; las ciudades siguen siendo visitables, pero la costa pierde atractivo.\nFestivos: 1, Todos los Santos.",
         "icon": "cloudy"
       },
       "12": {
         "status": "avoid",
-        "description": "10 °C / 3 °C. Frío, poca luz y operativa costera limitada; ambiente festivo en ciudades pero itinerario panorámico menos favorable.",
+        "description": "10 °C / 3 °C. Frío, poca luz y operativa costera limitada; ambiente festivo en ciudades pero itinerario panorámico menos favorable.\nFestivos: 7, San Ambrosio (Milán); 8, Inmaculada Concepción; 25, Navidad; 26, San Esteban.",
         "icon": "snow"
       },
       "01": {
         "status": "avoid",
-        "description": "10 °C / 2 °C. Frío, días cortos y mayor probabilidad de mal tiempo en Liguria; algunos servicios costeros reducen frecuencia.",
+        "description": "10 °C / 2 °C. Frío, días cortos y mayor probabilidad de mal tiempo en Liguria; algunos servicios costeros reducen frecuencia.\nFestivos: 1, Año Nuevo; 6, Epifanía.",
         "icon": "snow"
       },
       "02": {
         "status": "avoid",
-        "description": "12 °C / 2 °C. Ciudades menos concurridas, pero frío y poca luz; senderos y barcos pueden sufrir limitaciones.",
+        "description": "12 °C / 2 °C. Ciudades menos concurridas, pero frío y poca luz; senderos y barcos pueden sufrir limitaciones.\nFestivos: ninguno.",
         "icon": "cloudy"
       },
       "03": {
         "status": "conditional",
-        "description": "16 °C / 5 °C. Inicio de primavera, temperaturas variables y lluvias posibles. Atención a Semana Santa y al estado de senderos.",
+        "description": "16 °C / 5 °C. Inicio de primavera, temperaturas variables y lluvias posibles. Atención a Semana Santa y al estado de senderos.\nFestivos: 28, Pascua; 29, Lunes de Pascua.",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "recommended",
-        "description": "19 °C / 8 °C. Primavera fresca, paisajes verdes y buenas caminatas. Posibles lluvias; Semana Santa y Salone del Mobile elevan demanda en fechas concretas.",
+        "description": "19 °C / 8 °C. Primavera fresca, paisajes verdes y buenas caminatas. Posibles lluvias; Salone del Mobile puede elevar la demanda en Milán; Semana Santa cae en marzo en 2027.\nFestivos: 25, Liberación de Italia.",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "recommended",
-        "description": "24 °C / 12 °C. Temperaturas suaves y días largos, ideales para costa y ciudades; crecen las visitas y las tarifas en lugares populares.",
+        "description": "24 °C / 12 °C. Temperaturas suaves y días largos, ideales para costa y ciudades; crecen las visitas y las tarifas en lugares populares. Ferias comerciales en Milán del 9 al 13 de mayo según la investigación original; reconfirmar programación.\nFestivos: 1, Día del Trabajo.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "28 °C / 17 °C. Muchísima luz y servicios costeros activos, pero empiezan el calor urbano y la mayor afluencia turística.",
+        "description": "28 °C / 17 °C. Muchísima luz y servicios costeros activos, pero empiezan el calor urbano y la mayor afluencia turística.\nFestivos: 2, Día de la República; 24, San Juan Bautista (Turín y Florencia).",
         "icon": "hot"
       },
       "07": {
         "status": "avoid",
-        "description": "31 °C / 19 °C. Calor y multitudes en Cinque Terre y Firenze; senderismo más incómodo al mediodía y hospedaje demandado.",
+        "description": "31 °C / 19 °C. Calor y multitudes en Cinque Terre y Firenze; senderismo más incómodo al mediodía y hospedaje demandado.\nFestivos: ninguno.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "31 °C / 19 °C. Calor intenso, costa muy concurrida y vacaciones de Ferragosto con posibles cierres de comercios urbanos.",
+        "description": "31 °C / 19 °C. Calor intenso, costa muy concurrida y vacaciones de Ferragosto con posibles cierres de comercios urbanos.\nFestivos: 15, Ferragosto (Asunción).",
         "icon": "hot"
       },
       "09": {
         "status": "recommended",
-        "description": "26 °C / 15 °C. Temperaturas más cómodas tras el verano, mar aún templado y buenas excursiones; septiembre conserva demanda alta.",
+        "description": "26 °C / 15 °C. Temperaturas más cómodas tras el verano, mar aún templado y buenas excursiones; septiembre conserva demanda alta.\nFestivos: ninguno.",
         "icon": "sun"
       }
     }
