@@ -1806,66 +1806,66 @@
     }
   ],
   "seasonality": {
-    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 18 noches: Barcelona 4, Madrid 4, Granada 2, Sevilla 4 y Lisboa 4. Se usan las normales oficiales del mismo período 1981–2010: AEMET Barcelona Aeropuerto (0076), Madrid Retiro (3195), Granada Aeropuerto (5530E), Sevilla Aeropuerto (5783) e IPMA Lisboa Instituto Geofísico (535, versión 2.3 de 2023). Ambas medias se ponderan por separado y se redondean al grado solo al final. Son referencias climatológicas, no pronósticos; las estaciones aeroportuarias pueden diferir del centro urbano y las excursiones a Zamora, Córdoba y Sintra pueden tener condiciones distintas. Mayo es preferente por luz y equilibrio térmico; septiembre y octubre son alternativas que requieren revisar lluvias, eventos y precios. Fuentes consultadas el 1 de diciembre de 2026.",
+    "summary": "Las tarjetas muestran la máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las 18 noches: Barcelona 4, Madrid 4, Granada 2, Sevilla 4 y Lisboa 4. Se usan las normales oficiales del mismo período 1981–2010: AEMET Barcelona Aeropuerto (0076), Madrid Retiro (3195), Granada Aeropuerto (5530E), Sevilla Aeropuerto (5783) e IPMA Lisboa Instituto Geofísico (535, versión 2.3 de 2023). Ambas medias se ponderan por separado y se redondean al grado solo al final. Son referencias climatológicas, no pronósticos; las estaciones aeroportuarias pueden diferir del centro urbano y las excursiones a Zamora, Córdoba y Sintra pueden tener condiciones distintas. Mayo es preferente por luz y equilibrio térmico; septiembre y octubre son alternativas que requieren revisar lluvias, eventos y precios. Fuentes consultadas el 1 de diciembre de 2026. Festivos de 2027: calendario estatal y autonómico español según BOE, nacional portugués y selección de fiestas municipales relevantes; reconfirmar publicación local y horarios. Carnaval portugués facultativo.",
     "months": {
       "10": {
         "status": "recommended",
-        "description": "23 °C / 13 °C. Temperaturas más suaves en Andalucía y actividad urbana cómoda; menos luz y mayor riesgo de lluvia en Lisboa y Barcelona.",
+        "description": "23 °C / 13 °C. Temperaturas más suaves en Andalucía y actividad urbana cómoda; menos luz y mayor riesgo de lluvia en Lisboa y Barcelona.\nFestivos: 5, República (Portugal); 12, Fiesta Nacional de España.",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "conditional",
-        "description": "17 °C / 9 °C. Días cortos, clima más fresco en Castilla y mayor frecuencia de lluvia en Portugal y Andalucía; algunas tarifas podrían bajar.",
+        "description": "17 °C / 9 °C. Días cortos, clima más fresco en Castilla y mayor frecuencia de lluvia en Portugal y Andalucía; algunas tarifas podrían bajar.\nFestivos: 1, Todos los Santos (ambos); 9, Almudena (Madrid, local).",
         "icon": "cloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "14 °C / 6 °C. Días breves y frío en Madrid/Zamora; celebraciones de fin de año pueden elevar precios y limitar horarios.",
+        "description": "14 °C / 6 °C. Días breves y frío en Madrid/Zamora; celebraciones de fin de año pueden elevar precios y limitar horarios.\nFestivos: 1, Restauración de Independencia (Portugal); 6, Constitución (España); 8, Inmaculada (ambos); 25, Navidad (ambos); 26, San Esteban (Cataluña).",
         "icon": "cloudy"
       },
       "01": {
         "status": "conditional",
-        "description": "13 °C / 5 °C. Invierno con días cortos y mañanas frías en Castilla; Sevilla y Lisboa suelen ser más templadas. Menor presión turística fuera de festivos.",
+        "description": "13 °C / 5 °C. Invierno con días cortos y mañanas frías en Castilla; Sevilla y Lisboa suelen ser más templadas. Menor presión turística fuera de festivos.\nFestivos: 1, Año Nuevo (ambos); 6, Reyes (España).",
         "icon": "cloudy"
       },
       "02": {
         "status": "conditional",
-        "description": "15 °C / 6 °C. Aún frío en Madrid y Zamora; lluvia posible en Portugal y Andalucía. Puede favorecer alojamientos económicos fuera de carnavales.",
+        "description": "15 °C / 6 °C. Aún frío en Madrid y Zamora; lluvia posible en Portugal y Andalucía. Puede favorecer alojamientos económicos fuera de carnavales.\nFestivos: 9, Carnaval (Portugal, facultativo).",
         "icon": "cloudy"
       },
       "03": {
         "status": "conditional",
-        "description": "18 °C / 8 °C. Primavera temprana variable; Semana Santa 2027 (21–28 de marzo) eleva demanda en Andalucía y algunos monumentos.",
+        "description": "18 °C / 8 °C. Primavera temprana variable; Semana Santa 2027 (21–28 de marzo) eleva demanda en Andalucía y algunos monumentos.\nFestivos: 1, Día de Andalucía; 19, San José (Madrid); 25, Jueves Santo (España, excepto Cataluña); 26, Viernes Santo (ambos); 28, Pascua (Portugal); 29, Lunes de Pascua (Cataluña).",
         "icon": "partlyCloudy"
       },
       "04": {
         "status": "conditional",
-        "description": "20 °C / 10 °C. Clima agradable para monumentos y caminatas; Semana Santa y Feria de Abril en Sevilla pueden disparar ocupación.",
+        "description": "20 °C / 10 °C. Clima agradable para monumentos y caminatas; Feria de Abril en Sevilla (13–18, fechas anunciadas pendientes de confirmación municipal) puede disparar ocupación.\nFestivos: 14, Feria de Abril (Sevilla, local); 23, Castilla y León; 25, Libertad (Portugal).",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "recommended",
-        "description": "23 °C / 13 °C. Ventana principal: días largos y buenas condiciones para Barcelona, Madrid y Lisboa. Sevilla y Córdoba pueden alcanzar tardes calurosas; el festivo local del 15 de mayo puede alterar transportes y horarios en Madrid.",
+        "description": "23 °C / 13 °C. Días largos y buenas condiciones para Barcelona, Madrid y Lisboa. Sevilla y Córdoba pueden alcanzar tardes calurosas; el festivo local del 15 de mayo puede alterar transportes y horarios en Madrid.\nFestivos: 1, Trabajo (ambos); 3, Comunidad de Madrid (traslado); 15, San Isidro (Madrid, local); 27, Corpus Christi (Portugal, Castilla-La Mancha y Sevilla); 31, Castilla-La Mancha.",
         "icon": "sun"
       },
       "06": {
         "status": "conditional",
-        "description": "28 °C / 17 °C. Calor creciente en Sevilla y Córdoba; Barcelona y Lisboa todavía permiten recorridos cómodos. Revisar festivales y demanda.",
+        "description": "28 °C / 17 °C. Calor creciente en Sevilla y Córdoba; Barcelona y Lisboa todavía permiten recorridos cómodos. Revisar festivales y demanda.\nFestivos: 10, Día de Portugal; 13, San Antonio (Lisboa, local); 24, San Juan (Cataluña); 29, San Pedro (Sintra, local).",
         "icon": "hot"
       },
       "07": {
         "status": "avoid",
-        "description": "31 °C / 19 °C. Altas temperaturas frecuentes en Andalucía y demanda turística estival; poca comodidad para excursiones y monumentos al sol.",
+        "description": "31 °C / 19 °C. Altas temperaturas frecuentes en Andalucía y demanda turística estival; poca comodidad para excursiones y monumentos al sol.\nFestivos: ninguno.",
         "icon": "hot"
       },
       "08": {
         "status": "avoid",
-        "description": "31 °C / 19 °C. Calor persistente en Andalucía, vacaciones de verano y precios potencialmente elevados; Barcelona puede registrar tormentas.",
+        "description": "31 °C / 19 °C. Calor persistente en Andalucía, vacaciones de verano y precios potencialmente elevados; Barcelona puede registrar tormentas.\nFestivos: 15, Asunción (Portugal); 16, descanso por Asunción (Andalucía, Castilla y León y Madrid).",
         "icon": "hot"
       },
       "09": {
         "status": "conditional",
-        "description": "28 °C / 17 °C. Alternativa de otoño temprano con calor posible en Andalucía y lluvias más probables en Barcelona. Comparar tarifas antes de elegir.",
+        "description": "28 °C / 17 °C. Alternativa de otoño temprano con calor posible en Andalucía y lluvias más probables en Barcelona. Comparar tarifas antes de elegir.\nFestivos: 11, Diada de Cataluña; 24, La Mercè (Barcelona, local).",
         "icon": "partlyCloudy"
       }
     },
@@ -1909,6 +1909,18 @@
       {
         "label": "Granada · horas de luz mayo 2027",
         "url": "https://www.horapuestadesol.com/puesta-de-sol/granada/"
+      },
+      {
+        "label": "BOE · calendario laboral 2027",
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-21254"
+      },
+      {
+        "label": "Portugal · festivos 2027",
+        "url": "https://www.bankinter.pt/blog/sociedade/feriados-portugal"
+      },
+      {
+        "label": "Sevilla · fiestas locales 2027",
+        "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-pleno-sevilla-aprueba-14-abril-27-mayo-2027-fiestas-locales-feria-corpus-20260618120554.html"
       }
     ]
   },
