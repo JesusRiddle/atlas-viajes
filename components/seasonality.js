@@ -22,10 +22,11 @@ window.AtlasSeasonality = function (ctx) {
     }
     // Solo las etiquetas editoriales explícitas al comienzo de una línea reciben formato.
     function formatDescription(text) {
-        return text.split(/\r?\n/).map(line => {
+        return text.split(/\r?\n/).map((line, index) => {
             const match = line.match(/^(Festivos:|Descansos facultativos previstos:)(.*)$/u);
-            return match ? '<strong>' + esc(match[1]) + '</strong>' + esc(match[2]) : esc(line);
-        }).join('<br>');
+            const separator = index === 0 ? '' : match ? '<span class="season-holiday-divider" aria-hidden="true"></span>' : '<br>';
+            return separator + (match ? '<strong>' + esc(match[1]) + '</strong>' + esc(match[2]) : esc(line));
+        }).join('');
     }
     function seasonality(trip) {
         const data = trip.seasonality;
