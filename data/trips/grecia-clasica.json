@@ -5,57 +5,67 @@
   "intro": "Entre templos, teatros y monasterios, la Grecia continental revela civilizaciones que marcaron la historia del Mediterráneo. El recorrido comienza en Atenas, con la Acrópolis y sus museos, y alcanza el templo de Poseidón en el cabo Sunión. Las calles de Nauplia abren paso a las tumbas monumentales de Micenas y al teatro de Epidauro. Desde Kalamata se descubre la extensa ciudad arqueológica de Antigua Mesene, con su estadio, teatro y santuarios. En Olimpia revive la historia de los Juegos Olímpicos; en Delfos, el santuario de Apolo recuerda su oráculo. Desde Kalambaka, los monasterios de Meteora coronan pilares de roca. El viaje concluye nuevamente en Atenas.",
   "introShort": "Recorre la Acrópolis de Atenas, los templos de Sunión y Delfos, el casco antiguo de Nauplia y el legado de Micenas, Epidauro, Antigua Mesene y Olimpia. Contempla los monasterios de Meteora entre enormes pilares de roca.",
   "seasonality": {
-    "summary": "Medias mensuales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 2, Kalamata 2, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Micenas y Epidauro pertenecen al entorno de Nauplia, Antigua Mesene al de Kalamata; monasterios elevados pueden ser más frescos. Olimpia registra más lluvia que Atenas y Kalamata en mayo. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre. Confirmar cierres religiosos y festivos. Contraste separado de Delfos 2016–2025 (NASA POWER/MERRA-2), no mezclado con la serie anterior. Los cierres por calor de julio de 2025 ilustran que las medias no reflejan extremos. Fuentes y cálculo en bitácora.",
+    "summary": "Medias mensuales de máximas y mínimas 1991–2021 (Climate-Data.org, consulta 2026-12-01), ponderadas por 15 noches: Atenas 6, Nauplia 2, Kalamata 2, Olimpia 1, Delfos 1 y Kalambaka 3. Redondeo al grado al final; no son pronósticos. En mayo: Atenas 25 °C / 15 °C, Nauplia 26 °C / 14 °C, Kalamata 23 °C / 13 °C, Olimpia 23 °C / 14 °C, Delfos 20 °C / 11 °C, Kalambaka 23 °C / 11 °C. Sunión puede ser ventoso; Micenas y Epidauro pertenecen al entorno de Nauplia, Antigua Mesene al de Kalamata; monasterios elevados pueden ser más frescos. Olimpia registra más lluvia que Atenas y Kalamata en mayo. Preferir segunda mitad de mayo, seguida de abril, segunda mitad de septiembre y principios de octubre. Confirmar cierres religiosos y festivos. Contraste separado de Delfos 2016–2025 (NASA POWER/MERRA-2), no mezclado con la serie anterior. Los cierres por calor de julio de 2025 ilustran que las medias no reflejan extremos. Fuentes y cálculo en bitácora. Festivos de Grecia de 2027 contrastados con el Banco de Grecia y Time and Date; Lunes Limpio, Viernes Santo y Lunes del Espíritu Santo tienen alcance sectorial diferente. El traslado del 1 de mayo requiere decisión ministerial. Confirmar horarios de yacimientos y monasterios en festivos.",
     "months": {
       "10": {
         "status": "recommended",
-        "description": "22 °C / 13 °C. Buena alternativa al inicio del mes: clima suave, más lluvia en el oeste y menos luz; Gran Meteoro cerrado el día 1 según calendario actual."
+        "description": "22 °C / 13 °C. Buena alternativa al inicio del mes: clima suave, más lluvia en el oeste y menos luz; Gran Meteoro cerrado el día 1 según calendario actual.\nFestivos: 28, Día del No (Ohi)."
       },
       "11": {
         "status": "conditional",
-        "description": "16 °C / 9 °C. Lluvia frecuente en el oeste, noches frescas y horarios de invierno; menor afluencia y comprobar excursiones."
+        "description": "16 °C / 9 °C. Lluvia frecuente en el oeste, noches frescas y horarios de invierno; menor afluencia y comprobar excursiones.\nFestivos: ninguno."
       },
       "12": {
         "status": "conditional",
-        "description": "12 °C / 5 °C. Alrededor de 9.5 horas de luz en Atenas cerca del solsticio, lluvia y heladas en el interior; horarios reducidos."
+        "description": "12 °C / 5 °C. Alrededor de 9.5 horas de luz en Atenas cerca del solsticio, lluvia y heladas en el interior; horarios reducidos.\nFestivos: 25, Navidad; 26, segundo día de Navidad."
       },
       "01": {
         "status": "conditional",
-        "description": "10 °C / 3 °C. Días cortos, lluvias en Olimpia y frío o heladas en Meteora; horarios de invierno y menor afluencia."
+        "description": "10 °C / 3 °C. Días cortos, lluvias en Olimpia y frío o heladas en Meteora; horarios de invierno y menor afluencia.\nFestivos: 1, Año Nuevo; 6, Epifanía."
       },
       "02": {
         "status": "conditional",
-        "description": "11 °C / 4 °C. Frío y lluvia en el interior; el Gran Meteoro anuncia cierre durante febrero. Menor oferta de visitas."
+        "description": "11 °C / 4 °C. Frío y lluvia en el interior; el Gran Meteoro anuncia cierre durante febrero. Menor oferta de visitas.\nFestivos: ninguno."
       },
       "03": {
         "status": "conditional",
-        "description": "15 °C / 6 °C. Primavera temprana, noches frescas y lluvia en Olimpia; aún hay horarios reducidos y posibles festivos."
+        "description": "15 °C / 6 °C. Primavera temprana, noches frescas y lluvia en Olimpia; aún hay horarios reducidos y posibles festivos.\nFestivos: 15, Lunes Limpio (descanso habitual); 25, Independencia de Grecia."
       },
       "04": {
         "status": "recommended",
-        "description": "19 °C / 9 °C. Buena alternativa por clima suave y vegetación; revisar Semana Santa ortodoxa, cierres y noches frescas."
+        "description": "19 °C / 9 °C. Buena alternativa por clima suave y vegetación; Semana Santa ortodoxa del 26 de abril al 2 de mayo: revisar cierres y noches frescas.\nFestivos: 30, Viernes Santo ortodoxo (horarios especiales)."
       },
       "05": {
         "status": "recommended",
-        "description": "24 °C / 14 °C. Preferir la segunda mitad: calor moderado, unas 14 horas de luz y horarios ampliados en Meteora; posibles chubascos, sobre todo en Olimpia."
+        "description": "24 °C / 14 °C. Preferir la segunda mitad: calor moderado, unas 14 horas de luz y horarios ampliados en Meteora; posibles chubascos, sobre todo en Olimpia. La Pascua ortodoxa del 2 de mayo y el traslado del Día del Trabajo pueden afectar horarios a principios de mes.\nFestivos: 1, Trabajo (traslado pendiente de decisión oficial); 2, Pascua ortodoxa; 3, Lunes de Pascua."
       },
       "06": {
         "status": "conditional",
-        "description": "29 °C / 18 °C. Casi 15 horas de luz, menos lluvia y calor creciente; visitar ruinas temprano y evitar el sol del mediodía."
+        "description": "29 °C / 18 °C. Casi 15 horas de luz, menos lluvia y calor creciente; visitar ruinas temprano y evitar el sol del mediodía.\nFestivos: 21, Lunes del Espíritu Santo (sector público, bancos y algunos sectores)."
       },
       "07": {
         "status": "avoid",
-        "description": "32 °C / 21 °C. Calor intenso, poca sombra, alta afluencia y posibles cierres temporales de yacimientos por calor extremo."
+        "description": "32 °C / 21 °C. Calor intenso, poca sombra, alta afluencia y posibles cierres temporales de yacimientos por calor extremo.\nFestivos: ninguno."
       },
       "08": {
         "status": "avoid",
-        "description": "32 °C / 21 °C. Calor intenso, más visitantes y riesgo de incendios; el Gran Meteoro anuncia cierre del 5 al 7."
+        "description": "32 °C / 21 °C. Calor intenso, más visitantes y riesgo de incendios; el Gran Meteoro anuncia cierre del 5 al 7.\nFestivos: 15, Asunción."
       },
       "09": {
         "status": "recommended",
-        "description": "27 °C / 17 °C. Buena alternativa en la segunda mitad: días más cortos, temperaturas todavía cálidas y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual."
+        "description": "27 °C / 17 °C. Buena alternativa en la segunda mitad: días más cortos, temperaturas todavía cálidas y lluvias en aumento; Gran Meteoro cerrado el 30 según calendario actual.\nFestivos: ninguno."
       }
-    }
+    },
+    "referenceLinks": [
+      {
+        "label": "Banco de Grecia · calendario 2027",
+        "url": "https://www.bankofgreece.gr/en/news-and-media/press-office/news-list/news?announcement=606905a3-a71c-40a6-b96d-92557375ce29"
+      },
+      {
+        "label": "Grecia · festivos y observancias 2027",
+        "url": "https://www.timeanddate.com/holidays/greece/2027"
+      }
+    ]
   },
   "flag": "🇬🇷",
   "tag": "MITOLOGÍA, ARQUEOLOGÍA Y MONASTERIOS",

@@ -1124,6 +1124,7 @@ html{scroll-padding-top:78px}
 #temporadas .season-weather-icon{width:18px;height:18px}
 #temporadas .season-state{display:inline-flex;align-items:center;align-self:flex-start;width:auto;max-width:100%;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.2}
 #temporadas .season-month-description{margin:0;font-size:12px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
+#temporadas .season-holiday-divider{display:block;width:100%;border-top:1px solid var(--line);margin:8px 0}
 #temporadas .season-pending{background:#f8f3fb;border-color:#d6c2e5;color:#654280}
 #temporadas .season-pending .season-state{background:#ebddf7;color:#653b97}
 #temporadas .season-recommended{background:#f1f8f2;border-color:#bbd8c2;color:#246a3d}

@@ -7,7 +7,7 @@
   "flag": "🇺🇸",
   "tag": "HISTORIA, UNIVERSIDADES Y COSTA DE NUEVA INGLATERRA",
   "seasonality": {
-    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje. Revalidado el 3 diciembre 2026: NOAA, 12 pares de máximas/mínimas; durante 9–17 noviembre el amanecer pasa aproximadamente de 06:27 a 06:37 y el ocaso de 16:28 a 16:21 (hora local). Reservar exteriores antes de las 16:00. El 11 es Veterans Day en Estados Unidos; el lunes 15 es descanso obligatorio mexicano según art. 74 LFT, sujeto al calendario laboral individual: siete días entre semana, potencialmente seis días de vacaciones.",
+    "summary": "Normales NOAA/NCEI 1991–2020 de Boston Logan (USW00014739), máximas y mínimas medias diarias convertidas a °C y redondeadas. Boston es referencia para el único alojamiento y Cambridge, Salem y Rockport; la costa puede sentirse más fría y ventosa. Las tarifas históricas observadas por Engine entre mayo de 2024 y abril de 2026 sitúan octubre y septiembre entre los meses más caros; noviembre reduce la presión relativa, sin garantizar precios de 2027. Abril fuera del maratón y agosto son alternativas que deben compararse con noviembre. La ventana provisional de noviembre sacrifica horas de luz y parte de la oferta marítima; no promete follaje ni avistamiento de ballenas. Consulta: 2 diciembre 2026. Comparación histórica Engine: noviembre 34 % por debajo de octubre y 4 % por debajo de agosto; abril aproximadamente 10 % por encima de noviembre. Se conserva noviembre como ventana provisional, sin cotización de hotel ni vuelo. Los datos hoteleros son referencias históricas, no cotizaciones del viaje. Revalidado el 3 diciembre 2026: NOAA, 12 pares de máximas/mínimas; durante 9–17 noviembre el amanecer pasa aproximadamente de 06:27 a 06:37 y el ocaso de 16:28 a 16:21 (hora local). Reservar exteriores antes de las 16:00. El 11 es Veterans Day en Estados Unidos; el lunes 15 es descanso obligatorio mexicano según art. 74 LFT, sujeto al calendario laboral individual: siete días entre semana, potencialmente seis días de vacaciones. Calendario de festivos federales y locales de 2027 contrastado con OPM y la ciudad de Boston; los descansos observados no implican cierre universal de atracciones.",
     "referenceLinks": [
       {
         "label": "NOAA · normales mensuales Boston Logan 1991–2020",
@@ -28,67 +28,75 @@
       {
         "label": "PROFEDET · descansos obligatorios",
         "url": "https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso"
+      },
+      {
+        "label": "OPM · festivos federales 2027",
+        "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+      },
+      {
+        "label": "Boston · calendario municipal de festivos",
+        "url": "https://www.boston.gov/departments/311/city-boston-holidays"
       }
     ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "17 °C / 9 °C. Colores otoñales y Halloween en Salem; pico histórico de tarifas y multitudes.",
+        "description": "17 °C / 9 °C. Colores otoñales y Halloween en Salem; pico histórico de tarifas y multitudes.\nFestivos: 11, Columbus Day (Día de los Pueblos Indígenas en Boston).",
         "icon": "partlyCloudy"
       },
       "11": {
         "status": "recommended",
-        "description": "11 °C / 3 °C. Primera mitad: menor presión hotelera que octubre, clima fresco y días cortos; follaje tardío no garantizado y servicios marítimos sujetos a temporada.",
+        "description": "11 °C / 3 °C. Primera mitad: menor presión hotelera que octubre, clima fresco y días cortos; follaje tardío no garantizado y servicios marítimos sujetos a temporada.\nFestivos: 11, Veterans Day; 25, Acción de Gracias.",
         "icon": "cloudy"
       },
       "12": {
         "status": "conditional",
-        "description": "6 °C / −2 °C. Ambiente festivo y hoteles habitualmente más baratos; frío, poca luz y posibles nevadas.",
+        "description": "6 °C / −2 °C. Ambiente festivo y hoteles habitualmente más baratos; frío, poca luz y posibles nevadas.\nFestivos: 25, Navidad (descanso federal el 24); 31, descanso federal por Año Nuevo de 2028.",
         "icon": "snow"
       },
       "01": {
         "status": "avoid",
-        "description": "3 °C / −5 °C. Frío, nieve y hielo; poca luz, aunque el alojamiento suele ser más económico.",
+        "description": "3 °C / −5 °C. Frío, nieve y hielo; poca luz, aunque el alojamiento suele ser más económico.\nFestivos: 1, Año Nuevo; 18, Martin Luther King Jr.",
         "icon": "snow"
       },
       "02": {
         "status": "avoid",
-        "description": "4 °C / −4 °C. Frío persistente y riesgo de nieve; conviene priorizar museos.",
+        "description": "4 °C / −4 °C. Frío persistente y riesgo de nieve; conviene priorizar museos.\nFestivos: 15, Día de los Presidentes (Washington).",
         "icon": "snow"
       },
       "03": {
         "status": "conditional",
-        "description": "8 °C / 0 °C. Transición invernal, días más largos y tarifas generalmente inferiores a primavera; posibles heladas.",
+        "description": "8 °C / 0 °C. Transición invernal, días más largos y tarifas generalmente inferiores a primavera; posibles heladas.\nFestivos: 17, Evacuation Day (local; servicios municipales generalmente abiertos).",
         "icon": "cloudy"
       },
       "04": {
         "status": "recommended",
-        "description": "14 °C / 5 °C. Primavera fresca y floración progresiva; evitar la semana del maratón y verificar reapertura de servicios costeros.",
+        "description": "14 °C / 5 °C. Primavera fresca y floración progresiva; evitar la semana del maratón y verificar reapertura de servicios costeros.\nFestivos: 19, Patriots’ Day (Massachusetts; maratón de Boston).",
         "icon": "partlyCloudy"
       },
       "05": {
         "status": "conditional",
-        "description": "19 °C / 10 °C. Clima agradable y jardines verdes; graduaciones universitarias y demanda hotelera elevada.",
+        "description": "19 °C / 10 °C. Clima agradable y jardines verdes; graduaciones universitarias y demanda hotelera elevada.\nFestivos: 31, Memorial Day.",
         "icon": "partlyCloudy"
       },
       "06": {
         "status": "conditional",
-        "description": "25 °C / 15 °C. Días largos y buena temporada marítima, con demanda hotelera alta.",
+        "description": "25 °C / 15 °C. Días largos y buena temporada marítima, con demanda hotelera alta.\nFestivos: 17, Bunker Hill Day (local; oficinas y bibliotecas municipales abiertas); 19, Juneteenth (descanso federal el 18).",
         "icon": "sun"
       },
       "07": {
         "status": "conditional",
-        "description": "28 °C / 19 °C. Calor húmedo, excursiones costeras y temporada de béisbol; posibles tormentas.",
+        "description": "28 °C / 19 °C. Calor húmedo, excursiones costeras y temporada de béisbol; posibles tormentas.\nFestivos: 4, Independencia de Estados Unidos (descanso federal el 5).",
         "icon": "hot"
       },
       "08": {
         "status": "recommended",
-        "description": "27 °C / 18 °C. Verano cálido y buena oferta de excursiones; comparar tarifas y evitar jornadas exteriores al mediodía.",
+        "description": "27 °C / 18 °C. Verano cálido y buena oferta de excursiones; comparar tarifas y evitar jornadas exteriores al mediodía.\nFestivos: ninguno.",
         "icon": "hot"
       },
       "09": {
         "status": "conditional",
-        "description": "23 °C / 15 °C. Clima excelente, pero fuerte demanda de congresos y alojamiento.",
+        "description": "23 °C / 15 °C. Clima excelente, pero fuerte demanda de congresos y alojamiento.\nFestivos: 6, Día del Trabajo.",
         "icon": "sun"
       }
     }

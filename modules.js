@@ -132,5 +132,10 @@ window.ATLAS_MODULES = [
     "id": "boston-2027",
     "file": "boston-2027.json",
     "available": true
+  },
+  {
+    "id": "brasil-clasico-2027",
+    "file": "brasil-clasico-2027.json",
+    "available": true
   }
 ];

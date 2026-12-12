@@ -41,7 +41,7 @@
   "intro": "El recorrido comienza en Zúrich y continúa hacia Zermatt, a los pies del Matterhorn. Desde allí, el Glacier Express atraviesa el paso Oberalp, la garganta del Rin y los viaductos de la línea Albula hasta St. Moritz. La estancia en Pontresina permite admirar los glaciares de Diavolezza, conocer pueblos tradicionales como Samedan y Zuoz, pasear junto a los lagos Sils y Silvaplana y contemplar el viaducto Landwasser desde fuera. La línea Bernina lleva después entre Lago Bianco, Alp Grüm y el viaducto espiral de Brusio hasta Tirano. El viaje concluye en Milán, tras cruzar de los Alpes suizos a Italia por ferrocarril.",
   "introShort": "Del Matterhorn y el Glacier Express a los glaciares, pueblos y lagos de Engadina. El recorrido une Zúrich, Zermatt y Pontresina, cruza los viaductos Albula y Bernina y termina en Tirano y Milán.",
   "seasonality": {
-    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las nueve noches: Zúrich 1, Zermatt 2, Pontresina 5 y Milán 1. Normales 1991–2020 de Zürich-Fluntern, Zermatt, Samedan aeropuerto (1709 m, referencia próxima de Pontresina; pueden diferir las mínimas por relieve e inversiones térmicas) y Milano-Linate. Ambas medias se ponderan por separado y se redondean al grado al final. No son pronósticos ni representan pasos y cumbres. Fuentes en referenceLinks. Como alternativa independiente, el cruce Glacier Express y línea Bernina puede plantearse en invierno, con menos horas de luz y revisión de horarios, reservas y remontes; las fechas de junio se mantienen.",
+    "summary": "Junio de 2027 es la primera opción, con recorrido del 12 al 22 de junio y estancia en Engadina del 16 al 21. La segunda quincena aporta praderas verdes, nieve residual en cumbres y luz prolongada. Diavolezza opera en esta ventana y Corvatsch comienza temporada de verano el 19 de junio de 2027; Furtschellas comienza el 26 de junio y queda fuera. Septiembre queda como alternativa estacional. Las tarjetas muestran máxima media diaria (referencia diurna) / mínima media diaria (referencia nocturna), ponderadas por las nueve noches: Zúrich 1, Zermatt 2, Pontresina 5 y Milán 1. Normales 1991–2020 de Zürich-Fluntern, Zermatt, Samedan aeropuerto (1709 m, referencia próxima de Pontresina; pueden diferir las mínimas por relieve e inversiones térmicas) y Milano-Linate. Ambas medias se ponderan por separado y se redondean al grado al final. No son pronósticos ni representan pasos y cumbres. Fuentes en referenceLinks. Como alternativa independiente, el cruce Glacier Express y línea Bernina puede plantearse en invierno, con menos horas de luz y revisión de horarios, reservas y remontes; las fechas de junio se mantienen. Festivos de 2027 en Italia y los cantones suizos de Zúrich, Valais y Grisones; se incluye San Ambrosio en Milán. Los descansos municipales adicionales y la operación ferroviaria deben reconfirmarse.",
     "referenceLinks": [
       {
         "label": "MeteoSwiss · normales climatológicas",
@@ -62,56 +62,64 @@
       {
         "label": "Milano-Linate · normales 1991–2020",
         "url": "https://en.wikipedia.org/wiki/Milan#Climate"
+      },
+      {
+        "label": "Suiza · festivos cantonales 2027",
+        "url": "https://www.calenoo.ch/en/guides/public-holidays-switzerland-by-canton"
+      },
+      {
+        "label": "Italia · calendario 2027",
+        "url": "https://www.timeanddate.com/holidays/italy/2027"
       }
     ],
     "months": {
       "10": {
         "status": "conditional",
-        "description": "12 °C / 1 °C. alerces dorados a menudo en octubre, pero jornadas más cortas, remontes con cierres progresivos y Glacier Express suspendido 10 oct.–3 dic. de 2027."
+        "description": "12 °C / 1 °C. Alerces dorados a menudo en octubre, pero jornadas más cortas, remontes con cierres progresivos y Glacier Express suspendido 10 oct.–3 dic. de 2027.\nFestivos: 4, San Francisco de Asís (Italia)."
       },
       "11": {
         "status": "avoid",
-        "description": "6 °C / −4 °C. baja temporada con muchos remontes sin servicio; Glacier Express suspendido gran parte de noviembre de 2027."
+        "description": "6 °C / −4 °C. Baja temporada con muchos remontes sin servicio; Glacier Express suspendido gran parte de noviembre de 2027.\nFestivos: 1, Todos los Santos (Italia y Valais)."
       },
       "12": {
         "status": "conditional",
-        "description": "1 °C / −9 °C. Nieve y días cortos; alternativa para el cruce ferroviario invernal, con horarios y excursiones de Engadina por replantear."
+        "description": "1 °C / −9 °C. Nieve y días cortos; alternativa para el cruce ferroviario invernal, con horarios y excursiones de Engadina por replantear. Glacier Express reanuda servicio después del 3 de diciembre según el calendario recopilado.\nFestivos: 7, San Ambrosio (Milán); 8, Inmaculada (Italia y Valais); 25, Navidad y 26, San Esteban (ambos)."
       },
       "01": {
         "status": "conditional",
-        "description": "1 °C / −11 °C. pleno invierno, días cortos, frío severo y servicio panorámico reducido; no corresponde a la propuesta de paisajes verdes."
+        "description": "1 °C / −11 °C. Pleno invierno, días cortos, frío severo y servicio panorámico reducido; no corresponde a la propuesta de paisajes verdes.\nFestivos: 1, Año Nuevo (ambos); 2, San Bertoldo (Zúrich; descanso habitual en Valais); 6, Epifanía (Italia)."
       },
       "02": {
         "status": "conditional",
-        "description": "2 °C / −10 °C. ambiente invernal, nieve habitual y gran demanda en estaciones de esquí; no favorece las excursiones estivales."
+        "description": "2 °C / −10 °C. Ambiente invernal, nieve habitual y gran demanda en estaciones de esquí; no favorece las excursiones estivales.\nFestivos: ninguno."
       },
       "03": {
         "status": "conditional",
-        "description": "6 °C / −6 °C. nieve en alta montaña y poco acceso a senderos sin equipamiento; mejor para trenes de invierno que para Engadina verde."
+        "description": "6 °C / −6 °C. Nieve en alta montaña y poco acceso a senderos sin equipamiento; mejor para trenes de invierno que para Engadina verde.\nFestivos: 19, San José (Valais); 26, Viernes Santo (Zúrich y Grisones); 28, Pascua (Italia); 29, Lunes de Pascua (Italia, Zúrich y Grisones; descanso habitual en Valais)."
       },
       "04": {
         "status": "avoid",
-        "description": "10 °C / −1 °C. transición entre temporadas, posible mantenimiento de remontes; en 2027 cierre de línea Chur–Disentis del 17 de abril al 2 de mayo con autobuses sustitutorios."
+        "description": "10 °C / −1 °C. Transición entre temporadas, posible mantenimiento de remontes; en 2027 cierre de línea Chur–Disentis del 17 de abril al 2 de mayo con autobuses sustitutorios.\nFestivos: 25, Liberación (Italia)."
       },
       "05": {
         "status": "conditional",
-        "description": "15 °C / 3 °C. cumbres nevadas y deshielo, pero muchos remontes en pausa y senderos altos inaccesibles; finales de mayo solo con excursiones alternativas."
+        "description": "15 °C / 3 °C. Cumbres nevadas y deshielo, pero muchos remontes en pausa y senderos altos inaccesibles; finales de mayo solo con excursiones alternativas. La sustitución ferroviaria Chur–Disentis continúa hasta el 2 de mayo.\nFestivos: 1, Trabajo (Italia y Zúrich); 6, Ascensión (Suiza); 17, Lunes de Pentecostés (Zúrich y Grisones; descanso habitual en Valais); 27, Corpus Christi (Valais)."
       },
       "06": {
         "status": "recommended",
-        "description": "19 °C / 7 °C. praderas florecidas, mucha luz y nieve residual en cotas altas; algunos remontes no comienzan hasta mediados o finales de junio. Priorizar segunda quincena."
+        "description": "19 °C / 7 °C. Praderas florecidas, mucha luz y nieve residual en cotas altas; algunos remontes no comienzan hasta mediados o finales de junio. Priorizar segunda quincena. Corvatsch abre el 19 y Furtschellas el 26 de junio según la programación recopilada; reconfirmar.\nFestivos: 2, República (Italia)."
       },
       "07": {
         "status": "conditional",
-        "description": "21 °C / 8 °C. amplia operación estival y senderos generalmente accesibles, a cambio de mayor demanda turística y más lluvias estivales."
+        "description": "21 °C / 8 °C. Amplia operación estival y senderos generalmente accesibles, a cambio de mayor demanda turística y más lluvias estivales.\nFestivos: ninguno."
       },
       "08": {
         "status": "conditional",
-        "description": "21 °C / 8 °C. servicios de montaña operativos y clima relativamente templado; temporada alta, alojamientos más demandados y tormentas posibles."
+        "description": "21 °C / 8 °C. Servicios de montaña operativos y clima relativamente templado; temporada alta, alojamientos más demandados y tormentas posibles.\nFestivos: 1, Día Nacional (Suiza); 15, Asunción (Italia y Valais)."
       },
       "09": {
         "status": "recommended",
-        "description": "16 °C / 5 °C. mes fresco y relativamente más seco que junio, con remontes estivales habitualmente en funcionamiento; priorizar primera mitad por horas de luz."
+        "description": "16 °C / 5 °C. Mes fresco y relativamente más seco que junio, con remontes estivales habitualmente en funcionamiento; priorizar primera mitad por horas de luz.\nFestivos: ninguno."
       }
     }
   },

@@ -20,6 +20,14 @@ window.AtlasSeasonality = function (ctx) {
         if (!Object.prototype.hasOwnProperty.call(weatherIcons, type)) return '';
         return '<svg class="season-weather-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + weatherIcons[type] + '</svg>';
     }
+    // Solo las etiquetas editoriales explícitas al comienzo de una línea reciben formato.
+    function formatDescription(text) {
+        return text.split(/\r?\n/).map((line, index) => {
+            const match = line.match(/^(Festivos:|Descansos facultativos previstos:)(.*)$/u);
+            const separator = index === 0 ? '' : match ? '<span class="season-holiday-divider" aria-hidden="true"></span>' : '<br>';
+            return separator + (match ? '<strong>' + esc(match[1]) + '</strong>' + esc(match[2]) : esc(line));
+        }).join('');
+    }
     function seasonality(trip) {
         const data = trip.seasonality;
         if (!data?.months) return '';
@@ -42,7 +50,7 @@ window.AtlasSeasonality = function (ctx) {
             const description = match && match.index === 0
                 ? note.slice(match[0].length).replace(/^\s*[.,;:–—-]+\s*/, '').trim() || note
                 : note;
-            return `<li class="season-month season-${state.css}" aria-label="${esc(name + ': ' + state.label + '. ' + (orderedCompact && item.status !== 'pending' ? 'Máxima media diurna / mínima media nocturna: ' : '') + note)}"><div class="season-month-heading"><span class="season-temperature"${orderedCompact && item.status !== 'pending' ? ' title="Máxima media diurna / mínima media nocturna"' : ''}>${temperature ? esc(temperature) : '—'}</span>${weatherIcon(item.icon)}</div><strong class="season-month-name">${esc(name)}</strong><span class="season-state">${esc(state.label)}</span><p class="season-month-description">${esc(description || note)}</p></li>`;
+            return `<li class="season-month season-${state.css}" aria-label="${esc(name + ': ' + state.label + '. ' + (orderedCompact && item.status !== 'pending' ? 'Máxima media diurna / mínima media nocturna: ' : '') + note)}"><div class="season-month-heading"><span class="season-temperature"${orderedCompact && item.status !== 'pending' ? ' title="Máxima media diurna / mínima media nocturna"' : ''}>${temperature ? esc(temperature) : '—'}</span>${weatherIcon(item.icon)}</div><strong class="season-month-name">${esc(name)}</strong><span class="season-state">${esc(state.label)}</span><p class="season-month-description">${formatDescription(description || note)}</p></li>`;
         }).join('');
         return `<section class="section wrap seasonality-section atlas-panel-section" id="temporadas" aria-labelledby="seasonality-heading">
             <div class="seasonality-panel">

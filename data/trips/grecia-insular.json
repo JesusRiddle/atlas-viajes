@@ -5,57 +5,67 @@
   "intro": "La Acrópolis de Atenas y las esculturas del Partenón abren un recorrido por el patrimonio del Egeo. En las Cícladas, Naxos reúne la Portara, el Kastro veneciano y los pueblos de Halki y Apíranthos; Delos conserva su santuario de Apolo y Míkonos, sus molinos frente al mar. Paros ofrece una escapada opcional a Parikia. En Santorini, Oia e Imerovigli dominan la caldera y Akrotiri revela una ciudad prehistórica. Creta combina el puerto veneciano de La Canea y una posible parada en Rétino con el palacio de Cnosos y el Museo Arqueológico de Heraclión. Rodas y Lindos cierran el circuito insular entre fortificaciones medievales, calles empedradas y templos antiguos, antes de regresar a Atenas.",
   "introShort": "La Acrópolis de Atenas abre un viaje por Naxos, los santuarios de Delos, los molinos de Míkonos y la caldera de Santorini. Creta y Rodas reúnen palacios minoicos, puertos venecianos y fortalezas medievales.",
   "seasonality": {
-    "summary": "Temperaturas medias mensuales de las normales regionales HNMS 1955–2010 (máxima diurna / mínima nocturna), ponderadas por 19 noches: Atenas 4, Cícladas 8 (Naxos), Creta 4 (Heraclión) y Rodas 3. Fuentes consultadas el 2 de diciembre de 2026: https://mygreece.online/weather y https://www.emy.gr/en/climatic-data. Horas de luz aproximadas a mitad de mes, no horas de sol efectivo: https://www.timeanddate.com/astronomy/greece. Finales de mayo, principios de junio y septiembre ofrecen mejor equilibrio entre clima y servicios. Julio y agosto se desaconsejan por calor, viento meltemi y alta demanda; octubre tiene menos frecuencias. Referencias de temporada: https://discovercyclades.gr/en/best-time-to-visit; horarios y cierres: https://cyclades.culture.gov.gr/en/hours-prices/; demanda y precios relativos: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. No son pronósticos ni cotizaciones.",
+    "summary": "Temperaturas medias mensuales de las normales regionales HNMS 1955–2010 (máxima diurna / mínima nocturna), ponderadas por 19 noches: Atenas 4, Cícladas 8 (Naxos), Creta 4 (Heraclión) y Rodas 3. Fuentes consultadas el 2 de diciembre de 2026: https://mygreece.online/weather y https://www.emy.gr/en/climatic-data. Horas de luz aproximadas a mitad de mes, no horas de sol efectivo: https://www.timeanddate.com/astronomy/greece. Finales de mayo, principios de junio y septiembre ofrecen mejor equilibrio entre clima y servicios. Julio y agosto se desaconsejan por calor, viento meltemi y alta demanda; octubre tiene menos frecuencias. Referencias de temporada: https://discovercyclades.gr/en/best-time-to-visit; horarios y cierres: https://cyclades.culture.gov.gr/en/hours-prices/; demanda y precios relativos: https://www.lonelyplanet.com/articles/tips-greece-island-hopping. No son pronósticos ni cotizaciones. Festivos de 2027 contrastados con el Banco de Grecia; el traslado del 1 de mayo está pendiente de decisión ministerial. Confirmar horarios de ferris y yacimientos en festivos.",
     "months": {
       "10": {
         "status": "conditional",
-        "description": "23 °C / 17 °C. Unas 11 h de luz. Creta y Rodas templadas; más lluvia, menor demanda y reducción de frecuencias en Cícladas."
+        "description": "23 °C / 17 °C. Unas 11 h de luz. Creta y Rodas templadas; más lluvia, menor demanda y reducción de frecuencias en Cícladas.\nFestivos: 28, Día del No (Ohi)."
       },
       "11": {
         "status": "avoid",
-        "description": "19 °C / 14 °C. Unas 10 h de luz. Lluvia creciente, baja demanda, horarios de invierno y pocas excursiones insulares."
+        "description": "19 °C / 14 °C. Unas 10 h de luz. Lluvia creciente, baja demanda, horarios de invierno y pocas excursiones insulares.\nFestivos: ninguno."
       },
       "12": {
         "status": "avoid",
-        "description": "16 °C / 11 °C. Unas 9,5 h de luz. Lluvia, viento y servicios estacionales escasos; sitios estatales cerrados el 25 y 26."
+        "description": "16 °C / 11 °C. Unas 9,5 h de luz. Lluvia, viento y servicios estacionales escasos; sitios estatales cerrados el 25 y 26.\nFestivos: 25, Navidad; 26, segundo día de Navidad."
       },
       "01": {
         "status": "avoid",
-        "description": "14 °C / 9 °C. Unas 10 h de luz. Lluvia, viento y ferris reducidos; baja afluencia, cierre de servicios y de sitios estatales el día 1."
+        "description": "14 °C / 9 °C. Unas 10 h de luz. Lluvia, viento y ferris reducidos; baja afluencia, cierre de servicios y de sitios estatales el día 1.\nFestivos: 1, Año Nuevo; 6, Epifanía."
       },
       "02": {
         "status": "avoid",
-        "description": "15 °C / 9 °C. Unas 11 h de luz. Mar variable, precios generalmente bajos y oferta limitada de excursiones y hoteles."
+        "description": "15 °C / 9 °C. Unas 11 h de luz. Mar variable, precios generalmente bajos y oferta limitada de excursiones y hoteles.\nFestivos: ninguno."
       },
       "03": {
         "status": "avoid",
-        "description": "16 °C / 10 °C. Unas 12 h de luz. Primavera temprana, baja afluencia y reapertura gradual; sitios estatales cerrados el día 25."
+        "description": "16 °C / 10 °C. Unas 12 h de luz. Primavera temprana, baja afluencia y reapertura gradual; sitios estatales cerrados el día 25.\nFestivos: 15, Lunes Limpio (descanso habitual); 25, Independencia de Grecia."
       },
       "04": {
         "status": "conditional",
-        "description": "20 °C / 13 °C. Unas 13 h de luz. Clima suave y reapertura de servicios; comprobar Pascua ortodoxa y horarios festivos."
+        "description": "20 °C / 13 °C. Unas 13 h de luz. Clima suave y reapertura de servicios; comprobar Pascua ortodoxa y horarios festivos.\nFestivos: 30, Viernes Santo ortodoxo (horarios especiales)."
       },
       "05": {
         "status": "recommended",
-        "description": "23 °C / 16 °C. Unas 14 h de luz. Finales de mes favorables para arqueología, menor calor y afluencia; comprobar Delos. Cierre estatal el día 1."
+        "description": "23 °C / 16 °C. Unas 14 h de luz. Finales de mes favorables para arqueología, menor calor y afluencia; comprobar Delos. Cierre estatal el día 1.\nFestivos: 1, Trabajo (traslado pendiente de decisión oficial); 2, Pascua ortodoxa; 3, Lunes de Pascua."
       },
       "06": {
         "status": "recommended",
-        "description": "27 °C / 20 °C. Unas 14,5 h de luz. Principios de mes favorables, servicios amplios y mayor demanda; posible meltemi."
+        "description": "27 °C / 20 °C. Unas 14,5 h de luz. Principios de mes favorables, servicios amplios y mayor demanda; posible meltemi.\nFestivos: 21, Lunes del Espíritu Santo (sector público, bancos y algunos sectores)."
       },
       "07": {
         "status": "avoid",
-        "description": "29 °C / 22 °C. Unas 14,5 h de luz. Calor en Atenas y Rodas, meltemi frecuente y alta demanda; precios altos."
+        "description": "29 °C / 22 °C. Unas 14,5 h de luz. Calor en Atenas y Rodas, meltemi frecuente y alta demanda; precios altos.\nFestivos: ninguno."
       },
       "08": {
         "status": "avoid",
-        "description": "29 °C / 22 °C. Unas 13,5 h de luz. Pico de calor, afluencia y precios; meltemi y feriados de agosto presionan el transporte."
+        "description": "29 °C / 22 °C. Unas 13,5 h de luz. Pico de calor, afluencia y precios; meltemi y feriados de agosto presionan el transporte.\nFestivos: 15, Asunción."
       },
       "09": {
         "status": "recommended",
-        "description": "27 °C / 20 °C. Unas 12,5 h de luz. Calor moderado, servicios turísticos activos y demanda todavía alta. Posible viento meltemi; deja margen entre ferris."
+        "description": "27 °C / 20 °C. Unas 12,5 h de luz. Calor moderado, servicios turísticos activos y demanda todavía alta. Posible viento meltemi; deja margen entre ferris.\nFestivos: ninguno."
       }
-    }
+    },
+    "referenceLinks": [
+      {
+        "label": "Banco de Grecia · calendario 2027",
+        "url": "https://www.bankofgreece.gr/en/news-and-media/press-office/news-list/news?announcement=606905a3-a71c-40a6-b96d-92557375ce29"
+      },
+      {
+        "label": "Grecia · festivos y observancias 2027",
+        "url": "https://www.timeanddate.com/holidays/greece/2027"
+      }
+    ]
   },
   "flag": "🇬🇷",
   "tag": "CÍCLADAS, CRETA Y RODAS",

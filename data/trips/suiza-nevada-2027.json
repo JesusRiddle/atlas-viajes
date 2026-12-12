@@ -1666,57 +1666,63 @@
   ],
   "stays": [],
   "seasonality": {
-    "summary": "Evaluación exclusiva para «Suiza nevada»: pueblos alpinos con nieve, miradores y trenes escénicos sin esquiar; NO puntúa un viaje verde de senderismo. Enero y febrero ofrecen la combinación más favorable de invierno consolidado y remontes estacionales, aunque febrero suele tener vacaciones de esquí y precios altos. Marzo y diciembre son alternativas condicionadas por fechas, nieve en pueblos, luz y apertura real; en marzo ciertas instalaciones cierran hacia fin de mes. De mayo a noviembre no se recomienda esta versión nevada: puede conservarse nieve en cumbres, pero no está asegurada la experiencia de pueblos cubiertos de nieve ni toda la infraestructura invernal. Junio y septiembre pueden ser buenos para la alternativa independiente «Suiza verde», pero aquí figuran como desaconsejables por no cumplir el objetivo. Las tarjetas muestran la máxima media diaria (referencia diurna) y la mínima media diaria (referencia nocturna), ponderadas por las diez noches: Grindelwald 40 %, Zermatt 30 %, Zúrich 20 % y Lucerna 10 %. Se utilizan normales 1991–2020 de las estaciones Zermatt (1638 m), Zürich-Fluntern (556 m) y Lucerna (454 m), reproducidas en sus tablas climáticas de Wikipedia; para Grindelwald (1034 m) se emplea la estimación publicada por Discover Grindelwald a partir de Interlaken (577 m) con ajuste de unos −3 °C por altitud. No equivale a una medición local y puede desviarse por inversiones térmicas. Valores redondeados al grado, no pronósticos. Zermatt, Zúrich y especialmente los miradores de alta montaña tienen temperaturas distintas. Fuentes: MeteoSwiss/Confederación para clima, Suiza Turismo para estacionalidad y Jungfrau/Zermatt para operación estacional. Estados valoran aptitud para esta experiencia, no la posibilidad de visitar Suiza en general. Referencias de las series en sources; consultadas el 1 de diciembre de 2026. Las máximas y mínimas diarias son aproximaciones a las condiciones de día y noche, no mediciones restringidas a esas franjas.",
+    "summary": "Evaluación exclusiva para «Suiza nevada»: pueblos alpinos con nieve, miradores y trenes escénicos sin esquiar; NO puntúa un viaje verde de senderismo. Enero y febrero ofrecen la combinación más favorable de invierno consolidado y remontes estacionales, aunque febrero suele tener vacaciones de esquí y precios altos. Marzo y diciembre son alternativas condicionadas por fechas, nieve en pueblos, luz y apertura real; en marzo ciertas instalaciones cierran hacia fin de mes. De mayo a noviembre no se recomienda esta versión nevada: puede conservarse nieve en cumbres, pero no está asegurada la experiencia de pueblos cubiertos de nieve ni toda la infraestructura invernal. Junio y septiembre pueden ser buenos para la alternativa independiente «Suiza verde», pero aquí figuran como desaconsejables por no cumplir el objetivo. Las tarjetas muestran la máxima media diaria (referencia diurna) y la mínima media diaria (referencia nocturna), ponderadas por las diez noches: Grindelwald 40 %, Zermatt 30 %, Zúrich 20 % y Lucerna 10 %. Se utilizan normales 1991–2020 de las estaciones Zermatt (1638 m), Zürich-Fluntern (556 m) y Lucerna (454 m), reproducidas en sus tablas climáticas de Wikipedia; para Grindelwald (1034 m) se emplea la estimación publicada por Discover Grindelwald a partir de Interlaken (577 m) con ajuste de unos −3 °C por altitud. No equivale a una medición local y puede desviarse por inversiones térmicas. Valores redondeados al grado, no pronósticos. Zermatt, Zúrich y especialmente los miradores de alta montaña tienen temperaturas distintas. Fuentes: MeteoSwiss/Confederación para clima, Suiza Turismo para estacionalidad y Jungfrau/Zermatt para operación estacional. Estados valoran aptitud para esta experiencia, no la posibilidad de visitar Suiza en general. Referencias de las series en sources; consultadas el 1 de diciembre de 2026. Las máximas y mínimas diarias son aproximaciones a las condiciones de día y noche, no mediciones restringidas a esas franjas. Festivos de 2027: se incluyen los nacionales y regionales relevantes de Zúrich, Lucerna, Berna y Valais; los descansos locales y horarios comerciales pueden variar por municipio. El 1 de agosto es el único festivo federal.",
     "months": {
       "10": {
         "status": "avoid",
-        "description": "12 °C / 4 °C. Otoño, colores en los valles y primeras nevadas ocasionales en altura; nieve en pueblos no fiable. Parte de los remontes y rutas empiezan a cerrar por transición estacional."
+        "description": "12 °C / 4 °C. Otoño, colores en los valles y primeras nevadas ocasionales en altura; nieve en pueblos no fiable. Parte de los remontes y rutas empiezan a cerrar por transición estacional.\nFestivos: ninguno."
       },
       "11": {
         "status": "avoid",
-        "description": "6 °C / −1 °C. Mes de transición y mantenimiento de algunas instalaciones. Poca luz; la temporada de nieve empieza de forma escalonada y no garantiza pueblos nevados ni cobertura completa de remontes."
+        "description": "6 °C / −1 °C. Mes de transición y mantenimiento de algunas instalaciones. Poca luz; la temporada de nieve empieza de forma escalonada y no garantiza pueblos nevados ni cobertura completa de remontes.\nFestivos: 1, Todos los Santos (Lucerna y Valais)."
       },
       "12": {
         "status": "conditional",
-        "description": "2 °C / −4 °C. Invierno en formación: desde mediados/finales de mes suele mejorar la operación de remontes, pero la nieve en cada pueblo varía. Navidad y Año Nuevo elevan mucho la demanda y los precios; preferir fechas posteriores al arranque de temporada."
+        "description": "2 °C / −4 °C. Invierno en formación: desde mediados/finales de mes suele mejorar la operación de remontes, pero la nieve en cada pueblo varía. Navidad y Año Nuevo elevan mucho la demanda y los precios; preferir fechas posteriores al arranque de temporada.\nFestivos: 8, Inmaculada Concepción (Lucerna y Valais); 25, Navidad; 26, San Esteban (regional)."
       },
       "01": {
         "status": "recommended",
-        "description": "1 °C / −5 °C. Invierno consolidado: buena oportunidad de pueblos alpinos nevados, trenes y miradores operativos. Días cortos, frío fuerte y posibles cierres por viento o nevadas; nieve urbana no garantizada. Ventana preferida: segunda mitad del mes."
+        "description": "1 °C / −5 °C. Invierno consolidado: buena oportunidad de pueblos alpinos nevados, trenes y miradores operativos. Días cortos, frío fuerte y posibles cierres por viento o nevadas; nieve urbana no garantizada. La segunda mitad del mes suele ser favorable.\nFestivos: 1, Año Nuevo; 2, San Bertoldo (Zúrich, Berna y Lucerna; descanso habitual en Valais)."
       },
       "02": {
         "status": "recommended",
-        "description": "3 °C / −5 °C. Condiciones de pleno invierno en Grindelwald y Zermatt y buena cobertura de servicios de montaña; más luz que en enero. Vacaciones de esquí en distintas regiones aumentan ocupación y tarifas, especialmente a mitad y final de mes."
+        "description": "3 °C / −5 °C. Condiciones de pleno invierno en Grindelwald y Zermatt y buena cobertura de servicios de montaña; más luz que en enero. Vacaciones de esquí en distintas regiones aumentan ocupación y tarifas, especialmente a mitad y final de mes.\nFestivos: ninguno."
       },
       "03": {
         "status": "conditional",
-        "description": "8 °C / −1 °C. Invierno todavía habitual en altura y más horas de luz, pero la nieve de los pueblos bajos puede retirarse. Algunos servicios invernales terminan hacia finales de marzo; priorizar primera mitad y verificar aperturas."
+        "description": "8 °C / −1 °C. Invierno todavía habitual en altura y más horas de luz, pero la nieve de los pueblos bajos puede retirarse. Algunos servicios invernales terminan hacia finales de marzo; priorizar primera mitad y verificar aperturas.\nFestivos: 19, San José (Valais y localidades de Lucerna); 26, Viernes Santo (Zúrich, Berna y Lucerna); 29, Lunes de Pascua (Zúrich, Berna y Lucerna; descanso habitual en Valais)."
       },
       "04": {
         "status": "conditional",
-        "description": "12 °C / 2 °C. Nieve todavía posible en cumbres y zonas alpinas altas, pero deshielo visible en valles y cierre progresivo de remontes invernales. Solo apropiado si se acepta una experiencia mixta, no pueblos uniformemente nevados."
+        "description": "12 °C / 2 °C. Nieve todavía posible en cumbres y zonas alpinas altas, pero deshielo visible en valles y cierre progresivo de remontes invernales. Solo apropiado si se acepta una experiencia mixta, no pueblos uniformemente nevados.\nFestivos: ninguno."
       },
       "05": {
         "status": "avoid",
-        "description": "16 °C / 6 °C. Primavera en valles, praderas emergentes y cascadas; nieve residual en altura. Transición entre temporadas y parte de los senderos/remontes altos con restricciones. Mejor candidato para otro tipo de viaje."
+        "description": "16 °C / 6 °C. Primavera en valles, praderas emergentes y cascadas; nieve residual en altura. Transición entre temporadas y parte de los senderos/remontes altos con restricciones. Mejor candidato para otro tipo de viaje.\nFestivos: 1, Día del Trabajo (Zúrich); 6, Ascensión; 17, Lunes de Pentecostés (Zúrich y Berna; descanso habitual en Lucerna y Valais); 27, Corpus Christi (Lucerna y Valais)."
       },
       "06": {
         "status": "avoid",
-        "description": "20 °C / 9 °C. Paisajes principalmente verdes, cascadas y días largos; todavía puede haber nieve en senderos altos y lluvias frecuentes. Muy atractivo para «Suiza verde», pero no cumple la expectativa de pueblos nevados."
+        "description": "20 °C / 9 °C. Paisajes principalmente verdes, cascadas y días largos; todavía puede haber nieve en senderos altos y lluvias frecuentes. Muy atractivo para «Suiza verde», pero no cumple la expectativa de pueblos nevados.\nFestivos: ninguno."
       },
       "07": {
         "status": "avoid",
-        "description": "22 °C / 11 °C. Verano alpino, senderos generalmente más accesibles y jornadas largas. Alta ocupación, tormentas estivales posibles y prácticamente sin nieve en pueblos; no recomendable para esta versión."
+        "description": "22 °C / 11 °C. Verano alpino, senderos generalmente más accesibles y jornadas largas. Alta ocupación, tormentas estivales posibles y prácticamente sin nieve en pueblos; no recomendable para esta versión.\nFestivos: ninguno."
       },
       "08": {
         "status": "avoid",
-        "description": "21 °C / 11 °C. Verano y temporada turística intensa, con montañas verdes, más demanda y riesgo de tormentas. La nieve queda principalmente en cotas elevadas; no corresponde al recorrido nevado."
+        "description": "21 °C / 11 °C. Verano y temporada turística intensa, con montañas verdes, más demanda y riesgo de tormentas. La nieve queda principalmente en cotas elevadas; no corresponde al recorrido nevado.\nFestivos: 1, Día Nacional de Suiza; 15, Asunción (Lucerna y Valais)."
       },
       "09": {
         "status": "avoid",
-        "description": "17 °C / 8 °C. Paisajes todavía verdes con inicio del otoño, temperatura más fresca y posible mejor equilibrio entre afluencia y senderismo. Muy buena candidata para «Suiza verde», no para pueblos cubiertos de nieve."
+        "description": "17 °C / 8 °C. Paisajes todavía verdes con inicio del otoño, temperatura más fresca y posible mejor equilibrio entre afluencia y senderismo. Muy buena candidata para «Suiza verde», no para pueblos cubiertos de nieve.\nFestivos: ninguno."
       }
-    }
+    },
+    "referenceLinks": [
+      {
+        "label": "Suiza · calendario cantonal 2027",
+        "url": "https://www.timeanddate.com/holidays/switzerland/2027"
+      }
+    ]
   },
   "practicalIndicators": [
     {
